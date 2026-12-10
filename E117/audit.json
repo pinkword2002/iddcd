@@ -1,0 +1,18 @@
+{
+  "test_seeds": 64,
+  "tune_seeds": 16,
+  "worlds": 7,
+  "test_trajectories": 3584,
+  "test_steps": 860160,
+  "tune_trajectories": 1344,
+  "tune_steps": 322560,
+  "shared_test_streams": 448,
+  "replayed_steps": 15360,
+  "chosen": {
+    "periodic": 32,
+    "entropy": 1.2,
+    "voi": 4
+  },
+  "grid_size": 286,
+  "max_all_proxy_type_difference": 2.7755575615628914e-16
+}

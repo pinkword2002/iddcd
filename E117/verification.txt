@@ -1,0 +1,1 @@
+Main and supplementary scripts rerun; all deterministic CSV and audit.json matched pre-rerun SHA-256. Timing excluded.
