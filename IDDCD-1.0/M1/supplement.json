@@ -1,0 +1,7 @@
+{
+  "stage": "Design diagnosis after one external smoke-test seed 71031, before 811000+ production runs",
+  "invariant": "Joint learning requires completing two deterministic queues, and all nonempty queues receive work until done. Order cannot affect joint success with the same total checks. Preserve this negative control.",
+  "supplementary_endpoint": "service_need = (ns*rs + no*ro)/(ns+no) at the intermediate service opportunity. Unstored rules provide zero service. Equal-weight service_mean and final mean test accuracy reported as checks against alignment by construction.",
+  "comparisons": "dynamic minus alternate, with identical validation slots. Also report all policy means and paired differences.",
+  "bias": "Weights are inputs to the policy and outcome, not independent evidence that the policy generates needs or improves general ability."
+}

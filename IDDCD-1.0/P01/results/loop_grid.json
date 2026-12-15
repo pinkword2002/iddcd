@@ -1,0 +1,2377 @@
+[
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.7160477823101175,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.0073891841489926,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.4915008731128675,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.16838284920174257,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.75,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.038035112415617564,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 1.0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.25,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.5,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.75,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 1.0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.25,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.5,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 0.75,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 2.0899410723713747,
+    "max_delta_ordered": 4.440892098500626e-16,
+    "rho": 1.0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.4322073332091143,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.8228386790056769,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.3848859463022394,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.11834913509880181,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.75,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.023228245395364347,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 1.0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.7679819480000003,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.7679819480000003,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.7679819480000003,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.7679819480000003,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.75,
+    "w": 0
+  },
+  {
+    "choices": [
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 0,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.7679819480000003,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 1.0,
+    "w": 0
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.2928211060888262,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.6246391968182624,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.2551281863126987,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.09053807457213497,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.037118861596571254,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 1.3210679053935794,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.8487261078635795,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 1.3210679053935794,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.8487261078635795,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.5906667588872843,
+    "max_delta_ordered": 5.551115123125783e-17,
+    "rho": 1.0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.5906667588872845,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.340666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.090666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5906667588872843,
+    "max_delta_ordered": 5.551115123125783e-17,
+    "rho": 1.0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.5906667588872845,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.340666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.9414626458826217,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.6914626458826217,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.44146264588262174,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.175
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.2928211060888262,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.6246391968182624,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.2551281863126987,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.09053807457213497,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.037118861596571254,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 1.2928211060888262,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.6246391968182624,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 1.3210679053935794,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.8487261078635795,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 5,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.3210679053935794,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.340666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.090666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5906667588872843,
+    "max_delta_ordered": 5.551115123125783e-17,
+    "rho": 1.0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.5906667588872845,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.340666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.090666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.6914626458826217,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.44146264588262174,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.35
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "propose"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.5365112849819296,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.6246391968182624,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.2551281863126987,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.09053807457213497,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.037118861596571254,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 1.4566195954872831,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.6246391968182624,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "propose"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.6296004193657075,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 1,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 1.7356264329700488,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.8487261078635795,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.3253016842913627,
+    "max_delta_ordered": 0.0,
+    "rho": 0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 5,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.8487261078635795,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.25,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 5,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5906667588872843,
+    "max_delta_ordered": 5.551115123125783e-17,
+    "rho": 1.0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.571127460930312,
+    "max_delta_ordered": 0.0,
+    "rho": 0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.340666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.090666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.44146264588262174,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.525
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "propose"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 1.7735790013295072,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 1,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.7223217496258773,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.2551281863126987,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.09053807457213497,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0,
+    "last_stock": 0.037118861596571254,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 1.4566195954872831,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.7223217496258773,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.2551281863126987,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.15,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 1.4845446636020854,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 1,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 1.4856264329700488,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.25,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.27904251280357945,
+    "max_delta_ordered": 0.0,
+    "rho": 0.75,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.3,
+    "last_stock": 0.18170071527357942,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 1.3253016842913627,
+    "max_delta_ordered": 0.0,
+    "rho": 0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.8494948590753628,
+    "max_delta_ordered": 0.0,
+    "rho": 0.25,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 5,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5013843103335794,
+    "max_delta_ordered": 0.0,
+    "rho": 0.5,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 6,
+    "decisions_diff_ordered": 0,
+    "eta": 0.45,
+    "last_stock": 0.5906667588872843,
+    "max_delta_ordered": 5.551115123125783e-17,
+    "rho": 1.0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.3253016842913627,
+    "max_delta_ordered": 0.0,
+    "rho": 0,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 2,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.321127460930312,
+    "max_delta_ordered": 0.0,
+    "rho": 0.25,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 1.090666758887284,
+    "max_delta_ordered": 2.220446049250313e-16,
+    "rho": 0.5,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "propose",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 4,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.840666758887284,
+    "max_delta_ordered": 1.1102230246251565e-16,
+    "rho": 0.75,
+    "w": 0.7
+  },
+  {
+    "choices": [
+      "propose",
+      "defer",
+      "propose",
+      "defer",
+      "defer",
+      "defer",
+      "defer",
+      "defer"
+    ],
+    "decisions_diff_off": 3,
+    "decisions_diff_ordered": 0,
+    "eta": 0.6,
+    "last_stock": 0.44146264588262174,
+    "max_delta_ordered": 0.0,
+    "rho": 1.0,
+    "w": 0.7
+  }
+]

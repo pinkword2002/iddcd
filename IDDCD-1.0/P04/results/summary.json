@@ -1,0 +1,251 @@
+{
+  "retention_probe": [
+    {
+      "kept": 1,
+      "deferred_acc": 0.5333333333333333,
+      "cached_acc": 1
+    },
+    {
+      "kept": 2,
+      "deferred_acc": 0.5652777777777778,
+      "cached_acc": 1
+    },
+    {
+      "kept": 4,
+      "deferred_acc": 0.7222222222222222,
+      "cached_acc": 1
+    },
+    {
+      "kept": 6,
+      "deferred_acc": 0.9319444444444445,
+      "cached_acc": 1
+    },
+    {
+      "kept": 8,
+      "deferred_acc": 0.9805555555555555,
+      "cached_acc": 1
+    },
+    {
+      "kept": 10,
+      "deferred_acc": 1,
+      "cached_acc": 1
+    },
+    {
+      "kept": 12,
+      "deferred_acc": 1,
+      "cached_acc": 1
+    }
+  ],
+  "scope": "constructed environments, no participant data",
+  "default_policy": {
+    "trigger": "failures",
+    "budget": 4.0,
+    "adaptation": {
+      "cognitive": 0.4,
+      "emotional": 0.1,
+      "target": 1.0,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    "hold": 4,
+    "errors_allowed": 0,
+    "minimum": 6,
+    "cached": false,
+    "reset_after": 0
+  },
+  "adapt": [
+    {
+      "condition": "fixed",
+      "cognitive": 0.0,
+      "emotional": 0.0,
+      "target": 1.0,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    {
+      "condition": "only_c",
+      "cognitive": 0.4,
+      "emotional": 0.0,
+      "target": 1.0,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    {
+      "condition": "joint",
+      "cognitive": 0.4,
+      "emotional": 0.1,
+      "target": 1.0,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    {
+      "condition": "fast",
+      "cognitive": 0.85,
+      "emotional": 0.65,
+      "target": 1.0,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    {
+      "condition": "partial",
+      "cognitive": 0.4,
+      "emotional": 0.1,
+      "target": 0.8,
+      "residual": 0.5,
+      "theta": 0.6,
+      "restriction": 1.0
+    },
+    {
+      "condition": "shortage",
+      "cognitive": 0.4,
+      "emotional": 0.1,
+      "target": 1.0,
+      "residual": 0.8,
+      "theta": 0.6,
+      "restriction": 1.0
+    }
+  ],
+  "default_transfer": [
+    {
+      "noise": 0.0,
+      "n": 720,
+      "fail": 1.0,
+      "fail_median": 11.0,
+      "fail_promoted": 720,
+      "fail_exact": 720,
+      "pressure": 1.0,
+      "pressure_median": 13.0,
+      "pressure_promoted": 720,
+      "pressure_exact": 720,
+      "fast_fail": 1.0,
+      "fast_fail_median": 11.0,
+      "fast_fail_promoted": 720,
+      "fast_fail_exact": 720,
+      "fast_pressure": 0.5,
+      "fast_pressure_median": null,
+      "fast_pressure_promoted": 0,
+      "fast_pressure_exact": 0,
+      "tolerant": 1.0,
+      "tolerant_median": 11.0,
+      "tolerant_promoted": 720,
+      "tolerant_exact": 720,
+      "full": 1.0,
+      "fixed_best": 1.0,
+      "lookup": 0.5,
+      "single": 0.5,
+      "work_deferred": 123.5625,
+      "work_cached": 174.52083333333334,
+      "fail_misses": 6.601388888888889,
+      "n_flips": 0,
+      "cached_disagreement": 0,
+      "fast_same": 720,
+      "reversed_fixed": 0.0,
+      "reversed_rebuild": 1.0,
+      "n_resets": 1
+    },
+    {
+      "noise": 0.1,
+      "n": 720,
+      "fail": 0.98125,
+      "fail_median": 15,
+      "fail_promoted": 699,
+      "fail_exact": 693,
+      "pressure": 0.9840277777777777,
+      "pressure_median": 16.0,
+      "pressure_promoted": 700,
+      "pressure_exact": 697,
+      "fast_fail": 0.98125,
+      "fast_fail_median": 15,
+      "fast_fail_promoted": 699,
+      "fast_fail_exact": 693,
+      "fast_pressure": 0.5,
+      "fast_pressure_median": null,
+      "fast_pressure_promoted": 0,
+      "fast_pressure_exact": 0,
+      "tolerant": 0.9708333333333333,
+      "tolerant_median": 13,
+      "tolerant_promoted": 719,
+      "tolerant_exact": 678,
+      "full": 0.9701388888888889,
+      "fixed_best": 0.9993055555555556,
+      "lookup": 0.5,
+      "single": 0.5,
+      "work_deferred": 484.7291666666667,
+      "work_cached": 244.89583333333334,
+      "fail_misses": 10.658333333333333,
+      "n_flips": 3.1277777777777778,
+      "cached_disagreement": 0,
+      "fast_same": 720,
+      "reversed_fixed": null,
+      "reversed_rebuild": null,
+      "n_resets": null
+    },
+    {
+      "noise": 0.2,
+      "n": 720,
+      "fail": 0.8298611111111112,
+      "fail_median": 19,
+      "fail_promoted": 491,
+      "fail_exact": 475,
+      "pressure": 0.83125,
+      "pressure_median": 20.0,
+      "pressure_promoted": 490,
+      "pressure_exact": 477,
+      "fast_fail": 0.8298611111111112,
+      "fast_fail_median": 19,
+      "fast_fail_promoted": 491,
+      "fast_fail_exact": 475,
+      "fast_pressure": 0.5,
+      "fast_pressure_median": null,
+      "fast_pressure_promoted": 0,
+      "fast_pressure_exact": 0,
+      "tolerant": 0.8715277777777778,
+      "tolerant_median": 15.0,
+      "tolerant_promoted": 642,
+      "tolerant_exact": 535,
+      "full": 0.8665798611111111,
+      "fixed_best": 0.9659722222222222,
+      "lookup": 0.5,
+      "single": 0.5,
+      "work_deferred": 1812.6875,
+      "work_cached": 353.0833333333333,
+      "fail_misses": 14.333333333333334,
+      "n_flips": 6.281944444444444,
+      "cached_disagreement": 0,
+      "fast_same": 720,
+      "reversed_fixed": null,
+      "reversed_rebuild": null,
+      "n_resets": null
+    }
+  ],
+  "example_onset": 10,
+  "additional_n": 1280,
+  "active_accuracy": 1.0,
+  "bad_accuracy": 0.0,
+  "even_accuracy": 0.5,
+  "prior_accuracy": 0.5,
+  "total_runs": 2160,
+  "holdout": 32,
+  "training": 32,
+  "n_gate": 144,
+  "gate_impossible": 73,
+  "gate_not_by_32": 73,
+  "null": {
+    "fail": {
+      "adopted": 24,
+      "accuracy": 0.5005208333333333
+    },
+    "tolerant": {
+      "adopted": 106,
+      "accuracy": 0.4940104166666667
+    }
+  },
+  "null_n": 240,
+  "n_sensitivity_scans": 18,
+  "n_sensitivity_histories": 3240
+}

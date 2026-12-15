@@ -1,0 +1,10 @@
+world,ordering,n,savable_32,qualified_32,qualified_unbounded,actual,feasible_missed,over_budget,no_qualified_rule
+aligned,supplied,320,296,296,296,294,2,0,24
+aligned,interleave_ends,320,296,296,296,257,39,0,24
+aligned,uniform,320,147,147,296,64,83,149,24
+unrelated,supplied,320,143,143,296,72,71,153,24
+unrelated,interleave_ends,320,137,137,296,60,77,159,24
+unrelated,uniform,320,147,147,296,64,83,149,24
+misleading,supplied,320,0,0,296,0,0,296,24
+misleading,interleave_ends,320,296,296,296,237,59,0,24
+misleading,uniform,320,147,147,296,64,83,149,24

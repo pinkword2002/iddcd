@@ -1,0 +1,54 @@
+{
+  "seed": 811000,
+  "needs": [
+    0.42028121135837426,
+    0.7217780381518158
+  ],
+  "halfway_service": [
+    0.6875,
+    0.75
+  ],
+  "updated_needs": [
+    0.1734062113583742,
+    0.43427803815181587
+  ],
+  "commits": [
+    [
+      9,
+      "O",
+      12,
+      -1
+    ],
+    [
+      20,
+      "S",
+      19,
+      -1
+    ],
+    [
+      22,
+      "J",
+      -1,
+      1
+    ]
+  ],
+  "scores": {
+    "checks": 11,
+    "proposals": 8,
+    "versions": 3,
+    "unlocked": 1,
+    "joint_saved": 1,
+    "joint_capable": 1,
+    "capabilities": 3,
+    "acc_s": 0.8134765625,
+    "acc_o": 0.810546875,
+    "acc_j": 0.78125,
+    "accuracy": 0.8017578125,
+    "reversed_accuracy": 0.1982421875,
+    "checks_first": 11,
+    "service_need": 0.7269998135200393,
+    "service_mean": 0.71875,
+    "service_high": 0.75,
+    "service_low": 0.6875
+  }
+}

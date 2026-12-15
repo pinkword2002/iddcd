@@ -1,0 +1,7 @@
+case,scope,weak,strong
+pair,AB,True,True
+scope_expanded,ABC,False,False
+common_cause,AB,False,False
+unknown_links,AB,None,None
+unidirectional,AB,True,False
+unknown_satisfaction,AB,None,None

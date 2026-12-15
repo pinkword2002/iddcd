@@ -1,0 +1,20 @@
+Original P3, P4 scalar loop matches 296
+counts [858.  52.] [1849. 1502.] total decisions [20719. 10990.]
+reset  skill [0.446875   0.02708333] gap 0.4197916666666667
+reset e skill [0.23385417 0.07239583] gap 0.16145833333333334
+reset v skill [0.3046875  0.05104167] gap 0.25364583333333335
+reset ev skill [0.14895833 0.14895833] gap 0.0
+same 12 private tasks 0.6979166666666666 0.8489583333333334
+constant propensity fit: [0.45733507 0.19639757] 24-step expected skill [0.47112725 0.00413519] gap 0.46699205411614625
+constant propensity fit: [0.44963108 0.23849826] 24-step expected skill [0.44575657 0.01631913] gap 0.4294374479022395
+simple opportunity learner 0.0
+noise 0.0 24 opportunities 81 public gap positive n 76 gap [min,median,max] [0.         0.21666667 0.73333333] private gap max 0.0 private pass 1.0 speaking gap extremes 0.5097222222222223 12.14027777777778
+default public [0.40138889 0.02777778] [10.63611111  5.65      ] [0.70069444 0.51388889]
+default private [1. 1.] [10.95        5.88888889] [1. 1.]
+noise 0.05 24 opportunities 81 public gap positive n 75 gap [min,median,max] [0.         0.15694444 0.67361111] private gap max 0.0 private pass 0.9930555555555556 speaking gap extremes 0.4888888888888889 12.14027777777778
+default public [0.24861111 0.01527778] [10.67916667  5.67916667] [0.62430556 0.50763889]
+default private [0.99305556 0.99305556] [10.87083333  5.78472222] [0.99652778 0.99652778]
+noise 0.15 24 opportunities 81 public gap positive n 75 gap [min,median,max] [0.         0.0625     0.33055556] private gap max 0.0 private pass 0.6944444444444444 speaking gap extremes 0.47361111111111115 12.14027777777778
+default public [0.07361111 0.00416667] [10.70138889  5.70972222] [0.53680556 0.50208333]
+default private [0.69444444 0.69444444] [10.69166667  5.64305556] [0.84722222 0.84722222]
+decision replays 192

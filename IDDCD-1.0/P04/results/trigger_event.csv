@@ -1,0 +1,7 @@
+﻿condition,n,activation,learned,score
+prefix,9,,-,0.5
+moment,10,10,+x1*x2,1
+last_only,1,,-,0.5
+omitted,31,10,+x1*x2,1
+flipped,10,,-,0.5
+full,32,10,+x1*x2,1

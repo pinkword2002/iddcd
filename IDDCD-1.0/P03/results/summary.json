@@ -1,0 +1,54 @@
+{
+  "grid_size": 750,
+  "initially_lower": 450,
+  "flips_2": 40,
+  "flips_5": 55,
+  "max_analytic_error": 3.552713678800501e-14,
+  "max_history_error": 2.842170943040401e-14,
+  "trajectory": {
+    "direct_failure": [
+      100.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0
+    ],
+    "correction": [
+      70.0,
+      110.0,
+      118.0,
+      122.0,
+      124.0,
+      125.0,
+      125.5
+    ],
+    "correction_blocked": [
+      70.0,
+      110.0,
+      110.0,
+      110.0,
+      110.0,
+      110.0,
+      110.0
+    ]
+  },
+  "recall_limit": 49.0,
+  "first_samples": [
+    70.0,
+    58.56620185738529,
+    53.56999058252558,
+    51.23406619178058,
+    50.10458305781267
+  ],
+  "equilibrium_if_simultaneous": 56.07346504114257,
+  "continuous_example": {
+    "timing": "continuous",
+    "substeps": 1,
+    "growth": 40.0,
+    "release": 36.355920975314454,
+    "final_stock": 103.64407902468555
+  },
+  "p2_default_count": 15
+}

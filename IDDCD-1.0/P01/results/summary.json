@@ -1,0 +1,59 @@
+{
+  "contrasts": {
+    "absolute": {
+      "adjusted": 0.0,
+      "early_pressure": 1.1102230246251565e-16,
+      "late_pressure": 1.1102230246251565e-16,
+      "raw": 0.0
+    },
+    "additive": {
+      "adjusted": 0.0,
+      "early_pressure": 0.0,
+      "late_pressure": 0.0,
+      "raw": 0.04799999999999993
+    },
+    "local": {
+      "adjusted": 0.0,
+      "early_pressure": 0.0,
+      "late_pressure": 0.0,
+      "raw": 0.0
+    },
+    "ordered": {
+      "adjusted": 0.04999999999999993,
+      "early_pressure": -0.04999999999999982,
+      "late_pressure": 1.1102230246251565e-16,
+      "raw": 0.04999999999999999
+    },
+    "rising": {
+      "adjusted": 0.03888888888888897,
+      "early_pressure": -0.03888888888888875,
+      "late_pressure": 2.220446049250313e-16,
+      "raw": 0.03888888888888897
+    },
+    "shared": {
+      "adjusted": 0.04999999999999993,
+      "early_pressure": -0.04999999999999982,
+      "late_pressure": 1.1102230246251565e-16,
+      "raw": 0.04999999999999999
+    },
+    "unordered": {
+      "adjusted": 0.0,
+      "early_pressure": -0.02499999999999991,
+      "late_pressure": -0.02499999999999991,
+      "raw": 0.0
+    }
+  },
+  "input_kind": "synthetic, deterministic, no participant data",
+  "max_abs_four_step_difference": 0.0,
+  "max_grid_stock_diff_ordered": 4.440892098500626e-16,
+  "n_actions_diff_off_default": 3,
+  "n_actions_diff_ordered_default": 0,
+  "n_four_step_different_from_local": 518,
+  "n_four_step_different_from_unordered": 432,
+  "n_four_steps": 625,
+  "n_grid_any_action_diff_off": 100,
+  "n_grid_any_action_diff_ordered": 0,
+  "n_grid_control_violations": 0,
+  "n_loop_sweep": 125,
+  "n_sweep": 120
+}

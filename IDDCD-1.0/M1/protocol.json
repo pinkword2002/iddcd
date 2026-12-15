@@ -1,0 +1,16 @@
+{
+  "id": "IDDCD-M1",
+  "status": "Exploratory, specified locally before production simulation. No public preregistration.",
+  "seed_start": 811000,
+  "n_seeds": 320,
+  "worlds": ["aligned","unrelated","misleading"],
+  "methods": ["dynamic","ordinary","constant","no_drive","shuffled","alternate","no_access"],
+  "config": {"ticks":24,"budget":16,"threshold":0.375,"accuracy":0.70,"scale":1.0,"drift":0.20,"relief":0.65},
+  "main": "Probability of joint_capable by world, dynamic minus alternate (same offered check slots).",
+  "secondary": ["accuracy","reversed_accuracy","checks","unlocked","joint_saved","capabilities"],
+  "equivalence": "dynamic vs ordinary: action slots, validation choices, versions, predictions",
+  "uncertainty": "paired percentile bootstrap of seed differences, 4000 resamples per world, pointwise exploratory 95%, no multiplicity adjustment",
+  "stress": "flip every test label after decisions, same rows, not independent data",
+  "sensitivity": "archived evidence threshold 0.25 and 0.50; per-period budget 8 and 24; change one setting at a time, dynamic and alternate",
+  "illustration": "first seed, aligned"
+}

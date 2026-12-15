@@ -1,0 +1,50 @@
+[
+  {
+    "attainment_if_aligned": 1,
+    "belief": 1,
+    "objective": 1,
+    "p_current": 0.39999999999999997,
+    "p_objective": 0.39999999999999997,
+    "p_shared": 0.4,
+    "unknown_bounds": [
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "attainment_if_aligned": 1,
+    "belief": 1,
+    "objective": 0,
+    "p_current": 0.39999999999999997,
+    "p_objective": 0.6,
+    "p_shared": 0.4,
+    "unknown_bounds": [
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "attainment_if_aligned": 0,
+    "belief": 0,
+    "objective": 1,
+    "p_current": 0.6,
+    "p_objective": 0.39999999999999997,
+    "p_shared": 0.6000000000000001,
+    "unknown_bounds": [
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "attainment_if_aligned": 0,
+    "belief": 0,
+    "objective": 0,
+    "p_current": 0.6,
+    "p_objective": 0.6,
+    "p_shared": 0.6000000000000001,
+    "unknown_bounds": [
+      0.5,
+      1.0
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "all_trajectories": 14400,
+  "all_validation_checks": 261691,
+  "equivalent_disagreements": 0,
+  "equivalent_prediction_pairs": 2949120,
+  "equivalent_tick_pairs": 46080,
+  "independent_seed_ids": 320,
+  "main_methods": 7,
+  "main_ticks": 322560,
+  "main_trajectories": 6720,
+  "main_validation_checks": 122915,
+  "offline_new_records": 0,
+  "same_cost_pairs": 5760,
+  "tested_configurations": 5,
+  "worlds": 3
+}
