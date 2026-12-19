@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>IDDCD · 卡片提示实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ed;color:#153e40;font:16px/1.76 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:680px;margin:auto;padding:24px 20px 36px}header,.row,.ends{display:flex;align-items:center;justify-content:space-between;gap:12px}header{font-weight:650;letter-spacing:.07em;color:#48716b;margin-bottom:16px}header b{font:650 16px ui-monospace,monospace;letter-spacing:.02em;color:#0f4846}section{border:1px solid #d5dfd8;border-radius:20px;padding:clamp(18px,4vw,36px);background:white;min-height:320px}h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,34px);line-height:1.45;margin:12px 0 15px}h2{font-size:21px;line-height:1.5;margin:12px 0}p+p{margin-top:12px}b{color:#0a6057}.muted,.ends{color:#496d6c;font-size:14px}.label,header{font-size:13px;font-weight:650;letter-spacing:.06em;color:#116c64}.info{margin:18px 0;padding:14px 15px;border-radius:10px;background:#eef5f0}.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}button{line-height:1.5;font-family:inherit;color:#123e40;font-size:16px;font-weight:600;cursor:pointer;background:white;border:1px solid #a1b9b6;border-radius:10px;min-height:50px;padding:10px 12px;touch-action:manipulation}button:focus-visible,summary:focus-visible{outline:3px solid #e1844b;outline-offset:3px}button:disabled{opacity:.5;cursor:default}button:hover:not(:disabled){background:#e8f4ec;border-color:#016860}.primary{background:#086e65;color:white;border-color:#086e65;width:100%}.primary:hover:not(:disabled){color:white;background:#0a564f}button.quit{font-size:14px;font-weight:500;min-height:40px;padding:4px 12px}.ratings{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px 0 10px}.ratings button{padding:0;min-height:46px}.ratings .chosen,.ratings .chosen:hover:not(:disabled){color:white;background:#0a6b63}.card{width:128px;height:143px;border-radius:15px;box-shadow:0 3px 8px #0f393812;margin:20px auto 24px;display:grid;place-items:center;background:repeating-linear-gradient(45deg,#104340,#104340 8px,#154f4b 8px,#154f4b 16px);color:white;border:5px solid white;outline:1px solid #cad6cf;font:600 50px/1 ui-monospace,monospace}.card.face{background:#f0f3ed}.face i{width:50px;height:50px;background:#147f71;border-radius:100%}.face .diamond{background:#c66c32;transform:rotate(45deg);border-radius:4px;width:43px;height:43px}.center{text-align:center}.pill{display:inline-block;background:#e8f2eb;color:#174e49;border-radius:6px;padding:5px 9px;font-size:14px}.ends{margin-bottom:20px}.foot{margin-top:14px;color:#52716c;font-size:13px}.drop{color:#8a3c20;background:#fff2e8;border-color:#e4b894}.space{margin-top:22px}summary{cursor:pointer;margin-top:10px}ul{padding-left:20px;margin-block:14px}li{margin:6px 0}@media(max-width:440px){main{padding:16px 13px}header{font-size:12px}.answers button{font-size:15px;padding-inline:5px}.card{width:106px;height:120px}.ratings{gap:6px}.row{gap:6px}.info{font-size:15px}h2{font-size:20px}.answers{gap:8px}}@media(max-width:340px){.answers{grid-template-columns:1fr}}
+</style></head>
+<body><main><header><b>IDDCD / START</b><span>自愿选择 · 原型 01</span></header>
+<section id="app" aria-live="polite"></section>
+<div class="foot">离线运行 · 无网络传输 · 关闭或刷新页面会清除未导出的记录</div>
+<noscript>需要使用支持 JavaScript 的浏览器打开。</noscript>
+</main><script>
+'use strict';
+const app=document.getElementById('app');
+let seed,deck,records,current,index,phase='intro',previous,rating,position,ending;
+const btn=(id,txt,cls='')=>'<button id="'+id+'" class="'+cls+'">'+txt+'</button>';
+const card=(face=-1)=>face===-1?'<div class="card" aria-label="背面朝上的卡片">?</div>':'<div class="card face" aria-label="提示为'+(face?'菱形':'圆形')+'"><i class="'+(face?'diamond':'')+'"></i></div>';
+function makeDeck(seed){
+ let x=seed;const random=()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296};
+ let a=[];for(let b=0;b<3;b++){let block=[];
+ for(let prob of [50,75,100])for(let cost of [1,2,4])block.push({prob,cost});
+ for(let i=8;i>0;i--){let j=Math.floor(random()*(i+1));[block[i],block[j]]=[block[j],block[i]]}
+ for(let k of block){let hidden=+(random()<.5);let cue=random()<k.prob/100?hidden:1-hidden;
+ a.push({...k,cue,side:+(random()<.5)})}}
+ return a;
+}
+function start(){seed=crypto.getRandomValues(new Uint32Array(1))[0];deck=makeDeck(seed);index=0;records=[];ending=null;prepare()}
+function prepare(){rating=null;position=0;current=deck[index];phase='rate';show()}
+function frame(){return '<div class="row"><span class="label">卡片 '+(index+1)+' / 27</span>'+btn('stop','结束本次','quit')+'</div>'}
+function offer(){return '<div class="row"><span class="pill">提示准确率 '+current.prob+'%</span><span class="pill">需要点按 '+current.cost+' 次</span></div>'}
+function record(action){
+ records.push({round:index+1,prob:current.prob,cost:current.cost,side:current.side,rating,taps:position,action});
+ if(['reveal','cancel','skip'].includes(action)){phase='after';show()}
+}
+function finish(reason){ending=reason;phase='done';show()}
+function exported(){return {protocol:'IDDCD-START-01',seed,ending,records}}
+function show(){
+ let h='';
+ if(phase==='intro'){
+ h='<div class="label">本地试跑 · 无得分</div><h1>要不要看一条提示？</h1><p>每张卡片背后是圆形或菱形，两者机会相等。每一张独立抽取。你可以跳过，也可以点按几次获取提示。</p><div class="info"><b>每一轮</b><ul><li>先标记自己此刻有多想知道卡片背后的图形。</li><li>再看提示的准确率和点按次数，决定是否查看。</li><li>50% 的提示等同随机猜测，75% 的提示可能出错，100% 的提示一定准确。之后不会另行公布答案。</li></ul></div><p>最多 27 张。没有积分、奖励或最低完成量，可以随时结束。即使中途放弃查看，也可继续下一张。</p><p class="muted">开发试跑只记录随机种子、评分、选项、点按数与结束情况。无姓名、时钟记录或自动保存。结束后可以自愿导出 JSON，也可直接清除。记录不用于个人心理判断。</p><div class="answers">'+btn('close','不开始')+btn('start','开始试跑','primary')+'</div>';
+ }else if(phase==='rate'){
+ h=frame()+card()+'<h2>现在，你有多想知道这张卡片背后的图形？</h2><p class="muted">先选一个数，再看本轮条件。</p><div class="ratings">'+Array.from({length:11},(_,n)=>'<button data-rate="'+n+'" aria-pressed="'+(rating===n)+'" class="'+(rating===n?'chosen':'')+'">'+n+'</button>').join('')+'</div><div class="ends"><span>0 完全不想</span><span>10 非常想</span></div><button class="primary" id="conditions" '+(rating===null?'disabled':'')+'>查看条件</button>';
+ }else if(phase==='offer'){
+ let go=btn('go','开始看提示'),skip=btn('skip','跳过这张');
+ h=frame()+card()+offer()+'<h2>要为这条提示点按 '+current.cost+' 次吗？</h2><p class="muted">选择“开始看提示”计为第 1 次。'+(current.prob===50?'这条提示与真实图形无关。':current.prob===75?'平均每四条此类提示有一条出错。':'这条提示就是本张卡的真实图形。')+'</p><div class="answers">'+(current.side?[go,skip].join(''):[skip,go].join(''))+'</div>';
+ }else if(phase==='pay'){
+ h=frame()+card()+offer()+'<h2>已点按 '+position+' 次，还需 '+(current.cost-position)+' 次</h2><p class="muted">中途放弃也可以继续下一张。</p><div class="answers">'+btn('cancel','放弃查看')+btn('tap','继续点按','primary')+'</div>';
+ }else if(phase==='after'){
+ let a=records.at(-1).action;
+ h=frame()+card(a==='reveal'?current.cue:-1)+'<h2 class="center">'+(a==='reveal'?'提示是'+(current.cue?'菱形':'圆形'):a==='skip'?'已跳过这张卡片':'已放弃本次查看')+'</h2><p class="center muted">'+(a==='reveal'?'这条提示的准确率为 '+current.prob+'%。':'这张卡不会再显示提示。')+'</p><div class="space">'+btn('next',index===26?'查看本次记录':'下一张','primary')+'</div>';
+ }else if(phase==='confirm'){
+ h='<div class="label">提前结束</div><h1>现在结束试跑吗？</h1><p>已有记录将保留在本页，结束后可选择导出或清除。提前结束会单列记录。</p><div class="answers">'+btn('back','继续试跑')+btn('yes','确认结束','drop')+'</div>';
+ }else if(phase==='done'){
+ const a=records.filter(r=>['reveal','skip','cancel','stop_after_start'].includes(r.action));
+ const count=x=>records.filter(r=>r.action===x).length;
+ h='<div class="label">本地汇总</div><h1>本次试跑已结束</h1><p>做出 '+a.length+' 次查看或跳过的选择。其中开始查看 '+a.filter(r=>r.taps>0).length+' 次，成功取得提示 '+count('reveal')+' 次，跳过 '+count('skip')+' 次，中途放弃或停止查看 '+(count('cancel')+count('stop_after_start'))+' 次。</p><div class="info">仅凭这些选择无法判断个体的内在需要或发展动力。记录只保留在当前页面，导出后由你保管文件。</div><div class="answers">'+btn('erase','清除本页记录')+btn('save','导出 JSON','primary')+'</div><details><summary>查看本次原始记录</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+JSON.stringify(exported(),null,2)+'</pre></details>';
+ }else if(phase==='empty'){h='<div class="label">未保留记录</div><h1>本页没有试跑数据</h1><p>可以关闭页面，或回到实验说明。</p><div class="space">'+btn('home','返回说明','primary')+'</div>'}
+ app.innerHTML=h;
+}
+app.addEventListener('click',ev=>{
+ let b=ev.target.closest('button');if(!b||b.disabled)return;
+ if(b.hasAttribute('data-rate')){rating=+b.dataset.rate;show();app.querySelector('[data-rate="'+rating+'"]').focus({preventScroll:true});return}
+ switch(b.id){
+ case 'start':start();break;
+ case 'conditions':phase='offer';show();break;
+ case 'go':case 'tap':position++;if(position===current.cost)record('reveal');else{phase='pay';show()}break;
+ case 'skip':record('skip');break;
+ case 'cancel':record('cancel');break;
+ case 'next':if(index===26)finish('complete');else{index++;prepare()}break;
+ case 'stop':previous=phase;phase='confirm';show();break;
+ case 'back':phase=previous;show();break;
+ case 'yes':
+ if(previous==='rate')record('stop_before_offer');
+ if(previous==='offer')record('stop_at_offer');
+ if(previous==='pay')record('stop_after_start');
+ finish(previous==='after'&&index===26?'complete':'early');break;
+ case 'save':{let href=URL.createObjectURL(new Blob([JSON.stringify(exported(),null,2)],{type:'application/json'}));let a=document.createElement('a');a.download='iddcd-start-'+seed+'.json';a.href=href;a.click();setTimeout(()=>URL.revokeObjectURL(href),3000);break}
+ case 'close':case 'erase':records=[];deck=[];current=null;seed=null;index=0;rating=null;position=0;ending=null;phase='empty';show();break;
+ case 'home':phase='intro';show();break;
+ }
+});
+show();
+</script></body></html>

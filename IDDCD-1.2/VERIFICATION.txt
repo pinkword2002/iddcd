@@ -1,0 +1,123 @@
+IDDCD 1.2 · 2026-12-19 · 离线复核
+
+在 Linux x86_64 下运行 Python 3.12.16，NumPy 2.3.5，SciPy 1.17.0。
+主结果使用单线程 BLAS。完整复算时使用与首次相同的数据、固定源版本和随机种子。
+数据来源见 docs/RESEARCH.md，原始归档不随代码再分发。
+
+复核命令
+python3 run.py all --archive raw_data.zip --out replication
+python3 run.py verify --out replication
+python3 run.py test
+python3 run.py pilot --out card_demo
+python3 check_ui.py
+python3 pilot/check_pilot.py
+
+主实验 23 项输出重新计算后与打包基准逐字节一致。包括主要人类分析、五折复核、替代解释、合成任务和附加机制恢复实验。
+额外的离线卡片任务以 180 条合成记录再次生成的汇总与 pilot/example/summary.json 逐字节一致。
+旧版 base11 内容通过原包内 SHA256SUMS 核验。
+研究页已用 Chromium 147 检查手机与桌面视口。PC 设备模拟的屏幕宽度检查不等同于所有手机和文件预览器上的兼容性。
+只测试了两个程序的人机交互及合成导出，没有以这些自动化记录作为研究样本。
+
+以下为离线页面检查、卡片任务检查、45 项新版测试与 36 项原版测试记录。
+
+1280 IDDCD 1.2 ｜ 动力与学习实验室 累计练习 17 次 关系首次可用 第 19 轮 首次可报告 第 19 轮 规则内部确认 第 24 轮 整条轨迹结束时，累计练习 19 次，未加外部证据门槛的封存测试答对 128 / 128 题。
+Width 1280 [[970, 970], [970, 970], [970, 970], [451, 451]]
+390 IDDCD 1.2 ｜ 动力与学习实验室 累计练习 17 次 关系首次可用 第 19 轮 首次可报告 第 19 轮 规则内部确认 第 24 轮 整条轨迹结束时，累计练习 19 次，未加外部证据门槛的封存测试答对 128 / 128 题。
+Width 390 [[324, 324], [324, 324], [324, 324], [324, 324]]
+320 IDDCD 1.2 ｜ 动力与学习实验室 累计练习 17 次 关系首次可用 第 19 轮 首次可报告 第 19 轮 规则内部确认 第 24 轮 整条轨迹结束时，累计练习 19 次，未加外部证据门槛的封存测试答对 128 / 128 题。
+Width 320 [[254, 254], [254, 254], [254, 254], [254, 254]]
+PASS: offline, widths, 18 designs, 72 trajectories, 40 skill conditions, all risk and sample selectors.
+320 px, no network requests, matching JS/Python cards, all exit stages, JSON export, delete, 27 choices passed
+390 px, no network requests, matching JS/Python cards, all exit stages, JSON export, delete, 27 choices passed
+1280 px, no network requests, matching JS/Python cards, all exit stages, JSON export, delete, 27 choices passed
+test_alias_exact (test_identify.Identification.test_alias_exact) ... ok
+test_fixed_tie (test_identify.Identification.test_fixed_tie) ... ok
+test_midpoint (test_identify.Identification.test_midpoint) ... ok
+test_population_truth (test_identify.Identification.test_population_truth) ... ok
+test_equality (test_pilot.CardTask.test_equality) ... ok
+test_mixed_versus_unmeasured (test_pilot.CardTask.test_mixed_versus_unmeasured) ... ok
+test_no_variability (test_pilot.CardTask.test_no_variability) ... ok
+test_quit (test_pilot.CardTask.test_quit) ... ok
+test_schedule (test_pilot.CardTask.test_schedule) ... ok
+test_tamper (test_pilot.CardTask.test_tamper) ... ok
+test_budget (test_system.Access.test_budget) ... ok
+test_incomplete_compilation (test_system.Access.test_incomplete_compilation) ... ok
+test_old_access_and_new_inference (test_system.Access.test_old_access_and_new_inference) ... ok
+test_precompilation (test_system.Access.test_precompilation) ... ok
+test_report_independent (test_system.Access.test_report_independent) ... ok
+test_exported_predictor (test_system.Choice.test_exported_predictor) ... ok
+test_feedback_no_outcome_on_inaction (test_system.Choice.test_feedback_no_outcome_on_inaction) ... ok
+test_hash_before_input (test_system.Choice.test_hash_before_input) ... ok
+test_paired_loss (test_system.Choice.test_paired_loss) ... ok
+test_sequence_has_no_future (test_system.Choice.test_sequence_has_no_future) ... ok
+test_split (test_system.Choice.test_split) ... ok
+test_bound (test_system.Learning.test_bound) ... ok
+test_disjoint (test_system.Learning.test_disjoint) ... ok
+test_equivalent_computation (test_system.Learning.test_equivalent_computation) ... ok
+test_evidence_matches_direct_calculation (test_system.Learning.test_evidence_matches_direct_calculation) ... ok
+test_finite_trajectory (test_system.Learning.test_finite_trajectory) ... ok
+test_memory_and_rule (test_system.Learning.test_memory_and_rule) ... ok
+test_no_future_information (test_system.Learning.test_no_future_information) ... ok
+test_no_report_same (test_system.Learning.test_no_report_same) ... ok
+test_output_is_not_feedback (test_system.Learning.test_output_is_not_feedback) ... ok
+test_post_training (test_system.Learning.test_post_training) ... ok
+test_rule_legacy (test_system.Learning.test_rule_legacy) ... ok
+test_skip (test_system.Learning.test_skip) ... ok
+test_state_copy (test_system.Learning.test_state_copy) ... ok
+test_bad_arguments (test_system.Motivation.test_bad_arguments) ... ok
+test_emotion_and_belief (test_system.Motivation.test_emotion_and_belief) ... ok
+test_idle_without_drive (test_system.Motivation.test_idle_without_drive) ... ok
+test_mental_event (test_system.Motivation.test_mental_event) ... ok
+test_no_activation (test_system.Motivation.test_no_activation) ... ok
+test_observational_equivalence (test_system.Motivation.test_observational_equivalence) ... ok
+test_optional_upward_effect (test_system.Motivation.test_optional_upward_effect) ... ok
+test_relations (test_system.Motivation.test_relations) ... ok
+test_satisfaction_is_not_release (test_system.Motivation.test_satisfaction_is_not_release) ... ok
+test_time_order (test_system.Motivation.test_time_order) ... ok
+test_triple_states (test_system.Motivation.test_triple_states) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.598s
+
+OK
+test_archived_and_matched (test_extension.Extension.test_archived_and_matched) ... ok
+test_bonus_not_supply (test_extension.Extension.test_bonus_not_supply) ... ok
+test_bounds_and_order (test_extension.Extension.test_bounds_and_order) ... ok
+test_cache_and_guard (test_extension.Extension.test_cache_and_guard) ... ok
+test_case_demo (test_extension.Extension.test_case_demo) ... ok
+test_counterfactual (test_extension.Extension.test_counterfactual) ... ok
+test_distinct_attainment (test_extension.Extension.test_distinct_attainment) ... ok
+test_future_and_external_scores_cannot_change_past (test_extension.Extension.test_future_and_external_scores_cannot_change_past) ... ok
+test_gate_and_silence (test_extension.Extension.test_gate_and_silence) ... ok
+test_independent_batches (test_extension.Extension.test_independent_batches) ... ok
+test_mutation (test_extension.Extension.test_mutation) ... ok
+test_no_practice (test_extension.Extension.test_no_practice) ... ok
+test_prior_is_learned_and_normalized (test_extension.Extension.test_prior_is_learned_and_normalized) ... ok
+test_rule_pool_separation (test_extension.Extension.test_rule_pool_separation) ... ok
+test_sealed_evaluation_readonly (test_extension.Extension.test_sealed_evaluation_readonly) ... ok
+test_active_unnoticed (test_model.BoundaryTests.test_active_unnoticed) ... ok
+test_bound_and_order_checks (test_model.BoundaryTests.test_bound_and_order_checks) ... ok
+test_direction_and_regulation (test_model.BoundaryTests.test_direction_and_regulation) ... ok
+test_floor (test_model.BoundaryTests.test_floor) ... ok
+test_history_equivalence (test_model.BoundaryTests.test_history_equivalence) ... ok
+test_inactive_not_zero_satisfaction (test_model.BoundaryTests.test_inactive_not_zero_satisfaction) ... ok
+test_inactive_with_latent_stock (test_model.BoundaryTests.test_inactive_with_latent_stock) ... ok
+test_influence_not_conserved (test_model.BoundaryTests.test_influence_not_conserved) ... ok
+test_learning (test_model.BoundaryTests.test_learning) ... ok
+test_no_lookahead (test_model.BoundaryTests.test_no_lookahead) ... ok
+test_no_release_from_supply_alone (test_model.BoundaryTests.test_no_release_from_supply_alone) ... ok
+test_old_engine (test_model.BoundaryTests.test_old_engine) ... ok
+test_probe (test_model.BoundaryTests.test_probe) ... ok
+test_reactivation_no_spending (test_model.BoundaryTests.test_reactivation_no_spending) ... ok
+test_release_from_opening_only (test_model.BoundaryTests.test_release_from_opening_only) ... ok
+test_release_without_satisfaction (test_model.BoundaryTests.test_release_without_satisfaction) ... ok
+test_report_silence_no_behavior_change (test_model.BoundaryTests.test_report_silence_no_behavior_change) ... ok
+test_restrictions (test_model.BoundaryTests.test_restrictions) ... ok
+test_retained_structure_after_release (test_model.BoundaryTests.test_retained_structure_after_release) ... ok
+test_satisfied_no_pressure (test_model.BoundaryTests.test_satisfied_no_pressure) ... ok
+test_two_acceptance_channels (test_model.BoundaryTests.test_two_acceptance_channels) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.753s
+
+OK

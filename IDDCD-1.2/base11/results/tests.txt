@@ -1,0 +1,41 @@
+test_archived_and_matched (test_extension.Extension.test_archived_and_matched) ... ok
+test_bonus_not_supply (test_extension.Extension.test_bonus_not_supply) ... ok
+test_bounds_and_order (test_extension.Extension.test_bounds_and_order) ... ok
+test_cache_and_guard (test_extension.Extension.test_cache_and_guard) ... ok
+test_case_demo (test_extension.Extension.test_case_demo) ... ok
+test_counterfactual (test_extension.Extension.test_counterfactual) ... ok
+test_distinct_attainment (test_extension.Extension.test_distinct_attainment) ... ok
+test_future_and_external_scores_cannot_change_past (test_extension.Extension.test_future_and_external_scores_cannot_change_past) ... ok
+test_gate_and_silence (test_extension.Extension.test_gate_and_silence) ... ok
+test_independent_batches (test_extension.Extension.test_independent_batches) ... ok
+test_mutation (test_extension.Extension.test_mutation) ... ok
+test_no_practice (test_extension.Extension.test_no_practice) ... ok
+test_prior_is_learned_and_normalized (test_extension.Extension.test_prior_is_learned_and_normalized) ... ok
+test_rule_pool_separation (test_extension.Extension.test_rule_pool_separation) ... ok
+test_sealed_evaluation_readonly (test_extension.Extension.test_sealed_evaluation_readonly) ... ok
+test_active_unnoticed (test_model.BoundaryTests.test_active_unnoticed) ... ok
+test_bound_and_order_checks (test_model.BoundaryTests.test_bound_and_order_checks) ... ok
+test_direction_and_regulation (test_model.BoundaryTests.test_direction_and_regulation) ... ok
+test_floor (test_model.BoundaryTests.test_floor) ... ok
+test_history_equivalence (test_model.BoundaryTests.test_history_equivalence) ... ok
+test_inactive_not_zero_satisfaction (test_model.BoundaryTests.test_inactive_not_zero_satisfaction) ... ok
+test_inactive_with_latent_stock (test_model.BoundaryTests.test_inactive_with_latent_stock) ... ok
+test_influence_not_conserved (test_model.BoundaryTests.test_influence_not_conserved) ... ok
+test_learning (test_model.BoundaryTests.test_learning) ... ok
+test_no_lookahead (test_model.BoundaryTests.test_no_lookahead) ... ok
+test_no_release_from_supply_alone (test_model.BoundaryTests.test_no_release_from_supply_alone) ... ok
+test_old_engine (test_model.BoundaryTests.test_old_engine) ... ok
+test_probe (test_model.BoundaryTests.test_probe) ... ok
+test_reactivation_no_spending (test_model.BoundaryTests.test_reactivation_no_spending) ... ok
+test_release_from_opening_only (test_model.BoundaryTests.test_release_from_opening_only) ... ok
+test_release_without_satisfaction (test_model.BoundaryTests.test_release_without_satisfaction) ... ok
+test_report_silence_no_behavior_change (test_model.BoundaryTests.test_report_silence_no_behavior_change) ... ok
+test_restrictions (test_model.BoundaryTests.test_restrictions) ... ok
+test_retained_structure_after_release (test_model.BoundaryTests.test_retained_structure_after_release) ... ok
+test_satisfied_no_pressure (test_model.BoundaryTests.test_satisfied_no_pressure) ... ok
+test_two_acceptance_channels (test_model.BoundaryTests.test_two_acceptance_channels) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.121s
+
+OK

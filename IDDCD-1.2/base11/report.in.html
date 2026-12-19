@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IDDCD 1.1 D ｜ 模拟课堂的四种学习机制</title>
+<style>
+:root{--ink:#132f43;--teal:#006b5c;--soft:#ecf6f1;--rule:#cddfda;--aux:#496170;--gold:#a34520}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.82 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;background:#fff}
+main,header>div,nav>div,footer{width:min(92%,810px);margin:auto}header{color:#f6faf8;background:var(--ink);border-top:6px solid #39b69a}header>div{padding:35px 0 29px}h1,h2,h3,p{margin:0 0 .76em}h1{font-size:clamp(25px,4.3vw,37px);line-height:1.42;letter-spacing:.01em;margin:.42em 0}header p{max-width:42em;color:#dfecef;font-size:16px;margin:0}header b{font-size:14px;letter-spacing:.1em;color:#98e6cd}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--rule);z-index:5}nav div{display:flex;justify-content:space-between;align-items:center}
+a{color:var(--teal);text-underline-offset:3px}nav a{font-size:clamp(13px,3.8vw,16px);text-decoration:none;font-weight:650;padding:12px 0}nav a:hover,nav a:focus-visible{text-decoration:underline}
+section{padding:30px 0 19px;border-bottom:1px solid var(--rule);scroll-margin-top:44px}
+h2{font-size:clamp(20px,4.4vw,25px);line-height:1.5}h2 span{color:var(--teal);margin-right:.5em}h3{font-size:18px;margin-top:1.2em}
+.note{padding:15px 19px;background:var(--soft);border-left:4px solid var(--teal);margin:18px 0}
+.note.warn{background:#fff5e9;border-color:var(--gold)}.formula{font-size:16px;color:var(--teal);font-weight:600;line-height:1.8;text-align:center;padding:9px 5px;background:#f4f8f6;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;margin:12px auto 16px}
+td,th{padding:10px 6px;text-align:right;vertical-align:middle;border-bottom:1px solid #dde7e3}td:first-child,th:first-child{text-align:left;padding-left:4px}td:not(:first-child){white-space:nowrap}th{color:var(--aux);background:#f4f8f7;font-weight:600}tr.chosen{color:#005d50;background:var(--soft);font-weight:650}
+details{border-block:1px solid var(--rule);margin:18px 0;padding-top:0}summary{cursor:pointer;color:var(--teal);font-weight:650;padding:10px 3px}summary:hover{text-decoration:underline}.fine,figcaption{font-size:14px;color:var(--aux)}strong{color:var(--teal)}
+button,select{font:inherit;color:var(--ink);background:white;border:1px solid #96b5ae;border-radius:6px;min-height:44px;padding:4px 11px}button{cursor:pointer}select{max-width:100%}input{width:100%;accent-color:var(--teal);min-height:38px;margin:0}label{display:block;color:var(--aux);font-size:14px;font-weight:600}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.controls label{flex:1;min-width:110px}.controls select{display:block;width:100%;margin-top:5px;font-size:16px}.exercise{padding:18px;border:1px solid #bed4ce;background:#f6fbf9;border-radius:12px;margin:18px 0}.exercise p:last-child{margin-bottom:0}
+.exercise label.line{margin-top:14px;display:flex;justify-content:space-between;gap:8px}output{color:var(--teal);font-weight:700}.bar{height:13px;width:100%;background:#dfebe6;position:relative;margin:11px 0 9px;border-radius:4px}#fill{display:block;height:100%;border-radius:4px;background:var(--teal)}#tick{position:absolute;height:22px;top:-5px;border-right:3px solid var(--gold)}#action{font-weight:700}.live{font-size:19px;margin:8px 0}#trace td{white-space:normal}footer{padding:26px 0 40px;color:var(--aux)}footer a{display:inline-block;margin:3px 14px 6px 0}
+@media(max-width:570px){body{font-size:15px}table{font-size:13px}td,th{padding:9px 2px}.formula{font-size:14px}.exercise{padding:13px}.note{padding:12px 14px}.live{font-size:17px}td:first-child{max-width:9em}.controls label{min-width:125px}}
+@media(max-width:375px){table{font-size:12px}nav a{font-size:13px}td:first-child{max-width:7em}.controls label{min-width:100%}}
+@media print{nav,button,select,input{display:none}section{break-inside:avoid}header{background:white;color:var(--ink)}header p,header b{color:var(--ink)}}
+</style></head>
+<body>
+<header id="top"><div><b>IDDCD 1.1 D　/　学习实验</b><h1>学生为什么愿意再试一次？</h1>
+<p>从一次发言决定出发，观察探索、结果预测、跨任务学习和规则生成怎样影响下一轮。所有数据均由程序模拟。</p></div></header>
+<nav aria-label="阅读目录"><div><a href="#results">结果</a><a href="#explore">01 探索</a><a href="#world">02 预测</a><a href="#retain">03 记忆</a><a href="#grow">04 发展</a></div></nav>
+<main>
+<section id="results"><h2>先区分两种进步</h2>
+<p>一种是愿意多尝试几次，因而获得更多练习。另一种是在练习量相同时，能学到原来学不到的规则。两者需要分别测量。</p>
+<div class="note"><strong>原课堂中，历史预测加探索让全对率从 49.79% 升到 68.98%。</strong>平均练习次数也从 10.82 次升到 12.44 次。把两版固定为相同的 12 次练习，成绩都为 69.79%，没有一个配对案例发生差异。</div>
+<h3>换一批模拟个体，结论是否仍成立？</h3>
+<p>以下为最后一批独立复测。每种条件有 12 批、每批 256 对模拟个体，共 6,144 条轨迹。两组分别有较多和较少的早期肯定经历。看每一列中，谁在 24 轮后答对了全部 32 道新题。</p>
+<table><thead><tr><th>方法</th><th>稳定</th><th>混合</th><th>关闭 z</th></tr></thead><tbody>@@RATES@@</tbody></table>
+<p class="fine">稳定条件中，发言后获得回应的概率为 75%。混合条件中，各任务的回应概率不同，约四成任务在中途反转。前两列把获得回应暂作达成体验 z 的替代。第三列保留稳定条件的回应，令 z 恒为零，同时影响存量释放和习惯更新。三列复用配对任务。</p>
+<details><summary>查看实际练习次数与对照设计</summary>
+<table><thead><tr><th>平均练习次数</th><th>稳定</th><th>混合</th><th>关闭 z</th></tr></thead><tbody>@@TRIES@@</tbody></table>
+<p>历史预测只读取能从已有反馈计算的 8 个数值，全状态预测读取全部 17 个数值，包括心理存量和习惯。两者都使用逻辑回归。历史预测的限制只作用于预测器，选择时仍使用 IDDCD 的需要与情绪。计次对照只按练习次数减少探索增量，强度用另一批开发数据匹配。</p>
+</details>
+<p>全状态预测在前两列领先，换了达成假设后却低于原版。历史预测加探索在三个条件中都高于原版。它和简单计次的差距不到 1 个百分点，因此尚不能确认模型真的需要估计信息价值。</p>
+</section>
+<section id="explore"><h2><span>01</span>内在动机学习</h2>
+<p>假设某学生前几次发言都没得到回应。只根据成功预期，他可能一直沉默。探索机制额外考虑，本次发言能让他对结果的判断改变多少。</p>
+<p>每个目标的初始成功与失败计数之和为 2。设当前预测为 m，实际练习 n 次。一次新的二元反馈会让预计成功率变化。把这种变化的均方根乘以 6，得到一个 0 到 1 的分数。</p>
+<div class="formula">探索分数 = 6 √[m(1 − m)] ÷ (n + 3)</div>
+<p>每项目标的分数乘以需要激活程度与目标权重，加总后再乘探索系数。它只影响行动选择。未激活需要贡献为零，想象中的认可不会记入实际满足。</p>
+<div class="exercise" id="exercise">
+<h3 style="margin-top:0">重算一轮发言决定</h3>
+<p>案例 1 使用原课堂记录。改变系数时保留该轮开始前的全部历史，观察同一次随机抽取会不会让选择改变。</p>
+<div class="controls"><label>早期得到的肯定<select id="group"><option value="B">3 次 / 12 轮</option><option value="A">9 次 / 12 轮</option></select></label>
+<label>读取哪一条轨迹<select id="model"><option value="history_plus">历史预测＋探索</option><option value="combined">多模型加权＋探索</option></select></label></div>
+<label class="line" for="round">轮次 <output id="roundOut">8 / 24</output></label><input id="round" type="range" min="1" max="24" value="8" step="1">
+<label class="line" for="weight">本轮探索系数 <output id="weightOut">0.12</output></label><input id="weight" type="range" min="0" max=".24" value=".12" step=".01">
+<div aria-live="polite"><p class="live" id="action">发言概率 52.38%　发言</p>
+<div class="bar" aria-hidden="true"><span id="fill" style="width:52.38%"></span><span id="tick" style="left:35.36%"></span></div>
+<p class="fine" id="compare">绿条为发言概率，橙线为当轮抽取值 35.36%。</p>
+<p id="trace">如果把这一轮的探索系数调到 0，发言概率会降到 28.56% 左右。</p></div>
+<div class="controls"><button type="button" id="zero">关闭本轮探索</button><button type="button" id="reset">恢复案例</button></div>
+<noscript><p>此预览无法运行脚本。下载后在浏览器打开即可调整。</p></noscript>
+</div>
+<p class="fine">滑动轮次会切换到该版真实模拟的轮初状态。滑动系数只重算这一轮，后续历史不沿假设的新选择改写。原课堂仅在实际发言时给出练习反馈。</p>
+</section>
+<section id="world"><h2><span>02</span>世界模型与 JEPA</h2>
+<p>世界模型学习“在当前状态下采取一个动作，接下来可能发生什么”。JEPA 的核心是预测另一段信息的内部表示。图像模型可以预测遮挡区域的特征，行动条件模型可以预测执行动作后的状态特征。</p>
+<p>这里用发言与沉默作为两个动作。把当前 17 项模拟信息编码成 12 维向量，分别根据两个动作预测下一轮的特征。训练时，另一套缓慢更新的编码器将实际下一轮状态编码成目标，预测误差用于更新前者。两套编码器在使用时都已冻结。</p>
+<div class="formula">当前表征与动作 → 预测下一表征 → 估计回应和答对的概率</div>
+<p>课堂里沉默没有练习和回应，由任务直接规定。模型学过两类转移，决策时只把发言后的两项预期传入选择公式。没有执行的那个动作不会产生训练反馈。这里使用 NumPy 小模型，没有调用现成的视频模型或训练多步规划器。</p>
+<h3>表征预测是否优于简单方法？</h3>
+<p>固定 16 次发言，比较每次发言前预测的两项概率。表中是平均对数损失，越低越好。</p>
+<table><thead><tr><th>方法</th><th>稳定回应</th><th>中途反转</th></tr></thead>
+<tbody><tr><td>原版固定更新率</td><td>0.7096</td><td>0.7064</td></tr>
+<tr class="chosen"><td>全状态逻辑回归</td><td>0.6117</td><td>0.6128</td></tr>
+<tr><td>历史逻辑回归</td><td>0.6202</td><td>0.6132</td></tr>
+<tr><td>表征预测</td><td>0.6134</td><td>0.6337</td></tr>
+<tr><td>五种方法等权</td><td>0.6349</td><td>0.6500</td></tr>
+<tr><td>跨任务学权重</td><td>0.6119</td><td>0.6193</td></tr></tbody></table>
+<p>表征模型能够预测状态变化，但在这两种测试中，全状态逻辑回归的平均对数损失更低。反转条件在第 13 轮将回应概率从 85% 改为 15%。分数反映对程序反馈的预测能力，不能据此判断人是否具有相同的内部表征。</p></section>
+<section id="retain"><h2><span>03</span>元学习与持续学习</h2>
+<h3>把过去的学习效果带到下一项任务</h3>
+<p>元学习在这里有一个具体任务，即判断应该更信任哪种预测方法。候选包括原版更新、贝叶斯计数、双状态模型、全状态逻辑回归和表征模型。</p>
+<p>在 8 个独立开发课堂中，先让每个模拟个体获得 4 次反馈，再按后续预测损失更新模型权重。两项目标分开计算。学完后，直接回归在预测“答对”时占约 81%，在预测“得到回应”时只占约 38%。权重进入新课堂后固定。</p>
+<p>持续学习关心另一件事。学生学完任务甲，又学任务乙，回到甲时能否调用原来的规则？本版保存已确认规则与任务标记，同时允许新证据推翻旧规则。</p>
+<h3>回到同名任务，得到 4 次准确反馈后</h3>
+<table><thead><tr><th>处理方式</th><th>不变</th><th>方向反转</th><th>换一组线索</th></tr></thead><tbody>@@GUARD@@</tbody></table>
+<p class="fine">每个条件 768 个模拟个体。指标为 128 道未练题的平均正确率。方向反转就是原来应回答“是”的题现在应回答“否”，反之亦然。换线索需要重新发现规则。</p>
+<div class="note warn"><strong>记忆也会带来代价。</strong>复核器事先允许规则反转，因而能较快修正。若规则保持不变，但反馈有 15% 出错，四次后复核组正确率为 88.67%，低于直接调用的 93.95%。</div>
+<p>不强制练习时，将探索、多模型预测、规则扩展和记忆复核一起运行。在反转情境的 8 轮里，复核组平均尝试 6.11 次，结束时平均正确率达到 93.95%。未经复核的旧规则仍停在 6.05%。</p></section>
+<section id="grow"><h2><span>04</span>结构学习与开放式学习</h2>
+<p>如果只靠一个线索无法答题，程序能否把两个线索联系起来？如果两个也不够，它能否再尝试三个？这里允许模型改变参与判断的线索组合，并要求每条候选规则经过后续检验。</p>
+<p>在八个二值线索中，模型先使用常数或单线索。累计至少四次失败并收集六条例子后，可以搜索双线索。在仍未确认且没有候选待验的情况下，收集十二条例子后允许三线索。候选要在新反馈中至少四次对三次，并达到 95% 的模型内后验门槛。</p>
+<h3>面对真正需要三条线索的任务</h3>
+<table><thead><tr><th>搜索范围</th><th>24 轮自由</th><th>固定 24 次</th><th>固定且有噪声</th></tr></thead><tbody>
+<tr><td>最多两条</td><td>50.00%</td><td>50.00%</td><td>50.00%</td></tr>
+<tr class="chosen"><td>逐步开放三条</td><td>50.72%</td><td>100.00%</td><td>62.37%</td></tr>
+<tr><td>首次搜索即开放三条</td><td>52.02%</td><td>100.00%</td><td>62.57%</td></tr>
+</tbody></table>
+<p class="fine">每格 768 个模拟任务，指标为 128 道未练题平均正确率。噪声指训练时反馈有 15% 概率被翻转。自由条件实际平均只练习了 12.73 次。</p>
+<p>固定练习下的进步说明三线索运算对这类任务有用。直接开放所有组合也能达到同样上限。以完全随机的反馈训练时，逐步扩展组仍有 1.30% 的任务误采纳规则。</p>
+<h3>让已经学会的规则产生一道新挑战</h3>
+<p>在另一组 768 个模拟个体中，有 659 个确认了双线索规则。环境为这些规则增加一个未使用的线索并改变符号，生成 112 种不同的带符号组合。655 个个体通过了新任务的全部新题，占起始样本的 85.29%。</p>
+<div class="note">这个生成器只扩展一代，运算种类和最大复杂度由研究者预设。它能检验规则重组，无法证明无限开放学习、人的自我超越或主观意识。</div></section>
+<section id="notes"><h2>如何理解这些结果</h2>
+<p>1.1 B 的两个目标、情绪更新、满足标准、压抑计算、共享存量与释放顺序保持原样。D 版对决策和规则学习作了可切换扩展。模型没有新增基本需要类别，探索收益也不会替代真实的需要满足。</p>
+<p>课堂条件、练习次数和判定标准会改变排序。若研究真实个体，还需记录他们发言前的主观预期、发言后的体验、是否真的感到被认可，以及在同等练习机会下的迁移表现。</p>
+<p class="fine">对照数据见实验包中的 actions、forecast、robust_summary、structures、recall、joint 与 curriculum 结果表。所有数值均来源于模拟，未使用真人数据。</p></section>
+</main>
+<footer><strong>研究方法参考</strong><br>
+<a href="https://arxiv.org/abs/1605.09674">信息增益</a><a href="https://arxiv.org/abs/1803.10122">世界模型</a><a href="https://arxiv.org/abs/2301.08243">I-JEPA</a><a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a><a href="https://proceedings.mlr.press/v70/finn17a.html">元学习</a><a href="https://arxiv.org/abs/1902.10486">持续学习</a><a href="https://arxiv.org/abs/2006.08381">DreamCoder</a><a href="https://arxiv.org/abs/2003.08536">增强版 POET</a><br><a href="#top">↑ 回到开头</a></footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("data").textContent);
+const pct=x=>(100*x).toFixed(2)+"%";
+function recalc(){
+ const m=el("model").value, t=el("round").value, g=el("group").value, b=Number(el("weight").value);
+ const at=name=>data.find(d=>d.group===g && d.t===t && d.model===name);
+ const r=at(m),orig=at("base"),plus=Number(r.bonus)*b/.12;
+ const p=1/(1+Math.exp(-(Number(r.net)+plus)/.10)), draw=Number(r.draw);
+ el("roundOut").textContent=t+" / 24";
+ el("weightOut").textContent=b.toFixed(2);
+ el("action").textContent="发言概率 "+pct(p)+(draw<p?"　发言":"　沉默");
+ el("fill").style.width=pct(p);
+ el("tick").style.left=pct(draw);
+ el("compare").textContent="绿条为发言概率，橙线为当轮抽取值 "+pct(draw)+"。概率超过抽取值时发言。";
+ el("trace").textContent="预计发言后得到回应的概率为 "+pct(r.expect_reply)+"，答对概率为 "+pct(r.expect_correct)+"。本轮探索增量为 "+plus.toFixed(3)+"。原版在自身历史下的发言概率为 "+pct(orig.p)+"。";
+ return p;
+}
+for(const id of ["group","model","round","weight"]){el(id).addEventListener("input",recalc);el(id).addEventListener("change",recalc);}
+el("zero").addEventListener("click",()=>{el("weight").value="0";recalc()});
+el("reset").addEventListener("click",()=>{el("group").value="B";el("model").value="history_plus";el("round").value="8";el("weight").value="0.12";recalc()});
+recalc();
+</script></body></html>

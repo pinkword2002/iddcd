@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+private/
+raw_data.zip
+card_exports/
+iddcd-start-*.json
+card_local/
+replication*/
+simulation_run/
+behavior_run/
+recovery_run/
+offline_page/
+card_demo/

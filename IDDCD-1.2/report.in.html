@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>IDDCD 1.2 ｜ 动力与学习实验室</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:65px}body{margin:0;color:#153a3c;background:#f6f5f0;font:16px/1.76 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums;--c:#006d65;--ink:#123b40;--mute:#53696a;--line:#d5dfd9;--orange:#ae4821}
+a{color:inherit;text-underline-offset:4px}main,header>div,nav>div,footer>div{max-width:1080px;padding-inline:30px;margin:auto}header{background:#11373a;color:#f6f6ec;padding:24px 0 42px}.brand,.eyebrow,.tag,summary,.tiny{font-weight:650;font-size:13px;letter-spacing:.06em}.brand{display:flex;align-items:center;gap:12px;padding-bottom:24px;border-bottom:1px solid #ffffff38;font:600 14px/1.45 ui-monospace,monospace}.mark{display:flex;align-items:center;gap:3px}.mark i{width:5px;border-radius:4px;height:13px;display:inline-block;background:#8cdebf}.mark i:nth-child(2){height:23px;background:#ffc58c}.mark i:last-child{height:17px}.brand span:last-child{margin-left:auto;color:#b1ceca;font-size:12px}.hero{max-width:820px}.eyebrow{color:var(--c);letter-spacing:.13em}header .eyebrow{color:#90dfc7;margin-top:35px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.4}h1{font-size:clamp(29px,4.4vw,47px);letter-spacing:-.03em;margin:8px 0 16px}.hero p{color:#c5dcd8;font-size:17px;max-width:790px}.overview{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;gap:22px}.overview div{border-top:1px solid #ffffff38;padding-top:12px}.overview b{font:500 clamp(26px,4vw,38px)/1.5 ui-monospace,monospace;display:block;color:#9be6d1}.overview div:last-child b{color:#ffc58c}.overview span{color:#d7e3dd;font-size:14px}
+nav{position:sticky;top:0;background:#f6f5f0f7;border-bottom:1px solid var(--line);z-index:5}nav>div{display:flex;gap:32px;overflow:auto;scrollbar-width:none}nav a{text-decoration:none;flex:none;font-weight:600;font-size:14px;line-height:55px;display:block;color:#446261;border-bottom:3px solid transparent}nav a:hover,nav a.active{border-color:var(--c);color:var(--c)}
+section{padding:48px 0 42px;border-bottom:1px solid #c9d6ce}h2{font-size:clamp(24px,3vw,31px);letter-spacing:-.02em;margin:6px 0 12px}h3{font-size:18px;margin:0 0 10px}.lead{max-width:840px;color:#425e5e;margin-bottom:22px}.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;min-width:0}.grid{display:grid;gap:18px;grid-template-columns:1fr 1fr}.grid.side{grid-template-columns:3fr 4fr}.controls{display:flex;gap:12px 16px;flex-wrap:wrap;align-items:end;margin-bottom:20px}.controls label{flex:1;min-width:140px}label,select,button{font-size:14px;color:#123b40;font-weight:600;font-family:inherit}select,button{cursor:pointer;min-height:42px;border:1px solid #b7cac4;background:#f8faf8;border-radius:8px;padding:8px 12px}select{width:100%;margin-top:5px}button:hover,select:hover{border-color:var(--c)}input[type=range]{width:100%;cursor:pointer;margin:8px 0 12px;accent-color:var(--c);height:24px}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e88750;outline-offset:3px}output{float:right;color:var(--c);font:600 17px/1.4 ui-monospace,monospace}
+.note,.warn{font-size:15px;margin-top:18px;border-left:4px solid #118273;background:#e4f0e9;padding:14px 18px;border-radius:0 9px 9px 0}.warn{border-color:#c45c2f;background:#faebdf;color:#70391d}.muted,.caption,small{font-size:14px;color:var(--mute)}.caption{margin-top:12px}.tiny{color:var(--mute);letter-spacing:0}.chart{display:grid;gap:12px;margin:20px 0 8px}.bar{display:grid;align-items:center;gap:10px;grid-template-columns:minmax(97px,auto) 1fr 68px;font-size:14px}.bar .track{height:12px;border-radius:3px;background:#e8eeea;overflow:hidden}.track div{height:100%;background:#83aaa5;border-radius:3px}.bar.strong .track div{background:#007a6e}.bar.risk .track div{background:#c36536}.bar b{text-align:right;font-size:14px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.metric{font-size:23px;line-height:1.5;color:var(--c)}.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}.facts div{background:#f0f5f1;padding:13px;border-radius:8px;font-size:13px;color:#486562}.facts strong{display:block;color:#103e40;font-size:23px;line-height:1.46}
+#timeline{display:grid;grid-template-columns:repeat(32,1fr);align-items:end;gap:4px;height:102px;margin:24px 0 7px;border-bottom:1px solid #c7d7d0}
+#timeline button{position:relative;padding:0;min-height:3px;width:100%;border:0;border-radius:3px 3px 0 0;background:#b8c5c0}#timeline button.hit{background:#138574}#timeline button.miss{background:#d78252}
+#timeline button.chosen{outline:2px solid #163f41;outline-offset:1px}#timeline button.chosen:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);border:4px solid transparent;border-top-color:#163f41}
+.legend{display:flex;gap:6px 18px;font-size:13px;color:var(--mute);flex-wrap:wrap}.legend span:before{content:'';margin-right:6px;display:inline-block;width:10px;height:10px;border-radius:3px;background:#b8c5c0}.legend .hit:before{background:#138574}.legend .miss:before{background:#d78252}.space{margin:22px 0 10px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid #e1e9e3;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:13px;color:#476360}tr.hl{background:#e8f4ed;color:#00635d;font-weight:650}.flag{color:var(--orange)}.tag{padding:3px 8px;border-radius:5px;background:#e0ede6;color:var(--c);display:inline-block}summary{cursor:pointer;color:var(--c);letter-spacing:0;font-size:15px}details{margin-top:18px}details p{margin:10px 0 0;color:#405b59}.formula{font:15px/1.8 ui-monospace,monospace;color:#305755;background:#f0f5f2;padding:12px;border-radius:9px;overflow-wrap:anywhere}footer{background:#11373a;color:#c7e1d9;padding:28px 0 45px;font-size:14px}.refs{padding-left:22px;overflow-wrap:anywhere;font-size:15px}li{margin:8px 0}.refs a{color:var(--c)}.spaced{margin-top:20px}
+@media(max-width:740px){main,header>div,nav>div,footer>div{padding-inline:16px}nav>div{gap:2px;display:grid;grid-template-columns:repeat(3,1fr);padding-block:3px}nav a{font-size:12px;line-height:24px;text-align:center;border-bottom-width:2px}header{padding:18px 0 27px}.hero p{font-size:15px}.overview{gap:10px;grid-template-columns:1fr;margin-top:22px}.overview div{display:flex;align-items:center;gap:10px;padding-top:8px}.overview b{font-size:21px;min-width:110px}.overview span{font-size:13px}.brand{padding-bottom:17px}.brand span:last-child{font-size:11px}.eyebrow{font-size:12px}header .eyebrow{margin-top:24px}.grid,.grid.side{grid-template-columns:1fr;gap:13px}.box{padding:16px}.facts{grid-template-columns:1fr 1fr;gap:7px}.facts strong{font-size:20px}.facts div{padding:10px}section{padding:30px 0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}.controls label{min-width:0}.controls select{padding:6px;font-size:13px}.bar{gap:6px;grid-template-columns:96px 1fr 61px;font-size:13px}.bar b{font-size:13px}.note,.warn{padding:11px 13px}#timeline{gap:3px}.legend{gap:6px 14px}th,td{font-size:13px;padding:9px 5px}#people th:last-child,#people td:last-child{display:none}.row button{padding:6px 10px}.brand{gap:8px}.caption{font-size:13px}.metric{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white}nav,button:not(#timeline button),input{display:none}header,footer{background:white}header *,footer *{color:#14393a!important}.box,table,.note,.warn{break-inside:avoid}*{print-color-adjust:exact}section{padding-block:20px}}
+</style></head>
+<body>
+<header id="start"><div>
+<div class="brand"><span class="mark"><i></i><i></i><i></i></span> IDDCD &nbsp; / &nbsp; 1.2 <span>研究候选版 · 2026.12.19</span></div>
+<div class="hero"><div class="eyebrow">内在驱动的动态认知发展模型</div><h1>个体为什么开始探索？<br>又怎样获得新的能力？</h1>
+<p>先把愿不愿开始、开始后怎么选、最终有没有学会分开。这里可以改变动力假设，逐轮回放模拟个体的经历，也可以检查公开行为数据对这些解释提供了多少支持。</p></div>
+<div class="overview"><div><b>400 人</b><span>外部数据 · 80 人留作最终检验</span></div><div><b>+9.05</b><span>模拟迁移 · 主动选题提高的百分点</span></div><div><b>262 → 23</b><span>独立模拟 · 5,120 次中误放行的次数</span></div></div>
+</div></header>
+<nav aria-label="页内导航"><div><a href="#drive">01 启动</a><a href="#path">02 逐轮回放</a><a href="#learn">03 能力检验</a><a href="#risk">04 误判代价</a><a href="#people">05 人类数据</a><a href="#limits">06 结论与来源</a></div></nav>
+<main>
+<noscript><p class="warn">交互部分需要 JavaScript。请下载文件并用浏览器打开。代码包内的 README 和研究报告可直接阅读。</p></noscript>
+<section id="drive"><div class="eyebrow">01 &nbsp; / &nbsp; 可辨识性 · 公式演示</div>
+<h2>需要降到零，探索还会发生吗？</h2><p class="lead">把需要激活调到零，保留新信息。三条路线的差别来自探索信号能否直接影响行动。这里展示给定假设的推论，参数没有用人类数据拟合。</p>
+<div class="grid side"><div class="box">
+<label for="n">需要激活 n <output id="on"></output></label><input id="n" type="range" min="0" max="1" value="0" step="0.01">
+<label for="u">探索信号 u <output id="ou"></output></label><input id="u" type="range" min="0" max="1" value=".75" step=".01">
+<label for="cost">行动成本 c <output id="ocost"></output></label><input id="cost" type="range" min=".05" max="1" value=".30" step=".01">
+<div class="row"><button id="empty">需要归零</button><button id="full">充分激活</button></div>
+</div><div class="box"><h3>一次机会中的行动概率</h3><div id="dchart" class="chart" aria-live="polite"></div><p class="caption" id="dtext"></p></div></div>
+<details><summary>看公式与反例</summary><p class="formula">v = 0.32n + g·u·[ρ + (1−ρ)n]<br>P(有意启动) = v / (v+c)</p>
+<p>需要介导、混合、直接三条路线的 ρ 依次为 0、0.5、1，g 固定为 0.4。无探索加成时 g 为 0。随机动作对照在没有有意启动时，另有 4.74% 的随机行动概率。</p>
+<p>把 n 固定在 0.5，改用 g 为 0.8、0.5333…、0.4，三条路线就会对所有 u 给出相同概率。如果允许额外的隐含需要随 u 变化，直接作用也能被吸收到基础动力中。只观察行动无法唯一确定动力来源。</p></details>
+<div class="box spaced"><h3>已知生成机制，分析能认出来吗？</h3>
+<p class="muted">每种设定模拟 1,000 场实验。每场先拟合三种假说，再用另一批个体比较。下表给出每种假说在测试中胜出的频率，行是生成过程，列是分析结论。</p>
+<div class="controls spaced"><label>激活变化范围<select id="span"><option value="wide">宽 · 0.10 到 0.90</option><option value="narrow">窄 · 0.45 到 0.55</option><option value="fixed">固定为 0.50</option></select></label>
+<label>中点探索增益<select id="mid"><option value="0.3">0.30</option><option value="0.03">0.03</option></select></label>
+<label>训练与测试各有<select id="nt"><option>16</option><option>40</option><option selected>80</option></select></label></div>
+<div class="tablewrap"><table><thead><tr><th>生成机制</th><th>介导</th><th>混合</th><th>直接</th><th>并列</th></tr></thead><tbody id="recovery"></tbody></table></div>
+<p class="caption" id="recoveryText" aria-live="polite"></p>
+<p class="warn">最后一行只通过需要激活推动探索，但真正控制探索的激活量是 (1+n)/2。研究者只能测得 n。这个版本和上面的混合机制逐项给出相同概率。单靠增加样本，无法纠正这种测量偏差。</p>
+</div>
+</section>
+<section id="path"><div class="eyebrow">02 &nbsp; / &nbsp; 联合模拟 · 72 条预计算轨迹</div><h2>跟踪一次学习过程</h2>
+<p class="lead">个体可以作答或休息。答对可以帮助同伴，得到回应又可能满足认可需要。外界回应概率会随经历改变。这里的每次切换都在读取完整模型保存的轨迹，与上面的公式演示独立。</p>
+<div class="box"><div class="controls">
+<label>个体种子<select id="seed"><option selected>121935</option><option>121921</option><option>121928</option></select></label>
+<label>初始回应率<select id="resp"><option value=".75">75%</option><option value=".25">25%</option></select></label>
+<label>动力路线<select id="kind"><option value="mixed">混合</option><option value="via">需要介导</option><option value="direct">直接探索</option></select></label>
+<label>信息通道<select id="gate"><option value="standard">双项容量</option><option value="no_report">关闭报告</option><option value="no_compile">关闭编译</option><option value="low">容量减至一项</option></select></label>
+</div>
+<div class="facts" id="facts"></div><div class="row"><h3 style="margin:0">启动概率与实际选择</h3><span class="tiny">共 32 轮</span></div>
+<div id="timeline" aria-label="各轮启动概率，点击选择轮次"></div>
+<div class="legend"><span class="hit">答对</span><span class="miss">答错</span><span>休息</span>列高表示启动概率</div>
+<div class="row space"><button id="prev" aria-label="上一轮">← 上一轮</button><b id="at" class="metric"></b><button id="next" aria-label="下一轮">下一轮 →</button></div>
+<input id="time" type="range" min="1" max="32" value="24" aria-label="回放轮次">
+<div id="episode" aria-live="polite"></div>
+<p class="caption" id="endstate"></p></div>
+<p class="note">试试将默认轨迹的报告关闭，再将容量减为一项。前者只影响可观察输出，后者会影响可用于复核的内容。规则首次可用、能说出候选关系和通过内部复核，分别记录。此处“可用”指关系编号进入可察觉工作区。</p>
+</section>
+<section id="learn"><div class="eyebrow">03 &nbsp; / &nbsp; 固定练习量 · 每个条件 1,536 个模拟个体</div><h2>主动挑题能学到更多吗？</h2>
+<p class="lead">每轮有四道候选题，主动策略挑出不同规则预测分歧最大的一道。封存测试使用 128 道未见题，全部答对才计为迁移通过。只在训练时有反馈。</p>
+<div class="box"><div class="controls"><label>任务类型<select id="setting"><option value="pair">双线索 · 5% 噪声</option><option value="clean">双线索 · 无噪声</option><option value="triple">三线索 · 5% 噪声</option><option value="noisy">双线索 · 15% 噪声</option><option value="null">纯随机反馈</option></select></label>
+<label>实际练习次数<select id="count"><option>8</option><option>12</option><option>14</option><option>16</option><option>18</option><option selected>20</option><option>22</option><option>24</option></select></label></div>
+<h3 id="learnTitle"></h3><div class="chart" id="lchart"></div><div id="estimate" aria-live="polite" class="caption"></div></div>
+<div class="grid spaced"><div class="box"><h3>关闭报告后成绩相同</h3><p>20 次练习，双线索、5% 噪声下，标准与关闭报告都达到 79.75%。关闭编译会降至 17.19%，给自动加工通道同等的搜索范围又恢复到 79.75%。成绩差异可以来自搜索权限。</p></div>
+<div class="box"><h3>同一批回忆可以再加工</h3><p>三线索任务中，先限制编译再重新处理 20 次旧经历。通过率从 16.99% 升到 68.75%。回放消耗额外计算，没有加入新反馈。抹掉原始记录后，已经得到的规则仍可使用。</p></div></div>
+<p class="caption">主动选题需要为每次练习额外计算 4 × 93 个候选分数。旧版只在有规律的任务中比较 20 次练习。候选规则由研究者预先给出。</p>
+</section>
+<section id="risk"><div class="eyebrow">04 &nbsp; / &nbsp; 新种子检验 · 每个条件 5,120 个模拟个体</div><h2>何时值得把规则用起来？</h2>
+<p class="lead">把内部采纳的规则再做一次证据检查。旧门槛只针对等概率的随机标签，新门槛还容许标签比例偏向一边。两个门槛都设为 100，均不改写内部学习记录。</p>
+<div class="box"><div class="controls"><label>观察至第几次练习<select id="step"><option>20</option><option>24</option><option selected>32</option></select></label>
+<label>显示单位<select id="format"><option value="pct">百分比</option><option value="num">个体数</option></select></label></div>
+<div class="tablewrap"><table><thead><tr><th>任务</th><th>无门槛</th><th>旧门槛</th><th>新门槛</th></tr></thead><tbody id="guards"></tbody></table></div>
+<p class="caption">前两行是该时点迁移全对，越高越好。后三行没有输入规律，统计截至该时点曾放行过规则的个体比例或人数，越低越好。偏置下仅按基率猜测也可能有用，新门槛只放行依赖线索的规则。</p></div>
+<p id="risktext" class="warn" aria-live="polite"></p>
+<details><summary>门槛能保证什么？</summary><p>先选题，后看标签。在每一步的标签都服从相同固定概率、与题目和此前过程无关的零假设下，把不同候选的似然按固定权重求和，再除以任意真实固定基率下的似然，就得到非负似然比过程。新门槛用其中一项作分子，用最优固定基率似然作分母，因此不会更大。任意时刻越过 100 的总概率至多 1%。</p>
+<p>这个上界针对一个个体的一次完整序列。它不覆盖随时间漂移、相互依赖的反馈，也不保证所有通过的规则都正确。</p></details>
+</section>
+<section id="people"><div class="eyebrow">05 &nbsp; / &nbsp; 外部数据 · 预测下一次活动选择</div><h2>重复上一次选择，已经能猜中 97.49%</h2><p class="lead">Ten 等人的实验给出四项活动。这里重分析了 400 人各 250 次选择，每次预测只读取此前真实选择和结果。最终留出的 80 人在 19,920 对相邻选择中只切换了 442 次，因此主要比较概率损失。数值越低，模型分给实际选择的概率总体越高。</p>
+<div class="box"><div class="controls"><label>分析样本<select id="sample"><option value="test">最终留出组 · 80 人</option><option value="validation">验证组 · 80 人</option><option value="sensitivity">偏好筛选后留出组 · 75 人</option></select></label><label>比较方式<select id="comparison"><option value="main">主比较 · 四选一</option><option value="secondary">次比较 · 先判断是否切换</option></select></label></div>
+<div class="tablewrap"><table><thead><tr><th>模型</th><th>平均损失</th><th>命中率</th><th>Brier 分数</th></tr></thead><tbody id="human"></tbody></table></div>
+<div class="note" id="contrast" aria-live="polite"></div><p class="caption">平均损失采用自然对数，按参与者配对、在指令组内重抽 5,000 次。区间以拟合权重固定为前提，没有多重比较校正。浅绿色行表示当前比较的动态模型。</p></div>
+<div class="grid spaced"><div class="box"><span class="tag">追查替代解释</span><h3 class="spaced">次数和不确定性各贡献多少？</h3><div class="tablewrap"><table><thead><tr><th>探索性五折复核</th><th>平均损失</th></tr></thead><tbody id="more"></tbody></table></div><p class="caption">该轮复用了全部参与者，在看到留出结果后设计。不能与独立留出组的分数直接比较。</p></div>
+<div class="box"><span class="tag">证据边界</span><h3 class="spaced">选择哪项，和是否启动</h3><p>参与者需要完成规定轮数。因此这批数据只约束已经参与时的活动选择。反馈动态变量带来小幅改善，但筛选高按键偏好记录后，主比较区间跨过零。更简单的次数函数就能解释相当一部分优势。</p><p class="caption">原文报告 382 人。这里主分析保留 400 人，敏感性分析采用自定的偏好筛选，组别人数与原文不完全一致。</p></div></div>
+</section>
+<section id="limits"><div class="eyebrow">06 &nbsp; / &nbsp; 研究判定</div><h2>保留哪些结论？</h2>
+<div class="grid"><div class="box"><h3>保留为工程机制</h3><p>保留主动挑题、独立检查、可分离的报告通道，以及基于次数和结果的任务选择预测器。将能力形成和此刻能否调用分别记录。</p></div><div class="box"><h3>继续作为竞争假设</h3><p>独立探索动力、压抑存量和前意识编译的必要性，仍有更简单的替代解释。模拟个体的行为不足以说明人或人工智能具有主观体验。</p></div></div>
+<div class="note">下一项关键检验需要允许不行动，同时独立改变信息价值和行动成本，先记录需要的代理指标，再观察是否自愿付出成本。保留完整未参与设计的新样本，提前固定模型比较与失效判据。</div>
+<details><summary>与 IDDCD 原理论的对应</summary><p>潜意识、前意识和可察觉意识共同组成意识系统。注意力分配资源，前意识筛选并变换，结果可进入可察觉工作区，后续新结果要再次经过选择。可用、理解和报告并不相同。</p><p>全我、超我、无我按对自他需要的考虑来区分。相同的表扬可能对应真诚、考核要求或二者并存。资料缺失时，师生之间是否发生关联需要的相互满足应保留为未知。师生关系与教师和学校的关系分别判断。</p><p>模拟中的存量记录未满足、适应和指定经历的影响。它只代表“死本能”假说中的一个计算版本，不能据此辨认真人动机。更多反例与定义在代码包的模型文档里。</p></details>
+<h3 class="spaced">资料与复核</h3><ol class="refs">
+<li>Ten、Kaushik、Oudeyer 与 Gottlieb（2021）。<a href="https://doi.org/10.1038/s41467-021-26196-w" target="_blank" rel="noopener noreferrer">Humans monitor learning progress in curiosity-driven exploration</a>。本页数据分析独立完成，<a href="https://github.com/flowersteam/Humans-monitor-LP/tree/6be80b8dc06041c6c064c60f9e159d44caa883c6" target="_blank" rel="noopener noreferrer">原始研究仓库</a>。</li>
+<li>Ramdas 等。<a href="https://arxiv.org/abs/2210.01948" target="_blank" rel="noopener noreferrer">Game-Theoretic Statistics and Safe Anytime-Valid Inference</a>。用于理解序贯证据门槛的数学背景。</li>
+<li>Pathak 等（2019）。<a href="https://proceedings.mlr.press/v97/pathak19a.html" target="_blank" rel="noopener noreferrer">Self-Supervised Exploration via Disagreement</a>。本版用有限规则之间的分歧选题，计算方法有别于论文。</li>
+<li>Tsuchiya 等（2015）。<a href="https://pubmed.ncbi.nlm.nih.gov/26585549/" target="_blank" rel="noopener noreferrer">No-Report Paradigms</a>。为区分报告与意识问题提供背景。</li>
+</ol>
+<p class="muted">文件离线运行。只嵌入汇总结果和合成轨迹，无需登录。源代码、演示命令、逐批记录、假设修订及验证说明见 IDDCD-1.2.zip。</p>
+</section></main>
+<footer><div class="row"><span>IDDCD 1.2 &nbsp; · &nbsp; 研究候选版</span><a href="#start">回到顶部 ↑</a></div></footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),val=id=>$(id).value,N=id=>Number(val(id)),D=JSON.parse($('data').textContent);
+const pct=(x,p=2)=>(100*x).toFixed(p)+'%',fix=(x,p=6)=>Number(x).toFixed(p),signed=(x,p=6)=>(x>0?'+':'')+fix(x,p),bars=rows=>rows.map(([t,z,c])=>'<div class="bar '+(c||'')+'"><span>'+t+'</span><div class="track"><div style="width:'+100*z+'%"></div></div><b>'+pct(z)+'</b></div>').join('');
+function listen(ids,fn,type='change'){ids.split(' ').forEach(id=>$(id).addEventListener(type,fn))}
+function drive(){
+ let n=N('n'),u=N('u'),c=N('cost'),p=(b,g=.4)=>{let v=.32*n+g*u*(b+(1-b)*n);return v/(v+c)};
+ for(let a of ['n','u','cost'])$('o'+a).textContent=fix(N(a),2);
+ let b=p(0,0);
+ $('dchart').innerHTML=bars([['需要介导',p(0),'strong'],['混合路线',p(.5),'strong'],['直接探索',p(1),'strong'],['无探索加成',b],['另加随机动作',b+(1-b)*.0474258732,'risk']]);
+ $('dtext').textContent=n===1||u===0?'三条探索路线此时给出相同概率。单看行动，无法区分它们。':n===0?'需要介导路线的有意启动率为零。即使没有探索加成，随机动作也可能造成行动。':'探索信号和增益相同时，直接与介导路线相差 '+fix(100*(p(1)-p(0)),2)+' 个百分点。';
+}
+listen('n u cost',drive,'input');$('empty').onclick=()=>{$('n').value=0;drive()};$('full').onclick=()=>{$('n').value=1;drive()};
+function design(){
+ const a=D.design.filter(r=>r.span===val('span')&&r.mid_gain===val('mid')&&r.train===val('nt'));
+ const names={via:'介导',mixed:'混合',direct:'直接',hidden_via:'介导¹'};
+ $('recovery').innerHTML=Object.entries(names).map(([k,label])=>{
+   const r=a.find(o=>o.generator===k);
+   return '<tr class="'+(k==='hidden_via'?'hl':'')+'"><td>'+label+'</td>'+['selected_via','selected_mixed','selected_direct','tied'].map(z=>'<td>'+pct(r[z]/r.repetitions,1)+'</td>').join('')+'</tr>';
+ }).join('');
+ const b=a.find(r=>r.generator==='mixed');
+ $('recoveryText').textContent='¹ 实际激活与测量值有系统差异。'+(val('span')==='fixed'?'固定激活时，模型都能调整强度得到相同预测，所以全部并列。':'已知是混合机制时，分析在 1,000 次中认出 '+b.correct+' 次。')+'每个模拟个体有 27 次机会。此实验假设个体同质且机会独立。';
+}
+listen('span mid nt',design);design();
+function replay(){
+ const r=D.traces.find(x=>x.seed===N('seed')&&x.response===N('resp')&&x.kind===val('kind')&&x.gate===val('gate'));
+ let events=r.events.map(e=>Object.fromEntries(D.keys.map((k,i)=>[k,e[i]]))),t=N('time'),e=events[t-1],s=events.slice(0,t),mark=k=>{let i=s.findIndex(x=>x[k]);return i<0?'尚无':'第 '+(i+1)+' 轮'};
+ $('facts').innerHTML=[['累计练习',e.practiced+' 次'],['关系首次可用',mark('compiled')],['首次可报告',mark('reported')],['规则内部确认',mark('acquired')]].map(([k,x])=>'<div>'+k+'<strong>'+x+'</strong></div>').join('');
+ $('timeline').innerHTML=events.map((a,i)=>'<button data-idx="'+(i+1)+'" title="第 '+(i+1)+' 轮 · '+pct(a.willing)+'" aria-label="第 '+(i+1)+' 轮，启动概率 '+pct(a.willing)+'" aria-pressed="'+(t===i+1)+'" class="'+(a.go?(a.correct?'hit':'miss'):'')+(t===i+1?' chosen':'')+'" style="height:'+100*a.willing+'%"></button>').join('');
+ $('at').textContent='第 '+t+' 轮';$('prev').disabled=t<=1;$('next').disabled=t>=32;
+ $('episode').innerHTML='<b>启动概率 '+pct(e.willing)+'　'+(e.go?(e.correct?'作答正确':'作答错误')+(e.response?'，得到回应':'，未得到回应'):'休息')+'</b><p class="muted">认可激活 '+fix(e.recognition,2)+' · 助人激活 '+fix(e.help,2)+' · 本轮关联满足指标 '+(e.pair?'达到':'未达到')+'</p><p class="formula">存量 '+fix(e.opening,3)+' ＋ 产生 '+fix(e.growth,3)+' − 释放 '+fix(e.release,3)+' ≈ '+fix(e.balance,3)+'</p>';
+ $('endstate').textContent='整条轨迹结束时，累计练习 '+events[31].practiced+' 次，未加外部证据门槛的封存测试答对 '+Math.round(r.test*128)+' / 128 题。';
+}
+function gotoRound(t){$('time').value=t;replay()}
+$('timeline').onclick=e=>{if(e.target.dataset.idx){gotoRound(e.target.dataset.idx);$('timeline').querySelector('.chosen').focus({preventScroll:true})}};
+$('prev').onclick=()=>gotoRound(N('time')-1);$('next').onclick=()=>gotoRound(N('time')+1);
+listen('time',replay,'input');listen('seed resp kind gate',replay);
+function learning(){
+ let setting=val('setting'),isNull=setting==='null',all=D.skills.filter(r=>r.setting===setting&&r.count===val('count')),active=all.find(r=>r.policy==='active');
+ let labels={active:'主动挑题',random:'随机挑题',coverage:'均衡覆盖',base11:'旧版 1.1 D',no_compile:'关闭编译',no_access:'关闭可用通道',no_report:'关闭报告',auto_equal:'同容量自动',low_resource:'单项容量'};
+ $('lchart').innerHTML=bars(Object.keys(labels).filter(k=>all.some(r=>r.policy===k)).map(k=>[labels[k],Number(all.find(r=>r.policy===k)[isNull?'issued':'passed']),k==='active'?(isNull?'risk':'strong'):'']));
+ $('learnTitle').textContent=isNull?'没有规律时仍确认规则的比例 · 越低越好':'封存题全部答对的个体比例 · 越高越好';
+ $('estimate').textContent='主动挑题相对随机挑题 '+signed(active.diff*100,2)+' 个百分点。12 个配对批次重抽的 95% 区间为 ['+signed(active.low*100,2)+', '+signed(active.high*100,2)+'] 个百分点。'+(isNull?'随机反馈没有可供迁移的稳定目标。':'');
+}
+listen('setting count',learning);
+function risk(){
+ let at=D.guard.filter(r=>r.step===val('step')),display=(z,n)=>val('format')==='pct'?pct(z/n):z;
+ let labels={pair:'5% 噪声',noisy:'15% 噪声',fair:'随机 50%',biased:'随机 80%',extreme:'随机 95%'};
+ $('guards').innerHTML=at.map(r=>'<tr><td>'+labels[r.case]+'</td>'+(r.passed!==''?['passed','old_passed','new_passed']:['issued','old_ever','new_ever']).map(k=>'<td>'+display(r[k],r.n)+'</td>').join('')+'</tr>').join('');
+ let f=at.find(r=>r.case==='fair'),h=at.find(r=>r.case==='noisy');
+ $('risktext').textContent='至第 '+f.step+' 次，等概率随机标签下误放行从 '+f.issued+' 次降至 '+f.new_ever+' 次。代价是 15% 噪声的真实规则任务中，全对率从 '+pct(h.passed/h.n)+' 降到 '+pct(h.new_passed/h.n)+'。';
+}
+listen('step format',risk);
+function human(){
+ let q=D.students[val('sample')],main=val('comparison')==='main',key=main?'dynamic':'dual_dynamic',cmp=q.contrasts[main?'dynamic-progress':'dual_dynamic-dual'];
+ let names=main?{repeat:'重复基线',habit:'惯性与历史',reward:'加反馈',progress:'加学习进步',dynamic:'加动态状态',history:'等维历史',combined:'动态与历史'}:{repeat:'重复基线',dual:'切换与去向',dual_history:'加等维历史',dual_dynamic:'加动态状态'};
+ $('human').innerHTML=Object.entries(names).map(([k,a])=>{let r=q.scores[k];return '<tr class="'+(k===key?'hl':'')+'"><td>'+a+'</td><td>'+fix(r.nll)+'</td><td>'+pct(r.accuracy,3)+'</td><td>'+fix(r.brier)+'</td></tr>'}).join('');
+ $('contrast').textContent='动态模型减去'+(main?'学习进步基线':'双步基线')+'的平均损失差为 '+signed(cmp.mean)+'，95% 区间 ['+signed(cmp.low)+', '+signed(cmp.high)+']。'+cmp.wins+' / '+q.ntest+' 人的损失降低。'+(cmp.high<0?'本次比较支持小幅改善。':cmp.low>0?'本次比较中动态模型表现较差。':'区间包含零，改善方向仍不确定。');
+}
+listen('sample comparison',human);
+$('more').innerHTML=Object.entries({dual:'双步基线',dynamic:'加入动态状态',flex_count:'加入灵活计次',flex_count_plus:'计次与不确定性'}).map(([k,n])=>'<tr><td>'+n+'</td><td>'+fix(D.folds[k].nll)+'</td></tr>').join('');
+drive();replay();learning();risk();human();
+const links=[...document.querySelectorAll('nav a')];
+function highlight(){const which=links.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=100).pop()||links[0];links.forEach(a=>a.classList.toggle('active',a===which))}
+highlight();addEventListener('scroll',highlight,{passive:true});
+</script></body></html>

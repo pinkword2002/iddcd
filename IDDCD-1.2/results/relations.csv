@@ -1,0 +1,9 @@
+case,scope,visible,pair,pressure_teacher,shift_safety
+genuine,teacher_student,praise,1,0.0,0.06
+genuine,teacher_school,praise,unknown,0.0,0.06
+required,teacher_student,praise,0,0.3618275,0.56
+required,teacher_school,praise,0,0.3618275,0.56
+mixed,teacher_student,praise,1,0.19295000000000004,0.56
+mixed,teacher_school,praise,0,0.19295000000000004,0.56
+unknown,teacher_student,praise,unknown,,
+unknown,teacher_school,praise,unknown,,
