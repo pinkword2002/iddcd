@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IDDCD 2.0 · 行为动力实验室</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><g stroke="#91dec6" fill="none" stroke-width="2"><ellipse cx="18" cy="18" rx="15" ry="7" transform="rotate(42 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="7" transform="rotate(-42 18 18)"/></g><circle cx="18" cy="18" r="3" fill="#ffd58a"/></svg> IDDCD <b>2.0</b><small>ALPHA 3</small></div>
+<span class="subbrand">内在驱动的动态认知发展模型</span></div></header>
+<main class="wrap">
+<nav aria-label="实验">
+<button data-view="pulse" aria-pressed="true">动力转向</button>
+<button data-view="loop" aria-pressed="false">个体循环</button>
+<button data-view="results" aria-pressed="false">批量检验</button>
+</nav>
+<section id="pulse">
+<div class="intro"><div class="kicker">01　/　同一起点，两种预测</div><h1>需要满足后，动力还能维持多久？</h1><p>模拟学生获得认可后发现新的数学规律。满足后将缺失和激活都设为零，比较两条路径还能否启动探索。</p></div>
+<div class="twopane">
+<div class="panel mainplot">
+<div class="row"><h2>动力强度随时间变化</h2><span class="sub" id="when"></span></div>
+<div class="legends"><span class="dot blue">单状态</span><span class="dot orange" id="compareName">快慢双状态</span><span class="limit">启动阈值</span></div>
+<div id="chart"></div>
+<div class="play"><button class="primary" id="play">从头播放</button><button id="back" aria-label="上一步">−</button><input type="range" min="1" max="10" value="3" id="clock" aria-label="观察步数"><button id="next" aria-label="下一步">＋</button></div>
+<div class="two" id="readout" aria-live="polite"></div>
+<div class="note" id="explain"></div>
+</div>
+<div class="panel controls">
+<div class="row"><h2>调整条件</h2><button class="text" id="reset">恢复默认</button></div>
+<label>对照模型<select id="kind"><option value="mixed">快慢双状态</option><option value="twin">等速双状态</option><option value="stock">累加存量</option><option value="instant">即时响应</option></select></label>
+<label>动力来源<select id="src"><option value="0">认可需要</option><option value="1">安全需要</option><option value="2">满足他人的需要</option></select></label>
+<label>满足后的处理<select id="condition"><option value="redirect">接入新的探索活动</option><option value="clear">清除剩余动力</option><option value="retain">保留原方向</option><option value="disconnect">断开所有定向联系</option><option value="automatic">仅保留自动活动</option><option value="restricted">限制各来源的用途</option></select></label>
+<label class="slider">连续输入 <output id="howlong"></output><input id="n" type="range" min="1" max="5" step="1" value="1"></label>
+<label class="slider">启动阈值 <output id="thresholdLabel"></output><input id="threshold" type="range" min="0" max="1" value=".46" step=".01"></label>
+<label class="check"><input type="checkbox" id="cost"> 试验运行消耗假设</label>
+<p class="help" id="conditionNote"></p>
+</div>
+</div>
+<div class="panel walkthrough"><h2>三个可复现的小实验</h2>
+<div class="cases"><button data-case="fusion">01　来源互换与融合<span>换来源后，强度会变吗？</span></button><button data-case="stock">02　连续输入三步<span>看两条曲线何时分开</span></button><button data-case="auto">03　自动活动仍在运行<span>行动相同，定向促进可以为零</span></button></div>
+<p id="insight"></p></div>
+<details><summary>如何读图与理解假设</summary>
+<p>每个输入步固定产生 0.8 的模拟信号。橙线是对照模型。实线和虚线重合时，两种模型对动力强度的预测相同。默认阈值 0.46 特意选在两条预测之间。图上的阈值只在单一方向权重为 1、无自动活动及无额外资源限制时能直接和曲线比较。启动判断始终依据实际投入。</p>
+<p>单状态在输入停止后每步保留 75%。等速双状态的两个分量也各保留 75%。快慢双状态各保留 60% 和 90%，新增强度平均分给两者。累加模型保留 75% 后加入新输入，上限为 3。勾选运行消耗后，在行动当步结束时按定向投入的 25% 比例扣减内部强度。参数用于区分假设，未用人类数据标定。</p>
+<p>新联系由实验条件直接给出。页面演示已建立的方向如何被调用。自动学习建立新联系、长期目标形成及自我超越仍需独立检验。</p></details>
+</section>
+<section id="loop" hidden>
+<div class="intro"><div class="kicker">02　/　连续运行</div><h1>同一个体，下一步会做什么？</h1><p>控制供应和需要激活，查看环境反馈如何影响下一次行动。每一步只能执行一项外部行动。</p></div>
+<div class="panel">
+<div class="toolbar"><label>环境<select id="scene"></select></label><label>动力模型<select id="liveKind"></select></label>
+<label>随机种子<input id="seed" type="number" min="0" max="4294967295" value="2333"></label><button class="primary" id="restart">按此条件重开</button></div>
+<p class="help" id="running"></p>
+<div id="live" aria-live="polite"></div>
+<div class="toolbar actionbar"><button id="one" class="primary">推进 1 步</button><button id="ten">推进 10 步</button><button id="many">推进 100 步</button><button id="stopWater">停水 5 步</button><button id="mute">关闭需要激活</button><button id="save">暂存</button><button id="restore" disabled>恢复</button></div>
+<p class="note" id="liveNote"></p>
+</div>
+<div class="panel space"><h2>最近十步</h2><div id="events"></div><p class="help">静息表示本步没有启动外部行动。休息是主动选择的恢复活动。暂存仅保留在本页内存中。新种子、场景与模型在点击重开后生效。</p></div>
+</section>
+<section id="results" hidden>
+<div class="intro"><div class="kicker">03　/　固定输入与自由运行</div><h1>观察行动，能推断动力强度吗？</h1><p>四种动力模型读取同一段历史。只有参考个体的选择会改变下一步的输入。</p></div>
+<div class="panel"><h2>同一历史下的分歧</h2><div id="replay"></div>
+<p class="help">7 种环境 × 32 个种子 × 480 步。任一模型与其他模型不一致就记为一次分歧。每一组都包含相同的重复观测，不能把步数当作独立被试人数。</p></div>
+<div class="panel space">
+<h2>允许每个模型独立行动</h2><p class="sub">表格显示行动后至少一项缺口达到 0.70 的步数占比。值越小，表示模拟个体处于高缺口的时间越短。</p>
+<div id="batch"></div><label class="pick">查看配对结果<select id="detail"></select></label><div id="paired" class="note"></div>
+<p class="help">每个组合 128 个相同种子。前 240 步用于适应，后 240 步用于统计。Alpha 2 同时缺少本版的动力状态、活动痕迹和资源限制，因此跨版本差异不能只归因于剩余动力。即时响应是其余条件相同的内部对照。</p>
+</div>
+<div class="panel space"><h2>哪些假设仍无法判定？</h2><p>改变来源标签不改变输入总量时，可替代模型按设计产生同一结果。等速分量与单状态具有相同的总量变化规律，即使能看到全部强度记录也无法由此证明完全融合。</p><p>在当前规则下，单次输入后观察到的持续性也无法区分单状态与累加。重复输入可以分开这两套具体公式。若只观察最后的行动，启动门槛仍可能掩盖差异。</p></div>
+</section>
+<footer>IDDCD 2.0　/　Alpha 3　 ·　离线计算实验　 ·　全部数值为模拟量，未使用人类数据。</footer>
+</main>
+<script>@@BASE@@</script><script>@@MULTI@@</script><script>@@DYNAMIC@@</script><script>@@AGENT@@</script><script>@@PROBE@@</script>
+<script>const records=@@DATA@@;</script><script>@@UI@@</script>
+</body></html>

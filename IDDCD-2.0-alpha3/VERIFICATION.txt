@@ -1,0 +1,19 @@
+IDDCD 2.0 Alpha 3    2026-12-21
+Node.js 24.24.0 / Python 3.12.16 / Chromium 147
+核心程序与网页使用同一组源文件。
+
+node --test tests/*.test.js
+   32 项 Alpha 1、24 项 Alpha 2、23 项新增检查，合计 79 项。
+node tests/long.js
+   100000 步运行。中点恢复后逐步比较余下 50000 步事件及最终状态。
+node run.js
+   独立命令行对比 125 步后再运行 6 步与连续 131 步，状态文件逐字节一致。
+python3 reproduce.py
+   重新生成 probes.json、batch.json、pairs.csv、ablation.json、replay.json 和离线页面并逐字节比较。
+python3 tests/page.py
+   Chromium 在 1280、390、320 像素宽度下检查播放、来源互换、输入、消耗、
+   清零、可重复存取、激活切换、环境干预和批量结果。无外部请求。
+sha256sum -c SHA256SUMS
+   校验包内所有交付文件，清单本身除外。
+
+仅验证工程实现和计算可复现性。未使用人类数据。

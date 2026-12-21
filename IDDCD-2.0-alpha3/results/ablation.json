@@ -1,0 +1,104 @@
+{
+  "0": {
+    "steady": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15272,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "timed": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15274,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "swap": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15274,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "unrelated": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15271,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "shortage": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15185,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "route": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15000,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "light": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15358,
+      "different": 0,
+      "anyDifferent": 0
+    }
+  },
+  "0.13": {
+    "steady": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15272,
+      "different": 5575,
+      "anyDifferent": 31
+    },
+    "timed": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15274,
+      "different": 2399,
+      "anyDifferent": 28
+    },
+    "swap": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15274,
+      "different": 1031,
+      "anyDifferent": 24
+    },
+    "unrelated": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15271,
+      "different": 806,
+      "anyDifferent": 26
+    },
+    "shortage": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15185,
+      "different": 0,
+      "anyDifferent": 0
+    },
+    "route": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15001,
+      "different": 953,
+      "anyDifferent": 26
+    },
+    "light": {
+      "steps": 15360,
+      "seeds": 32,
+      "differentM": 15358,
+      "different": 11777,
+      "anyDifferent": 32
+    }
+  }
+}

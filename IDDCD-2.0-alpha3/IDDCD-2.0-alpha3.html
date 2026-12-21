@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IDDCD 2.0 · 行为动力实验室</title>
+<style>*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--bg:#f5f6f1;--ink:#153932;--soft:#516c64;--line:#d6e0da;--a:#006b64;--b:#ad4e1d;--tint:#e4f2ed;--tan:#fff0df}
+body{margin:0;background:var(--bg);font:15px/1.65 "PingFang SC","Noto Sans CJK SC","Microsoft Yahei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.wrap{width:min(1100px,94%);margin:auto}header{background:#113b39;color:white}
+.bar,.brand,.row,nav,.toolbar,.legends,.play,.check,.pick{display:flex;align-items:center;gap:12px}
+.bar,.row{justify-content:space-between}.bar{height:68px}.brand{font:700 22px/1.2 system-ui;letter-spacing:1px;gap:8px}.brand b{font-weight:390;color:#bde5d8}
+.brand small{border:1px solid #77a599;color:#d2e7df;border-radius:6px;font-size:11px;padding:4px 8px;letter-spacing:1.5px;margin-left:5px}.subbrand{font-size:13px;color:#d2e7df;letter-spacing:1px}
+button,select,input{color:inherit;font:inherit;font-size:14px;min-width:0;max-width:100%;background:white;border:1px solid #b9cbc3;border-radius:9px;padding:8px 12px;min-height:42px;cursor:pointer;accent-color:var(--a)}button{font-weight:600}
+button:hover,select:hover{background:#edf6f1;border-color:#41897a}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--a);color:white;border-color:var(--a)}button.primary:hover{background:#07504b}
+:focus-visible{outline:3px solid #eeae54;outline-offset:2px}
+nav{gap:28px;border-bottom:1px solid var(--line)}nav button,.text{border:0;min-height:0;background:none;border-radius:0;color:var(--soft)}
+nav button{border-bottom:3px solid transparent;font-size:15px;padding:14px 0 11px}
+nav button[aria-pressed=true]{border-color:var(--a);color:var(--a)}.text{font-size:13px;color:var(--a);padding:2px}
+.intro{margin:22px 0 19px}.kicker{font-size:12px;letter-spacing:1.6px;font-weight:620;color:var(--a);margin-bottom:4px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,32px);line-height:1.4;letter-spacing:-.6px}h2{font-size:18px;line-height:1.4}p{margin-top:7px}p,.sub{color:var(--soft);font-size:14px}
+.panel,details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;min-width:0}
+.twopane,.two,.cases,.three{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) 308px}
+.two{grid-template-columns:1fr 1fr;gap:12px}.cases,.three{grid-template-columns:repeat(3,1fr);margin-top:14px}
+.mainplot{display:flex;flex-direction:column}.legends{margin:10px 0;font-size:13px;gap:23px}.dot,.limit{display:inline-flex;gap:6px;align-items:center}
+.dot:before,.limit:before{content:"";width:18px;border-top:3px solid}.orange:before{border-top-style:dashed}.limit:before{border-top:1.5px dashed var(--soft)}.blue{color:var(--a)}.orange{color:var(--b)}
+#chart{height:222px;cursor:crosshair;min-width:0}svg{display:block}.play{gap:8px;margin:8px 0 14px}.play button{padding:6px 11px;flex-shrink:0}.play input{flex:1}
+input[type=range]{padding:0;min-height:28px;width:100%;margin:0}
+.read{border-radius:11px;padding:13px 16px;font-size:13px;font-weight:590;line-height:1.6}.read.blue,.metric{background:var(--tint)}.read.orange{background:var(--tan)}
+.num,.metric b{font:650 28px/1.4 system-ui;font-variant-numeric:tabular-nums;letter-spacing:-.8px}.read .row{flex-wrap:wrap;gap:3px}.read small{display:block;font-size:12px;font-weight:450;color:#4d625a}
+.note{border-left:3px solid #82b5a5;padding:1px 0 1px 12px;margin-top:16px;font-size:14px;color:var(--ink)}
+label{font-size:13px;color:var(--soft);display:block}.controls label{margin-top:13px;font-weight:550}
+label select,label input[type=number]{display:block;margin-top:4px;color:var(--ink);width:100%}
+.slider{display:grid;grid-template-columns:auto auto;align-items:center}.slider input{grid-column:1/-1}
+output{justify-self:end;color:var(--a);font-weight:680;font-size:15px}.check{gap:7px}.check input{margin:0;min-height:19px;width:18px}
+.help,footer{font-size:13px;color:var(--soft)}.help{margin-top:12px}
+.walkthrough,.space,details{margin-top:15px}.cases button{text-align:left;padding:12px 14px}.cases span{font-size:13px;display:block;font-weight:400;color:var(--soft);margin-top:4px}
+summary{cursor:pointer;font-weight:610}details{padding-block:13px}.toolbar{align-items:flex-end;flex-wrap:wrap;gap:10px}.toolbar label{flex:1 1 120px}.toolbar.actionbar{margin-top:18px}
+.metric{border-radius:11px;padding:14px;font-size:13px}.metric b{display:block;color:var(--a);font-size:25px}.metric span{font-size:12px;color:var(--soft)}
+.track{height:7px;border-radius:5px;overflow:hidden;background:#cbdfd9;margin-top:4px}.track i{display:block;height:7px;background:var(--a)}
+table{width:100%;border-collapse:collapse;line-height:1.6;margin:13px 0 4px;font-size:14px}td,th{padding:9px;text-align:right;border-bottom:1px solid #e1ebe5}th{background:#f2f7f3;color:var(--soft);font-weight:550}
+td:first-child,th:first-child{text-align:left}#batch td:nth-child(4),#batch th:nth-child(4){background:var(--tint);color:var(--a);font-weight:620}.pick{margin-top:12px}.pick select{max-width:65%;width:auto}
+footer{padding:22px 0 30px}#insight:empty{display:none}#live .row{margin-top:15px}#live .metric b{font-size:24px}
+@media(max-width:850px){.twopane{grid-template-columns:1fr}.wrap{width:94%}.controls{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.controls .row,.controls p{grid-column:1/-1}.cases{gap:8px}}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 24px)}.bar{height:56px}.brand{font-size:19px}.subbrand{display:none}nav{justify-content:space-around;gap:5px}nav button{font-size:14px;padding:10px 2px 8px}
+ .intro{margin:15px 1px}.intro p{font-size:13px}.panel,details{padding:15px 13px;border-radius:13px}.twopane{gap:12px}h2{font-size:16px}
+ .controls{display:block}.legends{gap:11px;font-size:12px;flex-wrap:wrap}
+ .dot:before,.limit:before{width:14px}.read{padding:9px;font-size:12px}.read .row{align-items:flex-start;flex-direction:column}.read small{font-size:11px;margin-top:2px}
+ .two,.three{gap:7px}.num{font-size:24px}.play{gap:5px}.play button{padding-inline:8px}.play .primary{font-size:13px}
+ .cases{grid-template-columns:1fr}.cases button{padding:8px 12px}#chart{height:183px}
+ .sub{font-size:12px}.note{font-size:13px}.metric{font-size:12px;padding:9px}.metric b,#live .metric b{font-size:clamp(15px,4.7vw,23px);letter-spacing:-.5px}
+ .toolbar{gap:6px}.toolbar button{font-size:13px;padding:7px 10px}
+ td,th{font-size:clamp(10px,2.8vw,13px);padding:8px 2px}#batch table{table-layout:fixed}#batch td{letter-spacing:-.45px}#batch th:first-child{width:16%}#batch th{font-size:11px}
+ .row{gap:4px;flex-wrap:wrap}footer{font-size:12px}.metric span{font-size:11px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><g stroke="#91dec6" fill="none" stroke-width="2"><ellipse cx="18" cy="18" rx="15" ry="7" transform="rotate(42 18 18)"/><ellipse cx="18" cy="18" rx="15" ry="7" transform="rotate(-42 18 18)"/></g><circle cx="18" cy="18" r="3" fill="#ffd58a"/></svg> IDDCD <b>2.0</b><small>ALPHA 3</small></div>
+<span class="subbrand">内在驱动的动态认知发展模型</span></div></header>
+<main class="wrap">
+<nav aria-label="实验">
+<button data-view="pulse" aria-pressed="true">动力转向</button>
+<button data-view="loop" aria-pressed="false">个体循环</button>
+<button data-view="results" aria-pressed="false">批量检验</button>
+</nav>
+<section id="pulse">
+<div class="intro"><div class="kicker">01　/　同一起点，两种预测</div><h1>需要满足后，动力还能维持多久？</h1><p>模拟学生获得认可后发现新的数学规律。满足后将缺失和激活都设为零，比较两条路径还能否启动探索。</p></div>
+<div class="twopane">
+<div class="panel mainplot">
+<div class="row"><h2>动力强度随时间变化</h2><span class="sub" id="when"></span></div>
+<div class="legends"><span class="dot blue">单状态</span><span class="dot orange" id="compareName">快慢双状态</span><span class="limit">启动阈值</span></div>
+<div id="chart"></div>
+<div class="play"><button class="primary" id="play">从头播放</button><button id="back" aria-label="上一步">−</button><input type="range" min="1" max="10" value="3" id="clock" aria-label="观察步数"><button id="next" aria-label="下一步">＋</button></div>
+<div class="two" id="readout" aria-live="polite"></div>
+<div class="note" id="explain"></div>
+</div>
+<div class="panel controls">
+<div class="row"><h2>调整条件</h2><button class="text" id="reset">恢复默认</button></div>
+<label>对照模型<select id="kind"><option value="mixed">快慢双状态</option><option value="twin">等速双状态</option><option value="stock">累加存量</option><option value="instant">即时响应</option></select></label>
+<label>动力来源<select id="src"><option value="0">认可需要</option><option value="1">安全需要</option><option value="2">满足他人的需要</option></select></label>
+<label>满足后的处理<select id="condition"><option value="redirect">接入新的探索活动</option><option value="clear">清除剩余动力</option><option value="retain">保留原方向</option><option value="disconnect">断开所有定向联系</option><option value="automatic">仅保留自动活动</option><option value="restricted">限制各来源的用途</option></select></label>
+<label class="slider">连续输入 <output id="howlong"></output><input id="n" type="range" min="1" max="5" step="1" value="1"></label>
+<label class="slider">启动阈值 <output id="thresholdLabel"></output><input id="threshold" type="range" min="0" max="1" value=".46" step=".01"></label>
+<label class="check"><input type="checkbox" id="cost"> 试验运行消耗假设</label>
+<p class="help" id="conditionNote"></p>
+</div>
+</div>
+<div class="panel walkthrough"><h2>三个可复现的小实验</h2>
+<div class="cases"><button data-case="fusion">01　来源互换与融合<span>换来源后，强度会变吗？</span></button><button data-case="stock">02　连续输入三步<span>看两条曲线何时分开</span></button><button data-case="auto">03　自动活动仍在运行<span>行动相同，定向促进可以为零</span></button></div>
+<p id="insight"></p></div>
+<details><summary>如何读图与理解假设</summary>
+<p>每个输入步固定产生 0.8 的模拟信号。橙线是对照模型。实线和虚线重合时，两种模型对动力强度的预测相同。默认阈值 0.46 特意选在两条预测之间。图上的阈值只在单一方向权重为 1、无自动活动及无额外资源限制时能直接和曲线比较。启动判断始终依据实际投入。</p>
+<p>单状态在输入停止后每步保留 75%。等速双状态的两个分量也各保留 75%。快慢双状态各保留 60% 和 90%，新增强度平均分给两者。累加模型保留 75% 后加入新输入，上限为 3。勾选运行消耗后，在行动当步结束时按定向投入的 25% 比例扣减内部强度。参数用于区分假设，未用人类数据标定。</p>
+<p>新联系由实验条件直接给出。页面演示已建立的方向如何被调用。自动学习建立新联系、长期目标形成及自我超越仍需独立检验。</p></details>
+</section>
+<section id="loop" hidden>
+<div class="intro"><div class="kicker">02　/　连续运行</div><h1>同一个体，下一步会做什么？</h1><p>控制供应和需要激活，查看环境反馈如何影响下一次行动。每一步只能执行一项外部行动。</p></div>
+<div class="panel">
+<div class="toolbar"><label>环境<select id="scene"></select></label><label>动力模型<select id="liveKind"></select></label>
+<label>随机种子<input id="seed" type="number" min="0" max="4294967295" value="2333"></label><button class="primary" id="restart">按此条件重开</button></div>
+<p class="help" id="running"></p>
+<div id="live" aria-live="polite"></div>
+<div class="toolbar actionbar"><button id="one" class="primary">推进 1 步</button><button id="ten">推进 10 步</button><button id="many">推进 100 步</button><button id="stopWater">停水 5 步</button><button id="mute">关闭需要激活</button><button id="save">暂存</button><button id="restore" disabled>恢复</button></div>
+<p class="note" id="liveNote"></p>
+</div>
+<div class="panel space"><h2>最近十步</h2><div id="events"></div><p class="help">静息表示本步没有启动外部行动。休息是主动选择的恢复活动。暂存仅保留在本页内存中。新种子、场景与模型在点击重开后生效。</p></div>
+</section>
+<section id="results" hidden>
+<div class="intro"><div class="kicker">03　/　固定输入与自由运行</div><h1>观察行动，能推断动力强度吗？</h1><p>四种动力模型读取同一段历史。只有参考个体的选择会改变下一步的输入。</p></div>
+<div class="panel"><h2>同一历史下的分歧</h2><div id="replay"></div>
+<p class="help">7 种环境 × 32 个种子 × 480 步。任一模型与其他模型不一致就记为一次分歧。每一组都包含相同的重复观测，不能把步数当作独立被试人数。</p></div>
+<div class="panel space">
+<h2>允许每个模型独立行动</h2><p class="sub">表格显示行动后至少一项缺口达到 0.70 的步数占比。值越小，表示模拟个体处于高缺口的时间越短。</p>
+<div id="batch"></div><label class="pick">查看配对结果<select id="detail"></select></label><div id="paired" class="note"></div>
+<p class="help">每个组合 128 个相同种子。前 240 步用于适应，后 240 步用于统计。Alpha 2 同时缺少本版的动力状态、活动痕迹和资源限制，因此跨版本差异不能只归因于剩余动力。即时响应是其余条件相同的内部对照。</p>
+</div>
+<div class="panel space"><h2>哪些假设仍无法判定？</h2><p>改变来源标签不改变输入总量时，可替代模型按设计产生同一结果。等速分量与单状态具有相同的总量变化规律，即使能看到全部强度记录也无法由此证明完全融合。</p><p>在当前规则下，单次输入后观察到的持续性也无法区分单状态与累加。重复输入可以分开这两套具体公式。若只观察最后的行动，启动门槛仍可能掩盖差异。</p></div>
+</section>
+<footer>IDDCD 2.0　/　Alpha 3　 ·　离线计算实验　 ·　全部数值为模拟量，未使用人类数据。</footer>
+</main>
+<script>/* IDDCD 2.0 alpha 1. This file is shared by the browser and the CLI.
+   All input to the learner is explicit. No simulation clock, correct future
+   labels, evaluator, change points or external log are passed to Learner. */
+(function(host, factory) {
+  const api=factory();
+  if (typeof module!=='undefined' && module.exports) module.exports=api;
+  else host.IDDCD=api;
+})(typeof globalThis==='undefined'?this:globalThis,function(){
+'use strict';
+const clamp=(x,lo=0,hi=1)=>Math.max(lo,Math.min(hi,x));
+const bits=x=>{x=Math.abs(x);let k=0;for(;x;x&=x-1)k++;return k;};
+const signs=Array.from({length:256},(_,x)=>Int8Array.from({length:256},(_,m)=>bits(x&m)%2?-1:1));
+function predictRule(r,x){return signs[x][Math.abs(r)]*(r<0?-1:1);}
+function ruleName(r) {
+  if(!r)return '尚无';
+  const a=[];for(let i=0;i<8;i++)if(Math.abs(r)&(1<<i))a.push('X'+(i+1));
+  return (r<0?'−':'')+a.join('·');
+}
+function compose(pool,degree){
+  // Construct children only when triggered. Extend a parent with one unused cue.
+  const next=new Set();
+  for(const p of pool)if(bits(p)===degree-1)for(let j=0;j<8;j++){
+    const bit=1<<j;if(!(p&bit))next.add(p|bit);
+  }
+  return Array.from(next).sort((a,b)=>a-b);
+}
+const singles=Array.from({length:8},(_,j)=>1<<j);
+const pairs=compose(singles,2);
+const full=[...singles,...pairs];
+for(let d=3;d<=4;d++)full.push(...compose(full,d));
+const quads=full.filter(m=>bits(m)===4);
+const common={trial:false,strict:true,perception:false,memory:false,learning:false,review:false,grow:false,
+  recall:false,emotion:false,attention:false,compile:false,report:false};
+function preset(level='adaptive'){
+  const names=['basic','sense','memory','fixed','adaptive','growing','integrated'];
+  const i=names.indexOf(level);if(i<0)throw Error('Unknown level '+level);
+  return {...common,perception:i>=1,memory:i>=2,learning:i>=3,review:i>=4,
+    grow:i>=5,recall:i>=5,emotion:i>=6,attention:i>=6,compile:i>=6,report:i>=6};
+}
+function options(o={}) {
+  for(const k of Object.keys(o))if(!Object.hasOwn(common,k)||typeof o[k]!=='boolean')throw Error('Invalid option '+k);
+  return {...common,...o};
+}
+function clone(a){return JSON.parse(JSON.stringify(a));}
+function push(a,v,n){a.push(v);if(a.length>n)a.shift();}
+function rank(rows,bank,exclude=0){
+  let best=0,a=-1,b=-1;
+  for(const mask of bank){
+    let s=0;for(const z of rows)s+=signs[z.x][mask]*z.y;
+    const r=(s<0?-1:1)*mask;
+    if(r===exclude)continue;
+    s=Math.abs(s);
+    if(s>a){b=a;a=s;best=r;}else if(s>b)b=s;
+  }
+  return {r:best,errors:(rows.length-a)/2,margin:(a-b)/2};
+}
+function recentMatch(rows,r){let n=0;for(const z of rows)n+=+(predictRule(r,z.x)===z.y);return n;}
+class Learner {
+  constructor(opt=preset('integrated')){
+    this.opt=options(opt);
+    this.rule=0; this.episode=[]; this.window=[]; this.archive=[];
+    this.bank=[...singles,...pairs];this.depth=2;
+    this.mode='search';this.pressure=0;this.streak=0;this.ticket=null;
+    this.affect=0;this.budget=0;this.proposal=0;this.work=0;this.trials=0;
+    this.updates=0;this.alarms=0;this.recalls=0;this.additions=0;this.tests=0;
+    this.lastPacket=null;this.lastReport=null;this.lastFit=-1;
+    this.serial=0;this.recheck=0;
+  }
+  set(patch){
+    const was=this.opt;
+    this.opt=options({...was,...patch});
+    if(!this.opt.review){
+      this.pressure=0;this.streak=0;
+      if(this.mode==='review'){
+        this.mode='stable';this.window=[];this.ticket=null;this.lastFit=-1;
+      }
+    }
+    if(this.opt.strict!==was.strict||(!this.opt.recall&&this.ticket&&this.ticket.retrieved)){
+      this.ticket=null;this.lastFit=-1;
+    }
+    if(!this.opt.compile)this.lastPacket=null;
+    if(!this.opt.compile||!this.opt.report)this.lastReport=null;
+  }
+  usable(){
+    const t=this.ticket;
+    if(this.opt.trial&&this.opt.learning&&this.opt.review&&this.rule&&this.mode==='review'&&t&&
+       t.r!==this.rule&&t.logEvidence>=Math.log(8))return t.r;
+    return this.rule;
+  }
+  predict(x,coin=1){
+    const o=this.opt;
+    if(!o.perception)return coin;
+    if(this.rule)return predictRule(this.usable(),x);
+    if(o.memory)for(let j=this.episode.length-1;j>=0;j--)if(this.episode[j].x===x)return this.episode[j].y;
+    return signs[x][1];
+  }
+  startTrial(r,retrieved){
+    // The test starts AFTER proposal. At most .05 of total risk is spent
+    // under conditionally fair labels, summing .05 / (j*(j+1)).
+    const j=++this.serial;
+    this.ticket={r,retrieved,bad:0,seen:0,strict:this.opt.strict,logEvidence:0,
+                 threshold:Math.log(20*j*(j+1))};
+  }
+  note(x,y,correct){
+    // Each observed label has unit weight. The episodic store is separate
+    // from the bounded working window needed to fit candidates.
+    this.trials++;
+    const o=this.opt;
+    if(o.emotion)this.affect+=.09*((correct?1:-1)-this.affect);
+    if(!o.perception)return [];
+    const z={x,y};const events=[];
+    if(o.memory)push(this.episode,z,64);
+    if(!o.learning)return events;
+    if(this.mode==='stable'){
+      if(!o.review)return events;
+      const miss=predictRule(this.rule,x)!==y;
+      this.pressure=Math.max(0,this.pressure+(miss?3:-1));
+      this.streak=this.pressure>0?this.streak+1:0;
+      if(this.pressure<8)return events;
+      this.alarms++;events.push('review');this.mode='review';this.recheck=0;
+      this.window=o.memory?this.episode.slice(-Math.min(this.streak,12)):[z];
+      this.ticket=null;this.pressure=0;this.streak=0;this.lastFit=-1;this.budget=0;
+    }else{
+      push(this.window,z,48);
+      if(this.mode==='review'&&o.strict){
+        this.recheck++;
+        if(this.recheck===8&&recentMatch(this.window.slice(-8),this.rule)>=7){
+          this.accept({r:this.rule},events);return events;
+        }
+      }
+      if(this.ticket){
+        const p=this.ticket;
+        const hit=predictRule(p.r,x)===y;
+        p.seen++;p.bad+=+(!hit);
+        p.logEvidence+=Math.log(hit?1.8:.2);
+        if(p.strict?p.logEvidence>=p.threshold:(p.seen===4&&p.bad<=(p.retrieved?0:1))){
+          this.accept(p,events);return events;
+        }
+        if(p.strict?(p.logEvidence<=-2.30||p.seen>=Math.max(32,Math.ceil(p.threshold/Math.log(1.8))+8)):p.seen>=4){
+          this.ticket=null;events.push('reject');
+        }
+      }
+    }
+    return events;
+  }
+  accept(candidate,events){
+    const r=candidate.r,old=this.rule;
+    if(r!==old){
+      if(old){this.archive=this.archive.filter(m=>m!==old&&m!==r);push(this.archive,old,6);}
+      this.rule=r;this.updates++;
+      if(candidate.retrieved){events.push('recall');this.recalls++;}
+      else events.push(old?'replace':'acquire');
+    }else events.push('retain');
+    this.ticket=null;this.window=[];this.mode='stable';this.lastFit=-1;
+    this.pressure=0;this.streak=0;this.budget=0;
+  }
+  process(active=true,load=0){
+    // Resource allocation can finish a computation on a rest step. No
+    // confidence can accrue from counting the same observation again.
+    const o=this.opt,events=[];
+    this.lastPacket=null;this.lastReport=null;
+    if(!o.perception||!o.learning||this.mode==='stable'||this.ticket||this.lastFit===this.trials)return events;
+    const w=this.window,n=w.length;
+    if(n<5)return events;
+    if(o.recall&&this.mode==='review'&&n<=9){
+      const retrieved=this.archive.filter(r=>recentMatch(w,r)===n);
+      if(retrieved.length===1){
+        this.startTrial(retrieved[0],true);
+        events.push('retrieve');return events;
+      }
+    }
+    if(n<9)return events;
+    // Search in priority order, with a bounded computation budget.
+    this.budget=Math.min(500,this.budget+(o.attention?Math.round((active?68:122)*(1-.55*clamp(load))):200));
+    if(this.budget<this.bank.length)return events;
+    this.lastFit=this.trials;this.budget-=this.bank.length;
+    this.work+=this.bank.length*n;this.tests++;
+    const q=rank(w,this.bank);
+    const enough=q.errors<=Math.floor(n*.16)&&q.margin>=1&&n-3*q.errors>=9;
+    if(enough){
+      this.proposal=q.r;
+      this.startTrial(q.r,false);
+      events.push('candidate');
+    }else if(o.grow&&this.depth<4&&n>=10+3*(this.depth-2)){
+      const extension=compose(this.bank,this.depth+1);
+      this.depth++;this.bank.push(...extension);this.additions+=extension.length;
+      events.push('grow');this.lastFit=-1;
+    }
+    return events;
+  }
+  packet(events,need,observed){
+    // P filters a limited set of messages. Reporting is an independent
+    // output channel. It has no write access to structural selection.
+    this.lastPacket=null;this.lastReport=null;
+    if(!this.opt.compile)return;
+    const items=[['need',need,.2+need]];
+    if(this.opt.emotion)items.push(['affect',this.affect,.3+Math.abs(this.affect)]);
+    if(this.pressure>0)items.push(['conflict',this.pressure,.4+this.pressure/8]);
+    if(this.ticket)items.push(['candidate',this.ticket.r,1.3]);
+    if(events.some(k=>['acquire','replace','recall'].includes(k)))items.push(['rule',this.rule,1.6]);
+    if(observed!==null)items.push(['outcome',Number(observed),.6]);
+    const v=items.sort((a,b)=>b[2]-a[2]).slice(0,this.opt.attention?2:items.length);
+    this.lastPacket=Object.fromEntries(v.map(([key,val])=>[key,['rule','candidate'].includes(key)?ruleName(val):Math.round(val*100)/100]));
+    if(this.opt.report)this.lastReport=clone(this.lastPacket);
+  }
+  update(x,y,correct,load=0,need=0){
+    if(!Number.isInteger(x)||x<0||x>255||Math.abs(y)!==1)throw Error('observation');
+    const events=this.note(x,y,correct);
+    events.push(...this.process(true,load));
+    this.packet(events,need,correct);
+    return events;
+  }
+  rest(load=0,need=0){
+    const events=this.process(false,load);this.packet(events,need,null);return events;
+  }
+}
+class Random {
+  constructor(seed){this.state=seed>>>0;for(let i=0;i<8;i++)this.draw();}
+  draw(){this.state=(Math.imul(this.state,1664525)+1013904223)>>>0;return this.state/4294967296;}
+  int(n){return Math.floor(this.draw()*n);}
+  shuffle(xs){for(let i=xs.length-1;i>0;i--){const j=this.int(i+1);[xs[i],xs[j]]=[xs[j],xs[i]];}return xs;}
+}
+const scenarios=['stable','reverse','replace','complex','return','random','noisy','burst','manual'];
+class World {
+  constructor(seed=20001,scenario='complex',noise=.05){
+    if(!scenarios.includes(scenario)||!Number.isInteger(seed)||!Number.isFinite(noise)||noise<0||noise>.5)throw Error('world');
+    const init=new Random(seed);
+    this.seed=seed;this.scenario=scenario;this.noise=noise;
+    const patterns=init.shuffle(Array.from({length:256},(_,i)=>i));
+    this.train=patterns.slice(0,128);this.sealed=patterns.slice(128);
+    const signed=ms=>ms[init.int(ms.length)]*(init.draw()<.5?-1:1);
+    this.first=signed(pairs);
+    this.other=signed(pairs.filter(m=>m!==Math.abs(this.first)));
+    this.quad=signed(quads);
+    this.key=this.first;this.turn=105+init.int(41);this.back=this.turn+104;
+    this.t=0;this.water=[1,1];
+    this.random=new Random(seed+986053);
+    this.order=new Random(seed+588903);this.schedule=[];
+    this.manual=null;
+  }
+  change(what){
+    if(!['reverse','replace','complex','restore'].includes(what))throw Error('change');
+    this.manual=what;
+  }
+  next(){
+    const t=++this.t;
+    let change=this.manual;this.manual=null;
+    if(!change&&t===this.turn){
+      if(this.scenario==='return')change='replace';
+      else if(['reverse','replace','complex'].includes(this.scenario))change=this.scenario;
+    }
+    if(!change&&this.scenario==='return'&&t===this.back)change='restore';
+    const old=this.key;
+    if(change==='reverse')this.key=-old;
+    if(change==='replace')this.key=Math.abs(old)===Math.abs(this.other)?this.first:this.other;
+    if(change==='complex')this.key=Math.abs(old)===Math.abs(this.quad)?-this.quad:this.quad;
+    if(change==='restore')this.key=this.first;
+    if(!this.schedule.length)this.schedule=this.order.shuffle(this.train.slice());
+    const x=this.schedule.pop();
+    const noise=this.scenario==='random' ? .5 : this.scenario==='noisy' ? .15 : this.noise;
+    const glitch=this.scenario==='burst'&&t>=this.turn&&t<this.turn+6;
+    const y=predictRule(this.key,x)*(this.random.draw()<noise?-1:1)*(glitch?-1:1);
+    return {x,y,coin:this.random.draw()<.5?-1:1,draw:this.random.draw(),changed:old!==this.key};
+  }
+  respond(s,choice){
+    const ok=choice===0?null:s.y===choice;
+    const index=choice===1?0:1;
+    const amount=ok?Math.min(.34,this.water[index]):0;
+    this.water[index]-=amount;
+    for(let i=0;i<2;i++)this.water[i]=clamp(this.water[i]+.085);
+    return {ok,amount};
+  }
+}
+class Individual {
+  constructor(opt=preset('integrated')){
+    this.brain=new Learner(opt);this.need=.62;this.fatigue=.12;
+    this.effort=0;this.drunk=0;
+  }
+  probability(){
+    const emotion=this.brain.opt.emotion?this.brain.affect:0;
+    const drive=this.need*(1+.18*emotion);
+    return drive/(drive+.13+.48*this.fatigue);
+  }
+  decide(x,coin,draw){
+    const p=this.probability();
+    return {p,choice:draw<p?this.brain.predict(x,coin):0};
+  }
+  finish(x,choice,result){
+    let events;
+    if(choice){
+      this.effort++;this.drunk+=result.amount;
+      const seenLabel=result.ok?choice:-choice;
+      events=this.brain.update(x,seenLabel,result.ok,this.fatigue,this.need);
+    }else events=this.brain.rest(this.fatigue,this.need);
+    this.fatigue=clamp(this.fatigue+(choice ? .085 : -.16));
+    this.need=clamp(this.need+.115-result.amount);
+    return events;
+  }
+}
+function score(model,test,truth){
+  // Read only. No target bit is shown to the model. Expected chance
+  // accuracy for an individual with no sensory pathway is exactly 1/2.
+  if(model.opt&&!model.opt.perception)return .5;
+  let right=0;
+  for(const x of test)right+=+(model.predict(x)===predictRule(truth,x));
+  return right/test.length;
+}
+class Loop {
+  constructor({seed=20001,scenario='complex',noise=.05,level='integrated',options:opt={}}={}){
+    this.world=new World(seed,scenario,noise);
+    this.agent=new Individual({...preset(level),...opt});
+  }
+  set(patch){this.agent.brain.set(patch);}
+  change(action){this.world.change(action);}
+  advance(){
+    const w=this.world,a=this.agent,b=a.brain;
+    const s=w.next(),need=a.need,used=b.usable();
+    const {p,choice}=a.decide(s.x,s.coin,s.draw);
+    const feedback=w.respond(s,choice);
+    const events=a.finish(s.x,choice,feedback);
+    // Audit only, never provided to the next decision.
+    return {t:w.t,x:s.x,choice,p,used,usable:b.usable(),needBefore:need,need:a.need,fatigue:a.fatigue,
+      amount:feedback.amount,ok:feedback.ok,water:w.water.slice(),steps:a.effort,
+      mode:b.mode,pressure:b.pressure,events,rule:b.rule,depth:b.depth,
+      alternatives:b.bank.length,ticket:b.ticket?b.ticket.r:0,affect:b.affect,
+      report:b.lastReport,changed:s.changed,truth:w.key};
+  }
+  transfer(){return this.world.scenario==='random'?null:score(this.agent.brain,this.world.sealed,this.world.key);}
+  run(n,watch){
+    if(!Number.isSafeInteger(n)||n<0)throw Error('nonnegative step count');
+    for(let i=0;i<n;i++){const e=this.advance();if(watch)watch(e);}
+    return this;
+  }
+  snapshot(){return clone({format:'IDDCD-loop-alpha1',world:this.world,agent:this.agent});}
+  static resume(data){
+    const d=clone(data);
+    if(!d||d.format!=='IDDCD-loop-alpha1')throw Error('unsupported checkpoint');
+    const e=new Loop({seed:d.world.seed,scenario:d.world.scenario,noise:d.world.noise});
+    e.world=Object.assign(e.world,d.world);
+    for(const k of ['random','order'])e.world[k]=Object.assign(new Random(1),d.world[k]);
+    e.agent=Object.assign(e.agent,d.agent);
+    e.agent.brain=Object.assign(new Learner(options(d.agent.brain.opt)),d.agent.brain);
+    return e;
+  }
+}
+// A simple competing strategy. Every 1 or 8 observations, fit the whole
+// predefined family on a short recent window, without detecting a change.
+class Rolling {
+  constructor(period=1){this.period=period;this.window=[];this.rule=0;this.work=0;this.trials=0;}
+  predict(x){return this.rule?predictRule(this.rule,x):signs[x][1];}
+  update(x,y){
+    push(this.window,{x,y},24);this.trials++;
+    if(this.trials%this.period===0){this.rule=rank(this.window,full).r;this.work+=this.window.length*full.length;}
+  }
+}
+return {Learner,World,Loop,Individual,Rolling,preset,scenarios,score,predictRule,compose,ruleName,bits};
+});
+</script><script>/* IDDCD 2.0 alpha 2. A public observation never includes tomorrow's closure,
+   the scenario name, the schedule, the correct side or an evaluation result. */
+(function(host,init){
+  if(typeof module!=='undefined'&&module.exports)module.exports=init(require('./loop'));
+  else host.IDDCD2=init(host.IDDCD);
+})(globalThis,function(I){
+'use strict';
+const needs=['water','food','rest'];
+const policies=['largest','learned','literal','cumulative','cycle'];
+const scenes=['steady','timed','swap','unrelated','shortage','route','light'];
+const base={rates:[.134,.099],cost:[.100,.125],dose:[.380,.335],regen:[.095,.084],
+            recover:.27,span:5,boost:1.75,decay:.84,noise:.05};
+const clip=x=>Math.max(0,Math.min(1,x));
+const copy=x=>JSON.parse(JSON.stringify(x));
+function checkOK(t,msg){if(!t)throw new Error(msg);}
+const bounded=(x,min=0,max=1)=>Number.isFinite(x)&&x>=min&&x<=max;
+function checkNeed(v){checkOK(Array.isArray(v)&&v.length===3&&v.every(x=>bounded(x)),'three deficits in [0,1]');}
+function config(input){
+  const c=copy(base);
+  for(const [k,v] of Object.entries(input)){
+    checkOK(Object.hasOwn(base,k),'unknown parameter '+k);
+    if(Array.isArray(base[k])){
+      checkOK(Array.isArray(v)&&v.length===2&&v.every(x=>bounded(x)),k);
+      c[k]=v.slice();
+    }else{
+      checkOK(k==='span'?Number.isInteger(v)&&v>=1&&v<=8:bounded(v,0,k==='boost'?5:k==='noise' ? .5 : 1),k);
+      c[k]=v;
+    }
+  }
+  return c;
+}
+// A separate reproducible random stream for the opportunity schedule.
+// Both direction worlds advance once per tick, including on rest steps.
+function uniform(env){
+  let x=env.rs=(env.rs+0x6D2B79F5)>>>0;
+  x=Math.imul(x^(x>>>15),x|1);
+  x^=x+Math.imul(x^(x>>>7),x|61);
+  return ((x^(x>>>14))>>>0)/4294967296;
+}
+class Environment {
+  constructor(seed,scene,c){
+    this.seed=seed;this.scene=scene;this.rs=(seed^0x7dba5119)>>>0;
+    this.t=0;this.nextMark=6+Math.floor(uniform(this)*6);
+    this.due=-1;this.remaining=0;this.block=-1;
+    this.source=[new I.World(seed,'manual',c.noise),new I.World((seed^0x9E3779B9)>>>0,'manual',c.noise)];
+    this.stock=[[1,1],[1,1]];
+    this.extra=[0,0];this.invert=false;
+  }
+  next(c){
+    const t=++this.t;
+    if(this.due!==-1){this.block=this.due;this.due=-1;this.remaining=c.span;}
+    let cue=-1;
+    if(t===this.nextMark&&this.scene!=='steady'){
+      const chosen=uniform(this)<.5?0:1, redrawn=uniform(this)<.5?0:1;
+      const flip=Number((this.scene==='swap'&&t>=241)!==this.invert);
+      cue=this.scene==='unrelated'?redrawn:chosen^flip;
+      this.due=chosen;this.nextMark=t+10+Math.floor(uniform(this)*5);
+    }
+    const closed=this.remaining>0?this.block:-1;
+    if(this.remaining>0)this.remaining--;
+    if(this.scene==='route'&&t===241)this.source[1].change('reverse');
+    const pairs=this.source.map(w=>w.next());
+    const open=[0,1].map(i=>i!==closed&&this.extra[i]===0);
+    for(let i=0;i<2;i++)this.extra[i]=Math.max(0,this.extra[i]-1);
+    const order=Math.floor(uniform(this)*3);
+    return {visible:{cue,open,order,x:pairs.map(p=>p.x)},hidden:pairs};
+  }
+  finish(obs,act,side,c){
+    const collect=act===0||act===1;
+    const ok=collect?obs.hidden[act].y===side:null;
+    const j=side===1?0:1;
+    const amount=ok?Math.min(c.dose[act],this.stock[act][j]):0;
+    if(ok)this.stock[act][j]-=amount;
+    for(let i=0;i<2;i++)for(let k=0;k<2;k++)this.stock[i][k]=clip(this.stock[i][k]+c.regen[i]);
+    return {ok,amount};
+  }
+}
+// Each row stores evidence that a specific mark preceded a water/food closure.
+// When both or neither close, the observation is uninformative.
+class Prediction{
+  constructor(){this.recent=[[0,0],[0,0]];this.all=[[0,0],[0,0]];this.pending=-1;}
+  see(visible,decay){
+    const {open,cue}=visible,j=this.pending;
+    if(j>=0&&open[0]!==open[1]){
+      const target=open[0]?1:0;
+      for(let k=0;k<2;k++)this.recent[j][k]*=decay;
+      this.recent[j][target]++;this.all[j][target]++;
+    }
+    this.pending=cue;
+  }
+  p(cue,strategy='learned'){
+    if(cue<0||strategy==='largest'||strategy==='cycle')return [.5,.5];
+    if(strategy==='literal')return cue===0?[1,0]:[0,1];
+    const a=(strategy==='cumulative'?this.all:this.recent)[cue];
+    return [(1+a[0])/(2+a[0]+a[1]),(1+a[1])/(2+a[0]+a[1])];
+  }
+}
+// Scores depend only on current deficits and learned beliefs. Activation,
+// eligibility and executed action remain different observables.
+function choose(d,visible,belief,strategy,c,next=0){
+  checkOK(policies.includes(strategy),'strategy');
+  const p=belief.p(visible.cue,strategy);
+  const a=[d[0]*(1+c.boost*Math.max(0,2*p[0]-1)),
+           d[1]*(1+c.boost*Math.max(0,2*p[1]-1)),d[2]];
+  const feasible=[visible.open[0]&&d[0]>0,visible.open[1]&&d[1]>0,d[2]>0];
+  let act=-1;
+  for(let j=0;j<3;j++){
+    const i=((strategy==='cycle'?next:visible.order)+j)%3;
+    if(feasible[i]&&(act===-1||a[i]>a[act]))act=i;
+    if(strategy==='cycle'&&act!==-1)break;
+  }
+  return {act,a,p,feasible};
+}
+function transition(d,act,amount,c) {
+  return [clip(d[0]+c.rates[0]-(act===0?amount:0)),clip(d[1]+c.rates[1]-(act===1?amount:0)),
+    clip(d[2]+(act===2?-c.recover:act===-1?0:c.cost[act]))];
+}
+function routeForecast(m){
+  return [m.rule,m.usable(),m.updates,m.alarms];
+}
+class MultiLoop{
+  constructor({seed=2333,scene='timed',policy='learned',deficits=[.62,.48,.12],params={},trial=true}={}){
+    checkOK(Number.isInteger(seed)&&bounded(seed,0,4294967295),'seed');
+    checkOK(scenes.includes(scene),'scene');checkOK(policies.includes(policy),'policy');
+    checkOK(typeof trial==='boolean','trial');checkNeed(deficits);
+    const custom=scene==='shortage'?[.162,.125]:scene==='light'?[.083,.061]:base.rates;
+    this.cfg=config({rates:custom,...params});
+    this.env=new Environment(seed,scene,this.cfg);this.policy=policy;this.d=deficits.slice();
+    this.brains=[0,1].map(()=>new I.Learner({...I.preset('integrated'),trial}));
+    this.belief=new Prediction();this.next=0;this.wait=[0,0,0];
+    this.attempts=[0,0,0];this.succeeded=[0,0];this.sums=[0,0];this.pauses=0;
+    this.exposed=[0,0,0];this.conflicts=0;this.overrides=0;this.critical=0;
+  }
+  setPolicy(k){checkOK(policies.includes(k),'policy');this.policy=k;return this;}
+  setDeficits(d){checkNeed(d);this.d=d.slice();return this;}
+  intervene(what,duration=5){
+    checkOK(Number.isInteger(duration)&&duration>=1&&duration<=200,'duration');
+    if(what==='flip')this.env.invert=!this.env.invert;
+    else if(what==='foodRoute')this.env.source[1].change('reverse');
+    else if(what==='waterOff'||what==='foodOff')this.env.extra[what==='waterOff'?0:1]=duration;
+    else if(what==='clear')this.env.extra=[0,0];
+    else throw new Error('intervention');
+    return this;
+  }
+  // Alpha 3 injection point. Preview is pure, so a cue reversal cannot commit twice.
+  decide(d,v){return choose(d,v,this.belief,this.policy,this.cfg,this.next);}
+  tick(){
+    const w=this.env,c=this.cfg,d=this.d,obs=w.next(c),v=obs.visible;
+    this.belief.see(v,c.decay);
+    const sel=this.decide(d,v),act=sel.act;
+    let greedy=act;
+    if(sel.plan||this.policy==='cycle'||v.cue>=0)greedy=choose(d,v,this.belief,'largest',c).act;
+    const opposite=v.cue>=0?this.decide(d,{...v,cue:1-v.cue}).act:act;
+    const gather=act===0||act===1;
+    const side=gather?this.brains[act].predict(v.x[act]):0;
+    const {ok,amount}=w.finish(obs,act,side,c);
+    let events=[];
+    if(gather){
+      const b=this.brains[act];
+      events=b.update(v.x[act],ok?side:-side,ok,d[2],d[act]);
+      this.succeeded[act]+=Number(ok);this.sums[act]+=amount;
+    }
+    if(act>=0){this.attempts[act]++;this.next=(act+1)%3;}
+    else this.pauses++;
+    const reasons=[];
+    for(let i=0;i<3;i++){
+      const tag=d[i]===0&&act!==i?'inactive':!sel.feasible[i]?'blocked':act!==i?'deferred':
+        i===2?'recovered':!ok?'failed':amount>0?'obtained':'empty';
+      reasons.push(tag);
+      this.wait[i]=(tag==='inactive'||tag==='recovered'||tag==='obtained')?0:this.wait[i]+1;
+    }
+    const conflict=sel.feasible.filter((f,i)=>f&&d[i]>=.40).length>=2;
+    this.conflicts+=+conflict;this.overrides+=+(act!==greedy);
+    this.d=transition(d,act,amount,c);
+    for(let i=0;i<3;i++)if(this.d[i]>=.70)this.exposed[i]++;
+    const high=Math.max(...this.d)>=.70;this.critical+=+high;
+    return {t:w.t,before:d.slice(),after:this.d.slice(),open:v.open,cue:v.cue,order:v.order,x:v.x,act,side,ok,amount,
+       score:sel.a,p:sel.p,feasible:sel.feasible,greedy,opposite,reasons,wait:this.wait.slice(),conflict,high,events,
+       changed:obs.hidden.map(z=>z.changed),policy:this.policy,...(sel.plan?{plan:sel.plan}:{})};
+  }
+  run(n,watch){
+    checkOK(Number.isSafeInteger(n)&&n>=0,'steps');
+    for(let i=0;i<n;i++){const e=this.tick();if(watch)watch(e,this);}
+    return this;
+  }
+  audit(){
+    return this.brains.map((m,i)=>{
+      const w=this.env.source[i];
+      return {counts:routeForecast(m),transfer:I.score(m,w.sealed,w.key),trials:m.trials};
+    });
+  }
+  snapshot(){return copy({format:'IDDCD-multi-a2',state:this});}
+  static resume(raw){
+    checkOK(raw&&raw.format==='IDDCD-multi-a2'&&raw.state,'snapshot');
+    const d=copy(raw.state),w=d.env;
+    const sim=new MultiLoop({seed:w.seed,scene:w.scene,deficits:d.d,policy:d.policy,params:d.cfg});
+    const env=sim.env,brains=sim.brains,oldSources=env.source;
+    const sources=w.source.map((s,i)=>{
+      const p=oldSources[i];
+      const random=Object.assign(p.random,s.random),order=Object.assign(p.order,s.order);
+      return Object.assign(p,s,{random,order});
+    });
+    const belief=Object.assign(sim.belief,d.belief);
+    const loaded=d.brains.map((b,i)=>Object.assign(brains[i],b));
+    Object.assign(sim,d,{env:Object.assign(env,w,{source:sources}),brains:loaded,belief});
+    return sim;
+  }
+}
+return {MultiLoop,needs,scenes,policies,base,choose,Prediction,transition,config};
+});
+</script><script>/* IDDCD 2.0 Alpha 3. Pure operations shared by the laboratory and the agent.
+   No cue identity, need label, environment seed or score enters the anonymous dynamics. */
+(function(root, factory) {
+  const api = factory();
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.Dynamics = api;
+})(globalThis, function() {
+'use strict';
+const sum = xs => xs.reduce((s, x) => s + x, 0);
+const kinds = ['instant','common','twin','mixed','stock'];
+const modes = {instant:'即时响应', common:'单状态', twin:'等速双状态', mixed:'快慢双状态', stock:'累加存量'};
+const defaults = Object.freeze({kind:'common', rho:.75, spread:.15, rise:1, cap:3, cost:0});
+function check(ok, message) { if (!ok) throw new RangeError(message); }
+function nonneg(x) {return Number.isFinite(x) && x >= 0;}
+function unit(x) {return nonneg(x) && x <= 1;}
+function vec(a,n,ok,name) {
+  check(Array.isArray(a) && a.length===n, name);
+  for (let i=0; i<n; i++) check(ok(a[i]), name);
+}
+function settings(options={}) {
+  const c={...defaults,...options};
+  check(Object.keys(c).every(k=>Object.hasOwn(defaults,k)), 'unknown drive setting');
+  check(kinds.includes(c.kind) && unit(c.rho) && unit(c.spread) && unit(c.cost) &&
+        nonneg(c.rise) && c.rise>0 && nonneg(c.cap) && c.cap>0, 'drive parameters');
+  check(c.kind!=='mixed' || (c.rho>=c.spread && c.rho+c.spread<=1), 'invalid two retention rates');
+  return Object.freeze(c);
+}
+function generate(d,a) {
+  check(Array.isArray(d)&&d.length>0,'need dimension');
+  vec(d,d.length,unit,'deficit'); vec(a,d.length,unit,'activation');
+  // Product is a provisional input law, not the definition of current strength.
+  const g = d.map((x,i)=>x*a[i]);
+  return {g, total:sum(g)};
+}
+function initial(c) {return (c.kind==='mixed'||c.kind==='twin')?[0,0]:[0];}
+function advance(prev,input,c,share=.5) {
+  const two=c.kind==='twin'||c.kind==='mixed';
+  vec(prev,two?2:1,x=>nonneg(x)&&x<=c.cap,'drive state');
+  check(nonneg(input),'input');
+  const target=Math.min(c.cap,input);
+  const m=sum(prev);
+  check(unit(share)&&m<=c.cap+1e-10,'state mass or split fraction');
+  if (c.kind==='instant') return {state:[target],m:target};
+  if (c.kind==='stock') {
+    const next=Math.min(c.cap,c.rho*m+input);
+    return {state:[next],m:next};
+  }
+  // For a rise, split ONLY the increment into two anonymous components.
+  // For a fall, the same fraction of each component is above target.
+  // Equal retention yields identical totals even for different internal splits.
+  let state;
+  if (m<=target) {
+    const delta=Math.min(c.rise,target-m);
+    state=two?[prev[0]+share*delta,prev[1]+(1-share)*delta]:[m+delta];
+  } else {
+    const retained=target/m;
+    state=prev.map((x,k)=>{
+      const r=c.rho+(c.kind==='mixed'?(k===0?-c.spread:c.spread):0);
+      return x*(retained+(1-retained)*r);
+    });
+  }
+  return {state,m:sum(state)};
+}
+function settle(state,usage,c) {
+  check(unit(usage),'usage');
+  // Cost is an experimental switch. The baseline makes no charge per use.
+  return state.map(x=>x*(1-c.cost*usage));
+}
+// Direction, automatic processing, resource allocation and execution are separate.
+// Each opportunity is one activity, not necessarily a source of motivation.
+function route(m, {weights, resource=1, threshold=0, available, auto, affinity, z=0, order=0}) {
+  const n=weights.length;
+  const limits=Array.isArray(threshold)?threshold:Array(n).fill(threshold);
+  vec(limits,n,nonneg,'threshold');
+  check(n>0 && nonneg(m) && nonneg(z) && unit(resource) &&
+     Number.isSafeInteger(order) && order>=0 && order<n, 'routing input');
+  vec(weights,n,nonneg,'weights');
+  const open=available??Array(n).fill(true);
+  const base=auto??Array(n).fill(0);
+  const bias=affinity??Array(n).fill(0);
+  vec(open,n,x=>typeof x==='boolean','available');
+  vec(base,n,nonneg,'automatic'); vec(bias,n,x=>Number.isFinite(x)&&Math.abs(x)<=1,'affinity');
+  const directed=weights.map(w=>w*m);
+  const gain=bias.map(x=>1+x*(z/(1+z)));
+  const claims=directed.map((q,j)=>open[j]?(q+base[j])*gain[j]:0);
+  const scale=resource/Math.max(1,sum(claims));
+  const effort=claims.map(x=>x*scale);
+  const contribution=directed.map((q,j)=>open[j]?q*gain[j]*scale:0);
+  const feasible=effort.map((x,i)=>x>0 && x>=limits[i]);
+  let act=-1;
+  for(let j=0;j<n;j++) {
+    const i=(order+j)%n;
+    if(feasible[i] && (act<0 || effort[i]>effort[act])) act=i;
+  }
+  // An automatic channel alone may run but cannot form a new goal.
+  const goalCandidate=act>=0 && contribution[act]>0 && contribution[act]>=limits[act]?act:-1;
+  const unused=Math.max(0,resource-sum(effort));
+  return {directed,contribution,effort,unused,feasible,act,goalCandidate};
+}
+// Pressure and the proposed Z variable are model constructs. All quantities are unitless.
+// No generation of Z spends pressure. Release does not itself modify pressure.
+function neutral(n) {
+  check(Number.isSafeInteger(n)&&n>0,'pressure dimension');
+  return {levels:Array(n).fill(0), age:0, z:0};
+}
+function pressure(prev, {d,a,blocked,feedback,theta,synergy=0,inhibition=0,overlap=0,
+    gate=.30, delay=2, k=.12, rate=.10, releaseRun=0,releaseGoal=0,releaseOverlap=0,releaseExtra=0}) {
+  const {g}=generate(d,a), n=g.length;
+  const relief=feedback??Array(n).fill(0), th=theta??Array(n).fill(.35);
+  vec(prev.levels,n,nonneg,'pressure'); vec(blocked,n,unit,'obstruction');
+  vec(relief,n,nonneg,'relief'); vec(th,n,unit,'adaptation');
+  check(Number.isSafeInteger(prev.age)&&prev.age>=0&&Number.isSafeInteger(delay)&&delay>=1,
+        'duration');
+  check([prev.z,synergy,inhibition,overlap,gate,k,rate,releaseRun,releaseGoal,releaseOverlap,releaseExtra].every(nonneg),
+        'pressure parameters');
+  check(releaseOverlap<=Math.min(releaseRun,releaseGoal)&&(!releaseExtra||(releaseGoal>0&&releaseRun>0)),
+        'interaction without two release paths');
+  const added=g.map((x,i)=>k*x*Math.max(0,blocked[i]-th[i]));
+  const levels=added.map((x,i)=>Math.max(0,prev.levels[i]+x-relief[i]));
+  const raw=sum(levels);
+  const effective=raw>0?Math.max(0,raw+synergy-inhibition-overlap):0;
+  const age=effective>gate?prev.age+1:0;
+  const born=age>=delay?rate*(effective-gate):0;
+  const released=Math.min(prev.z+born,releaseRun+releaseGoal-releaseOverlap+releaseExtra);
+  const z=prev.z+born-released;
+  check(Number.isFinite(z),'overflow in Z');
+  return {next:{levels,age,z},added,effective,born,released};
+}
+return {generate, settings, modes, kinds, initial, advance, settle, route, neutral, pressure};
+});
+</script><script>/* Adds a pure decision preview, then commits feedback exactly once per environment step. */
+(function(root,factory){
+  if(typeof module!=='undefined' && module.exports) module.exports=factory(require('./multi'),require('./dynamics'));
+  else root.Agent3=factory(root.IDDCD2,root.Dynamics);
+})(globalThis,function(A,D){
+'use strict';
+const copy=x=>JSON.parse(JSON.stringify(x));
+const unit=x=>Number.isFinite(x)&&x>=0&&x<=1;
+const check=(ok,what)=>{if(!ok)throw new RangeError(what);};
+const defaultActivation=[1,1,1];
+const supported=['learned','largest','literal','cumulative'];
+class DynamicLoop extends A.MultiLoop {
+  constructor({drive={},threshold=.13,carry=.20,attention=.25,...source}={}){
+    super(source);
+    check(supported.includes(this.policy),'unsupported policy');
+    check([threshold,carry,attention].every(unit),'loop parameters');
+    this.parameters=D.settings(drive);
+    this.threshold=threshold;
+    this.carry=carry;
+    this.attention=attention;
+    this.modes=D.initial(this.parameters);
+    this.history=[0,0,0];
+    this.activation=defaultActivation.slice();
+    this.tension=D.neutral(3);
+  }
+  setPolicy(k){check(supported.includes(k),'policy');return super.setPolicy(k);}
+  setActivation(a){
+    D.generate(this.d,a);
+    this.activation=a.slice();
+    return this;
+  }
+  decide(d,v){
+    const old=super.decide(d,v);
+    const input=D.generate(d,this.activation);
+    const dynamics=D.advance(this.modes,input.total,this.parameters);
+    // Source labels are not consulted. A learned closure cue and a recently useful
+    // activity can redirect residual drive. Initially all history traces are zero.
+    const weights=old.a.map((x,i)=>x+this.carry*this.history[i]);
+    const affinity=this.tension.levels.map(x=>this.attention*x/(1+x));
+    const focus=D.route(dynamics.m,{weights,threshold:this.threshold,order:v.order,
+       available:[...v.open,true],resource:1-.25*d[2],z:this.tension.z,affinity});
+    const plan={input,dynamics,weights,focus};
+    return {a:focus.effort,p:old.p,feasible:focus.feasible,act:focus.act,plan};
+  }
+  tick(){
+    const e=super.tick(), plan=e.plan, i=e.act;
+    const q=i<0?0:Math.min(1,plan.focus.contribution[i]);
+    this.modes=D.settle(plan.dynamics.state,q,this.parameters);
+    const relief=e.before.map((x,j)=>i!==j?0:Math.min(x,j===2?this.cfg.recover:e.amount));
+    this.history=this.history.map((x,j)=>.75*x+.25*Number(relief[j]>0));
+    // Closed opportunities and experienced failure are explicit proxies.
+    // A choice to defer is not scored as obstruction in this environment.
+    e.reasons=e.reasons.map((s,j)=>s==='blocked'&&(j===2||e.open[j])?'below_threshold':s);
+    const blocked=e.reasons.map(tag=>Number(['blocked','failed','empty'].includes(tag)));
+    const p=D.pressure(this.tension,{d:e.before,a:this.activation,blocked,
+      feedback:relief.map(x=>.24*x)});
+    this.tension=p.next;
+    e.feedback={relief,blocked,pressure:p};
+    return e;
+  }
+  snapshot() {return copy({format:'IDDCD-drive-a3',state:this});}
+  static resume(raw){
+    check(raw&&raw.format==='IDDCD-drive-a3'&&raw.state,'snapshot');
+    const s=copy(raw.state);
+    const m=A.MultiLoop.resume({format:'IDDCD-multi-a2',state:s});
+    Object.setPrototypeOf(m,DynamicLoop.prototype);
+    m.parameters=D.settings(m.parameters);
+    check(supported.includes(m.policy)&&[m.threshold,m.carry,m.attention].every(unit),'snapshot settings');
+    check(Array.isArray(m.history)&&m.history.length===3&&m.history.every(unit),'history');
+    D.generate(m.d,m.activation);
+    D.advance(m.modes,0,m.parameters);
+    D.pressure(m.tension,{d:m.d,a:m.activation,blocked:[0,0,0]});
+    return m;
+  }
+}
+return {DynamicLoop};
+});
+</script><script>/* A controlled pulse task. Direction contacts are interventions, not results learned from people. */
+(function(root,factory){
+  if(typeof module!=='undefined' && module.exports) module.exports=factory(require('./dynamics'));
+  else root.Probe=factory(root.Dynamics);
+})(globalThis,function(D){
+'use strict';
+const names=['寻求认可','核对安全','探索规律'];
+const contexts=['redirect','retain','clear','disconnect','automatic','restricted'];
+const round=x=>Number(x.toFixed(10));
+function trace({kind='common',count=1,dose=[.8,0,0],steps=10,condition='redirect',
+                threshold=.46, cost=0, rho=.75,spread=.15, rise=1, cap=3, allowUse=true}={}){
+  if(!Number.isInteger(count)||count<1||!Number.isInteger(steps)||steps<0||count+steps>10000||
+     !contexts.includes(condition)||dose.length!==3) throw new RangeError('protocol');
+  const c=D.settings({kind,cost,rho,spread,rise,cap});
+  let memory=D.initial(c), sourceShare=[0,0,0];
+  const rows=[];
+  for(let t=1;t<=count+steps;t++) {
+    const lag=t-count, on=lag<=0;
+    const g=D.generate(on?dose:[0,0,0],on?[1,1,1]:[0,0,0]);
+    if(lag===1&&condition==='clear') memory=D.initial(c);
+    const {state,m}=D.advance(memory,g.total,c);
+    // Association changes after the pulse via a new contact. The strength is held constant
+    // across the structural interventions unless explicitly cleared or charged per use.
+    let weights=[1,0,0], auto=[0,0,0];
+    if(!on && condition!=='retain') weights=[0,0,1];
+    if(!on && ['disconnect','automatic'].includes(condition)) weights=[0,0,0];
+    if(!on && condition==='automatic') auto=[0,0,.65];
+    if(condition==='restricted'){
+      if(g.total>0) sourceShare=g.g.map(x=>x/g.total);
+      weights=weights.map((x,j)=>x*sourceShare[j]);
+    }
+    const f=D.route(m,{weights,auto,threshold,resource:allowUse?1:0});
+    const usage=f.act<0?0:Math.min(1,f.contribution[f.act]);
+    memory=D.settle(state,usage,c);
+    rows.push({t,lag,g:g.g,total:g.total,m,state,weights,...f,post:memory});
+  }
+  return rows;
+}
+function grid(){
+  const doses=[];
+  for(let i=0;i<=8;i++)for(let j=0;j<=8-i;j++) doses.push([i/10,j/10,(8-i-j)/10]);
+  return doses;
+}
+function diagnostics() {
+  const doses=grid();
+  const signature=rows=>JSON.stringify(rows.map(e=>[round(e.m),...e.directed.map(round),e.act]));
+  const signatures={};
+  for(const condition of ['redirect','restricted']){
+    const views=doses.map(dose=>trace({dose,condition}));
+    signatures[condition]={
+      joint:new Set(views.map(signature)).size, act:new Set(views.map(t=>t.map(e=>e.act).join(','))).size,
+      firstRedirect:views.filter(t=>t[1].act===2).length
+    };
+  }
+  const models={};
+  for(const kind of D.kinds){
+    const x=trace({kind}), y=trace({kind,count:3});
+    models[kind]={single:x.map(z=>round(z.m)),triple:y.map(z=>round(z.m)),
+       singleAct:x.map(z=>z.act),tripleAct:y.map(z=>z.act)};
+  }
+  const different=[];
+  for(let k=1;k<=100;k++){
+    const threshold=k/100;
+    const m=trace({kind:'mixed',threshold}),c=trace({kind:'common',threshold});
+    if(m[2].act!==c[2].act)different.push(threshold);
+  }
+  const use=[0,.25].map(cost=>[true,false].map(allowUse=>round(trace({cost,allowUse})[1].m)));
+  const redirect={};
+  for(const condition of contexts) {
+    const {m,act,goalCandidate,contribution,effort}=trace({condition})[1];
+    redirect[condition]={m:round(m),act,goalCandidate,contribution:contribution.map(round),effort:effort.map(round)};
+  }
+  const split={};
+  for(const kind of ['twin','mixed']){
+    const c=D.settings({kind});
+    split[kind]=Array.from({length:11},(_,i)=>{
+      const {state}=D.advance(D.initial(c),.8,c,i/10);
+      const next=D.advance(state,0,c);
+      return {share:i/10,parts:state.map(round),initial:round(state[0]+state[1]),after:round(next.m)};
+    });
+  }
+  return {n:doses.length, signatures, models, thresholdsAtLag2:different,use,redirect,split};
+}
+return {trace,grid,diagnostics,names,contexts};
+});
+</script>
+<script>const records={"batch":{"seeds":128,"first":310001,"last":310128,"burn":240,"window":240,"strategies":["a2","instant","common","mixed","stock"],"names":{"a2":"Alpha 2","instant":"即时响应","common":"单状态","mixed":"快慢双状态","stock":"累加存量"},"scenes":{"steady":{"a2":{"high":0.0739583333,"peak":0.4023618815,"idle":0,"meanM":null,"vsCommon":0.6038085937,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.0874023438,"peak":0.434863444,"idle":0.0258463542,"meanM":0.9450871419,"vsCommon":0.3317708333,"vsOld":0.5997395833,"pairedVsA2":[37,41,50]},"common":{"high":0.0891927083,"peak":0.4292035156,"idle":0.0220377604,"meanM":0.9773132174,"vsCommon":0,"vsOld":0.6038085937,"pairedVsA2":[40,37,51]},"mixed":{"high":0.0807942708,"peak":0.4205073242,"idle":0.0180338542,"meanM":0.980451261,"vsCommon":0.3497395833,"vsOld":0.5928710938,"pairedVsA2":[43,39,46]},"stock":{"high":0.0850911458,"peak":0.4025679036,"idle":0,"meanM":2.4443885832,"vsCommon":0.4408528646,"vsOld":0.5613932292,"pairedVsA2":[42,39,47]}},"timed":{"a2":{"high":0.1728841146,"peak":0.5370727539,"idle":0,"meanM":null,"vsCommon":0.3562174479,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.1666015625,"peak":0.5355120768,"idle":0.0109700521,"meanM":1.0670160156,"vsCommon":0.1365559896,"vsOld":0.3583007812,"pairedVsA2":[65,6,57]},"common":{"high":0.1660807292,"peak":0.5373768555,"idle":0.0080729167,"meanM":1.120185551,"vsCommon":0,"vsOld":0.3562174479,"pairedVsA2":[62,8,58]},"mixed":{"high":0.1623697917,"peak":0.5333366536,"idle":0.0068033854,"meanM":1.1320321775,"vsCommon":0.0927734375,"vsOld":0.3508789063,"pairedVsA2":[71,3,54]},"stock":{"high":0.169140625,"peak":0.5330212565,"idle":0,"meanM":2.9479253087,"vsCommon":0.1980794271,"vsOld":0.3293294271,"pairedVsA2":[66,2,60]}},"swap":{"a2":{"high":0.2600585938,"peak":0.5889082357,"idle":0,"meanM":null,"vsCommon":0.3271484375,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.2524414063,"peak":0.5845475911,"idle":0.0050130208,"meanM":1.0951657878,"vsCommon":0.0478841146,"vsOld":0.3303059896,"pairedVsA2":[73,3,52]},"common":{"high":0.2508138021,"peak":0.5835623698,"idle":0.0036458333,"meanM":1.1425336038,"vsCommon":0,"vsOld":0.3271484375,"pairedVsA2":[71,6,51]},"mixed":{"high":0.2507161458,"peak":0.5830188477,"idle":0.0026367188,"meanM":1.1661564157,"vsCommon":0.0414713542,"vsOld":0.325,"pairedVsA2":[73,7,48]},"stock":{"high":0.2501627604,"peak":0.5825165365,"idle":0,"meanM":2.9860644058,"vsCommon":0.0903645833,"vsOld":0.3196614583,"pairedVsA2":[75,5,48]}},"unrelated":{"a2":{"high":0.2711588542,"peak":0.593785026,"idle":0,"meanM":null,"vsCommon":0.3213867188,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.2733072917,"peak":0.596893099,"idle":0.004296875,"meanM":1.1103032552,"vsCommon":0.0392903646,"vsOld":0.325,"pairedVsA2":[56,10,62]},"common":{"high":0.2721679687,"peak":0.5958435221,"idle":0.0027018229,"meanM":1.1561322401,"vsCommon":0,"vsOld":0.3213867188,"pairedVsA2":[56,9,63]},"mixed":{"high":0.2712565104,"peak":0.5948693034,"idle":0.0016927083,"meanM":1.1790192775,"vsCommon":0.0291341146,"vsOld":0.3225260417,"pairedVsA2":[57,8,63]},"stock":{"high":0.266796875,"peak":0.591937793,"idle":0,"meanM":2.9923871052,"vsCommon":0.0602864583,"vsOld":0.3200520833,"pairedVsA2":[62,9,57]}},"shortage":{"a2":{"high":0.9999348958,"peak":0.9540977539,"idle":0,"meanM":null,"vsCommon":0.2975585937,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.9999674479,"peak":0.9579848633,"idle":0,"meanM":2.4675361328,"vsCommon":0,"vsOld":0.2975585937,"pairedVsA2":[0,127,1]},"common":{"high":0.9999674479,"peak":0.9579848633,"idle":0,"meanM":2.5222807088,"vsCommon":0,"vsOld":0.2975585937,"pairedVsA2":[0,127,1]},"mixed":{"high":0.9999674479,"peak":0.9579848633,"idle":0,"meanM":2.5436654134,"vsCommon":0,"vsOld":0.2975585937,"pairedVsA2":[0,127,1]},"stock":{"high":0.9999674479,"peak":0.9579848633,"idle":0,"meanM":3,"vsCommon":0,"vsOld":0.2975585937,"pairedVsA2":[0,127,1]}},"route":{"a2":{"high":0.4497070313,"peak":0.6817520833,"idle":0,"meanM":null,"vsCommon":0.3614583333,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.4214192708,"peak":0.6677188151,"idle":0.0046549479,"meanM":1.5051154948,"vsCommon":0.02890625,"vsOld":0.3652994792,"pairedVsA2":[76,5,47]},"common":{"high":0.4209635417,"peak":0.6673122721,"idle":0.0038411458,"meanM":1.5678201243,"vsCommon":0,"vsOld":0.3614583333,"pairedVsA2":[77,7,44]},"mixed":{"high":0.4206705729,"peak":0.6666518229,"idle":0.0028645833,"meanM":1.6016363114,"vsCommon":0.0325195312,"vsOld":0.3557291667,"pairedVsA2":[78,5,45]},"stock":{"high":0.4140950521,"peak":0.6625912109,"idle":0,"meanM":2.977744231,"vsCommon":0.075,"vsOld":0.3475260417,"pairedVsA2":[84,3,41]}},"light":{"a2":{"high":0.0004557292,"peak":0.2439965169,"idle":0,"meanM":null,"vsCommon":0.6699544271,"vsOld":0,"pairedVsA2":[0,128,0]},"instant":{"high":0.0016927083,"peak":0.3027021484,"idle":0.3605143229,"meanM":0.5347608398,"vsCommon":0.5543294271,"vsOld":0.6818684896,"pairedVsA2":[4,93,31]},"common":{"high":0.0011067708,"peak":0.285453125,"idle":0.3447916667,"meanM":0.5755526065,"vsCommon":0,"vsOld":0.6699544271,"pairedVsA2":[5,103,20]},"mixed":{"high":0.001171875,"peak":0.2799714518,"idle":0.3353841146,"meanM":0.5906988616,"vsCommon":0.5056640625,"vsOld":0.65234375,"pairedVsA2":[4,107,17]},"stock":{"high":0.0001953125,"peak":0.2393360677,"idle":0.0028971354,"meanM":1.435375987,"vsCommon":0.6649088542,"vsOld":0.2435872396,"pairedVsA2":[5,123,0]}}}},"replay":{"steady":{"steps":15360,"differentM":15272,"thresholdOff":0,"thresholdOn":491,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":972,"rank":772},{"threshold":[0.08,0.18,0.13],"different":997,"rank":669},{"threshold":[0.13,0.08,0.18],"different":812,"rank":692},{"threshold":[0.13,0.18,0.08],"different":708,"rank":516},{"threshold":[0.18,0.08,0.13],"different":821,"rank":580},{"threshold":[0.18,0.13,0.08],"different":692,"rank":501}]},"timed":{"steps":15360,"differentM":15274,"thresholdOff":0,"thresholdOn":106,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":248,"rank":92},{"threshold":[0.08,0.18,0.13],"different":185,"rank":49},{"threshold":[0.13,0.08,0.18],"different":242,"rank":76},{"threshold":[0.13,0.18,0.08],"different":136,"rank":71},{"threshold":[0.18,0.08,0.13],"different":176,"rank":34},{"threshold":[0.18,0.13,0.08],"different":133,"rank":67}]},"swap":{"steps":15360,"differentM":15274,"thresholdOff":0,"thresholdOn":65,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":215,"rank":109},{"threshold":[0.08,0.18,0.13],"different":163,"rank":33},{"threshold":[0.13,0.08,0.18],"different":217,"rank":72},{"threshold":[0.13,0.18,0.08],"different":138,"rank":95},{"threshold":[0.18,0.08,0.13],"different":138,"rank":44},{"threshold":[0.18,0.13,0.08],"different":111,"rank":67}]},"unrelated":{"steps":15360,"differentM":15271,"thresholdOff":0,"thresholdOn":53,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":202,"rank":132},{"threshold":[0.08,0.18,0.13],"different":137,"rank":36},{"threshold":[0.13,0.08,0.18],"different":206,"rank":72},{"threshold":[0.13,0.18,0.08],"different":104,"rank":84},{"threshold":[0.18,0.08,0.13],"different":117,"rank":28},{"threshold":[0.18,0.13,0.08],"different":80,"rank":48}]},"shortage":{"steps":15360,"differentM":15185,"thresholdOff":0,"thresholdOn":0,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":0,"rank":0},{"threshold":[0.08,0.18,0.13],"different":0,"rank":0},{"threshold":[0.13,0.08,0.18],"different":0,"rank":0},{"threshold":[0.13,0.18,0.08],"different":0,"rank":0},{"threshold":[0.18,0.08,0.13],"different":0,"rank":0},{"threshold":[0.18,0.13,0.08],"different":0,"rank":0}]},"route":{"steps":15360,"differentM":14996,"thresholdOff":0,"thresholdOn":67,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":159,"rank":61},{"threshold":[0.08,0.18,0.13],"different":112,"rank":28},{"threshold":[0.13,0.08,0.18],"different":158,"rank":40},{"threshold":[0.13,0.18,0.08],"different":92,"rank":51},{"threshold":[0.18,0.08,0.13],"different":114,"rank":22},{"threshold":[0.18,0.13,0.08],"different":95,"rank":48}]},"light":{"steps":15360,"differentM":15358,"thresholdOff":0,"thresholdOn":6556,"firstChoice":0,"heterogeneous":[{"threshold":[0.08,0.13,0.18],"different":6714,"rank":1583},{"threshold":[0.08,0.18,0.13],"different":6688,"rank":1681},{"threshold":[0.13,0.08,0.18],"different":6548,"rank":1605},{"threshold":[0.13,0.18,0.08],"different":5556,"rank":1376},{"threshold":[0.18,0.08,0.13],"different":6603,"rank":1523},{"threshold":[0.18,0.13,0.08],"different":5633,"rank":1713}]}}};</script><script>(function(){
+'use strict';
+const $=id=>document.getElementById(id), listen=(id,fn)=>$(id).addEventListener('click',fn);
+const fmt=x=>x.toFixed(3), pc=x=>(100*x).toFixed(2)+'%', num=x=>x.toLocaleString('en-US');
+const sum=(r,k)=>r.reduce((n,x)=>n+x[k],0);
+const scenes={steady:'稳定供应',timed:'可靠提示',swap:'提示反转',unrelated:'随机提示',shortage:'高消耗',route:'路线反转',light:'低消耗'};
+const acts=['取水','觅食','休息'],needs=['口渴','饥饿','疲劳'];
+const metric=(name,value,extra='')=>'<div class="metric">'+name+'<b>'+value+'</b><span>'+extra+'</span></div>';
+function options(id,obj){$(id).innerHTML=Object.entries(obj).map(([k,x])=>'<option value="'+k+'">'+x+'</option>').join('');}
+function table(head,body){return '<table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+body.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
+let timer=null;
+function stop(){clearInterval(timer);timer=null;$('play').textContent='从头播放';}
+document.querySelectorAll('[data-view]').forEach(btn=>btn.onclick=()=>{
+  stop();document.querySelectorAll('[data-view]').forEach(b=>{
+    b.setAttribute('aria-pressed',String(b===btn));$(b.dataset.view).hidden=b!==btn;
+  });if(btn.dataset.view==='pulse')draw();
+});
+const notes={
+  redirect:'满足后，当前结构把原动力导向探索规律。改变来源时，其他条件保持不变。',
+  clear:'在首次满足时将剩余强度清零，再接入同样的探索活动。',
+  retain:'不接入新活动，保留原先指向寻求认可的联系。',
+  disconnect:'所有定向权重都为零。即使有剩余动力，也没有可调用的方向。',
+  automatic:'满足后撤掉所有定向促进，给探索活动 0.65 的自动投入。',
+  restricted:'对照规则将三个来源依次限定到寻求认可、核对安全、探索规律。它故意限制跨来源转用。'
+};
+let first=[],second=[],index=2,span=1,limit=.46;
+function start(){
+  stop();
+  span=+$('n').value;limit=+$('threshold').value;
+  const kind=$('kind').value,condition=$('condition').value;
+  const dose=[0,0,0];dose[+$('src').value]=.8;
+  const opts={count:span,dose,threshold:limit,steps:9,condition,cost:$('cost').checked ? .25 : 0};
+  first=Probe.trace(opts);second=Probe.trace({...opts,kind});
+  $('clock').max=first.length;$('howlong').textContent=span+' 步';$('thresholdLabel').textContent=limit.toFixed(2);
+  $('compareName').textContent=Dynamics.modes[kind];
+  $('conditionNote').textContent=notes[condition];
+  move(index);
+}
+function draw(){
+  const w=$('chart').clientWidth,h=$('chart').clientHeight;if(!w||!first.length)return;
+  const pad=w<410?29:36, N=first.length-1;
+  const max=Math.max(1,Math.ceil(2*Math.max(...first.concat(second).map(x=>x.m)))/2);
+  const X=i=>pad+(w-pad-14)*i/N,Y=x=>24+(h-51)*(1-x/max);
+  const line=(x,y,r,q,color,dash='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+r+'" y2="'+q+'" stroke="'+color+'" stroke-dasharray="'+dash+'"/>';
+  const txt=(x,y,str,align='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" font-size="11" fill="#526e64">'+str+'</text>';
+  const boundary=(X(span)+X(span-1))/2;
+  let s='<rect x="'+boundary+'" y="21" width="'+(X(N)-boundary+5)+'" height="'+(h-47)+'" rx="3" fill="#f1f7f4"/>';
+  s+=txt(boundary+4,13,'缺失与激活归零','start')+line(boundary,17,boundary,h-26,'#9ab7a9','3 4');
+  for(let j=0;j<=4;j++){
+    const v=max*j/4;
+    s+=line(X(0),Y(v),X(N),Y(v),'#dbe4e0')+txt(X(0)-6,Y(v)+4,+v.toFixed(2),'end');
+  }
+  for(let i=0;i<=N;i++)if(w>360||i%2===0||i===index)s+=txt(X(i),h-6,i+1);
+  s+=line(X(0),Y(limit),X(N),Y(limit),'#72857e','4 4');
+  const graph=(rows,c,dash)=>'<polyline points="'+rows.map((e,j)=>X(j)+','+Y(e.m)).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+(dash?2.5:3.8)+'" stroke-linejoin="round" stroke-dasharray="'+dash+'"/>';
+  s+=graph(first,'#006b64','')+graph(second,'#d26a2a','6 4');
+  s+=line(X(index),20,X(index),h-26,'#35544e','2 3');
+  for(const [rows,c,r] of [[first,'#006b64',6],[second,'#ce6025',4]])s+='<circle cx="'+X(index)+'" cy="'+Y(rows[index].m)+'" r="'+r+'" stroke="white" stroke-width="1.5" fill="'+c+'"/>';
+  $('chart').innerHTML='<svg role="img" aria-label="动力强度折线图，横轴为仿真步。拖动下方滑块查看每步数值" width="100%" height="100%" viewBox="0 0 '+w+' '+h+'">'+s+'</svg>';
+}
+function move(i){
+  index=Math.max(0,Math.min(first.length-1,i));$('clock').value=index+1;
+  const a=first[index],b=second[index],kind=$('kind').value;
+  $('back').disabled=index===0;$('next').disabled=index===first.length-1;
+  $('when').textContent='第 '+a.t+' 步 · '+(a.lag>0?'满足后 '+a.lag+' 步':'输入中');
+  const render=(name,e,c)=>'<div class="read '+c+'">'+name+'<div class="row"><b class="num">'+fmt(e.m)+'</b><span>'+(Probe.names[e.act]||'未启动')+'</span></div><small>探索投入 '+fmt(e.effort[2])+'　定向 '+fmt(e.contribution[2])+'</small></div>';
+  $('readout').innerHTML=render('单状态',a,'blue')+render(Dynamics.modes[kind],b,'orange');
+  let msg=a.total?'当前输入 0.8。':'当前输入为零。';
+  if(a.act!==b.act)msg+='两种模型选择不同。此步的启动阈值为 '+limit.toFixed(2)+'，试着把阈值调低。';
+  else if(a.act>=0&&a.goalCandidate<0)msg+='自动活动已经启动，定向促进为零。不能依据活动本身推断产生了新的主动目标。';
+  else if(Math.abs(a.m-b.m)>1e-9)msg+='两条曲线的强度相差 '+fmt(Math.abs(a.m-b.m))+'，但此刻的行动相同。';
+  else if(a.lag>0&&a.m>0&&a.act<0)msg+='仍有动力，当前投入不足以启动活动。';
+  else if(a.lag>0&&a.m===0)msg+='剩余动力已被清除。';
+  else msg+='两种机制此刻的预测相同。可以推进一步或改变连续输入时长。';
+  $('explain').textContent=msg;
+  draw();
+}
+$('chart').onclick=e=>{
+ const r=$('chart').getBoundingClientRect(),left=r.width<410?29:36;stop();
+ move(Math.round((e.clientX-r.left-left)*(first.length-1)/(r.width-left-14)));
+};
+window.addEventListener('resize',draw);
+$('clock').oninput=()=>{stop();move(+$('clock').value-1);};
+listen('back',()=>{stop();move(index-1);});listen('next',()=>{stop();move(index+1);});
+listen('play',()=>{if(timer){stop();return;}move(0);$('play').textContent='暂停播放';
+ timer=setInterval(()=>{move(index+1);if(index+1===first.length)stop();},820);
+});
+for(const id of ['kind','src','condition','cost','n','threshold'])$(id).oninput=()=>{
+ $('insight').textContent='';
+ if(id==='n')index=+$('n').value+1;
+ start();
+};
+function reset(code){
+ $('src').value='0';$('kind').value='mixed';$('n').value=1;$('threshold').value=.46;$('cost').checked=false;
+ $('condition').value='redirect';index=2;
+ let message='';
+ if(code==='fusion'){$('kind').value='twin';message='将动力来源从认可改成安全，当前方向保持不变。两条曲线重合，但橙线内部还有两个分量。';}
+ if(code==='stock'){$('kind').value='stock';$('n').value=3;index=2;message='连续三步输入 0.8，单状态停在 0.8，累加预测达到 1.85。缩短到一步时，两条曲线完全重合。';}
+ if(code==='auto'){$('condition').value='automatic';message='两条路径都启动探索，定向投入却为零。把阈值调到 0.65 以上，观察活动是否还能启动。';}
+ $('insight').textContent=message;start();
+}
+listen('reset',()=>reset(''));
+document.querySelectorAll('[data-case]').forEach(b=>b.onclick=()=>{reset(b.dataset.case);$('pulse').scrollIntoView({block:'start'});});
+let agent,last=[],saved=null;
+options('scene',scenes);$('scene').value='timed';options('liveKind',Dynamics.modes);$('liveKind').value='common';
+function showLive(note){
+ $('running').textContent=scenes[agent.env.scene]+'　·　'+Dynamics.modes[agent.parameters.kind]+'　·　种子 '+agent.env.seed+'　·　已运行 '+agent.env.t+' 步';
+ const e=last.at(-1);
+ const total=agent.modes.reduce((a,b)=>a+b,0);
+ const numbers=agent.d.map((v,i)=>metric(needs[i]+'缺口',pc(v),'<div class="track"><i style="width:'+pc(v)+'"></i></div>')).join('');
+ $('live').innerHTML='<div class="three">'+numbers+'</div><div class="row"><h2>当前动力 '+fmt(total)+'</h2><span>需要激活'+(agent.activation[0]?'开启':'关闭')+'　·　'+(e?'上一步'+(acts[e.act]||'静息'):'尚未行动')+'</span></div>';
+ $('mute').textContent=agent.activation[0]?'关闭需要激活':'恢复需要激活';
+ $('restore').disabled=!saved;$('liveNote').textContent=note;
+ $('events').innerHTML=last.length?table(['步','生成输入','动力','行动','最高缺口','反馈'],last.slice().reverse().map(x=>[x.t,fmt(x.plan.input.total),fmt(x.plan.dynamics.m),acts[x.act]||'静息',pc(Math.max(...x.after)),x.act===2?'恢复':x.act<0?'—':x.ok?(x.amount>0?'获得':'耗尽'):'方向错误'])):'<p>推进一步，查看输入与选择。</p>';
+}
+function restart(){
+ const seed=$('seed').valueAsNumber;
+ if(!Number.isInteger(seed)||seed<0||seed>4294967295){$('liveNote').textContent='请填写 0 至 4294967295 的整数种子。';return;}
+ agent=new Agent3.DynamicLoop({seed,scene:$('scene').value,drive:{kind:$('liveKind').value}});
+ last=[];showLive('试着前进十步，然后关闭需要激活。观察生成输入归零后，原有动力能让活动继续多久。');
+}
+listen('restart',restart);
+for(const [id,n] of [['one',1],['ten',10],['many',100]])listen(id,()=>{
+ agent.run(n,e=>{last.push(e);if(last.length>10)last.shift();});
+ const e=last.at(-1),p=e.feedback.pressure;
+ showLive('本步生成输入 '+fmt(e.plan.input.total)+'，未用资源 '+fmt(e.plan.focus.unused)+'。有效压抑 '+fmt(p.effective)+'，模型中的死本能存量 Z 为 '+fmt(p.next.z)+'。这些读数没有现实量表单位。');
+});
+listen('mute',()=>{agent.setActivation(agent.activation[0]?[0,0,0]:[1,1,1]);showLive('下一步起改变激活状态，保留身体缺口和已有动力。');});
+listen('stopWater',()=>{agent.intervene('waterOff');showLive('从下一步起停止供水五步，其他供应日程继续运行。');});
+listen('save',()=>{saved={s:agent.snapshot(),log:last.slice()};showLive('已暂存第 '+agent.env.t+' 步。可在干预后恢复到此时。');});
+listen('restore',()=>{agent=Agent3.DynamicLoop.resume(saved.s);last=saved.log.slice();
+ $('seed').value=agent.env.seed;$('scene').value=agent.env.scene;$('liveKind').value=agent.parameters.kind;
+ showLive('已恢复个体、供应情况、学习记录和随机状态。');
+});
+const batch=records.batch;
+options('detail',scenes);$('detail').value='timed';
+function detail(){
+ const scene=$('detail').value, v=batch.scenes[scene],p=v.common.pairedVsA2;
+ $('paired').textContent='相同的 128 组起点中，单状态相比 Alpha 2 有 '+p[0]+' 组高缺口步数减少，'+p[1]+' 组相同，'+p[2]+' 组增加。单状态与即时响应在 '+pc(v.instant.vsCommon)+' 的步骤中选择不同。';
+}
+$('detail').onchange=detail;
+function results(){
+ const r=Object.values(records.replay),n=sum(r,'steps');
+ const counts=r[0].heterogeneous.map((x,j)=>r.reduce((a,s)=>a+s.heterogeneous[j].rank,0));
+ $('replay').innerHTML='<div class="three">'+metric('动力强度不同',num(sum(r,'differentM')),'共 '+num(n)+' 步')+
+ metric('取消启动门槛',num(sum(r,'thresholdOff')),'步出现行动分歧')+
+ metric('统一门槛 0.13',num(sum(r,'thresholdOn')),'步出现行动分歧')+'</div>'+
+ '<p>统一门槛下，分歧全部发生在行动和静息之间。各项活动共用一个放大倍数，首选顺序不变。</p><p>把 0.08、0.13、0.18 分别分配给三项活动，试遍六种排列。有 '+num(Math.min(...counts))+' 至 '+num(Math.max(...counts))+' 步出现至少两种已启动的不同选择。门槛均值仍为 0.13。</p>';
+ $('batch').innerHTML=table(['环境','旧版','即时','单状态','快慢','累加'],Object.entries(scenes).map(([k,name])=>[name,...batch.strategies.map(m=>pc(batch.scenes[k][m].high))]));
+ detail();
+}
+reset('');restart();results();
+})();
+</script>
+</body></html>

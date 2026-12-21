@@ -1,0 +1,443 @@
+{
+  "steady": {
+    "steps": 15360,
+    "differentM": 15272,
+    "thresholdOff": 0,
+    "thresholdOn": 491,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 972,
+        "rank": 772
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 997,
+        "rank": 669
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 812,
+        "rank": 692
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 708,
+        "rank": 516
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 821,
+        "rank": 580
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 692,
+        "rank": 501
+      }
+    ]
+  },
+  "timed": {
+    "steps": 15360,
+    "differentM": 15274,
+    "thresholdOff": 0,
+    "thresholdOn": 106,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 248,
+        "rank": 92
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 185,
+        "rank": 49
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 242,
+        "rank": 76
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 136,
+        "rank": 71
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 176,
+        "rank": 34
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 133,
+        "rank": 67
+      }
+    ]
+  },
+  "swap": {
+    "steps": 15360,
+    "differentM": 15274,
+    "thresholdOff": 0,
+    "thresholdOn": 65,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 215,
+        "rank": 109
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 163,
+        "rank": 33
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 217,
+        "rank": 72
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 138,
+        "rank": 95
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 138,
+        "rank": 44
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 111,
+        "rank": 67
+      }
+    ]
+  },
+  "unrelated": {
+    "steps": 15360,
+    "differentM": 15271,
+    "thresholdOff": 0,
+    "thresholdOn": 53,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 202,
+        "rank": 132
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 137,
+        "rank": 36
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 206,
+        "rank": 72
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 104,
+        "rank": 84
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 117,
+        "rank": 28
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 80,
+        "rank": 48
+      }
+    ]
+  },
+  "shortage": {
+    "steps": 15360,
+    "differentM": 15185,
+    "thresholdOff": 0,
+    "thresholdOn": 0,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 0,
+        "rank": 0
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 0,
+        "rank": 0
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 0,
+        "rank": 0
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 0,
+        "rank": 0
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 0,
+        "rank": 0
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 0,
+        "rank": 0
+      }
+    ]
+  },
+  "route": {
+    "steps": 15360,
+    "differentM": 14996,
+    "thresholdOff": 0,
+    "thresholdOn": 67,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 159,
+        "rank": 61
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 112,
+        "rank": 28
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 158,
+        "rank": 40
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 92,
+        "rank": 51
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 114,
+        "rank": 22
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 95,
+        "rank": 48
+      }
+    ]
+  },
+  "light": {
+    "steps": 15360,
+    "differentM": 15358,
+    "thresholdOff": 0,
+    "thresholdOn": 6556,
+    "firstChoice": 0,
+    "heterogeneous": [
+      {
+        "threshold": [
+          0.08,
+          0.13,
+          0.18
+        ],
+        "different": 6714,
+        "rank": 1583
+      },
+      {
+        "threshold": [
+          0.08,
+          0.18,
+          0.13
+        ],
+        "different": 6688,
+        "rank": 1681
+      },
+      {
+        "threshold": [
+          0.13,
+          0.08,
+          0.18
+        ],
+        "different": 6548,
+        "rank": 1605
+      },
+      {
+        "threshold": [
+          0.13,
+          0.18,
+          0.08
+        ],
+        "different": 5556,
+        "rank": 1376
+      },
+      {
+        "threshold": [
+          0.18,
+          0.08,
+          0.13
+        ],
+        "different": 6603,
+        "rank": 1523
+      },
+      {
+        "threshold": [
+          0.18,
+          0.13,
+          0.08
+        ],
+        "different": 5633,
+        "rank": 1713
+      }
+    ]
+  }
+}

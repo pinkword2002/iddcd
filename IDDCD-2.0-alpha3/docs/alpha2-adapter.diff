@@ -1,0 +1,39 @@
+--- ../IDDCD-2.0-alpha2/src/multi.js	2026-12-20 11:13:42.822274266 +0800
++++ src/multi.js	2026-12-21 19:42:27.516921000 +0800
+@@ -142,13 +142,15 @@
+     else throw new Error('intervention');
+     return this;
+   }
++  // Alpha 3 injection point. Preview is pure, so a cue reversal cannot commit twice.
++  decide(d,v){return choose(d,v,this.belief,this.policy,this.cfg,this.next);}
+   tick(){
+     const w=this.env,c=this.cfg,d=this.d,obs=w.next(c),v=obs.visible;
+     this.belief.see(v,c.decay);
+-    const sel=choose(d,v,this.belief,this.policy,c,this.next),act=sel.act;
++    const sel=this.decide(d,v),act=sel.act;
+     let greedy=act;
+-    if(this.policy==='cycle'||v.cue>=0)greedy=choose(d,v,this.belief,'largest',c).act;
+-    const opposite=v.cue>=0?choose(d,{...v,cue:1-v.cue},this.belief,this.policy,c,this.next).act:act;
++    if(sel.plan||this.policy==='cycle'||v.cue>=0)greedy=choose(d,v,this.belief,'largest',c).act;
++    const opposite=v.cue>=0?this.decide(d,{...v,cue:1-v.cue}).act:act;
+     const gather=act===0||act===1;
+     const side=gather?this.brains[act].predict(v.x[act]):0;
+     const {ok,amount}=w.finish(obs,act,side,c);
+@@ -162,7 +164,7 @@
+     else this.pauses++;
+     const reasons=[];
+     for(let i=0;i<3;i++){
+-      const tag=d[i]===0?'inactive':!sel.feasible[i]?'blocked':act!==i?'deferred':
++      const tag=d[i]===0&&act!==i?'inactive':!sel.feasible[i]?'blocked':act!==i?'deferred':
+         i===2?'recovered':!ok?'failed':amount>0?'obtained':'empty';
+       reasons.push(tag);
+       this.wait[i]=(tag==='inactive'||tag==='recovered'||tag==='obtained')?0:this.wait[i]+1;
+@@ -174,7 +176,7 @@
+     const high=Math.max(...this.d)>=.70;this.critical+=+high;
+     return {t:w.t,before:d.slice(),after:this.d.slice(),open:v.open,cue:v.cue,order:v.order,x:v.x,act,side,ok,amount,
+        score:sel.a,p:sel.p,feasible:sel.feasible,greedy,opposite,reasons,wait:this.wait.slice(),conflict,high,events,
+-       changed:obs.hidden.map(z=>z.changed),policy:this.policy};
++       changed:obs.hidden.map(z=>z.changed),policy:this.policy,...(sel.plan?{plan:sel.plan}:{})};
+   }
+   run(n,watch){
+     checkOK(Number.isSafeInteger(n)&&n>=0,'steps');

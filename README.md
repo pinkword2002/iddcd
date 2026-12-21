@@ -4,6 +4,46 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 2.0 Alpha 3 · 行为动力实验室
+
+学生得到老师的认可后，为什么还会继续探索一道数学题？IDDCD 把这个问题拆成三个可以分别观察的过程。需要的缺失与激活决定是否产生新动力，已有动力可以持续一段时间，当前心理结构影响它指向哪项活动。程序再根据可用资源和启动条件决定个体是否行动。
+
+**[下载离线实验页](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/IDDCD-2.0-alpha3/IDDCD-2.0-alpha3.html?download=1)** · **[下载完整源码与数据包](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/downloads/IDDCD-2.0-alpha3.zip?download=1)** · [查看代码](IDDCD-2.0-alpha3/) · [阅读版本说明](IDDCD-2.0-alpha3/README.md)
+
+下载 HTML 文件后，用浏览器打开即可离线操作。页面包含动力转向、个体循环和批量检验三个实验。
+
+[![在满足后的第二步，单状态模型的动力为 0.450，快慢双状态模型为 0.468。启动阈值为 0.46 时，两者的行动不同。](docs/images/iddcd-2.0-alpha3.png)](IDDCD-2.0-alpha3/README.md)
+
+### 一分钟实验
+
+保持默认条件，将启动阈值从 **0.46** 调到 **0.44**。两条动力曲线保持原样，但两种模型此时都会启动探索。再把对照模型切换成“等速双状态”，观察两个内部状态如何产生与单状态相同的总量轨迹。
+
+这个例子说明，在给定的计算规则下，相同的行动可能来自不同的内部过程。默认阈值特意选在两条预测之间，以便观察差异。
+
+### 研究范围与复现
+
+| 研究问题 | 实验方法 |
+| --- | --- |
+| 原来的需要得到满足后，动力还能否转向新活动？ | 停止输入，分别接入新联系、断开联系和清除剩余动力 |
+| 不同来源的动力能否相互替代？ | 保持输入总量相同，比较 45 种来源组合，并加入限制用途的对照 |
+| 动力能否独立积累，调用时是否发生消耗？ | 比较单次与连续输入，单独开关调用成本 |
+| 只观察行为，能否推断动力强度？ | 固定同一段历史，对四种动力公式逐步复放，再改变行动门槛 |
+
+Alpha 3 使用人工环境和模拟数据。实验中的新联系由条件设定，尚未验证个体能自主形成这些联系。模拟结果不能直接推断真实个体的心理状态，也不能用于临床判断。
+
+[理论假设与实现边界](IDDCD-2.0-alpha3/docs/STAGE3.md) · [数学模型](IDDCD-2.0-alpha3/docs/MODEL.md) · [实验设计](IDDCD-2.0-alpha3/docs/PLAN.md) · [实验结果与反例](IDDCD-2.0-alpha3/docs/RESULTS.md) · [验证记录](IDDCD-2.0-alpha3/VERIFICATION.txt)
+
+在仓库根目录或下载包的解压目录中运行以下命令。核心模拟使用 Node.js 20 或更高版本，完整复跑另需 Python 3.10 或更高版本。
+
+```sh
+cd IDDCD-2.0-alpha3
+node run.js probe mixed 1 redirect
+node --test tests/*.test.js
+python3 reproduce.py
+```
+
+## 早期版本的数学模型
+
 **[阅读数学模型与设计原理](docs/mathematical-models.zh-CN.md)**
 
 从需要激活、压抑和记忆的计算开始，查看意识、三我状态、自我实现与自我超越的建模思路。文中标明了各公式的实现范围，并提供[可复算的双目标示例](docs/mathematical-models.zh-CN.md#check)。
@@ -15,6 +55,7 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 | [IDDCD 1.0](IDDCD-1.0/README.md) | M1 和 P01–P19，反馈、选择、练习与迁移 | 在该目录运行 `python3 reproduce.py --check` |
 | [IDDCD 1.1 B](IDDCD-1.1-B/README.md) | 需要激活、跨目标反馈、共享存量与历史记忆的对照 | 在该目录运行 `python3 run.py` |
 | [IDDCD 1.2](IDDCD-1.2/README.md) | 自愿启动、主动学习、迁移与人类活动选择预测，含 1.1 D 对照 | 在该目录运行 `python3 run.py` 和 `python3 run.py test` |
+| [IDDCD 2.0 Alpha 3](IDDCD-2.0-alpha3/README.md) | 动力持续、方向变化、资源分配与行动门槛 | 在该目录运行 `node run.js probe` 或 `python3 reproduce.py` |
 
 各版本的环境和安装方式见对应说明。也可以下载 [1.1 B 离线交互页](IDDCD-1.1-B/IDDCD-1.1-B.html)，在浏览器中改变激活与接受程度，观察下一轮的状态。
 
