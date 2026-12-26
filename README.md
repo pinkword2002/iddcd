@@ -4,6 +4,25 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 4 · 什么时候该换组？
+
+一次只能取出四个已学构件，连续失败后，主体还要在当前组尝试多久？Alpha 4 让主体根据剩余候选和可用预算决定换组时机。它会为复核留出一次机会，分别记录查尽一组和成功确认的经验。
+
+**[源码与运行说明](IDDCD-3.0-alpha4/)** · **[完整工程](downloads/IDDCD-3.0-alpha.4.zip)** · [离线交互报告](downloads/IDDCD-3.0-alpha.4.html) · [单文件版](downloads/IDDCD-3.0-alpha.4.cjs) · [实验结果与反例](IDDCD-3.0-alpha4/RESEARCH.md)
+
+混合任务中，每题预算 50、换组费 2 时，按预算换组通过 440 / 512 项，固定 25 次通过 453 项。预算降为 34 后，两类任务出现相反结果。独立复核中，链式任务上固定 15 次通过 414 / 1,024 项，按预算换组通过 401 项。尚无证据表明学习换组时机能稳定超过简单轮换。
+
+离线报告下载后可直接用浏览器打开。源码和单文件使用 Node.js 18.17 或更高版本，无第三方依赖。解压完整工程后运行以下命令。
+
+~~~sh
+cd IDDCD-3.0-alpha4
+node examples/budget.cjs
+node --test
+node research/budget.cjs --quick
+~~~
+
+也可直接执行 `node IDDCD-3.0-alpha.4.cjs`。去掉 --quick 可复现主实验，运行 `node research/scarcity.cjs` 可复核低预算结果。实验为合成任务，不能据此判断个人心理状态。
+
 ## IDDCD 3.0 Alpha 3 · 经验如何改变下一次检索
 
 面对新任务，主体该先调用早期学会的组合，还是最近形成的组合？Alpha 3 让不同需要共享操作目录，分别积累检索经验，并根据预测误差调整后续选择。
@@ -93,6 +112,7 @@ python3 reproduce.py
 | [IDDCD 2.0 Alpha 3](IDDCD-2.0-alpha3/README.md) | 动力持续、方向变化、资源分配与行动门槛 | 在该目录运行 `node run.js probe` 或 `python3 reproduce.py` |
 | [IDDCD 3.0 Alpha 1](IDDCD-3.0/README.md) | 统一事件循环、路径学习与规划、协调结构形成 | 在该目录运行 `node --test` 和 `node research/run.cjs` |
 | [IDDCD 3.0 Alpha 3](IDDCD-3.0-alpha3/README.md) | 逐需要的检索经验、预测误差调节与多策略对照 | 在该目录运行 `node --test` 和 `node research/organization.cjs` |
+| [IDDCD 3.0 Alpha 4](IDDCD-3.0-alpha4/README.md) | 预算约束下的换组时机、查尽记录和链式任务 | 在该目录运行 `node --test` 和 `node research/budget.cjs` |
 
 各版本的环境和安装方式见对应说明。也可以下载 [1.1 B 离线交互页](IDDCD-1.1-B/IDDCD-1.1-B.html)，在浏览器中改变激活与接受程度，观察下一轮的状态。
 

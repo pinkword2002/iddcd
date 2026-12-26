@@ -1,0 +1,6401 @@
+{
+  "protocol": {
+    "version": "3.0.0-alpha.4",
+    "seedStart": 73001,
+    "environmentStart": 87001,
+    "count": 32,
+    "worlds": [
+      "mixed",
+      "lag",
+      "plain"
+    ],
+    "policies": [
+      "first",
+      "recent",
+      "rotate",
+      "reverse",
+      "slow",
+      "conditional",
+      "adaptive"
+    ],
+    "costs": [
+      2,
+      10
+    ],
+    "budget": 50,
+    "span": 24,
+    "probes": [
+      -7,
+      0,
+      3,
+      120,
+      211
+    ],
+    "primary": "mixed, cost 2, paired differences of total confirmations passing all probes. Compare adaptive with both rotate and reverse. Report base and extension separately.",
+    "secondary": "lag and plain. Report component ablations, misses and cost sensitivity. No optimization on these seeds."
+  },
+  "quick": false,
+  "count": 32,
+  "cells": [
+    {
+      "world": "mixed",
+      "price": 2,
+      "policies": {
+        "first": {
+          "n": 512,
+          "pass": 256,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 256,
+            "timeout": 0
+          },
+          "attempts": 16250,
+          "spent": 16762,
+          "switches": 0,
+          "missed": 0,
+          "calls": 28613,
+          "atoms": 51511,
+          "retained": 384,
+          "trainingAttempts": 891,
+          "adaptations": 191,
+          "perSeed": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recent": {
+          "n": 512,
+          "pass": 155,
+          "base": {
+            "n": 256,
+            "pass": 80,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 176,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 75,
+            "wrong": 0,
+            "unavailable": 160,
+            "unretrieved": 21,
+            "timeout": 0
+          },
+          "attempts": 20197,
+          "spent": 20709,
+          "switches": 0,
+          "missed": 0,
+          "calls": 36914,
+          "atoms": 128075,
+          "retained": 283,
+          "trainingAttempts": 891,
+          "adaptations": 90,
+          "perSeed": [
+            3,
+            4,
+            4,
+            6,
+            5,
+            4,
+            4,
+            6,
+            7,
+            6,
+            4,
+            5,
+            4,
+            4,
+            6,
+            4,
+            4,
+            6,
+            4,
+            3,
+            5,
+            5,
+            7,
+            5,
+            5,
+            7,
+            5,
+            5,
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        "rotate": {
+          "n": 512,
+          "pass": 458,
+          "base": {
+            "n": 256,
+            "pass": 251,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 5
+          },
+          "extension": {
+            "n": 256,
+            "pass": 207,
+            "wrong": 0,
+            "unavailable": 5,
+            "unretrieved": 0,
+            "timeout": 44
+          },
+          "attempts": 13634,
+          "spent": 14674,
+          "switches": 264,
+          "missed": 0,
+          "calls": 24719,
+          "atoms": 61391,
+          "retained": 586,
+          "trainingAttempts": 891,
+          "adaptations": 410,
+          "perSeed": [
+            16,
+            16,
+            15,
+            15,
+            14,
+            14,
+            16,
+            12,
+            13,
+            13,
+            16,
+            15,
+            15,
+            12,
+            15,
+            15,
+            12,
+            16,
+            15,
+            13,
+            15,
+            13,
+            16,
+            16,
+            13,
+            14,
+            12,
+            12,
+            16,
+            14,
+            16,
+            13
+          ]
+        },
+        "reverse": {
+          "n": 512,
+          "pass": 420,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 164,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 92
+          },
+          "attempts": 14490,
+          "spent": 15572,
+          "switches": 285,
+          "missed": 0,
+          "calls": 26688,
+          "atoms": 79079,
+          "retained": 548,
+          "trainingAttempts": 891,
+          "adaptations": 370,
+          "perSeed": [
+            12,
+            16,
+            13,
+            12,
+            13,
+            13,
+            13,
+            14,
+            10,
+            14,
+            13,
+            15,
+            11,
+            15,
+            15,
+            14,
+            12,
+            14,
+            14,
+            13,
+            13,
+            13,
+            13,
+            12,
+            11,
+            14,
+            12,
+            12,
+            15,
+            12,
+            15,
+            12
+          ]
+        },
+        "slow": {
+          "n": 512,
+          "pass": 449,
+          "base": {
+            "n": 256,
+            "pass": 254,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 2
+          },
+          "extension": {
+            "n": 256,
+            "pass": 195,
+            "wrong": 0,
+            "unavailable": 1,
+            "unretrieved": 0,
+            "timeout": 60
+          },
+          "attempts": 14716,
+          "spent": 15850,
+          "switches": 311,
+          "missed": 0,
+          "calls": 26972,
+          "atoms": 75982,
+          "retained": 577,
+          "trainingAttempts": 891,
+          "adaptations": 400,
+          "perSeed": [
+            15,
+            16,
+            15,
+            15,
+            14,
+            14,
+            16,
+            14,
+            12,
+            12,
+            14,
+            15,
+            13,
+            12,
+            15,
+            15,
+            12,
+            14,
+            15,
+            13,
+            15,
+            13,
+            16,
+            15,
+            13,
+            14,
+            12,
+            12,
+            16,
+            14,
+            16,
+            12
+          ]
+        },
+        "conditional": {
+          "n": 512,
+          "pass": 442,
+          "base": {
+            "n": 256,
+            "pass": 251,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 5
+          },
+          "extension": {
+            "n": 256,
+            "pass": 191,
+            "wrong": 0,
+            "unavailable": 5,
+            "unretrieved": 0,
+            "timeout": 60
+          },
+          "attempts": 12782,
+          "spent": 13734,
+          "switches": 220,
+          "missed": 0,
+          "calls": 23255,
+          "atoms": 60009,
+          "retained": 570,
+          "trainingAttempts": 891,
+          "adaptations": 394,
+          "perSeed": [
+            15,
+            16,
+            15,
+            12,
+            14,
+            14,
+            16,
+            12,
+            12,
+            13,
+            15,
+            15,
+            15,
+            12,
+            15,
+            14,
+            10,
+            14,
+            14,
+            13,
+            15,
+            13,
+            14,
+            15,
+            13,
+            13,
+            12,
+            12,
+            16,
+            14,
+            16,
+            13
+          ]
+        },
+        "adaptive": {
+          "n": 512,
+          "pass": 437,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 185,
+            "wrong": 0,
+            "unavailable": 4,
+            "unretrieved": 0,
+            "timeout": 67
+          },
+          "attempts": 13406,
+          "spent": 14406,
+          "switches": 244,
+          "missed": 0,
+          "calls": 24501,
+          "atoms": 67665,
+          "retained": 565,
+          "trainingAttempts": 891,
+          "adaptations": 388,
+          "perSeed": [
+            15,
+            16,
+            15,
+            12,
+            14,
+            14,
+            16,
+            12,
+            11,
+            12,
+            13,
+            15,
+            13,
+            12,
+            15,
+            14,
+            10,
+            14,
+            14,
+            13,
+            15,
+            13,
+            14,
+            15,
+            14,
+            14,
+            12,
+            12,
+            16,
+            14,
+            16,
+            12
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": 5.65625,
+          "se": 0.27536403690856337,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "recent": {
+          "mean": 8.8125,
+          "se": 0.36873120509783713,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": -0.65625,
+          "se": 0.17739930696849757,
+          "win": 1,
+          "tie": 18,
+          "loss": 13
+        },
+        "reverse": {
+          "mean": 0.53125,
+          "se": 0.26558052284176115,
+          "win": 14,
+          "tie": 14,
+          "loss": 4
+        },
+        "slow": {
+          "mean": -0.375,
+          "se": 0.14721884083490874,
+          "win": 1,
+          "tie": 23,
+          "loss": 8
+        },
+        "conditional": {
+          "mean": -0.15625,
+          "se": 0.11098327940032955,
+          "win": 2,
+          "tie": 25,
+          "loss": 5
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 19,
+        "logs": [
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 101,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABBAAAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 26,
+            "calls": 46,
+            "atoms": 92,
+            "spent": 29,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t2",
+                "at": 153,
+                "need": 0,
+                "side": "recent",
+                "history": "0",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.08026572265625004,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5200556642911752
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/3",
+                "@auto/4",
+                "@auto/5",
+                "@auto/6"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 16,
+            "calls": 29,
+            "atoms": 85,
+            "spent": 17,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t3",
+                "at": 185,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.011031979040489137,
+                "weightAtPrediction": 0.5200556642911752,
+                "weightAfter": 0.5152970175115767
+              }
+            ],
+            "windows": [
+              [
+                "@auto/4",
+                "@auto/5",
+                "@auto/6",
+                "@auto/7"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 27,
+            "calls": 50,
+            "atoms": 170,
+            "spent": 30,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 239,
+                "need": 0,
+                "side": "first",
+                "history": "11",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.09126329460028981,
+                "weightAtPrediction": 0.5152970175115767,
+                "weightAfter": 0.5365222735328422
+              }
+            ],
+            "windows": [
+              [
+                "@auto/5",
+                "@auto/6",
+                "@auto/7",
+                "@auto/8"
+              ],
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 279,
+                "need": 0,
+                "side": "first",
+                "history": "10",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.003074544094803372,
+                "weightAtPrediction": 0.5365222735328422,
+                "weightAfter": 0.532115781181433
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 46,
+            "calls": 84,
+            "atoms": 260,
+            "spent": 49,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t6",
+                "at": 371,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.0832878460512757,
+                "weightAtPrediction": 0.532115781181433,
+                "weightAfter": 0.5496023241068534
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/7",
+                "@auto/8",
+                "@auto/9",
+                "@auto/10"
+              ]
+            ]
+          },
+          {
+            "word": "AAAABABA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 11,
+            "calls": 21,
+            "atoms": 67,
+            "spent": 12,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 393,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.22190315479904105,
+                "weightAtPrediction": 0.5496023241068534,
+                "weightAfter": 0.5989425025888498
+              }
+            ],
+            "windows": [
+              [
+                "@auto/8",
+                "@auto/9",
+                "@auto/10",
+                "@auto/11"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t8",
+                "at": 409,
+                "need": 0,
+                "side": "first",
+                "history": "11",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.31979759125688,
+                "weightAtPrediction": 0.5989425025888498,
+                "weightAfter": 0.6639065852784195
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t9",
+                "at": 445,
+                "need": 0,
+                "side": "first",
+                "history": "10",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.2260718232562882,
+                "weightAtPrediction": 0.6639065852784195,
+                "weightAfter": 0.6982016556003344
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 2,
+            "calls": 4,
+            "atoms": 10,
+            "spent": 3,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t10",
+                "at": 449,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.3156239853152448,
+                "weightAtPrediction": 0.6982016556003344,
+                "weightAfter": 0.7446916101442129
+              }
+            ],
+            "windows": [
+              [
+                "@auto/11",
+                "@auto/12",
+                "@auto/13",
+                "@auto/14"
+              ]
+            ]
+          },
+          {
+            "word": "AABBBBAB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 47,
+            "calls": 89,
+            "atoms": 238,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/12",
+                "@auto/13",
+                "@auto/14",
+                "@auto/15"
+              ],
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 43,
+            "calls": 81,
+            "atoms": 225,
+            "spent": 46,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 629,
+                "need": 0,
+                "side": "first",
+                "history": "01",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": -0.6666594288915724,
+                "weightAtPrediction": 0.7446916101442129,
+                "weightAfter": 0.5736573182172298
+              }
+            ],
+            "windows": [
+              [
+                "@auto/12",
+                "@auto/13",
+                "@auto/14",
+                "@auto/15"
+              ],
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 677,
+                "need": 0,
+                "side": "first",
+                "history": "10",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.18206092319412878,
+                "weightAtPrediction": 0.5736573182172298,
+                "weightAfter": 0.6104420702545752
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 16,
+            "calls": 29,
+            "atoms": 89,
+            "spent": 17,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t14",
+                "at": 709,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.40247374847367656,
+                "weightAtPrediction": 0.6104420702545752,
+                "weightAfter": 0.691411712921141
+              }
+            ],
+            "windows": [
+              [
+                "@auto/14",
+                "@auto/15",
+                "@auto/16",
+                "@auto/17"
+              ]
+            ]
+          },
+          {
+            "word": "ABABBBBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 28,
+            "calls": 50,
+            "atoms": 111,
+            "spent": 31,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 765,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.28474358348436474,
+                "weightAtPrediction": 0.691411712921141,
+                "weightAfter": 0.6085714076724833
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/15",
+                "@auto/16",
+                "@auto/17",
+                "@auto/18"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "11",
+          "evidence": 14,
+          "fast": [
+            0.13874999999999998,
+            0.8612500000000001,
+            0.5,
+            0.9893153828125,
+            0.7892038457031251,
+            0.010684617187499995,
+            0.038503124999999985
+          ],
+          "slow": 0.5401211409697997,
+          "advantage": 0.44131115214884514
+        }
+      }
+    },
+    {
+      "world": "mixed",
+      "price": 10,
+      "policies": {
+        "first": {
+          "n": 512,
+          "pass": 256,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 256,
+            "timeout": 0
+          },
+          "attempts": 16250,
+          "spent": 16762,
+          "switches": 0,
+          "missed": 0,
+          "calls": 28613,
+          "atoms": 51511,
+          "retained": 384,
+          "trainingAttempts": 891,
+          "adaptations": 191,
+          "perSeed": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recent": {
+          "n": 512,
+          "pass": 155,
+          "base": {
+            "n": 256,
+            "pass": 80,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 176,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 75,
+            "wrong": 0,
+            "unavailable": 160,
+            "unretrieved": 21,
+            "timeout": 0
+          },
+          "attempts": 20197,
+          "spent": 20709,
+          "switches": 0,
+          "missed": 0,
+          "calls": 36914,
+          "atoms": 128075,
+          "retained": 283,
+          "trainingAttempts": 891,
+          "adaptations": 90,
+          "perSeed": [
+            3,
+            4,
+            4,
+            6,
+            5,
+            4,
+            4,
+            6,
+            7,
+            6,
+            4,
+            5,
+            4,
+            4,
+            6,
+            4,
+            4,
+            6,
+            4,
+            3,
+            5,
+            5,
+            7,
+            5,
+            5,
+            7,
+            5,
+            5,
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        "rotate": {
+          "n": 512,
+          "pass": 376,
+          "base": {
+            "n": 256,
+            "pass": 251,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 5
+          },
+          "extension": {
+            "n": 256,
+            "pass": 125,
+            "wrong": 0,
+            "unavailable": 6,
+            "unretrieved": 0,
+            "timeout": 125
+          },
+          "attempts": 13007,
+          "spent": 16159,
+          "switches": 264,
+          "missed": 0,
+          "calls": 23535,
+          "atoms": 55099,
+          "retained": 504,
+          "trainingAttempts": 891,
+          "adaptations": 327,
+          "perSeed": [
+            11,
+            11,
+            13,
+            11,
+            11,
+            13,
+            12,
+            10,
+            10,
+            12,
+            12,
+            12,
+            10,
+            11,
+            11,
+            13,
+            9,
+            14,
+            14,
+            13,
+            12,
+            12,
+            13,
+            10,
+            11,
+            11,
+            11,
+            13,
+            13,
+            11,
+            15,
+            11
+          ]
+        },
+        "reverse": {
+          "n": 512,
+          "pass": 348,
+          "base": {
+            "n": 256,
+            "pass": 216,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 40
+          },
+          "extension": {
+            "n": 256,
+            "pass": 132,
+            "wrong": 0,
+            "unavailable": 31,
+            "unretrieved": 17,
+            "timeout": 76
+          },
+          "attempts": 14199,
+          "spent": 17851,
+          "switches": 314,
+          "missed": 0,
+          "calls": 26180,
+          "atoms": 78534,
+          "retained": 476,
+          "trainingAttempts": 891,
+          "adaptations": 298,
+          "perSeed": [
+            8,
+            14,
+            10,
+            11,
+            8,
+            8,
+            13,
+            12,
+            10,
+            10,
+            9,
+            12,
+            11,
+            11,
+            15,
+            10,
+            9,
+            14,
+            13,
+            10,
+            11,
+            9,
+            13,
+            11,
+            9,
+            10,
+            9,
+            12,
+            15,
+            8,
+            12,
+            11
+          ]
+        },
+        "slow": {
+          "n": 512,
+          "pass": 365,
+          "base": {
+            "n": 256,
+            "pass": 242,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 14
+          },
+          "extension": {
+            "n": 256,
+            "pass": 123,
+            "wrong": 0,
+            "unavailable": 13,
+            "unretrieved": 3,
+            "timeout": 117
+          },
+          "attempts": 13961,
+          "spent": 17553,
+          "switches": 308,
+          "missed": 0,
+          "calls": 25478,
+          "atoms": 66598,
+          "retained": 493,
+          "trainingAttempts": 891,
+          "adaptations": 316,
+          "perSeed": [
+            11,
+            11,
+            13,
+            11,
+            11,
+            8,
+            12,
+            10,
+            10,
+            12,
+            12,
+            13,
+            10,
+            12,
+            11,
+            13,
+            9,
+            14,
+            13,
+            13,
+            12,
+            12,
+            13,
+            10,
+            9,
+            10,
+            11,
+            12,
+            13,
+            11,
+            12,
+            11
+          ]
+        },
+        "conditional": {
+          "n": 512,
+          "pass": 389,
+          "base": {
+            "n": 256,
+            "pass": 246,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 10
+          },
+          "extension": {
+            "n": 256,
+            "pass": 143,
+            "wrong": 0,
+            "unavailable": 8,
+            "unretrieved": 3,
+            "timeout": 102
+          },
+          "attempts": 12612,
+          "spent": 15534,
+          "switches": 241,
+          "missed": 0,
+          "calls": 22878,
+          "atoms": 56864,
+          "retained": 517,
+          "trainingAttempts": 891,
+          "adaptations": 340,
+          "perSeed": [
+            12,
+            11,
+            13,
+            11,
+            10,
+            13,
+            12,
+            12,
+            9,
+            12,
+            13,
+            13,
+            11,
+            11,
+            13,
+            14,
+            9,
+            14,
+            14,
+            13,
+            13,
+            12,
+            14,
+            12,
+            10,
+            11,
+            11,
+            12,
+            15,
+            12,
+            15,
+            12
+          ]
+        },
+        "adaptive": {
+          "n": 512,
+          "pass": 380,
+          "base": {
+            "n": 256,
+            "pass": 240,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 16
+          },
+          "extension": {
+            "n": 256,
+            "pass": 140,
+            "wrong": 0,
+            "unavailable": 14,
+            "unretrieved": 4,
+            "timeout": 98
+          },
+          "attempts": 13490,
+          "spent": 16822,
+          "switches": 282,
+          "missed": 0,
+          "calls": 24606,
+          "atoms": 65604,
+          "retained": 508,
+          "trainingAttempts": 891,
+          "adaptations": 331,
+          "perSeed": [
+            12,
+            11,
+            13,
+            11,
+            10,
+            8,
+            12,
+            12,
+            9,
+            12,
+            13,
+            15,
+            10,
+            11,
+            11,
+            14,
+            9,
+            14,
+            14,
+            13,
+            13,
+            12,
+            14,
+            12,
+            10,
+            10,
+            11,
+            13,
+            15,
+            12,
+            12,
+            12
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": 3.875,
+          "se": 0.307008195750642,
+          "win": 31,
+          "tie": 1,
+          "loss": 0
+        },
+        "recent": {
+          "mean": 7.03125,
+          "se": 0.3715822071810602,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": 0.125,
+          "se": 0.2569595801024971,
+          "win": 11,
+          "tie": 15,
+          "loss": 6
+        },
+        "reverse": {
+          "mean": 1,
+          "se": 0.3448936254894048,
+          "win": 18,
+          "tie": 9,
+          "loss": 5
+        },
+        "slow": {
+          "mean": 0.46875,
+          "se": 0.14881504406043655,
+          "win": 14,
+          "tie": 15,
+          "loss": 3
+        },
+        "conditional": {
+          "mean": -0.28125,
+          "se": 0.2069087719729515,
+          "win": 2,
+          "tie": 25,
+          "loss": 5
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 16,
+        "logs": [
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 101,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABBAAAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 26,
+            "calls": 46,
+            "atoms": 92,
+            "spent": 37,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t2",
+                "at": 153,
+                "need": 0,
+                "side": "recent",
+                "history": "0",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.08026572265625004,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5200556642911752
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/3",
+                "@auto/4",
+                "@auto/5",
+                "@auto/6"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 16,
+            "calls": 29,
+            "atoms": 85,
+            "spent": 17,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t3",
+                "at": 185,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.011031979040489137,
+                "weightAtPrediction": 0.5200556642911752,
+                "weightAfter": 0.5152970175115767
+              }
+            ],
+            "windows": [
+              [
+                "@auto/4",
+                "@auto/5",
+                "@auto/6",
+                "@auto/7"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 27,
+            "calls": 50,
+            "atoms": 170,
+            "spent": 38,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 239,
+                "need": 0,
+                "side": "first",
+                "history": "11",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.09126329460028981,
+                "weightAtPrediction": 0.5152970175115767,
+                "weightAfter": 0.5365222735328422
+              }
+            ],
+            "windows": [
+              [
+                "@auto/5",
+                "@auto/6",
+                "@auto/7",
+                "@auto/8"
+              ],
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 279,
+                "need": 0,
+                "side": "first",
+                "history": "10",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.003074544094803372,
+                "weightAtPrediction": 0.5365222735328422,
+                "weightAfter": 0.532115781181433
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 70,
+            "atoms": 198,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/7",
+                "@auto/8",
+                "@auto/9",
+                "@auto/10"
+              ]
+            ]
+          },
+          {
+            "word": "AAAABABA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 70,
+            "atoms": 198,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/7",
+                "@auto/8",
+                "@auto/9",
+                "@auto/10"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t8",
+                "at": 451,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": -0.07133390335633993,
+                "weightAtPrediction": 0.532115781181433,
+                "weightAfter": 0.5111087475106462
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t9",
+                "at": 487,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.11156990669260566,
+                "weightAtPrediction": 0.5111087475106462,
+                "weightAfter": 0.5378196206193748
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABBA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 178,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABBBBAB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 178,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 25,
+            "calls": 44,
+            "atoms": 80,
+            "spent": 26,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 693,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": 0.0908302917030289,
+                "weightAtPrediction": 0.5378196206193748,
+                "weightAfter": 0.5565671564898496
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 741,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.06544475167765072,
+                "weightAtPrediction": 0.5565671564898496,
+                "weightAfter": 0.5670835951170927
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 34,
+            "calls": 62,
+            "atoms": 138,
+            "spent": 45,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t14",
+                "at": 809,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.3832517705149411,
+                "weightAtPrediction": 0.5670835951170927,
+                "weightAfter": 0.4649859295346535
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/11",
+                "@auto/12",
+                "@auto/13",
+                "@auto/14"
+              ]
+            ]
+          },
+          {
+            "word": "ABABBBBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 44,
+            "atoms": 139,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 857,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.42352633029870845,
+                "weightAtPrediction": 0.4649859295346535,
+                "weightAfter": 0.573774770693513
+              }
+            ],
+            "windows": [
+              [
+                "@auto/12",
+                "@auto/13",
+                "@auto/14",
+                "@auto/15"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "11",
+          "evidence": 11,
+          "fast": [
+            0.13874999999999998,
+            0.8612500000000001,
+            0.5,
+            0.7231677885742188,
+            0.961496875,
+            0.13874999999999998,
+            0.13874999999999998
+          ],
+          "slow": 0.43398087309854994,
+          "advantage": 0.29726901991970395
+        }
+      }
+    },
+    {
+      "world": "lag",
+      "price": 2,
+      "policies": {
+        "first": {
+          "n": 512,
+          "pass": 256,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 256,
+            "timeout": 0
+          },
+          "attempts": 16250,
+          "spent": 16762,
+          "switches": 0,
+          "missed": 0,
+          "calls": 28613,
+          "atoms": 51511,
+          "retained": 384,
+          "trainingAttempts": 891,
+          "adaptations": 191,
+          "perSeed": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recent": {
+          "n": 512,
+          "pass": 189,
+          "base": {
+            "n": 256,
+            "pass": 107,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 149,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 82,
+            "wrong": 0,
+            "unavailable": 135,
+            "unretrieved": 39,
+            "timeout": 0
+          },
+          "attempts": 19561,
+          "spent": 20073,
+          "switches": 0,
+          "missed": 0,
+          "calls": 35811,
+          "atoms": 109224,
+          "retained": 317,
+          "trainingAttempts": 891,
+          "adaptations": 95,
+          "perSeed": [
+            3,
+            5,
+            6,
+            9,
+            7,
+            6,
+            6,
+            6,
+            7,
+            6,
+            5,
+            6,
+            6,
+            5,
+            6,
+            7,
+            4,
+            8,
+            6,
+            4,
+            6,
+            7,
+            7,
+            6,
+            6,
+            6,
+            5,
+            6,
+            5,
+            5,
+            5,
+            7
+          ]
+        },
+        "rotate": {
+          "n": 512,
+          "pass": 347,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 95,
+            "wrong": 0,
+            "unavailable": 3,
+            "unretrieved": 136,
+            "timeout": 22
+          },
+          "attempts": 14902,
+          "spent": 15942,
+          "switches": 264,
+          "missed": 0,
+          "calls": 27154,
+          "atoms": 71075,
+          "retained": 475,
+          "trainingAttempts": 891,
+          "adaptations": 283,
+          "perSeed": [
+            10,
+            10,
+            11,
+            13,
+            13,
+            11,
+            11,
+            11,
+            10,
+            10,
+            11,
+            11,
+            11,
+            9,
+            12,
+            11,
+            11,
+            11,
+            11,
+            11,
+            10,
+            11,
+            11,
+            12,
+            10,
+            11,
+            11,
+            10,
+            10,
+            11,
+            10,
+            11
+          ]
+        },
+        "reverse": {
+          "n": 512,
+          "pass": 321,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 65,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 134,
+            "timeout": 57
+          },
+          "attempts": 17017,
+          "spent": 18269,
+          "switches": 370,
+          "missed": 0,
+          "calls": 31370,
+          "atoms": 83785,
+          "retained": 449,
+          "trainingAttempts": 891,
+          "adaptations": 257,
+          "perSeed": [
+            10,
+            10,
+            11,
+            10,
+            10,
+            10,
+            11,
+            10,
+            9,
+            10,
+            9,
+            11,
+            11,
+            9,
+            9,
+            10,
+            9,
+            11,
+            10,
+            11,
+            10,
+            9,
+            11,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            11,
+            10,
+            9
+          ]
+        },
+        "slow": {
+          "n": 512,
+          "pass": 347,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 95,
+            "wrong": 0,
+            "unavailable": 3,
+            "unretrieved": 136,
+            "timeout": 22
+          },
+          "attempts": 14750,
+          "spent": 15776,
+          "switches": 257,
+          "missed": 0,
+          "calls": 26921,
+          "atoms": 69904,
+          "retained": 475,
+          "trainingAttempts": 891,
+          "adaptations": 283,
+          "perSeed": [
+            10,
+            10,
+            11,
+            13,
+            13,
+            11,
+            11,
+            11,
+            10,
+            10,
+            11,
+            11,
+            11,
+            9,
+            12,
+            11,
+            11,
+            11,
+            11,
+            11,
+            10,
+            11,
+            11,
+            12,
+            10,
+            11,
+            11,
+            10,
+            10,
+            11,
+            10,
+            11
+          ]
+        },
+        "conditional": {
+          "n": 512,
+          "pass": 347,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 95,
+            "wrong": 0,
+            "unavailable": 3,
+            "unretrieved": 136,
+            "timeout": 22
+          },
+          "attempts": 14707,
+          "spent": 15729,
+          "switches": 255,
+          "missed": 0,
+          "calls": 26853,
+          "atoms": 69564,
+          "retained": 475,
+          "trainingAttempts": 891,
+          "adaptations": 283,
+          "perSeed": [
+            10,
+            10,
+            11,
+            13,
+            13,
+            11,
+            11,
+            11,
+            10,
+            10,
+            11,
+            11,
+            11,
+            9,
+            12,
+            11,
+            11,
+            11,
+            11,
+            11,
+            10,
+            11,
+            11,
+            12,
+            10,
+            11,
+            11,
+            10,
+            10,
+            11,
+            10,
+            11
+          ]
+        },
+        "adaptive": {
+          "n": 512,
+          "pass": 347,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 95,
+            "wrong": 0,
+            "unavailable": 3,
+            "unretrieved": 136,
+            "timeout": 22
+          },
+          "attempts": 14727,
+          "spent": 15751,
+          "switches": 256,
+          "missed": 0,
+          "calls": 26890,
+          "atoms": 69662,
+          "retained": 475,
+          "trainingAttempts": 891,
+          "adaptations": 283,
+          "perSeed": [
+            10,
+            10,
+            11,
+            13,
+            13,
+            11,
+            11,
+            11,
+            10,
+            10,
+            11,
+            11,
+            11,
+            9,
+            12,
+            11,
+            11,
+            11,
+            11,
+            11,
+            10,
+            11,
+            11,
+            12,
+            10,
+            11,
+            11,
+            10,
+            10,
+            11,
+            10,
+            11
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": 2.84375,
+          "se": 0.14965939151199945,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "recent": {
+          "mean": 4.9375,
+          "se": 0.19016917341180467,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "reverse": {
+          "mean": 0.8125,
+          "se": 0.182044282985602,
+          "win": 15,
+          "tie": 17,
+          "loss": 0
+        },
+        "slow": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "conditional": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 14,
+        "logs": [
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 101,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 3,
+            "calls": 6,
+            "atoms": 12,
+            "spent": 4,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t3",
+                "at": 147,
+                "need": 0,
+                "side": "first",
+                "history": "0",
+                "signal": 0,
+                "etaSlow": 0.148125,
+                "etaFast": 0.7175,
+                "surprise": -0.06910927734375003,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.4827295538872311
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 163,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.11872922775844574,
+                "weightAtPrediction": 0.4827295538872311,
+                "weightAfter": 0.45489109112370446
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 199,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.075731096917675,
+                "weightAtPrediction": 0.45489109112370446,
+                "weightAfter": 0.4782378268222053
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 25,
+            "calls": 44,
+            "atoms": 80,
+            "spent": 26,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t6",
+                "at": 249,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.06724343697273717,
+                "weightAtPrediction": 0.4782378268222053,
+                "weightAfter": 0.4972125505107268
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 297,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.04961336979612578,
+                "weightAtPrediction": 0.4972125505107268,
+                "weightAfter": 0.5098933204999295
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAABABA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 227,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "BABBAAAB",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 227,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAB",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 227,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABBBBAB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 227,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 34,
+            "calls": 62,
+            "atoms": 138,
+            "spent": 37,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 741,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": -0.33747097852217955,
+                "weightAtPrediction": 0.5098933204999295,
+                "weightAfter": 0.42510520591802087
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABBA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 239,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 47,
+            "calls": 88,
+            "atoms": 239,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          },
+          {
+            "word": "ABABBBBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 41,
+            "calls": 76,
+            "atoms": 199,
+            "spent": 44,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 1011,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": 0.21744836200039902,
+                "weightAtPrediction": 0.42510520591802087,
+                "weightAfter": 0.4864490752138586
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "11",
+          "evidence": 8,
+          "fast": [
+            0.13874999999999998,
+            0.14125,
+            0.5,
+            0.7507412453173828,
+            0.875,
+            0.5,
+            0.5
+          ],
+          "slow": 0.4231264762526584,
+          "advantage": -0.05421697605381326
+        }
+      }
+    },
+    {
+      "world": "lag",
+      "price": 10,
+      "policies": {
+        "first": {
+          "n": 512,
+          "pass": 256,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 256,
+            "timeout": 0
+          },
+          "attempts": 16250,
+          "spent": 16762,
+          "switches": 0,
+          "missed": 0,
+          "calls": 28613,
+          "atoms": 51511,
+          "retained": 384,
+          "trainingAttempts": 891,
+          "adaptations": 191,
+          "perSeed": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recent": {
+          "n": 512,
+          "pass": 189,
+          "base": {
+            "n": 256,
+            "pass": 107,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 149,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 256,
+            "pass": 82,
+            "wrong": 0,
+            "unavailable": 135,
+            "unretrieved": 39,
+            "timeout": 0
+          },
+          "attempts": 19561,
+          "spent": 20073,
+          "switches": 0,
+          "missed": 0,
+          "calls": 35811,
+          "atoms": 109224,
+          "retained": 317,
+          "trainingAttempts": 891,
+          "adaptations": 95,
+          "perSeed": [
+            3,
+            5,
+            6,
+            9,
+            7,
+            6,
+            6,
+            6,
+            7,
+            6,
+            5,
+            6,
+            6,
+            5,
+            6,
+            7,
+            4,
+            8,
+            6,
+            4,
+            6,
+            7,
+            7,
+            6,
+            6,
+            6,
+            5,
+            6,
+            5,
+            5,
+            5,
+            7
+          ]
+        },
+        "rotate": {
+          "n": 512,
+          "pass": 309,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 57,
+            "wrong": 0,
+            "unavailable": 4,
+            "unretrieved": 122,
+            "timeout": 73
+          },
+          "attempts": 13378,
+          "spent": 16530,
+          "switches": 264,
+          "missed": 0,
+          "calls": 24264,
+          "atoms": 57748,
+          "retained": 437,
+          "trainingAttempts": 891,
+          "adaptations": 245,
+          "perSeed": [
+            9,
+            10,
+            11,
+            10,
+            9,
+            10,
+            9,
+            8,
+            9,
+            10,
+            9,
+            11,
+            11,
+            8,
+            9,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            9,
+            11,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9
+          ]
+        },
+        "reverse": {
+          "n": 512,
+          "pass": 298,
+          "base": {
+            "n": 256,
+            "pass": 234,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 22
+          },
+          "extension": {
+            "n": 256,
+            "pass": 64,
+            "wrong": 0,
+            "unavailable": 17,
+            "unretrieved": 125,
+            "timeout": 50
+          },
+          "attempts": 15497,
+          "spent": 19729,
+          "switches": 372,
+          "missed": 0,
+          "calls": 28616,
+          "atoms": 78244,
+          "retained": 426,
+          "trainingAttempts": 891,
+          "adaptations": 234,
+          "perSeed": [
+            8,
+            10,
+            8,
+            10,
+            9,
+            9,
+            11,
+            9,
+            9,
+            7,
+            7,
+            11,
+            11,
+            9,
+            9,
+            9,
+            9,
+            11,
+            8,
+            10,
+            9,
+            8,
+            11,
+            10,
+            9,
+            10,
+            8,
+            10,
+            10,
+            10,
+            10,
+            9
+          ]
+        },
+        "slow": {
+          "n": 512,
+          "pass": 309,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 57,
+            "wrong": 0,
+            "unavailable": 4,
+            "unretrieved": 122,
+            "timeout": 73
+          },
+          "attempts": 13398,
+          "spent": 16560,
+          "switches": 265,
+          "missed": 0,
+          "calls": 24315,
+          "atoms": 58059,
+          "retained": 437,
+          "trainingAttempts": 891,
+          "adaptations": 245,
+          "perSeed": [
+            9,
+            10,
+            11,
+            10,
+            9,
+            10,
+            9,
+            8,
+            9,
+            10,
+            9,
+            11,
+            11,
+            8,
+            9,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            9,
+            11,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9
+          ]
+        },
+        "conditional": {
+          "n": 512,
+          "pass": 309,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 57,
+            "wrong": 0,
+            "unavailable": 4,
+            "unretrieved": 122,
+            "timeout": 73
+          },
+          "attempts": 13378,
+          "spent": 16530,
+          "switches": 264,
+          "missed": 0,
+          "calls": 24284,
+          "atoms": 58114,
+          "retained": 437,
+          "trainingAttempts": 891,
+          "adaptations": 245,
+          "perSeed": [
+            9,
+            10,
+            11,
+            10,
+            9,
+            10,
+            9,
+            8,
+            9,
+            10,
+            9,
+            11,
+            11,
+            8,
+            9,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            9,
+            11,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9
+          ]
+        },
+        "adaptive": {
+          "n": 512,
+          "pass": 309,
+          "base": {
+            "n": 256,
+            "pass": 252,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 4
+          },
+          "extension": {
+            "n": 256,
+            "pass": 57,
+            "wrong": 0,
+            "unavailable": 4,
+            "unretrieved": 122,
+            "timeout": 73
+          },
+          "attempts": 13398,
+          "spent": 16560,
+          "switches": 265,
+          "missed": 0,
+          "calls": 24321,
+          "atoms": 58212,
+          "retained": 437,
+          "trainingAttempts": 891,
+          "adaptations": 245,
+          "perSeed": [
+            9,
+            10,
+            11,
+            10,
+            9,
+            10,
+            9,
+            8,
+            9,
+            10,
+            9,
+            11,
+            11,
+            8,
+            9,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            9,
+            11,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9,
+            10,
+            10,
+            9
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": 1.65625,
+          "se": 0.1391895826538568,
+          "win": 30,
+          "tie": 2,
+          "loss": 0
+        },
+        "recent": {
+          "mean": 3.75,
+          "se": 0.22895273494481275,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "reverse": {
+          "mean": 0.34375,
+          "se": 0.20872778518072674,
+          "win": 12,
+          "tie": 13,
+          "loss": 7
+        },
+        "slow": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "conditional": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 13,
+        "logs": [
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 101,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 3,
+            "calls": 6,
+            "atoms": 12,
+            "spent": 4,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t3",
+                "at": 147,
+                "need": 0,
+                "side": "first",
+                "history": "0",
+                "signal": 0,
+                "etaSlow": 0.148125,
+                "etaFast": 0.7175,
+                "surprise": -0.06910927734375003,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.4827295538872311
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 163,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.11872922775844574,
+                "weightAtPrediction": 0.4827295538872311,
+                "weightAfter": 0.45489109112370446
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 199,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.075731096917675,
+                "weightAtPrediction": 0.45489109112370446,
+                "weightAfter": 0.4782378268222053
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 25,
+            "calls": 44,
+            "atoms": 80,
+            "spent": 26,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t6",
+                "at": 249,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.06724343697273717,
+                "weightAtPrediction": 0.4782378268222053,
+                "weightAfter": 0.4972125505107268
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 297,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.04961336979612578,
+                "weightAtPrediction": 0.4972125505107268,
+                "weightAfter": 0.5098933204999295
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAABABA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 172,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "BABBAAAB",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 172,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAB",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 172,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABBBBAB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 172,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 34,
+            "calls": 62,
+            "atoms": 138,
+            "spent": 45,
+            "switches": 1,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 677,
+                "need": 0,
+                "side": "recent",
+                "history": "00",
+                "signal": 1,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": -0.33747097852217955,
+                "weightAtPrediction": 0.5098933204999295,
+                "weightAfter": 0.42510520591802087
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/9",
+                "@auto/10",
+                "@auto/11",
+                "@auto/12"
+              ]
+            ]
+          },
+          {
+            "word": "AABBA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 183,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          },
+          {
+            "word": "AAAAA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 183,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          },
+          {
+            "word": "ABABBBBA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 39,
+            "calls": 72,
+            "atoms": 183,
+            "spent": 50,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/10",
+                "@auto/11",
+                "@auto/12",
+                "@auto/13"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "01",
+          "evidence": 7,
+          "fast": [
+            0.13874999999999998,
+            0.14125,
+            0.5,
+            0.7507412453173828,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "slow": 0.3162980459290766,
+          "advantage": -0.3018503756157914
+        }
+      }
+    },
+    {
+      "world": "plain",
+      "price": 2,
+      "policies": {
+        "first": {
+          "n": 608,
+          "pass": 608,
+          "base": {
+            "n": 608,
+            "pass": 608,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8679,
+          "spent": 9287,
+          "switches": 0,
+          "missed": 0,
+          "calls": 15367,
+          "atoms": 27557,
+          "retained": 736,
+          "trainingAttempts": 891,
+          "adaptations": 524,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19
+          ]
+        },
+        "recent": {
+          "n": 608,
+          "pass": 261,
+          "base": {
+            "n": 608,
+            "pass": 261,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 347,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 21705,
+          "spent": 22313,
+          "switches": 0,
+          "missed": 0,
+          "calls": 39722,
+          "atoms": 117285,
+          "retained": 389,
+          "trainingAttempts": 891,
+          "adaptations": 157,
+          "perSeed": [
+            8,
+            8,
+            13,
+            8,
+            8,
+            7,
+            9,
+            7,
+            9,
+            10,
+            9,
+            11,
+            8,
+            6,
+            9,
+            6,
+            8,
+            7,
+            9,
+            8,
+            5,
+            8,
+            9,
+            9,
+            10,
+            8,
+            8,
+            5,
+            8,
+            6,
+            10,
+            7
+          ]
+        },
+        "rotate": {
+          "n": 608,
+          "pass": 593,
+          "base": {
+            "n": 608,
+            "pass": 593,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 15
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 9088,
+          "spent": 9748,
+          "switches": 26,
+          "missed": 0,
+          "calls": 16171,
+          "atoms": 30173,
+          "retained": 721,
+          "trainingAttempts": 891,
+          "adaptations": 508,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            19,
+            18
+          ]
+        },
+        "reverse": {
+          "n": 608,
+          "pass": 608,
+          "base": {
+            "n": 608,
+            "pass": 608,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 15991,
+          "spent": 17407,
+          "switches": 404,
+          "missed": 0,
+          "calls": 29439,
+          "atoms": 74281,
+          "retained": 736,
+          "trainingAttempts": 891,
+          "adaptations": 521,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19
+          ]
+        },
+        "slow": {
+          "n": 608,
+          "pass": 593,
+          "base": {
+            "n": 608,
+            "pass": 593,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 15
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 9113,
+          "spent": 9777,
+          "switches": 28,
+          "missed": 0,
+          "calls": 16224,
+          "atoms": 30341,
+          "retained": 721,
+          "trainingAttempts": 891,
+          "adaptations": 508,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            19,
+            18
+          ]
+        },
+        "conditional": {
+          "n": 608,
+          "pass": 593,
+          "base": {
+            "n": 608,
+            "pass": 593,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 15
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 9142,
+          "spent": 9808,
+          "switches": 29,
+          "missed": 0,
+          "calls": 16277,
+          "atoms": 30534,
+          "retained": 721,
+          "trainingAttempts": 891,
+          "adaptations": 508,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            19,
+            18
+          ]
+        },
+        "adaptive": {
+          "n": 608,
+          "pass": 593,
+          "base": {
+            "n": 608,
+            "pass": 593,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 15
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 9113,
+          "spent": 9777,
+          "switches": 28,
+          "missed": 0,
+          "calls": 16224,
+          "atoms": 30341,
+          "retained": 721,
+          "trainingAttempts": 891,
+          "adaptations": 508,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            19,
+            18
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": -0.46875,
+          "se": 0.08962708359030336,
+          "win": 0,
+          "tie": 17,
+          "loss": 15
+        },
+        "recent": {
+          "mean": 10.375,
+          "se": 0.3037069364137185,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "reverse": {
+          "mean": -0.46875,
+          "se": 0.08962708359030336,
+          "win": 0,
+          "tie": 17,
+          "loss": 15
+        },
+        "slow": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "conditional": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 23,
+        "logs": [
+          {
+            "word": "ABBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 2,
+            "calls": 4,
+            "atoms": 8,
+            "spent": 3,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 16,
+            "calls": 27,
+            "atoms": 48,
+            "spent": 17,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 27,
+            "calls": 48,
+            "atoms": 87,
+            "spent": 30,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/3",
+                "@auto/4",
+                "@auto/5",
+                "@auto/6"
+              ]
+            ]
+          },
+          {
+            "word": "BBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 5,
+            "calls": 10,
+            "atoms": 17,
+            "spent": 6,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 22,
+            "calls": 38,
+            "atoms": 67,
+            "spent": 23,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 179,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 199,
+                "need": 0,
+                "side": "first",
+                "history": "0",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.06910927734375003,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.4827295538872311
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 7,
+            "calls": 13,
+            "atoms": 22,
+            "spent": 8,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t6",
+                "at": 213,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.11911418582759856,
+                "weightAtPrediction": 0.4827295538872311,
+                "weightAfter": 0.4547956365831045
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 14,
+            "calls": 24,
+            "atoms": 44,
+            "spent": 15,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 241,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.07545255554438939,
+                "weightAtPrediction": 0.4547956365831045,
+                "weightAfter": 0.4780818740364184
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t8",
+                "at": 277,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.06704189477152399,
+                "weightAtPrediction": 0.4780818740364184,
+                "weightAfter": 0.4970215454950509
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t9",
+                "at": 293,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.04946754133843305,
+                "weightAtPrediction": 0.4970215454950509,
+                "weightAfter": 0.5096850330267466
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 4,
+            "calls": 8,
+            "atoms": 14,
+            "spent": 5,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t10",
+                "at": 301,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.03586668878433387,
+                "weightAtPrediction": 0.5096850330267466,
+                "weightAfter": 0.517676922022048
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t11",
+                "at": 341,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.025957488967028954,
+                "weightAtPrediction": 0.517676922022048,
+                "weightAfter": 0.5223902509485793
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 3,
+            "calls": 6,
+            "atoms": 12,
+            "spent": 4,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 347,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.018782313450262583,
+                "weightAtPrediction": 0.5223902509485793,
+                "weightAfter": 0.5248398243828314
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 21,
+            "calls": 36,
+            "atoms": 65,
+            "spent": 22,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 389,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.148125,
+                "etaFast": 0.7175,
+                "surprise": 0.013590218718325702,
+                "weightAtPrediction": 0.5248398243828314,
+                "weightAfter": 0.5257490169888132
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t14",
+                "at": 437,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.009862302217114568,
+                "weightAtPrediction": 0.5257490169888132,
+                "weightAfter": 0.5256377056682341
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 19,
+            "calls": 32,
+            "atoms": 56,
+            "spent": 20,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 475,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.007135996107573404,
+                "weightAtPrediction": 0.5256377056682341,
+                "weightAfter": 0.5248576778632945
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 25,
+            "calls": 44,
+            "atoms": 80,
+            "spent": 26,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t16",
+                "at": 525,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.005163341987035685,
+                "weightAtPrediction": 0.5248576778632945,
+                "weightAfter": 0.5236635132155892
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 13,
+            "calls": 22,
+            "atoms": 40,
+            "spent": 14,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t17",
+                "at": 551,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.0037360026546533072,
+                "weightAtPrediction": 0.5236635132155892,
+                "weightAfter": 0.522232415293455
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t18",
+                "at": 597,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.00270323288027821,
+                "weightAtPrediction": 0.522232415293455,
+                "weightAfter": 0.5206863693892999
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "00",
+          "evidence": 15,
+          "fast": [
+            0.13874999999999998,
+            0.13874999999999998,
+            0.5,
+            2.9454001594612454e-8,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "slow": 0.04422622521643462,
+          "advantage": 0.08279273801247089
+        }
+      }
+    },
+    {
+      "world": "plain",
+      "price": 10,
+      "policies": {
+        "first": {
+          "n": 608,
+          "pass": 608,
+          "base": {
+            "n": 608,
+            "pass": 608,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8679,
+          "spent": 9287,
+          "switches": 0,
+          "missed": 0,
+          "calls": 15367,
+          "atoms": 27557,
+          "retained": 736,
+          "trainingAttempts": 891,
+          "adaptations": 524,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19
+          ]
+        },
+        "recent": {
+          "n": 608,
+          "pass": 261,
+          "base": {
+            "n": 608,
+            "pass": 261,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 347,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 21705,
+          "spent": 22313,
+          "switches": 0,
+          "missed": 0,
+          "calls": 39722,
+          "atoms": 117285,
+          "retained": 389,
+          "trainingAttempts": 891,
+          "adaptations": 157,
+          "perSeed": [
+            8,
+            8,
+            13,
+            8,
+            8,
+            7,
+            9,
+            7,
+            9,
+            10,
+            9,
+            11,
+            8,
+            6,
+            9,
+            6,
+            8,
+            7,
+            9,
+            8,
+            5,
+            8,
+            9,
+            9,
+            10,
+            8,
+            8,
+            5,
+            8,
+            6,
+            10,
+            7
+          ]
+        },
+        "rotate": {
+          "n": 608,
+          "pass": 590,
+          "base": {
+            "n": 608,
+            "pass": 590,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 18
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8956,
+          "spent": 9824,
+          "switches": 26,
+          "missed": 0,
+          "calls": 15921,
+          "atoms": 29444,
+          "retained": 718,
+          "trainingAttempts": 891,
+          "adaptations": 505,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18
+          ]
+        },
+        "reverse": {
+          "n": 608,
+          "pass": 570,
+          "base": {
+            "n": 608,
+            "pass": 570,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 38
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 15914,
+          "spent": 20572,
+          "switches": 405,
+          "missed": 0,
+          "calls": 29288,
+          "atoms": 74321,
+          "retained": 698,
+          "trainingAttempts": 891,
+          "adaptations": 482,
+          "perSeed": [
+            19,
+            17,
+            18,
+            17,
+            17,
+            18,
+            17,
+            16,
+            19,
+            16,
+            17,
+            19,
+            19,
+            19,
+            18,
+            17,
+            19,
+            19,
+            18,
+            17,
+            16,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            18,
+            18,
+            16,
+            18,
+            18
+          ]
+        },
+        "slow": {
+          "n": 608,
+          "pass": 590,
+          "base": {
+            "n": 608,
+            "pass": 590,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 18
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8981,
+          "spent": 9869,
+          "switches": 28,
+          "missed": 0,
+          "calls": 15974,
+          "atoms": 29612,
+          "retained": 718,
+          "trainingAttempts": 891,
+          "adaptations": 505,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18
+          ]
+        },
+        "conditional": {
+          "n": 608,
+          "pass": 590,
+          "base": {
+            "n": 608,
+            "pass": 590,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 18
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8975,
+          "spent": 9853,
+          "switches": 27,
+          "missed": 0,
+          "calls": 15957,
+          "atoms": 29541,
+          "retained": 718,
+          "trainingAttempts": 891,
+          "adaptations": 505,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18
+          ]
+        },
+        "adaptive": {
+          "n": 608,
+          "pass": 590,
+          "base": {
+            "n": 608,
+            "pass": 590,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 18
+          },
+          "extension": {
+            "n": 0,
+            "pass": 0,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "attempts": 8981,
+          "spent": 9869,
+          "switches": 28,
+          "missed": 0,
+          "calls": 15974,
+          "atoms": 29612,
+          "retained": 718,
+          "trainingAttempts": 891,
+          "adaptations": 505,
+          "perSeed": [
+            19,
+            19,
+            19,
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18,
+            19,
+            19,
+            18,
+            18,
+            19,
+            18,
+            19,
+            19,
+            19,
+            18,
+            19,
+            18,
+            19,
+            18,
+            18
+          ]
+        }
+      },
+      "contrasts": {
+        "first": {
+          "mean": -0.5625,
+          "se": 0.08909830562090465,
+          "win": 0,
+          "tie": 14,
+          "loss": 18
+        },
+        "recent": {
+          "mean": 10.28125,
+          "se": 0.301990623519255,
+          "win": 32,
+          "tie": 0,
+          "loss": 0
+        },
+        "rotate": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "reverse": {
+          "mean": 0.625,
+          "se": 0.1781966112418093,
+          "win": 17,
+          "tie": 11,
+          "loss": 4
+        },
+        "slow": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        },
+        "conditional": {
+          "mean": 0,
+          "se": 0,
+          "win": 0,
+          "tie": 32,
+          "loss": 0
+        }
+      },
+      "sample": {
+        "subjectSeed": 73001,
+        "envSeed": 87001,
+        "training": 18,
+        "passed": 23,
+        "logs": [
+          {
+            "word": "ABBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 2,
+            "calls": 4,
+            "atoms": 8,
+            "spent": 3,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 16,
+            "calls": 27,
+            "atoms": 48,
+            "spent": 17,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 27,
+            "calls": 48,
+            "atoms": 87,
+            "spent": 38,
+            "switches": 1,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ],
+              [
+                "@auto/3",
+                "@auto/4",
+                "@auto/5",
+                "@auto/6"
+              ]
+            ]
+          },
+          {
+            "word": "BBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 5,
+            "calls": 10,
+            "atoms": 17,
+            "spent": 6,
+            "switches": 0,
+            "missed": 0,
+            "changes": [],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 22,
+            "calls": 38,
+            "atoms": 67,
+            "spent": 23,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t4",
+                "at": 179,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "calls": 18,
+            "atoms": 33,
+            "spent": 11,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 199,
+                "need": 0,
+                "side": "first",
+                "history": "0",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.06910927734375003,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.4827295538872311
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 7,
+            "calls": 13,
+            "atoms": 22,
+            "spent": 8,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t6",
+                "at": 213,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.11911418582759856,
+                "weightAtPrediction": 0.4827295538872311,
+                "weightAfter": 0.4547956365831045
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 14,
+            "calls": 24,
+            "atoms": 44,
+            "spent": 15,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 241,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.07545255554438939,
+                "weightAtPrediction": 0.4547956365831045,
+                "weightAfter": 0.4780818740364184
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 18,
+            "calls": 30,
+            "atoms": 54,
+            "spent": 19,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t8",
+                "at": 277,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.06704189477152399,
+                "weightAtPrediction": 0.4780818740364184,
+                "weightAfter": 0.4970215454950509
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "calls": 15,
+            "atoms": 27,
+            "spent": 9,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t9",
+                "at": 293,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.04946754133843305,
+                "weightAtPrediction": 0.4970215454950509,
+                "weightAfter": 0.5096850330267466
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 4,
+            "calls": 8,
+            "atoms": 14,
+            "spent": 5,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t10",
+                "at": 301,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.03586668878433387,
+                "weightAtPrediction": 0.5096850330267466,
+                "weightAfter": 0.517676922022048
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 20,
+            "calls": 34,
+            "atoms": 61,
+            "spent": 21,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t11",
+                "at": 341,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.025957488967028954,
+                "weightAtPrediction": 0.517676922022048,
+                "weightAfter": 0.5223902509485793
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 3,
+            "calls": 6,
+            "atoms": 12,
+            "spent": 4,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 347,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.018782313450262583,
+                "weightAtPrediction": 0.5223902509485793,
+                "weightAfter": 0.5248398243828314
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 21,
+            "calls": 36,
+            "atoms": 65,
+            "spent": 22,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 389,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.148125,
+                "etaFast": 0.7175,
+                "surprise": 0.013590218718325702,
+                "weightAtPrediction": 0.5248398243828314,
+                "weightAfter": 0.5257490169888132
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 24,
+            "calls": 42,
+            "atoms": 76,
+            "spent": 25,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t14",
+                "at": 437,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.009862302217114568,
+                "weightAtPrediction": 0.5257490169888132,
+                "weightAfter": 0.5256377056682341
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 19,
+            "calls": 32,
+            "atoms": 56,
+            "spent": 20,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 475,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.007135996107573404,
+                "weightAtPrediction": 0.5256377056682341,
+                "weightAfter": 0.5248576778632945
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 25,
+            "calls": 44,
+            "atoms": 80,
+            "spent": 26,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t16",
+                "at": 525,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.005163341987035685,
+                "weightAtPrediction": 0.5248576778632945,
+                "weightAfter": 0.5236635132155892
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 13,
+            "calls": 22,
+            "atoms": 40,
+            "spent": 14,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t17",
+                "at": 551,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.0037360026546533072,
+                "weightAtPrediction": 0.5236635132155892,
+                "weightAfter": 0.522232415293455
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "calls": 40,
+            "atoms": 72,
+            "spent": 24,
+            "switches": 0,
+            "missed": 0,
+            "changes": [
+              {
+                "id": "response",
+                "context": "t18",
+                "at": 597,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.00270323288027821,
+                "weightAtPrediction": 0.522232415293455,
+                "weightAfter": 0.5206863693892999
+              }
+            ],
+            "windows": [
+              [
+                "@auto/1",
+                "@auto/2",
+                "@auto/3",
+                "@auto/4"
+              ]
+            ]
+          }
+        ],
+        "org": {
+          "history": "00",
+          "evidence": 15,
+          "fast": [
+            0.13874999999999998,
+            0.13874999999999998,
+            0.5,
+            2.9454001594612454e-8,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "slow": 0.04422622521643462,
+          "advantage": 0.08279273801247089
+        }
+      }
+    }
+  ]
+}

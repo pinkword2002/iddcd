@@ -1,0 +1,124 @@
+{
+  "version": "3.0.0-alpha.4",
+  "firstSeed": 5001,
+  "seeds": 32,
+  "limit": 16,
+  "arms": {
+    "directed": {},
+    "noDeficit": {
+      "d": 0
+    },
+    "inactive": {
+      "a": 0
+    },
+    "automatic": {
+      "d": 0,
+      "auto": 1
+    },
+    "possible": {
+      "judgments": [
+        "possible"
+      ]
+    },
+    "twoSame": {
+      "judgments": [
+        "possible",
+        "possible"
+      ]
+    },
+    "opposite": {
+      "judgments": [
+        "possible",
+        "impossible"
+      ]
+    },
+    "net": {
+      "judgments": [
+        "possible",
+        "impossible"
+      ],
+      "load": "net"
+    },
+    "off": {
+      "judgments": [
+        "possible",
+        "impossible"
+      ],
+      "emotionCost": 0
+    }
+  },
+  "data": {
+    "directed": {
+      "n": 128,
+      "by8": 128,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 0
+    },
+    "noDeficit": {
+      "n": 128,
+      "by8": 0,
+      "by16": 0,
+      "installed": 0,
+      "attempted": 0,
+      "missed": 2048
+    },
+    "inactive": {
+      "n": 128,
+      "by8": 0,
+      "by16": 0,
+      "installed": 0,
+      "attempted": 0,
+      "missed": 2048
+    },
+    "automatic": {
+      "n": 128,
+      "by8": 128,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 0
+    },
+    "possible": {
+      "n": 128,
+      "by8": 128,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 128
+    },
+    "twoSame": {
+      "n": 128,
+      "by8": 112,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 256
+    },
+    "opposite": {
+      "n": 128,
+      "by8": 112,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 256
+    },
+    "net": {
+      "n": 128,
+      "by8": 128,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 0
+    },
+    "off": {
+      "n": 128,
+      "by8": 128,
+      "by16": 128,
+      "installed": 128,
+      "attempted": 128,
+      "missed": 0
+    }
+  }
+}

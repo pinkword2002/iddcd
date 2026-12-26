@@ -1,0 +1,3395 @@
+{
+  "protocol": {
+    "version": "3.0.0-alpha.4",
+    "count": 64,
+    "seeds": {
+      "legacy": {
+        "subject": 181001,
+        "environment": 191001
+      },
+      "chain": {
+        "subject": 201001,
+        "environment": 211001
+      }
+    },
+    "quick": {
+      "subject": 501,
+      "environment": 601,
+      "count": 2
+    },
+    "probes": [
+      -7,
+      0,
+      3,
+      120,
+      211
+    ],
+    "conditions": [
+      [
+        "mixed",
+        34,
+        2
+      ],
+      [
+        "chain",
+        34,
+        2
+      ]
+    ],
+    "arms": {
+      "fixed25": {
+        "window": "rotate",
+        "span": 25
+      },
+      "fixed15": {
+        "window": "rotate",
+        "span": 15
+      },
+      "budget": {
+        "window": "rotate",
+        "timing": "budget"
+      }
+    },
+    "comparisons": [
+      [
+        "budget",
+        "fixed25"
+      ],
+      [
+        "budget",
+        "fixed15"
+      ],
+      [
+        "fixed15",
+        "fixed25"
+      ]
+    ],
+    "question": "At 34 units, does the sign of the difference replicate? Compare an earlier fixed period on new trajectories."
+  },
+  "quick": false,
+  "cells": [
+    {
+      "world": "mixed",
+      "budget": 34,
+      "price": 2,
+      "arms": {
+        "fixed25": {
+          "n": 1024,
+          "pass": 615,
+          "base": {
+            "n": 512,
+            "pass": 512,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 512,
+            "pass": 103,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 409
+          },
+          "attempts": 22782,
+          "spent": 24830,
+          "switches": 512,
+          "missed": 0,
+          "calls": 40948,
+          "atoms": 83591,
+          "retained": 871,
+          "trainingAttempts": 1916,
+          "adaptations": 490,
+          "perSeed": [
+            9,
+            12,
+            9,
+            9,
+            9,
+            10,
+            8,
+            9,
+            11,
+            9,
+            10,
+            9,
+            9,
+            11,
+            9,
+            9,
+            10,
+            11,
+            10,
+            8,
+            10,
+            9,
+            8,
+            10,
+            11,
+            9,
+            10,
+            9,
+            9,
+            10,
+            9,
+            9,
+            9,
+            8,
+            10,
+            8,
+            12,
+            11,
+            9,
+            11,
+            9,
+            9,
+            10,
+            9,
+            10,
+            11,
+            12,
+            9,
+            10,
+            9,
+            8,
+            12,
+            9,
+            10,
+            9,
+            10,
+            10,
+            12,
+            8,
+            11,
+            8,
+            9,
+            10,
+            9
+          ],
+          "trainingSpent": 2172,
+          "totalSpent": 27002,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 512,
+            "reserve": 0,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 0,
+            "failedTasks": 0
+          },
+          "bySeed": [
+            {
+              "spent": 379,
+              "results": "PPTTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 386,
+              "results": "PPPTPPTPPPPTPPPT"
+            },
+            {
+              "spent": 390,
+              "results": "PPTTPPTTPPTPPPTT"
+            },
+            {
+              "spent": 376,
+              "results": "PPPTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 381,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 371,
+              "results": "PPTPPPTPPPTTPPTT"
+            },
+            {
+              "spent": 422,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 403,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 380,
+              "results": "PPPPPPTTPPTPPPTT"
+            },
+            {
+              "spent": 386,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 405,
+              "results": "PPTTPPTTPPTTPPPP"
+            },
+            {
+              "spent": 405,
+              "results": "PPTTPPTTPPTPPPTT"
+            },
+            {
+              "spent": 406,
+              "results": "PPTTPPPTPPTTPPTT"
+            },
+            {
+              "spent": 383,
+              "results": "PPTPPPTTPPTPPPPT"
+            },
+            {
+              "spent": 379,
+              "results": "PPTTPPTTPPPTPPTT"
+            },
+            {
+              "spent": 373,
+              "results": "PPPTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 385,
+              "results": "PPPTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 385,
+              "results": "PPPTPPTTPPPTPPPT"
+            },
+            {
+              "spent": 348,
+              "results": "PPTTPPTTPPTPPPPT"
+            },
+            {
+              "spent": 386,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 401,
+              "results": "PPTTPPTTPPPPPPTT"
+            },
+            {
+              "spent": 379,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 368,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 398,
+              "results": "PPPTPPTTPPTPPPTT"
+            },
+            {
+              "spent": 371,
+              "results": "PPPPPPPTPPTTPPTT"
+            },
+            {
+              "spent": 363,
+              "results": "PPTTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 396,
+              "results": "PPTPPPTTPPTTPPPT"
+            },
+            {
+              "spent": 398,
+              "results": "PPTTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 402,
+              "results": "PPTTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 407,
+              "results": "PPPTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 383,
+              "results": "PPTTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 377,
+              "results": "PPTTPPTTPPTTPPTP"
+            },
+            {
+              "spent": 367,
+              "results": "PPPTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 417,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 409,
+              "results": "PPPTPPPTPPTTPPTT"
+            },
+            {
+              "spent": 398,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 360,
+              "results": "PPPPPPTPPPPTPPTT"
+            },
+            {
+              "spent": 383,
+              "results": "PPTPPPTPPPTTPPPT"
+            },
+            {
+              "spent": 394,
+              "results": "PPPTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 394,
+              "results": "PPTPPPPPPPTTPPTT"
+            },
+            {
+              "spent": 389,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 349,
+              "results": "PPTTPPTTPPTTPPTP"
+            },
+            {
+              "spent": 374,
+              "results": "PPTTPPTPPPTTPPPT"
+            },
+            {
+              "spent": 377,
+              "results": "PPTTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 369,
+              "results": "PPTTPPTTPPPTPPTP"
+            },
+            {
+              "spent": 367,
+              "results": "PPTPPPTTPPTPPPTP"
+            },
+            {
+              "spent": 404,
+              "results": "PPPPPPPTPPPTPPTT"
+            },
+            {
+              "spent": 374,
+              "results": "PPTTPPTTPPPTPPTT"
+            },
+            {
+              "spent": 415,
+              "results": "PPTTPPTTPPTPPPTP"
+            },
+            {
+              "spent": 409,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 411,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 402,
+              "results": "PPTPPPTPPPPPPPTT"
+            },
+            {
+              "spent": 405,
+              "results": "PPTTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 363,
+              "results": "PPTTPPPPPPTTPPTT"
+            },
+            {
+              "spent": 389,
+              "results": "PPTPPPTTPPTTPPTT"
+            },
+            {
+              "spent": 377,
+              "results": "PPTPPPTPPPTTPPTT"
+            },
+            {
+              "spent": 372,
+              "results": "PPPTPPTTPPPTPPTT"
+            },
+            {
+              "spent": 391,
+              "results": "PPTPPPTTPPTPPPPP"
+            },
+            {
+              "spent": 371,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 402,
+              "results": "PPTPPPPTPPTPPPTT"
+            },
+            {
+              "spent": 398,
+              "results": "PPTTPPTTPPTTPPTT"
+            },
+            {
+              "spent": 380,
+              "results": "PPTTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 424,
+              "results": "PPTTPPTPPPTTPPTP"
+            },
+            {
+              "spent": 424,
+              "results": "PPTTPPTPPPTTPPTT"
+            }
+          ]
+        },
+        "fixed15": {
+          "n": 1024,
+          "pass": 539,
+          "base": {
+            "n": 512,
+            "pass": 367,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 145
+          },
+          "extension": {
+            "n": 512,
+            "pass": 172,
+            "wrong": 0,
+            "unavailable": 132,
+            "unretrieved": 36,
+            "timeout": 172
+          },
+          "attempts": 22792,
+          "spent": 25190,
+          "switches": 687,
+          "missed": 0,
+          "calls": 41702,
+          "atoms": 107243,
+          "retained": 795,
+          "trainingAttempts": 1916,
+          "adaptations": 419,
+          "perSeed": [
+            9,
+            9,
+            10,
+            9,
+            8,
+            11,
+            7,
+            7,
+            10,
+            10,
+            6,
+            8,
+            7,
+            5,
+            7,
+            11,
+            10,
+            9,
+            12,
+            7,
+            5,
+            11,
+            10,
+            6,
+            10,
+            8,
+            10,
+            9,
+            9,
+            6,
+            10,
+            12,
+            10,
+            7,
+            6,
+            7,
+            10,
+            8,
+            8,
+            6,
+            7,
+            9,
+            8,
+            9,
+            10,
+            11,
+            7,
+            9,
+            6,
+            8,
+            7,
+            7,
+            7,
+            10,
+            7,
+            8,
+            9,
+            10,
+            9,
+            9,
+            9,
+            9,
+            6,
+            8
+          ],
+          "trainingSpent": 2172,
+          "totalSpent": 27362,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 687,
+            "reserve": 0,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 0,
+            "failedTasks": 0
+          },
+          "bySeed": [
+            {
+              "spent": 373,
+              "results": "PPPTTPRPPTARPPTP"
+            },
+            {
+              "spent": 385,
+              "results": "PPPPTTAAPTRAPPPP"
+            },
+            {
+              "spent": 382,
+              "results": "PPPPTTARPPTPPPPT"
+            },
+            {
+              "spent": 368,
+              "results": "PPPTPPTTPTRAPPPT"
+            },
+            {
+              "spent": 384,
+              "results": "PPPTTPAAPPTTPPTT"
+            },
+            {
+              "spent": 342,
+              "results": "PPTPPPTPPPTTPPPT"
+            },
+            {
+              "spent": 447,
+              "results": "PPTTPPTPPTAPTTAA"
+            },
+            {
+              "spent": 404,
+              "results": "PPTPPTAATPTAPPTT"
+            },
+            {
+              "spent": 359,
+              "results": "PPPPPTTAPPTPPTPA"
+            },
+            {
+              "spent": 382,
+              "results": "PPPTTPAPPPTTPPTP"
+            },
+            {
+              "spent": 446,
+              "results": "PPPTTPATTPATPTAA"
+            },
+            {
+              "spent": 434,
+              "results": "PPPPPPTPPTARTTRA"
+            },
+            {
+              "spent": 410,
+              "results": "PTAAPTPTPPTPTPRT"
+            },
+            {
+              "spent": 416,
+              "results": "PPTPPTRRTTAAPTTA"
+            },
+            {
+              "spent": 392,
+              "results": "PPTPTPATTPTATPTP"
+            },
+            {
+              "spent": 364,
+              "results": "PPPTPPPTPTAPPPPT"
+            },
+            {
+              "spent": 393,
+              "results": "PPPTTTPAPPPTPPPT"
+            },
+            {
+              "spent": 383,
+              "results": "PPPPPTPAPPPTTTAA"
+            },
+            {
+              "spent": 315,
+              "results": "PPTTPPPPPPPPPPTT"
+            },
+            {
+              "spent": 402,
+              "results": "PPPTTPATPTTAPPTT"
+            },
+            {
+              "spent": 432,
+              "results": "PPTPTPTRTTAAPTTA"
+            },
+            {
+              "spent": 377,
+              "results": "PPTPPPPTPTAAPPPP"
+            },
+            {
+              "spent": 374,
+              "results": "PTAPPTATPPPPPPPT"
+            },
+            {
+              "spent": 433,
+              "results": "PPPPPTATTPTATTAR"
+            },
+            {
+              "spent": 360,
+              "results": "PPPPPPPTTPARPTPA"
+            },
+            {
+              "spent": 369,
+              "results": "PPTTPPTPTPAAPPTT"
+            },
+            {
+              "spent": 390,
+              "results": "PPTPTTPRPPTPPPTP"
+            },
+            {
+              "spent": 412,
+              "results": "PPTPPPTPPTTPTPAA"
+            },
+            {
+              "spent": 408,
+              "results": "PPPPPPTPTTAPTPTA"
+            },
+            {
+              "spent": 423,
+              "results": "PPPPTTARTTAAPPTT"
+            },
+            {
+              "spent": 404,
+              "results": "PPTPPPPPTTRRPPTP"
+            },
+            {
+              "spent": 361,
+              "results": "PPPPPPTPPTRAPPPP"
+            },
+            {
+              "spent": 372,
+              "results": "PPPTPPPPTTRAPPTP"
+            },
+            {
+              "spent": 441,
+              "results": "PPTTPTAATPAPPTPA"
+            },
+            {
+              "spent": 420,
+              "results": "PPPTTPAATPARPTAA"
+            },
+            {
+              "spent": 407,
+              "results": "PPPPPTTATPTRPTTA"
+            },
+            {
+              "spent": 352,
+              "results": "PPPPTPAAPPPPTPRR"
+            },
+            {
+              "spent": 383,
+              "results": "PPTPPTPRTTAAPPPT"
+            },
+            {
+              "spent": 413,
+              "results": "PPPTPPTPPTAPTTAR"
+            },
+            {
+              "spent": 418,
+              "results": "PPPTTPAATPTATPAR"
+            },
+            {
+              "spent": 402,
+              "results": "PTTAPPTTTPPAPPTT"
+            },
+            {
+              "spent": 345,
+              "results": "PPTTPPTTPPTTPPPT"
+            },
+            {
+              "spent": 393,
+              "results": "PPPTTPAAPPTTPTAP"
+            },
+            {
+              "spent": 373,
+              "results": "PTPAPPPTPPTTTPAP"
+            },
+            {
+              "spent": 344,
+              "results": "PPPTPTAAPPPTPPTP"
+            },
+            {
+              "spent": 360,
+              "results": "PPTPPPTTPPPTPPTP"
+            },
+            {
+              "spent": 410,
+              "results": "PPPPTPATTPRATPTA"
+            },
+            {
+              "spent": 363,
+              "results": "PPTTPPTPPPTTPTAP"
+            },
+            {
+              "spent": 435,
+              "results": "PPPTTTAAPPPTTTRA"
+            },
+            {
+              "spent": 410,
+              "results": "PPTPTPTATPAAPPPT"
+            },
+            {
+              "spent": 427,
+              "results": "PTRAPPTPTPPPTTAR"
+            },
+            {
+              "spent": 428,
+              "results": "PPTPPTAPPTTRTPAT"
+            },
+            {
+              "spent": 404,
+              "results": "PTAAPPTPPTTAPPTT"
+            },
+            {
+              "spent": 354,
+              "results": "PPTPPPPPPTATPPTT"
+            },
+            {
+              "spent": 399,
+              "results": "PTAPTPAATPAPTPAP"
+            },
+            {
+              "spent": 379,
+              "results": "PPTPTTAAPPPTPPTT"
+            },
+            {
+              "spent": 374,
+              "results": "PPPPTPARPPPTTPTA"
+            },
+            {
+              "spent": 393,
+              "results": "PPTPPPPPPTATPTPA"
+            },
+            {
+              "spent": 388,
+              "results": "PPPTTPAATTPRPPPP"
+            },
+            {
+              "spent": 404,
+              "results": "PPPTTPPPTPAPPTAT"
+            },
+            {
+              "spent": 399,
+              "results": "PPPTTPRTPPPPTPRA"
+            },
+            {
+              "spent": 373,
+              "results": "PPPTPPTTTPATPPPT"
+            },
+            {
+              "spent": 460,
+              "results": "PTPAPTAAPPTPTTAA"
+            },
+            {
+              "spent": 443,
+              "results": "PPTPTPPAPTPATTRP"
+            }
+          ]
+        },
+        "budget": {
+          "n": 1024,
+          "pass": 544,
+          "base": {
+            "n": 512,
+            "pass": 381,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 131
+          },
+          "extension": {
+            "n": 512,
+            "pass": 163,
+            "wrong": 0,
+            "unavailable": 120,
+            "unretrieved": 34,
+            "timeout": 195
+          },
+          "attempts": 22733,
+          "spent": 25103,
+          "switches": 673,
+          "missed": 0,
+          "calls": 41452,
+          "atoms": 103759,
+          "retained": 800,
+          "trainingAttempts": 1916,
+          "adaptations": 424,
+          "perSeed": [
+            8,
+            9,
+            10,
+            8,
+            8,
+            11,
+            8,
+            7,
+            10,
+            10,
+            6,
+            9,
+            7,
+            8,
+            7,
+            12,
+            10,
+            11,
+            13,
+            7,
+            5,
+            11,
+            7,
+            8,
+            10,
+            10,
+            10,
+            8,
+            9,
+            6,
+            10,
+            11,
+            9,
+            6,
+            6,
+            7,
+            11,
+            6,
+            8,
+            6,
+            7,
+            9,
+            9,
+            9,
+            10,
+            11,
+            7,
+            9,
+            6,
+            7,
+            7,
+            6,
+            7,
+            11,
+            7,
+            8,
+            11,
+            10,
+            8,
+            9,
+            9,
+            9,
+            6,
+            9
+          ],
+          "trainingSpent": 2172,
+          "totalSpent": 27275,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 0,
+            "reserve": 673,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 5,
+            "failedTasks": 5
+          },
+          "bySeed": [
+            {
+              "spent": 378,
+              "results": "PPPTTPRPPTARPPTT"
+            },
+            {
+              "spent": 390,
+              "results": "PPPPTTAAPTRAPPPP"
+            },
+            {
+              "spent": 380,
+              "results": "PPPPTTARPPTPPPPT"
+            },
+            {
+              "spent": 372,
+              "results": "PPPTPPTTPTRAPPTT"
+            },
+            {
+              "spent": 384,
+              "results": "PPPTTPAAPPTTPPTT"
+            },
+            {
+              "spent": 342,
+              "results": "PPTPPPTPPPTTPPTP"
+            },
+            {
+              "spent": 434,
+              "results": "PPTTPPTPPTAPPTAA"
+            },
+            {
+              "spent": 404,
+              "results": "PPTPPTAATPTAPPTT"
+            },
+            {
+              "spent": 369,
+              "results": "PPPPPTTAPPTPPTPA"
+            },
+            {
+              "spent": 390,
+              "results": "PPPTTPAPPPTTPPTP"
+            },
+            {
+              "spent": 447,
+              "results": "PPPTTPATTPATPTAA"
+            },
+            {
+              "spent": 422,
+              "results": "PPPPPPTPPTARPTRA"
+            },
+            {
+              "spent": 411,
+              "results": "PTAAPTPTPPTPTPRT"
+            },
+            {
+              "spent": 383,
+              "results": "PPTPPTRRPTTTPPPT"
+            },
+            {
+              "spent": 397,
+              "results": "PPTPTPATTPTATPTP"
+            },
+            {
+              "spent": 336,
+              "results": "PPPTPPPTPPPTPPPT"
+            },
+            {
+              "spent": 389,
+              "results": "PPPTTTPAPPTPPPPT"
+            },
+            {
+              "spent": 365,
+              "results": "PPPPPTPAPPPTTPPA"
+            },
+            {
+              "spent": 316,
+              "results": "PPTTPPPPPPPPPPTP"
+            },
+            {
+              "spent": 402,
+              "results": "PPPTTPATPTTAPPTT"
+            },
+            {
+              "spent": 432,
+              "results": "PPTPTPTRTTAAPTTA"
+            },
+            {
+              "spent": 380,
+              "results": "PPTPPPPTPTAAPPPP"
+            },
+            {
+              "spent": 380,
+              "results": "PTAPPTATPPTTPPTT"
+            },
+            {
+              "spent": 409,
+              "results": "PPPPPTATTPTAPPTT"
+            },
+            {
+              "spent": 359,
+              "results": "PPPPPPPTTPARPTPA"
+            },
+            {
+              "spent": 352,
+              "results": "PPTTPPTTPPTTPPPP"
+            },
+            {
+              "spent": 390,
+              "results": "PPTPTTPRPPTPPPTP"
+            },
+            {
+              "spent": 427,
+              "results": "PPTPPPTPPTTPTTAA"
+            },
+            {
+              "spent": 409,
+              "results": "PPPPPPTPTTAPTPTA"
+            },
+            {
+              "spent": 424,
+              "results": "PPPPTTARTTAAPPTT"
+            },
+            {
+              "spent": 406,
+              "results": "PPTPPPPPTTRRPPTP"
+            },
+            {
+              "spent": 368,
+              "results": "PPPPPPTPPTRAPPPT"
+            },
+            {
+              "spent": 358,
+              "results": "PPPTPPTPTPRAPPTT"
+            },
+            {
+              "spent": 450,
+              "results": "PPTTPTAATPAPTTPA"
+            },
+            {
+              "spent": 420,
+              "results": "PPPTTPAATPARPTAA"
+            },
+            {
+              "spent": 407,
+              "results": "PPPPPTTATPTRPTTA"
+            },
+            {
+              "spent": 343,
+              "results": "PPPPTPAAPPPPPPTT"
+            },
+            {
+              "spent": 409,
+              "results": "PPTPPTPRTTAAPTAR"
+            },
+            {
+              "spent": 408,
+              "results": "PPPTPPTPPPTTTTAR"
+            },
+            {
+              "spent": 418,
+              "results": "PPPTTPAATPTATPAR"
+            },
+            {
+              "spent": 404,
+              "results": "PTTAPPTTTPPAPPTT"
+            },
+            {
+              "spent": 341,
+              "results": "PPTTPPTTPPTTPPTP"
+            },
+            {
+              "spent": 381,
+              "results": "PPPTTPAAPPTTPPPT"
+            },
+            {
+              "spent": 376,
+              "results": "PTPAPPPTPPTTTPAP"
+            },
+            {
+              "spent": 350,
+              "results": "PPPTPTAAPPPTPPTP"
+            },
+            {
+              "spent": 358,
+              "results": "PPTPPPTTPPPTPPTP"
+            },
+            {
+              "spent": 410,
+              "results": "PPPPTPATTPRATPTA"
+            },
+            {
+              "spent": 363,
+              "results": "PPTTPPTPPPTTPPTT"
+            },
+            {
+              "spent": 436,
+              "results": "PPPTTTAAPPPTTTRA"
+            },
+            {
+              "spent": 411,
+              "results": "PPTPTPTATPAAPPTT"
+            },
+            {
+              "spent": 433,
+              "results": "PTRAPPTPTPPPTTAR"
+            },
+            {
+              "spent": 427,
+              "results": "PPTPPTATPTTRTPAT"
+            },
+            {
+              "spent": 405,
+              "results": "PTAAPPTPPTTAPPTT"
+            },
+            {
+              "spent": 347,
+              "results": "PPTPPPPPPPTTPPTT"
+            },
+            {
+              "spent": 403,
+              "results": "PTAPTPAATPAPTPAP"
+            },
+            {
+              "spent": 380,
+              "results": "PPTPTTAAPPPTPPTT"
+            },
+            {
+              "spent": 362,
+              "results": "PPPPTPARPPPTPPTP"
+            },
+            {
+              "spent": 391,
+              "results": "PPTPPPPPPTATPTPA"
+            },
+            {
+              "spent": 392,
+              "results": "PPPTTPAATTPRPPPT"
+            },
+            {
+              "spent": 401,
+              "results": "PPPTTPPPTPAPPTAT"
+            },
+            {
+              "spent": 406,
+              "results": "PPPTTPRTPPPPTPRA"
+            },
+            {
+              "spent": 380,
+              "results": "PPPTPPTTTPATPPPT"
+            },
+            {
+              "spent": 461,
+              "results": "PTPAPTAAPPTPTTAA"
+            },
+            {
+              "spent": 425,
+              "results": "PPTPTPPAPTPAPTRP"
+            }
+          ]
+        }
+      },
+      "comparisons": {
+        "budget-fixed25": {
+          "mean": -1.109375,
+          "se": 0.24912265447808304,
+          "win": 12,
+          "tie": 15,
+          "loss": 37
+        },
+        "budget-fixed15": {
+          "mean": 0.078125,
+          "se": 0.11637865704447783,
+          "win": 13,
+          "tie": 40,
+          "loss": 11
+        },
+        "fixed15-fixed25": {
+          "mean": -1.1875,
+          "se": 0.25086655372483946,
+          "win": 12,
+          "tie": 13,
+          "loss": 39
+        }
+      },
+      "sample": {
+        "subjectSeed": 181001,
+        "envSeed": 191001,
+        "training": 28,
+        "trainingSpent": 32,
+        "passed": 12,
+        "logs": [
+          {
+            "word": "AABA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 23,
+            "missed": 0,
+            "spent": 24,
+            "calls": 40,
+            "atoms": 71,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 3,
+            "missed": 0,
+            "spent": 4,
+            "calls": 6,
+            "atoms": 11,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 107,
+                "need": 0,
+                "side": "first",
+                "history": "",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ]
+          },
+          {
+            "word": "AABAAAAB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 27,
+            "missed": 0,
+            "spent": 30,
+            "calls": 48,
+            "atoms": 109,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 16,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 17,
+                "total": 25,
+                "left": 9,
+                "other": 0.46265625,
+                "slots": 14,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t2",
+                "at": 161,
+                "need": 0,
+                "side": "recent",
+                "history": "0",
+                "signal": 1,
+                "etaSlow": 0.148125,
+                "etaFast": 0.7175,
+                "surprise": 0.08026572265625004,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5200556642911752
+              }
+            ]
+          },
+          {
+            "word": "AAABA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 157,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 15,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 18,
+                "total": 25,
+                "left": 10,
+                "other": 0.5050097002213451,
+                "slots": 15,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "BBAB",
+            "group": "base",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 157,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 15,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 18,
+                "total": 25,
+                "left": 10,
+                "other": 0.5050097002213451,
+                "slots": 15,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 12,
+            "missed": 0,
+            "spent": 13,
+            "calls": 21,
+            "atoms": 38,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t5",
+                "at": 305,
+                "need": 0,
+                "side": "first",
+                "history": "01",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": 0.010547039575538597,
+                "weightAtPrediction": 0.5200556642911752,
+                "weightAfter": 0.5206847351795802
+              }
+            ]
+          },
+          {
+            "word": "AAAABBAB",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 163,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 16,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 17,
+                "total": 25,
+                "left": 9,
+                "other": 0.4667748891854197,
+                "slots": 14,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAAA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 18,
+            "missed": 0,
+            "spent": 21,
+            "calls": 31,
+            "atoms": 56,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 16,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 17,
+                "total": 25,
+                "left": 9,
+                "other": 0.4667748891854197,
+                "slots": 14,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t7",
+                "at": 401,
+                "need": 0,
+                "side": "recent",
+                "history": "10",
+                "signal": 1,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": 0.07412283139703879,
+                "weightAtPrediction": 0.5206847351795802,
+                "weightAfter": 0.5370893473305289
+              }
+            ]
+          },
+          {
+            "word": "AABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 6,
+            "missed": 0,
+            "spent": 7,
+            "calls": 12,
+            "atoms": 22,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t8",
+                "at": 413,
+                "need": 0,
+                "side": "first",
+                "history": "01",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0.25439870447784785,
+                "weightAtPrediction": 0.5370893473305289,
+                "weightAfter": 0.5958411393230023
+              }
+            ]
+          },
+          {
+            "word": "ABBA",
+            "group": "base",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 55,
+            "atoms": 195,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 11,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 22,
+                "total": 25,
+                "left": 14,
+                "other": 0.7000061315098731,
+                "slots": 19,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "ABBAAABB",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 55,
+            "atoms": 195,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 11,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 22,
+                "total": 25,
+                "left": 14,
+                "other": 0.7000061315098731,
+                "slots": 19,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "BABBA",
+            "group": "extension",
+            "result": "unretrieved",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 55,
+            "atoms": 195,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 11,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 22,
+                "total": 25,
+                "left": 14,
+                "other": 0.7000061315098731,
+                "slots": 19,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "ABBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 8,
+            "missed": 0,
+            "spent": 9,
+            "calls": 15,
+            "atoms": 28,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 609,
+                "need": 0,
+                "side": "first",
+                "history": "10",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": -0.5702458678507377,
+                "weightAtPrediction": 0.5958411393230023,
+                "weightAfter": 0.4449993637125824
+              }
+            ]
+          },
+          {
+            "word": "BBBA",
+            "group": "base",
+            "result": "pass",
+            "attempts": 5,
+            "missed": 0,
+            "spent": 6,
+            "calls": 10,
+            "atoms": 18,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 619,
+                "need": 0,
+                "side": "first",
+                "history": "00",
+                "signal": 0,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.11090684830389433,
+                "weightAtPrediction": 0.4449993637125824,
+                "weightAfter": 0.4231846436347696
+              }
+            ]
+          },
+          {
+            "word": "AABBB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 53,
+            "atoms": 122,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 21,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 12,
+                "total": 25,
+                "left": 4,
+                "other": 0.24170706872151707,
+                "slots": 9,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "ABBBBBBA",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 53,
+            "atoms": 122,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 21,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 12,
+                "total": 25,
+                "left": 4,
+                "other": 0.24170706872151707,
+                "slots": 9,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          }
+        ],
+        "org": {
+          "history": "00",
+          "evidence": 7,
+          "fast": [
+            0.13874999999999998,
+            0.85875,
+            0.5,
+            0.13874999999999998,
+            0.034687499999999996,
+            0.21875,
+            0.5
+          ],
+          "slow": 0.31724224641017756,
+          "advantage": -0.3097136154172603
+        }
+      }
+    },
+    {
+      "world": "chain",
+      "budget": 34,
+      "price": 2,
+      "arms": {
+        "fixed25": {
+          "n": 1024,
+          "pass": 342,
+          "base": {
+            "n": 256,
+            "pass": 256,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 0
+          },
+          "extension": {
+            "n": 768,
+            "pass": 86,
+            "wrong": 0,
+            "unavailable": 428,
+            "unretrieved": 0,
+            "timeout": 254
+          },
+          "attempts": 27021,
+          "spent": 29581,
+          "switches": 768,
+          "missed": 0,
+          "calls": 48643,
+          "atoms": 101776,
+          "retained": 598,
+          "trainingAttempts": 1792,
+          "adaptations": 238,
+          "perSeed": [
+            5,
+            6,
+            4,
+            5,
+            5,
+            5,
+            6,
+            5,
+            5,
+            5,
+            7,
+            5,
+            8,
+            6,
+            5,
+            7,
+            4,
+            5,
+            6,
+            6,
+            6,
+            5,
+            6,
+            5,
+            7,
+            4,
+            5,
+            5,
+            5,
+            6,
+            4,
+            5,
+            6,
+            5,
+            5,
+            4,
+            6,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            4,
+            7,
+            5,
+            7,
+            7,
+            5,
+            6,
+            6,
+            6,
+            7,
+            6,
+            5,
+            4,
+            4,
+            4,
+            6,
+            4,
+            5,
+            5,
+            4,
+            6
+          ],
+          "trainingSpent": 2048,
+          "totalSpent": 31629,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 768,
+            "reserve": 0,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 0,
+            "failedTasks": 0
+          },
+          "bySeed": [
+            {
+              "spent": 479,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 476,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 448,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 466,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 490,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 450,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 453,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 459,
+              "results": "PTAAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 485,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 472,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 438,
+              "results": "PPTAPPTAPPTAPTAA"
+            },
+            {
+              "spent": 458,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 453,
+              "results": "PPPPPTAAPTAAPPTA"
+            },
+            {
+              "spent": 473,
+              "results": "PTAAPTAAPPPTPTAA"
+            },
+            {
+              "spent": 443,
+              "results": "PTAAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 461,
+              "results": "PPTAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 454,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 473,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 466,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 471,
+              "results": "PTAAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 480,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 462,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 473,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PPPTPTAAPTAAPPTA"
+            },
+            {
+              "spent": 458,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 465,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 464,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 457,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 476,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 465,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 458,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 436,
+              "results": "PTAAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 467,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 449,
+              "results": "PPTAPTAAPTAAPPTA"
+            },
+            {
+              "spent": 456,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 467,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 475,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 442,
+              "results": "PPTAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 455,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 482,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 454,
+              "results": "PPTAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 476,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 459,
+              "results": "PTAAPTAAPTAAPPPP"
+            },
+            {
+              "spent": 446,
+              "results": "PPTAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 475,
+              "results": "PTAAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 468,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 440,
+              "results": "PPTAPTAAPTAAPPTA"
+            },
+            {
+              "spent": 443,
+              "results": "PPPTPTAAPTAAPTAA"
+            },
+            {
+              "spent": 449,
+              "results": "PPTAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 469,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PTAAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 471,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 477,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 471,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 477,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 491,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 459,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 459,
+              "results": "PPTAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 457,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 441,
+              "results": "PPTAPPTAPTAAPTAA"
+            }
+          ],
+          "levels": [
+            256,
+            70,
+            14,
+            2
+          ]
+        },
+        "fixed15": {
+          "n": 1024,
+          "pass": 414,
+          "base": {
+            "n": 256,
+            "pass": 196,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 60
+          },
+          "extension": {
+            "n": 768,
+            "pass": 218,
+            "wrong": 0,
+            "unavailable": 389,
+            "unretrieved": 0,
+            "timeout": 161
+          },
+          "attempts": 25651,
+          "spent": 28341,
+          "switches": 833,
+          "missed": 0,
+          "calls": 47258,
+          "atoms": 125144,
+          "retained": 670,
+          "trainingAttempts": 1792,
+          "adaptations": 335,
+          "perSeed": [
+            7,
+            7,
+            6,
+            4,
+            5,
+            6,
+            6,
+            7,
+            3,
+            4,
+            7,
+            6,
+            11,
+            6,
+            6,
+            7,
+            8,
+            3,
+            10,
+            6,
+            5,
+            7,
+            6,
+            7,
+            8,
+            3,
+            8,
+            8,
+            6,
+            5,
+            6,
+            8,
+            6,
+            4,
+            6,
+            4,
+            8,
+            5,
+            8,
+            7,
+            10,
+            9,
+            10,
+            7,
+            5,
+            7,
+            10,
+            10,
+            5,
+            5,
+            7,
+            12,
+            10,
+            7,
+            5,
+            6,
+            4,
+            5,
+            5,
+            3,
+            6,
+            5,
+            4,
+            7
+          ],
+          "trainingSpent": 2048,
+          "totalSpent": 30389,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 833,
+            "reserve": 0,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 0,
+            "failedTasks": 0
+          },
+          "bySeed": [
+            {
+              "spent": 461,
+              "results": "PPPTTAAATAAAPPPP"
+            },
+            {
+              "spent": 457,
+              "results": "PPTAPPPPTAAAPTAA"
+            },
+            {
+              "spent": 434,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 468,
+              "results": "PPPTPTAATAAATAAA"
+            },
+            {
+              "spent": 486,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 434,
+              "results": "PPTAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 435,
+              "results": "PPTAPPTATAAAPPTA"
+            },
+            {
+              "spent": 448,
+              "results": "PPPTTAAAPPTAPPTA"
+            },
+            {
+              "spent": 486,
+              "results": "PPPTTAAATAAATAAA"
+            },
+            {
+              "spent": 473,
+              "results": "PPPTPTAATAAATAAA"
+            },
+            {
+              "spent": 422,
+              "results": "PPPPPPTAPTAATAAA"
+            },
+            {
+              "spent": 444,
+              "results": "PPPPPTAATAAAPTAA"
+            },
+            {
+              "spent": 406,
+              "results": "PPPPTAAAPPPPPPPT"
+            },
+            {
+              "spent": 453,
+              "results": "PTAAPPPPPTAATAAA"
+            },
+            {
+              "spent": 417,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 437,
+              "results": "PPTAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 432,
+              "results": "PPPTPTAAPPPPTAAA"
+            },
+            {
+              "spent": 477,
+              "results": "PPTAPTAATAAATAAA"
+            },
+            {
+              "spent": 422,
+              "results": "PPPTPPTAPPPTPPTA"
+            },
+            {
+              "spent": 469,
+              "results": "PPPPTAAAPPTATAAA"
+            },
+            {
+              "spent": 471,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 435,
+              "results": "PPPPTAAAPPTAPTAA"
+            },
+            {
+              "spent": 450,
+              "results": "PPPPTAAATAAAPPTA"
+            },
+            {
+              "spent": 451,
+              "results": "PPPPTAAAPTAAPPTA"
+            },
+            {
+              "spent": 417,
+              "results": "PPPTPPPPPTAATAAA"
+            },
+            {
+              "spent": 453,
+              "results": "PTAAPTAAPTAATAAA"
+            },
+            {
+              "spent": 428,
+              "results": "PPPPPPTAPTAAPTAA"
+            },
+            {
+              "spent": 422,
+              "results": "PPPPPPTAPTAAPTAA"
+            },
+            {
+              "spent": 440,
+              "results": "PPPTPPTAPTAATAAA"
+            },
+            {
+              "spent": 443,
+              "results": "PTAAPPPTTAAAPTAA"
+            },
+            {
+              "spent": 443,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 455,
+              "results": "PPTATAAAPPPPPPTA"
+            },
+            {
+              "spent": 447,
+              "results": "PPTATAAATAAAPPPP"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPTAAPTAATAAA"
+            },
+            {
+              "spent": 416,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 455,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 408,
+              "results": "PPTAPPTAPPPTPTAA"
+            },
+            {
+              "spent": 445,
+              "results": "PTAATAAAPTAAPPPT"
+            },
+            {
+              "spent": 442,
+              "results": "PPPPTAAAPPPPTAAA"
+            },
+            {
+              "spent": 480,
+              "results": "PPPPTAAAPPPTTAAA"
+            },
+            {
+              "spent": 428,
+              "results": "PPTAPPTAPPPTPPPT"
+            },
+            {
+              "spent": 401,
+              "results": "PPPTPTAAPPPTPPTA"
+            },
+            {
+              "spent": 401,
+              "results": "PPPPPPTAPPPTPTAA"
+            },
+            {
+              "spent": 463,
+              "results": "PTAAPPPTPTAAPPTA"
+            },
+            {
+              "spent": 440,
+              "results": "PPTATAAAPTAAPPTA"
+            },
+            {
+              "spent": 440,
+              "results": "PPPPTAAAPPPTTAAA"
+            },
+            {
+              "spent": 432,
+              "results": "PPPPTAAAPPTAPPPP"
+            },
+            {
+              "spent": 398,
+              "results": "PPPPPPPPPTAAPTAA"
+            },
+            {
+              "spent": 477,
+              "results": "PPTAPPTATAAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 408,
+              "results": "PPPTPPTAPTAAPTAA"
+            },
+            {
+              "spent": 390,
+              "results": "PPPPTAAAPPPPPPPP"
+            },
+            {
+              "spent": 380,
+              "results": "PPPPPPTATAAAPPPP"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPPPPPTAATAAA"
+            },
+            {
+              "spent": 451,
+              "results": "PPPTPTAAPTAATAAA"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 465,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 466,
+              "results": "PTAAPPPTTAAAPTAA"
+            },
+            {
+              "spent": 468,
+              "results": "PTAAPPPPTAAATAAA"
+            },
+            {
+              "spent": 496,
+              "results": "PTAAPPTATAAATAAA"
+            },
+            {
+              "spent": 444,
+              "results": "PPPPPTAAPTAATAAA"
+            },
+            {
+              "spent": 446,
+              "results": "PPPTPTAAPTAATAAA"
+            },
+            {
+              "spent": 445,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 424,
+              "results": "PPPPPTAAPTAAPTAA"
+            }
+          ],
+          "levels": [
+            196,
+            116,
+            67,
+            35
+          ]
+        },
+        "budget": {
+          "n": 1024,
+          "pass": 401,
+          "base": {
+            "n": 256,
+            "pass": 184,
+            "wrong": 0,
+            "unavailable": 0,
+            "unretrieved": 0,
+            "timeout": 72
+          },
+          "extension": {
+            "n": 768,
+            "pass": 217,
+            "wrong": 0,
+            "unavailable": 404,
+            "unretrieved": 0,
+            "timeout": 147
+          },
+          "attempts": 25798,
+          "spent": 28512,
+          "switches": 845,
+          "missed": 0,
+          "calls": 47489,
+          "atoms": 129074,
+          "retained": 657,
+          "trainingAttempts": 1792,
+          "adaptations": 322,
+          "perSeed": [
+            7,
+            7,
+            6,
+            7,
+            5,
+            6,
+            6,
+            7,
+            3,
+            4,
+            7,
+            5,
+            11,
+            6,
+            6,
+            7,
+            7,
+            3,
+            6,
+            6,
+            5,
+            9,
+            6,
+            5,
+            7,
+            3,
+            4,
+            7,
+            6,
+            5,
+            5,
+            8,
+            6,
+            4,
+            6,
+            4,
+            8,
+            5,
+            8,
+            7,
+            8,
+            9,
+            10,
+            7,
+            5,
+            4,
+            10,
+            10,
+            5,
+            5,
+            7,
+            12,
+            10,
+            7,
+            5,
+            6,
+            4,
+            5,
+            5,
+            3,
+            6,
+            7,
+            4,
+            7
+          ],
+          "trainingSpent": 2048,
+          "totalSpent": 30560,
+          "recentFirst": 0,
+          "switchReasons": {
+            "periodic": 0,
+            "reserve": 845,
+            "exhaust": 0
+          },
+          "depleted": 0,
+          "losses": {
+            "first": 0,
+            "recent": 0,
+            "failedTasks": 0
+          },
+          "bySeed": [
+            {
+              "spent": 462,
+              "results": "PPPTTAAATAAAPPPP"
+            },
+            {
+              "spent": 454,
+              "results": "PPTAPPPPTAAAPTAA"
+            },
+            {
+              "spent": 435,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 449,
+              "results": "PPPPPPPTTAAATAAA"
+            },
+            {
+              "spent": 486,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 434,
+              "results": "PPTAPTAAPPTAPTAA"
+            },
+            {
+              "spent": 433,
+              "results": "PPTAPPTATAAAPPTA"
+            },
+            {
+              "spent": 446,
+              "results": "PPPTTAAAPPTAPPTA"
+            },
+            {
+              "spent": 486,
+              "results": "PPPTTAAATAAATAAA"
+            },
+            {
+              "spent": 473,
+              "results": "PPPTPTAATAAATAAA"
+            },
+            {
+              "spent": 420,
+              "results": "PPPPPPTAPTAATAAA"
+            },
+            {
+              "spent": 459,
+              "results": "PPPPPTAATAAATAAA"
+            },
+            {
+              "spent": 396,
+              "results": "PPPPTAAAPPPPPPPT"
+            },
+            {
+              "spent": 452,
+              "results": "PTAAPPPPPTAATAAA"
+            },
+            {
+              "spent": 418,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 436,
+              "results": "PPTAPPTAPTAAPPTA"
+            },
+            {
+              "spent": 432,
+              "results": "PPPTPTAAPPPTTAAA"
+            },
+            {
+              "spent": 477,
+              "results": "PPTAPTAATAAATAAA"
+            },
+            {
+              "spent": 452,
+              "results": "PPPTPPTATAAAPTAA"
+            },
+            {
+              "spent": 467,
+              "results": "PPPPTAAAPPTATAAA"
+            },
+            {
+              "spent": 471,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 425,
+              "results": "PPPPTAAAPPTAPPPT"
+            },
+            {
+              "spent": 448,
+              "results": "PPPPTAAATAAAPPTA"
+            },
+            {
+              "spent": 478,
+              "results": "PPPPTAAAPTAATAAA"
+            },
+            {
+              "spent": 434,
+              "results": "PPPTPPPPTAAATAAA"
+            },
+            {
+              "spent": 453,
+              "results": "PTAAPTAAPTAATAAA"
+            },
+            {
+              "spent": 488,
+              "results": "PPPPTAAATAAATAAA"
+            },
+            {
+              "spent": 438,
+              "results": "PPPPPPTAPTAATAAA"
+            },
+            {
+              "spent": 440,
+              "results": "PPPTPPTAPTAATAAA"
+            },
+            {
+              "spent": 443,
+              "results": "PTAAPPPTTAAAPTAA"
+            },
+            {
+              "spent": 459,
+              "results": "PTAAPPPTTAAAPTAA"
+            },
+            {
+              "spent": 448,
+              "results": "PPTATAAAPPPPPPTA"
+            },
+            {
+              "spent": 447,
+              "results": "PPTATAAATAAAPPPP"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPTAAPTAATAAA"
+            },
+            {
+              "spent": 416,
+              "results": "PTAAPPPTPTAAPTAA"
+            },
+            {
+              "spent": 455,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 411,
+              "results": "PPTAPPTAPPPTPTAA"
+            },
+            {
+              "spent": 446,
+              "results": "PTAATAAAPTAAPPPT"
+            },
+            {
+              "spent": 439,
+              "results": "PPPPTAAAPPPPTAAA"
+            },
+            {
+              "spent": 477,
+              "results": "PPPPTAAAPPPTTAAA"
+            },
+            {
+              "spent": 453,
+              "results": "PPTAPPTAPPPPTAAA"
+            },
+            {
+              "spent": 407,
+              "results": "PPPTPTAAPPPTPPTA"
+            },
+            {
+              "spent": 399,
+              "results": "PPPPPPTAPPPTPTAA"
+            },
+            {
+              "spent": 464,
+              "results": "PTAAPPPTPTAAPPTA"
+            },
+            {
+              "spent": 441,
+              "results": "PPTATAAAPTAAPPTA"
+            },
+            {
+              "spent": 472,
+              "results": "PPPPTAAATAAATAAA"
+            },
+            {
+              "spent": 430,
+              "results": "PPPPTAAAPPTAPPPP"
+            },
+            {
+              "spent": 395,
+              "results": "PPPPPPPPPTAAPTAA"
+            },
+            {
+              "spent": 477,
+              "results": "PPTAPPTATAAAPTAA"
+            },
+            {
+              "spent": 460,
+              "results": "PPPTPPTATAAATAAA"
+            },
+            {
+              "spent": 407,
+              "results": "PPPTPPTAPTAAPTAA"
+            },
+            {
+              "spent": 380,
+              "results": "PPPPTAAAPPPPPPPP"
+            },
+            {
+              "spent": 378,
+              "results": "PPPPPPTATAAAPPPP"
+            },
+            {
+              "spent": 453,
+              "results": "PPTAPPPPPTAATAAA"
+            },
+            {
+              "spent": 451,
+              "results": "PPPTPTAAPTAATAAA"
+            },
+            {
+              "spent": 452,
+              "results": "PPTAPPTAPTAAPTAA"
+            },
+            {
+              "spent": 465,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 466,
+              "results": "PTAAPPPTTAAAPTAA"
+            },
+            {
+              "spent": 469,
+              "results": "PTAAPPPPTAAATAAA"
+            },
+            {
+              "spent": 497,
+              "results": "PTAAPPTATAAATAAA"
+            },
+            {
+              "spent": 444,
+              "results": "PPPPPTAAPTAATAAA"
+            },
+            {
+              "spent": 448,
+              "results": "PPPTTAAAPPPPTAAA"
+            },
+            {
+              "spent": 445,
+              "results": "PTAAPTAAPTAAPTAA"
+            },
+            {
+              "spent": 424,
+              "results": "PPPPPTAAPTAAPTAA"
+            }
+          ],
+          "levels": [
+            184,
+            113,
+            67,
+            37
+          ]
+        }
+      },
+      "comparisons": {
+        "budget-fixed25": {
+          "mean": 0.921875,
+          "se": 0.21164591140741698,
+          "win": 34,
+          "tie": 17,
+          "loss": 13
+        },
+        "budget-fixed15": {
+          "mean": -0.203125,
+          "se": 0.13020833333333334,
+          "win": 3,
+          "tie": 51,
+          "loss": 10
+        },
+        "fixed15-fixed25": {
+          "mean": 1.125,
+          "se": 0.2221602096014467,
+          "win": 38,
+          "tie": 14,
+          "loss": 12
+        }
+      },
+      "sample": {
+        "subjectSeed": 201001,
+        "envSeed": 211001,
+        "training": 30,
+        "trainingSpent": 34,
+        "passed": 11,
+        "logs": [
+          {
+            "word": "ABBB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 10,
+            "missed": 0,
+            "spent": 11,
+            "calls": 19,
+            "atoms": 35,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "ABBBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 55,
+            "atoms": 115,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 15,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 18,
+                "total": 25,
+                "left": 10,
+                "other": 0.5,
+                "slots": 15,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t1",
+                "at": 139,
+                "need": 0,
+                "side": "recent",
+                "history": "",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": 0,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.5
+              }
+            ]
+          },
+          {
+            "word": "AABBBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 20,
+            "missed": 0,
+            "spent": 23,
+            "calls": 36,
+            "atoms": 74,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 15,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 18,
+                "total": 25,
+                "left": 10,
+                "other": 0.53734375,
+                "slots": 15,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t2",
+                "at": 179,
+                "need": 0,
+                "side": "recent",
+                "history": "1",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.06910927734375003,
+                "weightAtPrediction": 0.5,
+                "weightAfter": 0.4827295538872311
+              }
+            ]
+          },
+          {
+            "word": "AABBBAB",
+            "group": "extension",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "ABAB",
+            "group": "base",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AABAB",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AABABA",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAABABA",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAB",
+            "group": "base",
+            "result": "timeout",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAAB",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAABA",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "AAAAABA",
+            "group": "extension",
+            "result": "unavailable",
+            "attempts": 30,
+            "missed": 0,
+            "spent": 33,
+            "calls": 54,
+            "atoms": 145,
+            "switches": 1,
+            "stop": "insufficient",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5714963734442652,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": []
+          },
+          {
+            "word": "BABB",
+            "group": "base",
+            "result": "pass",
+            "attempts": 15,
+            "missed": 0,
+            "spent": 16,
+            "calls": 27,
+            "atoms": 49,
+            "switches": 0,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t12",
+                "at": 749,
+                "need": 0,
+                "side": "first",
+                "history": "11",
+                "signal": 0,
+                "etaSlow": 0.15625,
+                "etaFast": 0.75,
+                "surprise": 0.1573229235474014,
+                "weightAtPrediction": 0.4827295538872311,
+                "weightAfter": 0.5237632273572345
+              }
+            ]
+          },
+          {
+            "word": "BBABB",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 27,
+            "missed": 0,
+            "spent": 30,
+            "calls": 49,
+            "atoms": 128,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 15,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 18,
+                "total": 25,
+                "left": 10,
+                "other": 0.5183336420404249,
+                "slots": 15,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t13",
+                "at": 803,
+                "need": 0,
+                "side": "recent",
+                "history": "10",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.03701489378314879,
+                "weightAtPrediction": 0.5237632273572345,
+                "weightAfter": 0.5121469151802911
+              }
+            ]
+          },
+          {
+            "word": "BBABBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 17,
+            "missed": 0,
+            "spent": 20,
+            "calls": 31,
+            "atoms": 64,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 14,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 19,
+                "total": 25,
+                "left": 11,
+                "other": 0.5524119742896414,
+                "slots": 16,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t14",
+                "at": 837,
+                "need": 0,
+                "side": "recent",
+                "history": "01",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.09589188088566247,
+                "weightAtPrediction": 0.5121469151802911,
+                "weightAfter": 0.4869643595972836
+              }
+            ]
+          },
+          {
+            "word": "BBBABBA",
+            "group": "extension",
+            "result": "pass",
+            "attempts": 29,
+            "missed": 0,
+            "spent": 32,
+            "calls": 53,
+            "atoms": 148,
+            "switches": 1,
+            "stop": "confirmed",
+            "start": "first",
+            "switchLog": [
+              {
+                "after": 17,
+                "side": "recent",
+                "reason": "reserve",
+                "remaining": 16,
+                "total": 25,
+                "left": 8,
+                "other": 0.40258998286894215,
+                "slots": 13,
+                "deficit": 20
+              }
+            ],
+            "exhausted": [],
+            "changes": [
+              {
+                "id": "response",
+                "context": "t15",
+                "at": 895,
+                "need": 0,
+                "side": "recent",
+                "history": "11",
+                "signal": 1,
+                "etaSlow": 0.149375,
+                "etaFast": 0.7225,
+                "surprise": -0.6541180838648482,
+                "weightAtPrediction": 0.4869643595972836,
+                "weightAfter": 0.331577913188251
+              }
+            ]
+          }
+        ],
+        "org": {
+          "history": "11",
+          "evidence": 6,
+          "fast": [
+            0.8612500000000001,
+            0.5,
+            0.8612500000000001,
+            0.5,
+            0.8612500000000001,
+            0.8612500000000001,
+            0.7571875
+          ],
+          "slow": 0.7159537598146564,
+          "advantage": -0.7010570262254736
+        }
+      }
+    }
+  ]
+}
