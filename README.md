@@ -4,6 +4,22 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 1 · 统一动态运行核心
+
+主体在一条路径上得到的反馈，能否改变它下一次在岔路口的选择？3.0 把需要、行为动力、心理资源、路径学习和规划接入同一套事件循环。演示还展示了两步运算怎样形成可直接调用的组合规则。
+
+**[查看源码与使用说明](IDDCD-3.0/)** · **[下载完整工程](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/downloads/IDDCD-3.0-alpha.1.zip?download=1)** · [下载独立运行文件](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/downloads/IDDCD-3.0.cjs?download=1) · [实验结果与反例](IDDCD-3.0/RESEARCH.md) · [实现范围](IDDCD-3.0/PROVENANCE.md)
+
+使用 Node.js 18.17 或更高版本，无需安装第三方依赖。在仓库根目录或完整工程的解压目录中运行以下命令。
+
+```sh
+cd IDDCD-3.0
+node examples/demo.cjs
+node --test
+```
+
+也可以直接运行 `node IDDCD-3.0.cjs`。本版是单主体研究原型，实验使用人工环境，组合学习受预设操作和规则限制。
+
 ## IDDCD 2.0 Alpha 3 · 行为动力实验室
 
 学生得到老师的认可后，为什么还会继续探索一道数学题？IDDCD 把这个问题拆成三个可以分别观察的过程。需要的缺失与激活决定是否产生新动力，已有动力可以持续一段时间，当前心理结构影响它指向哪项活动。程序再根据可用资源和启动条件决定个体是否行动。
@@ -56,6 +72,7 @@ python3 reproduce.py
 | [IDDCD 1.1 B](IDDCD-1.1-B/README.md) | 需要激活、跨目标反馈、共享存量与历史记忆的对照 | 在该目录运行 `python3 run.py` |
 | [IDDCD 1.2](IDDCD-1.2/README.md) | 自愿启动、主动学习、迁移与人类活动选择预测，含 1.1 D 对照 | 在该目录运行 `python3 run.py` 和 `python3 run.py test` |
 | [IDDCD 2.0 Alpha 3](IDDCD-2.0-alpha3/README.md) | 动力持续、方向变化、资源分配与行动门槛 | 在该目录运行 `node run.js probe` 或 `python3 reproduce.py` |
+| [IDDCD 3.0 Alpha 1](IDDCD-3.0/README.md) | 统一事件循环、路径学习与规划、协调结构形成 | 在该目录运行 `node --test` 和 `node research/run.cjs` |
 
 各版本的环境和安装方式见对应说明。也可以下载 [1.1 B 离线交互页](IDDCD-1.1-B/IDDCD-1.1-B.html)，在浏览器中改变激活与接受程度，观察下一轮的状态。
 

@@ -1,0 +1,17 @@
+{
+  "name": "iddcd-core",
+  "version": "3.0.0-alpha.1",
+  "description": "IDDCD 3.0 单主体统一动态运行核心",
+  "private": true,
+  "main": "index.cjs",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.cjs",
+    "research": "node research/run.cjs",
+    "build": "node tools/bundle.cjs",
+    "matched": "node research/matched.cjs"
+  }
+}
