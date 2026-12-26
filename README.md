@@ -4,6 +4,25 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 3 · 经验如何改变下一次检索
+
+面对新任务，主体该先调用早期学会的组合，还是最近形成的组合？Alpha 3 让不同需要共享操作目录，分别积累检索经验，并根据预测误差调整后续选择。
+
+**[源码与使用说明](IDDCD-3.0-alpha3/)** · **[下载完整工程](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/downloads/IDDCD-3.0-alpha.3.zip?download=1)** · [下载单文件版](https://github.com/pinkword2002/iddcd/raw/refs/heads/main/downloads/IDDCD-3.0-alpha.3.cjs?download=1) · [实验记录与反例](IDDCD-3.0-alpha3/RESEARCH.md) · [版本变化](IDDCD-3.0-alpha3/PROVENANCE.md)
+
+在 32 条模拟轨迹的 512 项混合任务中，自适应策略通过 437 项，固定从早期组合开始轮换通过 458 项。学习检索顺序的机制可以运行，本轮实验尚未显示它能稳定超过简单轮换。研究使用合成数据，结果不能直接推断人的心理状态。
+
+使用 Node.js 18.17 或更高版本，无需安装第三方依赖。在仓库根目录或完整工程的解压目录中运行以下命令。
+
+```sh
+cd IDDCD-3.0-alpha3
+node examples/organization.cjs
+node --test
+node research/organization.cjs --quick
+```
+
+也可直接运行 `node IDDCD-3.0-alpha.3.cjs`。去掉 `--quick` 可运行完整主实验。另见 [Alpha 2 组合形成和连续学习实验](IDDCD-3.0-alpha3/RESEARCH-ALPHA2.md)。
+
 ## IDDCD 3.0 Alpha 1 · 统一动态运行核心
 
 主体在一条路径上得到的反馈，能否改变它下一次在岔路口的选择？3.0 把需要、行为动力、心理资源、路径学习和规划接入同一套事件循环。演示还展示了两步运算怎样形成可直接调用的组合规则。
@@ -73,6 +92,7 @@ python3 reproduce.py
 | [IDDCD 1.2](IDDCD-1.2/README.md) | 自愿启动、主动学习、迁移与人类活动选择预测，含 1.1 D 对照 | 在该目录运行 `python3 run.py` 和 `python3 run.py test` |
 | [IDDCD 2.0 Alpha 3](IDDCD-2.0-alpha3/README.md) | 动力持续、方向变化、资源分配与行动门槛 | 在该目录运行 `node run.js probe` 或 `python3 reproduce.py` |
 | [IDDCD 3.0 Alpha 1](IDDCD-3.0/README.md) | 统一事件循环、路径学习与规划、协调结构形成 | 在该目录运行 `node --test` 和 `node research/run.cjs` |
+| [IDDCD 3.0 Alpha 3](IDDCD-3.0-alpha3/README.md) | 逐需要的检索经验、预测误差调节与多策略对照 | 在该目录运行 `node --test` 和 `node research/organization.cjs` |
 
 各版本的环境和安装方式见对应说明。也可以下载 [1.1 B 离线交互页](IDDCD-1.1-B/IDDCD-1.1-B.html)，在浏览器中改变激活与接受程度，观察下一轮的状态。
 

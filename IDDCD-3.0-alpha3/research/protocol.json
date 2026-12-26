@@ -1,0 +1,14 @@
+{
+  "version": "3.0.0-alpha.3",
+  "seedStart": 73001,
+  "environmentStart": 87001,
+  "count": 32,
+  "worlds": ["mixed", "lag", "plain"],
+  "policies": ["first", "recent", "rotate", "reverse", "slow", "conditional", "adaptive"],
+  "costs": [2, 10],
+  "budget": 50,
+  "span": 24,
+  "probes": [-7, 0, 3, 120, 211],
+  "primary": "mixed, cost 2, paired differences of total confirmations passing all probes. Compare adaptive with both rotate and reverse. Report base and extension separately.",
+  "secondary": "lag and plain. Report component ablations, misses and cost sensitivity. No optimization on these seeds."
+}
