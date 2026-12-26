@@ -1,0 +1,31 @@
+{
+  "version": "3.0.0-alpha.5",
+  "count": 32,
+  "quick": {"subject": 701, "environment": 801, "count": 2},
+  "seeds": {
+    "mixed": {"subject": 221001, "environment": 231001},
+    "chain": {"subject": 261001, "environment": 271001},
+    "series": {"subject": 241001, "environment": 251001}
+  },
+  "conditions": [
+    ["mixed", 50, 4, 0], ["chain", 34, 4, 4],
+    ["mixed", 34, 4, 0], ["chain", 50, 4, 4],
+    ["series", 34, 3, 2], ["series", 34, 4, 2], ["series", 34, 5, 2],
+    ["series", 34, 3, 4], ["series", 34, 4, 4], ["series", 34, 5, 4],
+    ["series", 34, 3, 6], ["series", 34, 4, 6], ["series", 34, 5, 6]
+  ],
+  "fields": ["world", "budget", "slots", "levels"],
+  "switchCost": 2,
+  "probes": [-7,0,3,120,211],
+  "common": {"window":"rotate","catalogue":"tail","failureGain":0,"strategy":"eliminate","depth":2},
+  "arms": {
+    "neutral":{"timing":"budget","timingWeight":0.5},
+    "learned":{"timing":"budget","timingWeight":null},
+    "fixed25":{"timing":"fixed","span":25},
+    "fixed15":{"timing":"fixed","span":15}
+  },
+  "primary": "Mixed, budget 50, slots 4. Compare learned minus neutral by total passes per trajectory. Both start early and reserve verification, updating the same predictors. Report paired mean, SE and wins/ties/losses.",
+  "replication": "Independent chain, budget 34, slots 4. Secondary checks reverse the budgets. Keep both fixed periods as benchmarks on these four conditions.",
+  "generalization": "At budget 34, compare learned with neutral on 12-task series crossing 2, 4, 6 levels with 3, 4, 5 slots. Reuse seeds across cells. Count base and final-level passes separately.",
+  "replay": "Before every neutral task clone its complete state, change only timingWeight to null, run that task and discard this branch. Pair its immediate passes against neutral within each source trajectory. Never feed counterfactual information into the source."
+}

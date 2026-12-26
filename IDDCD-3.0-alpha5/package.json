@@ -1,0 +1,33 @@
+{
+  "name": "iddcd-core",
+  "version": "3.0.0-alpha.5",
+  "description": "IDDCD 3.0 统一动态运行核心、换组权重与同历史重放",
+  "private": true,
+  "main": "index.cjs",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/weight.cjs",
+    "demo:alpha4": "node examples/budget.cjs",
+    "demo:alpha3": "node examples/organization.cjs",
+    "research": "node research/weight.cjs",
+    "research:alpha4": "node research/budget.cjs",
+    "recheck": "node research/recheck.cjs",
+    "research:alpha1": "node research/run.cjs",
+    "build": "node tools/bundle.cjs && node tools/report.cjs",
+    "scarcity": "node research/scarcity.cjs",
+    "matched": "node research/matched.cjs",
+    "demo:alpha1": "node examples/demo.cjs",
+    "transfer": "node research/transfer.cjs",
+    "symbolic": "node research/symbolic.cjs",
+    "gates": "node research/gates.cjs",
+    "stream": "node research/stream.cjs",
+    "demo:alpha2": "node examples/discovery.cjs",
+    "organization": "node research/organization.cjs",
+    "modulation": "node research/modulation.cjs",
+    "links": "node research/links.cjs",
+    "timing": "node research/timing.cjs"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "version": "3.0.0-alpha.5",
+  "count": 256,
+  "first": 1281,
+  "ticks": 120,
+  "attempts": 60,
+  "worlds": {
+    "stationary": {
+      "means": {
+        "plan": 30.3671875,
+        "learn": 30.3671875,
+        "joint": 44.51953125,
+        "alternating": 30.125,
+        "staySwitch": 40.203125
+      },
+      "jointMinusPlan": {
+        "mean": 14.15234375,
+        "se": 1.106596881153995,
+        "above": 128,
+        "tied": 4,
+        "below": 124
+      },
+      "jointMinusAlternating": {
+        "mean": 14.39453125,
+        "se": 0.23565304625010614,
+        "above": 255,
+        "tied": 0,
+        "below": 1
+      },
+      "jointMinusStaySwitch": {
+        "mean": 4.31640625,
+        "se": 0.14151724532839455,
+        "above": 244,
+        "tied": 7,
+        "below": 5
+      }
+    },
+    "reversal": {
+      "means": {
+        "plan": 30.19140625,
+        "learn": 30.19140625,
+        "joint": 42.76171875,
+        "alternating": 30.1484375,
+        "staySwitch": 39.921875
+      },
+      "jointMinusPlan": {
+        "mean": 12.5703125,
+        "se": 0.24712607842282078,
+        "above": 256,
+        "tied": 0,
+        "below": 0
+      },
+      "jointMinusAlternating": {
+        "mean": 12.61328125,
+        "se": 0.2424318570795775,
+        "above": 254,
+        "tied": 1,
+        "below": 1
+      },
+      "jointMinusStaySwitch": {
+        "mean": 2.83984375,
+        "se": 0.14946973233618482,
+        "above": 219,
+        "tied": 15,
+        "below": 22
+      }
+    },
+    "equal": {
+      "means": {
+        "plan": 30.25,
+        "learn": 30.25,
+        "joint": 30.1796875,
+        "alternating": 29.93359375,
+        "staySwitch": 30.18359375
+      },
+      "jointMinusPlan": {
+        "mean": -0.0703125,
+        "se": 0.24021074205252868,
+        "above": 95,
+        "tied": 35,
+        "below": 126
+      },
+      "jointMinusAlternating": {
+        "mean": 0.24609375,
+        "se": 0.2621874917838111,
+        "above": 120,
+        "tied": 20,
+        "below": 116
+      },
+      "jointMinusStaySwitch": {
+        "mean": -0.00390625,
+        "se": 0.19025734369079736,
+        "above": 112,
+        "tied": 29,
+        "below": 115
+      }
+    }
+  }
+}

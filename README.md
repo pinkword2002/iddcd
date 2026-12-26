@@ -4,6 +4,25 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 5 · 经验能改善换组时机吗？
+
+Alpha 5 让两组主体按相同规则停止和复核，一组按经验调整换组权重，另一组固定为 0.5。每题还可从同一份历史重放，观察权重对当题的影响。新增实验比较 2、4、6 层依赖链与每组 3、4、5 个构件的组合。
+
+**[源码与使用说明](IDDCD-3.0-alpha5/)** · **[完整工程](downloads/IDDCD-3.0-alpha.5.zip)** · [离线交互报告](downloads/IDDCD-3.0-alpha.5.html) · [单文件版](downloads/IDDCD-3.0-alpha.5.cjs) · [研究结果与反例](IDDCD-3.0-alpha5/RESEARCH.md)
+
+新种子复核中，混合任务预算 50 时，学习组通过 902 / 1,024 项，固定组通过 874 项。四层链预算 34 时，学习组通过 338 / 1,024 项，固定组通过 365 项。两类条件下的差异方向相反，当前保留原有默认策略。
+
+报告可离线打开。源码和单文件使用 Node.js 18.17 或更高版本，无第三方依赖。解压后可运行以下命令。
+
+~~~sh
+cd IDDCD-3.0-alpha5
+node examples/weight.cjs
+node --test
+node research/weight.cjs --quick
+~~~
+
+去掉 `--quick` 可运行完整主实验，`node research/recheck.cjs` 可复现新种子的双向单题重放。模拟结果不能直接用于判断个人心理状态。
+
 ## IDDCD 3.0 Alpha 4 · 什么时候该换组？
 
 一次只能取出四个已学构件，连续失败后，主体还要在当前组尝试多久？Alpha 4 让主体根据剩余候选和可用预算决定换组时机。它会为复核留出一次机会，分别记录查尽一组和成功确认的经验。
@@ -113,6 +132,7 @@ python3 reproduce.py
 | [IDDCD 3.0 Alpha 1](IDDCD-3.0/README.md) | 统一事件循环、路径学习与规划、协调结构形成 | 在该目录运行 `node --test` 和 `node research/run.cjs` |
 | [IDDCD 3.0 Alpha 3](IDDCD-3.0-alpha3/README.md) | 逐需要的检索经验、预测误差调节与多策略对照 | 在该目录运行 `node --test` 和 `node research/organization.cjs` |
 | [IDDCD 3.0 Alpha 4](IDDCD-3.0-alpha4/README.md) | 预算约束下的换组时机、查尽记录和链式任务 | 在该目录运行 `node --test` 和 `node research/budget.cjs` |
+| [IDDCD 3.0 Alpha 5](IDDCD-3.0-alpha5/README.md) | 换组权重、单题重放与不同容量下的多层依赖 | 在该目录运行 `node --test` 和 `node research/weight.cjs` |
 
 各版本的环境和安装方式见对应说明。也可以下载 [1.1 B 离线交互页](IDDCD-1.1-B/IDDCD-1.1-B.html)，在浏览器中改变激活与接受程度，观察下一轮的状态。
 

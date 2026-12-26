@@ -1,0 +1,33 @@
+{
+  "version": "3.0.0-alpha.5",
+  "count": 32,
+  "seeds": {
+    "legacy": {"subject": 141001, "environment": 151001},
+    "chain": {"subject": 161001, "environment": 171001}
+  },
+  "quick": {"subject": 301, "environment": 401, "count": 2},
+  "probes": [-7, 0, 3, 120, 211],
+  "conditions": [
+    ["mixed", 50, 2], ["chain", 50, 2],
+    ["lag", 50, 2], ["plain", 50, 2],
+    ["mixed", 50, 10], ["chain", 50, 10],
+    ["mixed", 34, 2], ["chain", 34, 2]
+  ],
+  "arms": {
+    "fixed24": {"window":"rotate", "span":24},
+    "fixed25": {"window":"rotate", "span":25},
+    "exhaust": {"window":"rotate", "timing":"exhaust"},
+    "budget": {"window":"rotate", "timing":"budget"},
+    "failure": {"window":"rotate", "timing":"budget", "failureGain":0.25},
+    "adaptive25": {"window":"adaptive", "span":25},
+    "adaptiveBudget": {"window":"adaptive", "timing":"budget"}
+  },
+  "comparisons": [
+    ["budget","fixed25"], ["budget","exhaust"], ["failure","budget"],
+    ["fixed25","fixed24"], ["adaptiveBudget","adaptive25"], ["adaptiveBudget","budget"]
+  ],
+  "primary": "budget minus fixed25 on mixed, 50 units, switch cost 2. Pair total passes by trajectory. Replicate separately on chain with independent seeds. Report mean, paired SE and win/tie/loss, not pooled task-level inference.",
+  "secondary": "Compare exhaustion, failure feedback, span, learned start, cost and time pressure. Report all cells, probes, retention, failed task classes and complete retrieval costs.",
+  "rule": "After first retrieval, N distinct functions, R remaining here. Reserve one verification and pay switching cost, leaving L. Estimate shortfall D=max(0,R+N-L). If L>=1, switch on exhaustion or after a rejection when R<=q*D, q the estimated preference for the other side. Only return on exhaustion. No free enumeration of an unvisited side.",
+  "failure": "Count fully rejected windows at most once per context and side, from timely negative receipts only. Adjust next recent preference by gain*(first-recent)/(2+first+recent), clipped to [0,1]. Keep confirmed credits separate."
+}
