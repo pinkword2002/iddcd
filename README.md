@@ -4,6 +4,19 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 131 · 最小自主智能体与动力反转实验
+
+**[结构图、公式与运行方法](IDDCD-3.0-alpha131/)** · [研究记录](IDDCD-3.0-alpha131/Alpha-131-notes.md) · [下载离线包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha131/downloads/IDDCD-3.0-alpha.131.zip?download=1) · [实验演练页](IDDCD-3.0-alpha131/task131.html)
+
+智能体根据五类需要选择目标，尝试两步动作，并用延迟反馈更新经验。96 个模拟环境中，保留经验时平均需要缺口为 0.360，去掉记忆后为 0.631。快慢动力与单速动力在主场景下产生了相同的动作序列。动力反转仍是待检验的预测。
+
+使用 Python 3.12 标准库，在仓库根目录运行。
+
+```sh
+python3 -B -S downloads/IDDCD-3.0-alpha.131.zip agent --steps 512 --mode anticipate
+python3 -B -S downloads/IDDCD-3.0-alpha.131.zip --check
+```
+
 ## IDDCD 3.0 Alpha 50 · 当前证据和历史经验如何共同影响选择？
 
 **[Alpha 50 独立复现脚本](downloads/IDDCD-3.0-alpha.50.cjs)** · [Alpha 5 运行核心](IDDCD-3.0-alpha5/) · [Alpha 4 运行核心](IDDCD-3.0-alpha4/)
