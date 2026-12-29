@@ -1,0 +1,59 @@
+{
+  "changed_bucket": 20,
+  "changed_p0": 24,
+  "changed_price": 24,
+  "changed_prior": 24,
+  "deadline_two": 3916,
+  "first_change": {
+    "frontier_path": [
+      3,
+      1,
+      3
+    ],
+    "frozen": {
+      "extra": 1,
+      "high_cost": true,
+      "opportunity": 0.006901750695742264,
+      "p0": 0.17383650356111974,
+      "prior": -0.006766632646632922,
+      "route_price": 0.006901750695742264
+    },
+    "full": {
+      "extra": 0,
+      "high_cost": false,
+      "opportunity": 0.00013573944218632915,
+      "p0": 0.23999319954008808,
+      "prior": -6.213930769870767e-07,
+      "route_price": 0.00013573944218632915
+    },
+    "scene": "switch",
+    "seed": 2182000,
+    "target_path": [
+      3,
+      2
+    ],
+    "tick": 208
+  },
+  "frontier": 402,
+  "frontier_lengths": {
+    "1": 303,
+    "2": 79,
+    "3": 19,
+    "4": 1
+  },
+  "longer_frontier": 99,
+  "pairs": 6788,
+  "severe_before": 3691,
+  "shares": {
+    "changed_bucket": 0.0029463759575721863,
+    "changed_p0": 0.0035356511490866236,
+    "changed_price": 0.0035356511490866236,
+    "changed_prior": 0.0035356511490866236,
+    "deadline_two": 0.576900412492634,
+    "frontier": 0.059222156747200945,
+    "longer_frontier": 0.014584560989982322,
+    "severe_before": 0.543753682969947
+  },
+  "source_sha256": "f75562dfafef71e0cd34453c9a707b6f9c7e5844bf900464dd2b9f13529e74b9",
+  "worlds": 160
+}

@@ -1,0 +1,301 @@
+[
+  {
+    "commit": "a6e5ccb03c35090d06e6acdfd3ffed9451fedea7",
+    "files": {
+      "IDDCD-core-designs.md": "7b2a03f065878a78723df1ddb050668be5b463eac35791efd3ed199744cc6811",
+      "IDDCD-six-way-interaction.md": "7de7a5013ddb02eef59803eadf09f53e42fa07fc0f3d4cb2974e97d803dceee7",
+      "adaptive214.py": "a053d90ba37f38407fdc8b1dd48ac536c2bad3ea4f1778d4d082c9492432c564",
+      "attribution217.py": "62de46d35b7a59ea34da2d8a7150ba1b7399256f80e0698d6b193a9e1fafc5d6",
+      "audit216.py": "cea1af463f92e08112cd129e9ed60e452251406950149ff02cd87fb44378f7f5",
+      "audit217.py": "311b7595e71b32459eb4e8b610b43a9d7f2ec0d33e7519bb846fe0a8dfd886d4",
+      "bench216.py": "3d9a0dfc51d87cc9041d3fc821ca1f0c21a3f72abd025c928467b71ea45e6207",
+      "bench217.py": "1900b22d497c4ad42c2126bf3a23178b2b09dac093cc47c04567d4887ecf0e88",
+      "benefit217.py": "9b73194b777d2c9f555f685e6646b985ae5fd735d9392c26b914c78ba231278a",
+      "continuity217.py": "ad3ebfa9edc514917e3e9405e5b42f31055badf25fb8a291f76f2177930a2079",
+      "effort216.py": "858b97bc089356cac09e7b14846d53acda2ea79ac5d01f9c9274c8665263e67a",
+      "external215.py": "cf00df0f5b990b645c9cede84146ef84169397c485a55f0261a733268640eba6",
+      "fork216.py": "42c00ce487d36bf8eac7545c6ee1e923e5c223623d615df8dd4605de9ab305a7",
+      "graph215.py": "25123437c4e98492bd8e595c6c1b1e2cf4c6055cb0bfdfe44fd67611e9f99192",
+      "kernel215.py": "785fc6416832f67768897a3bc28e4177b69932b80b6656c146d4855d93fa03c7",
+      "kernel216.py": "7f3933fd0c83e5ab78b0a9adca513df6faaa40dafd2874241aecad2c5abe3156",
+      "kernel217.py": "7cc9b8f42dae65058fc4839893d9c701f72d38d2923d381c2a8e323cb0bb5cc3",
+      "lean210.py": "fe4963647567f419e97888ca4b19f3408dfc1712e7377c8b3a90db6adaad5478",
+      "letta215.py": "2a30e024cfbf61b3ea3f1b07f264867925355ffb694824bc9b0cc97ed8470173",
+      "letta_check215.mjs": "33df57de3db93e2a0354a578bafcf7f7203e447e11a9fc51b3fb3f68d1c7a778",
+      "long217.py": "b54519bf7e0b3f37292853515facfb1d8a8b0a21986b35fe4722712bb87ef6cc",
+      "memory215.py": "ca272c202db21f6c4b8ec6f0558725bf8f5445371efb2c7cec4ac59486e4a3a0",
+      "mind215.py": "581ef5a36b460a08c4516cba94147476553f21d26997482ff8bb619799bca872",
+      "mind216.py": "9d78ce6da679ab8e9918e264c4447a1c37a465a9570ea52d2212351f67420d6b",
+      "mind217.py": "fc5b09d20029fb327113cb294a0a0e6a435ff124b44ff5d400549abdd984dd8c",
+      "model176.md": "d9262d0fb9b1d32b930332a40c72227a1219aa0401011ff710e26c633955c9f9",
+      "models214.py": "b4f33b02a02b3c1bb3d16d7e361c8ab498c7506fbe2ad25d3df4c8f52d248f8b",
+      "monitor214.py": "39288527d6727cc93983765c6f020b8c742d314f1cca20b3045c2aac7b81f67b",
+      "plugins215.py": "f532de111c123c913904ef500f016d0db85983c704566ad0a3afd77faa7e4d65",
+      "prev212.py": "c30cd616591b6aaf4d17f84bf5c749c8f3a75db4bd8d5761d24dd4864afdabfd",
+      "reference176/audit-plan.md": "d3724d21fb47d01aa0641f8f2db2172ba2291b9f536600a076275828a5fe2d0d",
+      "reference176/proof-results.json": "8b9ae7b73b54d5e570b8840c469008152156c8b3bc3538f158351cafdefff398",
+      "reference176/proof176.md": "631b3bf773fd1c778d501c79b98610da060baa8e71749bddb5455530ea1f591a",
+      "reference176/proof176.py": "68474e2c5c2d8f7d1afeb270870d0651682a568f07afd7bd8d4fc46e258ddfa5",
+      "reference176/warning-plan.md": "a96044ea60e26d7efd36b15cfc6fc1df9e6c2ab76d173c458c9eafdc3d6e413e",
+      "reference216.json": "dc9903c629aa51741fb5b6431e10259d9a2d5d4e08c24b61b361ad8c7de7a9ba",
+      "regulator216.py": "d5a04893cc6238d26dd06218db1aa385d9a0df1f25dbad2c818a9285db1cc5a6",
+      "retry216.py": "9bc8d4c5340bd978eea16c7dc471ecaa62d1b111c7f2fe83716124a6d3742ce1",
+      "rival216.py": "c1addeabf44e19e39a5a9c77f1779aa61ad87c0d7955c4559a82cf4df967f296",
+      "rival217.py": "883d3309555c0af2f642c02875dc4a6c8404cec139033dcb967a7c4edac58e12",
+      "run215.py": "2a0eb9bb5c173d963896856d44fd40adb5d78533420df689754c7bae48abc5f3",
+      "run216.py": "7a9bc928c29516707667cfb741690806608d0416209283f327ca176de5c7ad85",
+      "run217.py": "2553ced31d0d557bbc7a8ba95de591187803706f2adedf5916a48323b450ae90",
+      "runtime214.py": "580a3ae22a049fb7b7a7dbd24c7fed5fa90c77de22fc16261d6708e181b20482",
+      "scenes214.py": "c675bce3af439e289e7ce57f803df27477893ef25c1abedb1e39e97a241299a7",
+      "scenes217.py": "0340362062f89f158dc81a32e9dd8946d6b181c77c8e29549042e15893207d25",
+      "scope217.py": "c8e3c60e1e7f49c75a64741c642c9a9a001fdc979b1655912e3f84afe7e5b438",
+      "sdk/lock-py312.txt": "52d0ac68f8f2831e551a2dfc213cdc4c88918339d016cdaa29202608d6a8da51",
+      "sdk/package-lock.json": "911800f78fe769af649577591a5d553e337c47186b156ca7346ce8cfe61a973e",
+      "sdk/package.json": "df8e5c258a4856c1922d0999ddd4983e71e31d737eee61d07721bc9996690c0b",
+      "sdk/requirements.txt": "a6a1fc9a69b4a7a385e12c48035c9fa06cc3bfce7a389b6abe45ed7b7974fa8c",
+      "shift216.py": "559e85db63f1d7ed2508a04eb07ec2ccb29f855bf785fdd46dd0be8a42d4c3f9",
+      "social214.py": "255fa73661126d43707fb39c1ed64096b1844d6b86b5c135d20c36fa2f23f6e2",
+      "stress216.py": "109541a93428c94d72046ad15702dcae5b4e8d0a6302caf07670aac265626e43",
+      "test_attribution217.py": "00b29573e112963be8ff63b47ca7bd2dbd7c857eb6b051cba460587a06cd9c71",
+      "test_audit217.py": "852ce92203f3f98b67c95737f290b475fc35614e4d381310ede1d31b23c10ffd",
+      "test_benefit217.py": "1931a36d2e5b3e35d120b2a63ca41a3053f183e2d8adc4790d148bd7dbf953d4",
+      "test_compat217.py": "8f56b1d788285ee2f1fa8e917d78509324909997bf06b0e4759d638553183567",
+      "test_control216.py": "5f24311887ecac5c7d82e971989975c5450e7f4114087936540207e80c2cdd55",
+      "test_execution217.py": "6944bdcf9b5aca0f3bc44985e585cb7aaf1a79524f768dc1c76b6904387c0273",
+      "test_followup216.py": "b923084d62686f319ba24c24f1a288d83e086130a4da6ae2c61084bba472b3b2",
+      "test_graph_cuts215.py": "52c331cc9a5e325c274b5e15608d37539a20b57da0b29737d78c861794ca9a2c",
+      "test_kernel215.py": "e3e6864186f745c38a4d79439a8d4b185f989c3c43fde2737a97d6c384dbb0fe",
+      "test_letta215.py": "47b3f8e8406a5cc6b687fd7d116b564c606d7f501049b3eda37c5d5ebb6c79ce",
+      "test_memory215.py": "5bd46b189dab7318a7bd2a77b458101dbba331bf1ed3675bff0ce29bd917227b",
+      "test_rival216.py": "fc02c772116ea6021d3b4b8a639a7b741e3d8081cc3df83f28fa7705e212675f",
+      "test_rival217.py": "0d22946cf64976e28cbd4965393c9e9fbf747d51e6a96ab226ab8a48c5491113",
+      "test_shift216.py": "17bac4a012d0d92b9dff2d94aa1a638d086265104484e1d4f36ce3ed49a256bc",
+      "test_trust214.py": "d75b5f0c893cf00584797d7dcfa7b945af20443a53fd0505649cd01b66fc9c55",
+      "test_utility216.py": "f0ea2f7b5ebfd4a191674d1550d3a58d361a69112643b36c520d582acea6cc3b",
+      "test_world214.py": "5523bc40d05c1b805b4678f919548aa31c1832d699fc128defe8b3a888e83239",
+      "trust214.py": "269d0e950fa5f8472a5d42b1c2e55750b5e9297fecb6f5c0c2d5b1fd0c56c2c1",
+      "utility216.py": "8723949701bf17d4273ee85cc62790093e57f04721ef8d7cf502c238c36520cd",
+      "value217.py": "fc70dd3df88f4195fc39f925d09146f9d98719a5692182be51d2b824564910a8",
+      "vendor/letta215/LICENSE": "036e78b9d7dd33ae5b378fdda973b4aad7901c8d8371a0ae40fae1f6659a89d0",
+      "vendor/letta215/ORIGIN.md": "d0f5509728266d1e9a25d88b6976dbdd2fdbe60b920791eac4e05c35befb9e58",
+      "vendor/letta215/bounded-process.ts": "6727515c5a64c6e94818a1ea62743b48542eac2f751b8f43528ab28b55b27013",
+      "vendor/letta215/frontmatter.ts": "ce5940a70851c7b6cc59ecc067aa97e44b310948c098f4d3d97d6e9b7ef31f87",
+      "vendor/letta215/memory-constraints.ts": "3b9d715e245626e5a8b9d381e832f9cdf78ed22d61673df8268f29d4f59505f5",
+      "vendor/letta215/memory-format.ts": "d06c0d5eb4a206ac35a2f673910782ef3c846155405aa443d315dbaf3ef77a47",
+      "vendor/letta215/memory-frontmatter.ts": "f8ba9e15b4880ebe927fcca796965aef724318876026ea1763308ab520a5dad9",
+      "vendor/letta215/system-prompt-compilation.ts": "9b2b5569ed429fde65afafde5247778c9028c103d620bedfafa0e25634273eab",
+      "vendor/mem0/LICENSE": "0bbcbe931c353293a2fafce08326181dfeea0e568c566afd4ce8337a70f5e219",
+      "vendor/mem0/ORIGIN.md": "a617a5293e974a994f6699241fc410983577e6ab668ce6fef9fbdeb810d7de71",
+      "vendor/mem0/scoring.py": "9a4313fda723ad05cb52278e9ef0b9b5792b71fb3b41ba6318410121022e4527",
+      "world213.py": "38ea925148e9baddb0e2773702c698123eee4a8f689b788bc9fdb04825380d5e",
+      "world214.py": "bf0df61108e2fbf2ca633edd42d7349babeb3faefe8ad08b992a17db04b3ded8"
+    }
+  },
+  {
+    "commit": "d737f3c009b5d8e6228614601dae018caa4e24cc",
+    "files": {
+      "audit_plan218.md": "abe76e3c384f22e4ef633e9ddbecb875cb0e90462163998d53a66c13e7d8f6d1"
+    }
+  },
+  {
+    "commit": "9876aad66e79ce09ad660fa88ea3daa4c0e0ecb3",
+    "files": {
+      "plan218.md": "bfceb82c4b9c9fd747b07e5288fa64c87b68732d8a5ae0e1bd5de60e6f11dc76"
+    }
+  },
+  {
+    "commit": "e9d0ba8bc15d257cf1d76122c6e3e9e91cf9ec65",
+    "files": {
+      "rival218.py": "d6d4867e0fcca9a54f83ec8e2da6f277ce58bcdd61ccf3b4f11d017a58e7f506",
+      "test_rival218.py": "0f1e0ad0cc8180bf303d67eb690c7e8bcb8d03a1b6e22c6e8b327d7fe8338ff0"
+    }
+  },
+  {
+    "commit": "d88a2485d193556e3e561e0c717ee0d2e0333c0f",
+    "files": {
+      "bound218.py": "a9af1eceb815f450fcde6854a7f50774e0c9def47555a759b6d2b2b034c9b1e7",
+      "test_bound218.py": "a8ed59ab57960d254b37427715badb2ce86ed3ea41956372f571565b4ccbe41c"
+    }
+  },
+  {
+    "commit": "54ba894e993ab27090b29ef40b86c9cabb24a150",
+    "files": {
+      "audit218.py": "0fd8e477a2000cafe2d695b4a9d26dc0931e928ba6a6cf148d6ac779e2bc47f8",
+      "test_audit218.py": "2f58e2a986c067431e5077691c52466e8d1066025340f1934786dfd826e813b1"
+    }
+  },
+  {
+    "commit": "d0e2ae7322687150d97cc032a507b15b8babb220",
+    "files": {
+      "tune218.py": "4980d454c7f00264b19a925176f3e595214638bb7d9513158a0f12545e00380c"
+    }
+  },
+  {
+    "commit": "93c01b15a0425725fd61e00e3fecb0a8f2ca8505",
+    "files": {
+      "delay_plan218.md": "56ff86b262363cffe503d5bbf6d278f951e6d9562fc33c22e297f5f726a3e34e"
+    }
+  },
+  {
+    "commit": "554dac1cc2ddd61c91fb586e8484581b76229025",
+    "files": {
+      "foresight218.py": "1bd9513fda7f006fd177ef506a17b16329281c250d0e6c3574e8e67bd4a20684",
+      "mind218.py": "9e64a54259e51870d4d894efbf32ba6a3b500793bc83b89f3985fe21cd52ca09",
+      "test_causal218.py": "55138326dfe57f01617ffa0b92f724323459358b63e382adc7d18ec72b362cd1"
+    }
+  },
+  {
+    "commit": "a59a27defebbaa29899e90d46bdf2a4d25e78b20",
+    "files": {
+      "continuity218.py": "f9a1fa1285e89c48775616f46f31272741cdb292263f12b7b244f093249b15f1",
+      "journal215.py": "17f2c376721ff582a2d4f6b1987c64710ba68719b6537b9718ebbd157e99f09a",
+      "kernel218.py": "dc9c926825b78164e30953c96e67c58c17d00d1d22fd2962b94c5b58b676cd57",
+      "long218.py": "c0ba49c8614b2cc5051d90a0a03dbd8ab00858555e06ffb7e903b1a60c6ccafb",
+      "run218.py": "7ee11daa49d13d89856fccbbad9ff84caf16f35e4cd1c5c2c3256b0d77e67e2e",
+      "state215.py": "51b7e3f8cea9756d4b786c3cf446e75c433b3f6b03781cdab248f6d5e6ccfdf0",
+      "test_runtime218.py": "bfa7e81e943bd017b4afe7f9c89023805b17dfef6604e743c7d68fcd843f7d56"
+    }
+  },
+  {
+    "commit": "60c102c5fe50007b33f9bb6189ed10fc10ce3ac1",
+    "files": {
+      "bench218.py": "3e4b51923bb76e7171b42e944ec767a30229ce69557836f9068138e5c454bb85"
+    }
+  },
+  {
+    "commit": "96dea6de8cc6b10660d55983cac6ef9d4802c785",
+    "files": {
+      "test_value218.py": "26a76035aed461d22570b4fe8f928415efff5f689ca39644cda9335571d50bcf",
+      "value218.py": "b791e8b455428f51a7ba0e97704b4b17e96c0f153ab38aee28cf9c2cd2b7caca"
+    }
+  },
+  {
+    "commit": "1cc6336fe5e06469ba4ec907779910ccafcf04e5",
+    "files": {
+      "delay218.py": "305dd7aa14912d826498ddb757abdbc05d58ef06f80dd6ef53059cf4d54b161c",
+      "test_delay218.py": "a63fc341d69e03c56f979bcee192120a4a8c9e3cef5436513f3e162f2a44e75f"
+    }
+  },
+  {
+    "commit": "f14693012724dfb471765a29c8307e9a586992b4",
+    "files": {
+      "build218.py": "d31bed68d3f2e9f64c505f5bb66d22d05d4172a2b402eb262a91b936e0ad721e",
+      "cost218.py": "55b6093e749eecc9c7f0a87897c1c19b1fd4008efc04058634cfdac021616fa8"
+    }
+  },
+  {
+    "commit": "6dc6f0a267de560b7035de176fbf384ac6b3fb4d",
+    "files": {
+      "scope_plan218.md": "c9f849c8ae8e4a38267cf65df2f824cb1358e982dfb89d4034bc206d7205f7fb"
+    }
+  },
+  {
+    "commit": "efa654f527d657927c7e0cf49ed3673d15247a12",
+    "files": {
+      "census218.py": "3408facf177799d57c941077102d808e7f322a417a184cce1d25013312725c6d",
+      "ledger218.py": "4ac79bd2a1f48aa2be504aca08673885caf9216fc108b4411eb57383e220dae6",
+      "test_ledger218.py": "cf0b74fbd8ca94c900bc0b5a56cc00ce6f27320357d2cb92daf6b6dce9d58a64"
+    }
+  },
+  {
+    "commit": "ff57e108fd4ee0fce063088af075751365ba9c3e",
+    "files": {
+      "check218.py": "0311c6ecb271e5b1ba0e6e65f2121fa621f34082eaadf06f98c67e42fa6808bf"
+    }
+  },
+  {
+    "commit": "9b154d8b50cb2f43d7a68db38de6d0c10aa50394",
+    "files": {
+      "scope_study218.py": "36dbdbda275f3be7dedfffcc48fb67b543fd43e8d1bae6d1926a6736ff3dd8d2"
+    }
+  },
+  {
+    "commit": "07c963d40dc0f77ac0e05795c023d82da90bf284",
+    "files": {
+      "limit_plan218.md": "3dff3af3a52dd09c062453e3715a73838968c051bd1b0bc948b39e2476fffeec"
+    }
+  },
+  {
+    "commit": "3a42ae1ffbd8af3c11e8cb82b6833e66eda58cdd",
+    "files": {
+      "limit218.py": "2e147070c7804ff3899651c96a99a17d07df3eaed9855e893a56508c934c090c",
+      "test_limit218.py": "7b1179d83cc34fdd310d76298707c0f19e9921a0a4136ab5300bfe742ecf410b"
+    }
+  },
+  {
+    "commit": "a6dd36da507de7b94489bcf536f35ec79794ff88",
+    "files": {
+      "inspect218.py": "0c08aaf1b9fa8060a5c8ec7007e911bf71482b1817e0d1ef64507bc2414588b3"
+    }
+  },
+  {
+    "commit": "b0c7cd034875dd23a875099506a41bff43185ba5",
+    "files": {
+      "test_preservation218.py": "dbbba018d0308d6b10a369008606daec218bfe5c0a10469f42f972aecbbb1d8a"
+    }
+  },
+  {
+    "commit": "ed1280ecee4a490a6e9742be80256ee1a5d268d5",
+    "files": {
+      "bridge_plan218.md": "d14ed26ef84dfc4e74289e8219e2ac69ad86d65f7073da45cf84d145f7132d44"
+    }
+  },
+  {
+    "commit": "c47cf3bc1edab05aa3418be5a189d94c7e1d1075",
+    "files": {
+      "bridge218.py": "bbad0195af3af226f5c07792d1606cc4f91e0aec30da5441ed669b7e2ae130f7",
+      "test_bridge218.py": "dfbc17437ea5f5500d3c3962508432e379521e6437f2d6a940dbd2c96265fd16"
+    }
+  },
+  {
+    "commit": "869feaa68b57f94cce38984cefaac3f628b0442c",
+    "files": {
+      "quota_plan218.md": "5f0a2531abf06ecbf1bcd4132b94b0248af5609539b6bafb2ef33729c739131f"
+    }
+  },
+  {
+    "commit": "726453ff520f105bdd5f8fd4757ccea27747131a",
+    "files": {
+      "repeat_plan218.md": "23ada82bb125501769240005f3b8911e4f773993b9d021355e99d9e8dd1c820e"
+    }
+  },
+  {
+    "commit": "39fb9e91506c88d082329ccffae52b1af342e3b7",
+    "files": {
+      "repeat218.py": "577978a3fe4efa6a896bab84497601a9f004e7df08f40a3562116ad2b32c0fb8",
+      "test_repeat218.py": "8bd493f520a75d80c97c540eaa9a5deee34dfde03a004710aad23f7865b6b0bb"
+    }
+  },
+  {
+    "commit": "cd9a9ff1f6a096f7f9136a5b97a86d587a69ca6c",
+    "files": {
+      "quota218.py": "a75f49421a09cb60c667275b09dad7ae3e8e9c2b80c5c3af4d2ede8a2839248f",
+      "test_quota218.py": "898b027435d7550cebfacbab54bb199b80bfa0dce671efd6cd00268b9bcd60a5"
+    }
+  },
+  {
+    "commit": "f1fbfb3fd39a6943c7bdf283e378ab0ed4a489e5",
+    "files": {
+      "frontier218.py": "6040708e189aa62c8206dd4eab26c5f6afbec0f2ddbc700cdc4fcb45d5c4c395"
+    }
+  },
+  {
+    "commit": "289e544e81682678673fe0c32337645feb541a11",
+    "files": {
+      "reserve_plan218.md": "6e2416f044dde930454fce2dd955bb6330e931f45cbb6a78a62d7abc1bff3941"
+    }
+  },
+  {
+    "commit": "5e31d2b8ab19d6b9b3205f8a1c8dc27ad374452f",
+    "files": {
+      "reserve218.py": "c4b27da003d3c0fb324cd2b181e63dfb56f4454d8d7ad1b7b916949487275b8c",
+      "test_reserve218.py": "dd8e0a53a30b64c1911e9d238e81ad06103336fa5a4bd48e23c94a36eb3692d0"
+    }
+  },
+  {
+    "commit": "69827df0c126adf030e96005f8558371286ed1d8",
+    "files": {
+      "verify218.py": "e503da6a7af62eef0e2fc1be419b633f2411f5487aa453eb385ee57570972321"
+    }
+  }
+]

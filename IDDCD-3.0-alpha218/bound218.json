@@ -1,0 +1,358 @@
+{
+  "B_upside_over_waiting_by_shadow_price": {
+    "0": {
+      "0": "1/4",
+      "1": "-3/4",
+      "2": "1/8",
+      "3": "-1/8",
+      "never": "0"
+    },
+    "1/2": {
+      "0": "-1/4",
+      "1": "-5/4",
+      "2": "0",
+      "3": "-1/4",
+      "never": "0"
+    },
+    "1/3": {
+      "0": "-1/12",
+      "1": "-13/12",
+      "2": "1/24",
+      "3": "-5/24",
+      "never": "0"
+    },
+    "1/6": {
+      "0": "1/12",
+      "1": "-11/12",
+      "2": "1/12",
+      "3": "-1/6",
+      "never": "0"
+    },
+    "2": {
+      "0": "-7/4",
+      "1": "-11/4",
+      "2": "-3/8",
+      "3": "-5/8",
+      "never": "0"
+    }
+  },
+  "cases": {
+    "A": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "11/4",
+      "first_delays": [
+        [
+          1
+        ]
+      ],
+      "fixed": {
+        "0": "5/2",
+        "1": "11/4",
+        "2": "9/4",
+        "3": "7/4",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 3,
+      "plans": 5
+    },
+    "B": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "5/2",
+      "first_delays": [
+        [
+          0
+        ]
+      ],
+      "fixed": {
+        "0": "5/2",
+        "1": "3/2",
+        "2": "19/8",
+        "3": "17/8",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 2,
+      "plans": 5
+    },
+    "B_dear": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "9/4",
+      "first_delays": [
+        [
+          null
+        ]
+      ],
+      "fixed": {
+        "0": "3/2",
+        "1": "1/2",
+        "2": "17/8",
+        "3": "15/8",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 2,
+      "plans": 5
+    },
+    "B_slow_same_total": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "9/4",
+      "first_delays": [
+        [
+          null
+        ]
+      ],
+      "fixed": {
+        "0": "3/2",
+        "1": "1/2",
+        "2": "17/8",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 2,
+      "plans": 4
+    },
+    "B_then_C_0": {
+      "best_fixed_gap": "0",
+      "credits": 0,
+      "dynamic": "11/4",
+      "fixed": {
+        "0": "11/4",
+        "1": "11/4",
+        "2": "11/4",
+        "3": "11/4",
+        "never": "11/4"
+      },
+      "paths": 4,
+      "plans": 1
+    },
+    "B_then_C_1": {
+      "best_fixed_gap": "7/4",
+      "credits": 1,
+      "dynamic": "19/4",
+      "first_delays": [
+        [
+          null
+        ]
+      ],
+      "fixed": {
+        "0": "3",
+        "1": "2",
+        "2": "23/8",
+        "3": "15/8",
+        "never": "11/4"
+      },
+      "next_credit_value": "2",
+      "paths": 4,
+      "plans": 25
+    },
+    "B_then_C_2": {
+      "best_fixed_gap": "0",
+      "credits": 2,
+      "dynamic": "5",
+      "first_delays": [
+        [
+          0
+        ]
+      ],
+      "fixed": {
+        "0": "5",
+        "1": "3",
+        "2": "23/8",
+        "3": "13/8",
+        "never": "11/4"
+      },
+      "next_credit_value": "0",
+      "paths": 4,
+      "plans": 125
+    },
+    "C": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "5/2",
+      "first_delays": [
+        [
+          0
+        ]
+      ],
+      "fixed": {
+        "0": "5/2",
+        "1": "3/2",
+        "2": "1/2",
+        "3": "-1/2",
+        "never": "1/2"
+      },
+      "next_credit_value": "0",
+      "paths": 2,
+      "plans": 5
+    },
+    "announced_AB_then_BC": {
+      "best_fixed_gap": "7/8",
+      "credits": 1,
+      "dynamic": "19/4",
+      "first_delays": [
+        [
+          null
+        ],
+        [
+          null
+        ]
+      ],
+      "fixed": {
+        "0": "31/8",
+        "1": "113/32",
+        "2": "477/128",
+        "3": "379/128",
+        "never": "29/8"
+      },
+      "next_credit_value": "9/8",
+      "paths": 20,
+      "plans": 625
+    },
+    "announced_A_or_B": {
+      "best_fixed_gap": "1/8",
+      "credits": 1,
+      "dynamic": "21/8",
+      "first_delays": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "fixed": {
+        "0": "5/2",
+        "1": "17/8",
+        "2": "37/16",
+        "3": "31/16",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 5,
+      "plans": 25
+    },
+    "hidden_A_or_B": {
+      "best_fixed_gap": "0",
+      "credits": 1,
+      "dynamic": "5/2",
+      "first_delays": [
+        [
+          0
+        ]
+      ],
+      "fixed": {
+        "0": "5/2",
+        "1": "17/8",
+        "2": "37/16",
+        "3": "31/16",
+        "never": "9/4"
+      },
+      "next_credit_value": "0",
+      "paths": 4,
+      "plans": 5
+    }
+  },
+  "exhaustive": {
+    "plans": 1890,
+    "single_windows": 420
+  },
+  "format": "Fractions as exact strings. Delays count waits. null means never.",
+  "horizon": 4,
+  "parameters": {
+    "A": {
+      "by_deadline": "3/4",
+      "cost": "3/2",
+      "fee": "1/2",
+      "lag": 1,
+      "lost_per_tick": "1",
+      "mean_if_arrived": "2",
+      "weights": [
+        2,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "B": {
+      "by_deadline": "3/4",
+      "cost": "3/2",
+      "fee": "1/2",
+      "lag": 1,
+      "lost_per_tick": "1",
+      "mean_if_arrived": "2",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    "B_dear": {
+      "by_deadline": "3/4",
+      "cost": "5/2",
+      "fee": "1/2",
+      "lag": 1,
+      "lost_per_tick": "2",
+      "mean_if_arrived": "2",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    "B_slow_same_total": {
+      "by_deadline": "3/4",
+      "cost": "3/2",
+      "fee": "1/2",
+      "lag": 2,
+      "lost_per_tick": "1/2",
+      "mean_if_arrived": "2",
+      "weights": [
+        0,
+        3,
+        0,
+        0,
+        1
+      ]
+    },
+    "C": {
+      "by_deadline": "1/2",
+      "cost": "3/2",
+      "fee": "1/2",
+      "lag": 1,
+      "lost_per_tick": "1",
+      "mean_if_arrived": "4",
+      "weights": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "hidden_A_or_B": {
+      "by_deadline": "3/4",
+      "cost": "3/2",
+      "fee": "1/2",
+      "lag": 1,
+      "lost_per_tick": "1",
+      "mean_if_arrived": "2",
+      "weights": [
+        2,
+        3,
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

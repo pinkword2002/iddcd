@@ -1,0 +1,748 @@
+{
+  "pairs": 3079,
+  "same": 2175,
+  "source_sha256": "f75562dfafef71e0cd34453c9a707b6f9c7e5844bf900464dd2b9f13529e74b9",
+  "times": {
+    "12": {
+      "by_scene": {
+        "outage": {
+          "earlier_correct_but_costly": 3,
+          "example": {
+            "chosen": false,
+            "deadline": 2,
+            "delta": -0.019045819441318446,
+            "launch": {
+              "12": {
+                "correct": 1,
+                "error": 0.03882065503908722,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.8398545521681955,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.5960606335896945,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "off": 9,
+            "on": 3,
+            "same": false,
+            "scene": "outage",
+            "seed": 2182004,
+            "skip": {
+              "12": {
+                "correct": 0,
+                "error": 0.3744095408767947,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.6048374597486768,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.5960606335896945,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "start": 529
+          },
+          "gained": 33,
+          "launch": {
+            "correct": 522,
+            "error": 0.1611115659563867,
+            "unknown": 155,
+            "wrong": 299
+          },
+          "lost": 39,
+          "n": 976,
+          "skip": {
+            "correct": 528,
+            "error": 0.1552149987560931,
+            "unknown": 155,
+            "wrong": 293
+          }
+        },
+        "patch": {
+          "earlier_correct_but_costly": 9,
+          "example": {
+            "chosen": false,
+            "deadline": 2,
+            "delta": -0.038446552452086835,
+            "launch": {
+              "12": {
+                "correct": 1,
+                "error": 0.027183646423942897,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.8734583363763405,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.7194726950070286,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "off": 7,
+            "on": 3,
+            "same": false,
+            "scene": "patch",
+            "seed": 2182000,
+            "skip": {
+              "12": {
+                "correct": 0,
+                "error": 0.45846943907317805,
+                "label": "unknown",
+                "truth": "local",
+                "unknown": 1
+              },
+              "4": {
+                "correct": 1,
+                "error": 0.015244111834473283,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.7194726950070286,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "start": 819
+          },
+          "gained": 62,
+          "launch": {
+            "correct": 1332,
+            "error": 0.15529071010233936,
+            "unknown": 290,
+            "wrong": 481
+          },
+          "lost": 66,
+          "n": 2103,
+          "skip": {
+            "correct": 1336,
+            "error": 0.15358486683764952,
+            "unknown": 291,
+            "wrong": 476
+          }
+        }
+      },
+      "overall": {
+        "earlier_correct_but_costly": 12,
+        "example": {
+          "chosen": false,
+          "deadline": 2,
+          "delta": -0.038446552452086835,
+          "launch": {
+            "12": {
+              "correct": 1,
+              "error": 0.027183646423942897,
+              "label": "local",
+              "truth": "local",
+              "unknown": 0
+            },
+            "4": {
+              "correct": 0,
+              "error": 0.8734583363763405,
+              "label": "global",
+              "truth": "local",
+              "unknown": 0
+            },
+            "deadline": {
+              "correct": 0,
+              "error": 0.7194726950070286,
+              "label": "global",
+              "truth": "local",
+              "unknown": 0
+            }
+          },
+          "off": 7,
+          "on": 3,
+          "same": false,
+          "scene": "patch",
+          "seed": 2182000,
+          "skip": {
+            "12": {
+              "correct": 0,
+              "error": 0.45846943907317805,
+              "label": "unknown",
+              "truth": "local",
+              "unknown": 1
+            },
+            "4": {
+              "correct": 1,
+              "error": 0.015244111834473283,
+              "label": "local",
+              "truth": "local",
+              "unknown": 0
+            },
+            "deadline": {
+              "correct": 0,
+              "error": 0.7194726950070286,
+              "label": "global",
+              "truth": "local",
+              "unknown": 0
+            }
+          },
+          "start": 819
+        },
+        "gained": 95,
+        "launch": {
+          "correct": 1854,
+          "error": 0.15713584011648363,
+          "unknown": 445,
+          "wrong": 780
+        },
+        "lost": 105,
+        "n": 3079,
+        "skip": {
+          "correct": 1864,
+          "error": 0.15410159589006944,
+          "unknown": 446,
+          "wrong": 769
+        }
+      },
+      "tests": {
+        "correct": {
+          "interval": [
+            -0.015179265043384765,
+            0.008782403954488472
+          ],
+          "mean": -0.003247807729782397,
+          "passed": false
+        },
+        "error": {
+          "interval": [
+            -0.009737842821627828,
+            0.0035336182572089396
+          ],
+          "mean": -0.0030342442264141923,
+          "passed": false
+        }
+      }
+    },
+    "4": {
+      "by_scene": {
+        "outage": {
+          "earlier_correct_but_costly": 2,
+          "example": {
+            "chosen": false,
+            "deadline": 6,
+            "delta": -0.02759561932468002,
+            "launch": {
+              "12": {
+                "correct": 0,
+                "error": 0.7354365406377606,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 1,
+                "error": 0.010239129141428356,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 1,
+                "error": 0.09224966680321556,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "off": 6,
+            "on": 2,
+            "same": false,
+            "scene": "outage",
+            "seed": 2182026,
+            "skip": {
+              "12": {
+                "correct": 1,
+                "error": 0.003610405529133571,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.6101832536661287,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 1,
+                "error": 0.007413990791924966,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "start": 803
+          },
+          "gained": 69,
+          "launch": {
+            "correct": 533,
+            "error": 0.19621849608241926,
+            "unknown": 266,
+            "wrong": 177
+          },
+          "lost": 21,
+          "n": 976,
+          "skip": {
+            "correct": 485,
+            "error": 0.21452174613021083,
+            "unknown": 282,
+            "wrong": 209
+          }
+        },
+        "patch": {
+          "earlier_correct_but_costly": 6,
+          "example": {
+            "chosen": false,
+            "deadline": 2,
+            "delta": -0.0001751333333334104,
+            "launch": {
+              "12": {
+                "correct": 1,
+                "error": 0.012006924358214993,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 1,
+                "error": 0.02847134387859437,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.1402675150545073,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              }
+            },
+            "off": 5,
+            "on": 3,
+            "same": false,
+            "scene": "patch",
+            "seed": 2182004,
+            "skip": {
+              "12": {
+                "correct": 1,
+                "error": 0.005991347458520781,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.15120707207209588,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.1402675150545073,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              }
+            },
+            "start": 231
+          },
+          "gained": 111,
+          "launch": {
+            "correct": 1214,
+            "error": 0.2017779974246802,
+            "unknown": 545,
+            "wrong": 344
+          },
+          "lost": 53,
+          "n": 2103,
+          "skip": {
+            "correct": 1156,
+            "error": 0.20942874855166593,
+            "unknown": 550,
+            "wrong": 397
+          }
+        }
+      },
+      "overall": {
+        "earlier_correct_but_costly": 8,
+        "example": {
+          "chosen": false,
+          "deadline": 2,
+          "delta": -0.0001751333333334104,
+          "launch": {
+            "12": {
+              "correct": 1,
+              "error": 0.012006924358214993,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            },
+            "4": {
+              "correct": 1,
+              "error": 0.02847134387859437,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            },
+            "deadline": {
+              "correct": 0,
+              "error": 0.1402675150545073,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            }
+          },
+          "off": 5,
+          "on": 3,
+          "same": false,
+          "scene": "patch",
+          "seed": 2182004,
+          "skip": {
+            "12": {
+              "correct": 1,
+              "error": 0.005991347458520781,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            },
+            "4": {
+              "correct": 0,
+              "error": 0.15120707207209588,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            },
+            "deadline": {
+              "correct": 0,
+              "error": 0.1402675150545073,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            }
+          },
+          "start": 231
+        },
+        "gained": 180,
+        "launch": {
+          "correct": 1747,
+          "error": 0.20001571314080663,
+          "unknown": 811,
+          "wrong": 521
+        },
+        "lost": 74,
+        "n": 3079,
+        "skip": {
+          "correct": 1641,
+          "error": 0.21104315765743398,
+          "unknown": 832,
+          "wrong": 606
+        }
+      },
+      "tests": {
+        "correct": {
+          "interval": [
+            0.021306615347367983,
+            0.04808747809478804
+          ],
+          "mean": 0.034426761935693405,
+          "passed": true
+        },
+        "error": {
+          "interval": [
+            0.0025517339868244416,
+            0.019468920342803425
+          ],
+          "mean": 0.011027444516627337,
+          "passed": true
+        }
+      }
+    },
+    "deadline": {
+      "by_scene": {
+        "outage": {
+          "earlier_correct_but_costly": 3,
+          "example": {
+            "chosen": false,
+            "deadline": 2,
+            "delta": -0.027002230738792266,
+            "launch": {
+              "12": {
+                "correct": 0,
+                "error": 0.7354365406377606,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 1,
+                "error": 0.022756921474107933,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 1,
+                "error": 0.015244111834473283,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "off": 4,
+            "on": 2,
+            "same": false,
+            "scene": "outage",
+            "seed": 2182005,
+            "skip": {
+              "12": {
+                "correct": 0,
+                "error": 0.10877075864629465,
+                "label": "unknown",
+                "truth": "local",
+                "unknown": 1
+              },
+              "4": {
+                "correct": 1,
+                "error": 0.015244111834473283,
+                "label": "local",
+                "truth": "local",
+                "unknown": 0
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.6872164812443691,
+                "label": "global",
+                "truth": "local",
+                "unknown": 0
+              }
+            },
+            "start": 875
+          },
+          "gained": 54,
+          "launch": {
+            "correct": 589,
+            "error": 0.191879307300951,
+            "unknown": 185,
+            "wrong": 202
+          },
+          "lost": 24,
+          "n": 976,
+          "skip": {
+            "correct": 559,
+            "error": 0.20995438115718637,
+            "unknown": 185,
+            "wrong": 232
+          }
+        },
+        "patch": {
+          "earlier_correct_but_costly": 8,
+          "example": {
+            "chosen": false,
+            "deadline": 6,
+            "delta": -0.0002807333333333384,
+            "launch": {
+              "12": {
+                "correct": 1,
+                "error": 0.00804597886492106,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.29980304655103496,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              },
+              "deadline": {
+                "correct": 1,
+                "error": 0.034173353904744845,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              }
+            },
+            "off": 4,
+            "on": 3,
+            "same": false,
+            "scene": "patch",
+            "seed": 2182004,
+            "skip": {
+              "12": {
+                "correct": 1,
+                "error": 0.006462705454163147,
+                "label": "global",
+                "truth": "global",
+                "unknown": 0
+              },
+              "4": {
+                "correct": 0,
+                "error": 0.29980304655103496,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              },
+              "deadline": {
+                "correct": 0,
+                "error": 0.24781596413664156,
+                "label": "unknown",
+                "truth": "global",
+                "unknown": 1
+              }
+            },
+            "start": 517
+          },
+          "gained": 90,
+          "launch": {
+            "correct": 1335,
+            "error": 0.17266995153578388,
+            "unknown": 393,
+            "wrong": 375
+          },
+          "lost": 27,
+          "n": 2103,
+          "skip": {
+            "correct": 1272,
+            "error": 0.18963298971609138,
+            "unknown": 407,
+            "wrong": 424
+          }
+        }
+      },
+      "overall": {
+        "earlier_correct_but_costly": 11,
+        "example": {
+          "chosen": false,
+          "deadline": 6,
+          "delta": -0.0002807333333333384,
+          "launch": {
+            "12": {
+              "correct": 1,
+              "error": 0.00804597886492106,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            },
+            "4": {
+              "correct": 0,
+              "error": 0.29980304655103496,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            },
+            "deadline": {
+              "correct": 1,
+              "error": 0.034173353904744845,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            }
+          },
+          "off": 4,
+          "on": 3,
+          "same": false,
+          "scene": "patch",
+          "seed": 2182004,
+          "skip": {
+            "12": {
+              "correct": 1,
+              "error": 0.006462705454163147,
+              "label": "global",
+              "truth": "global",
+              "unknown": 0
+            },
+            "4": {
+              "correct": 0,
+              "error": 0.29980304655103496,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            },
+            "deadline": {
+              "correct": 0,
+              "error": 0.24781596413664156,
+              "label": "unknown",
+              "truth": "global",
+              "unknown": 1
+            }
+          },
+          "start": 517
+        },
+        "gained": 144,
+        "launch": {
+          "correct": 1924,
+          "error": 0.17875904904367707,
+          "unknown": 578,
+          "wrong": 577
+        },
+        "lost": 51,
+        "n": 3079,
+        "skip": {
+          "correct": 1831,
+          "error": 0.19607458700303804,
+          "unknown": 592,
+          "wrong": 656
+        }
+      },
+      "tests": {
+        "correct": {
+          "interval": [
+            0.017065678649799923,
+            0.04309885538066616
+          ],
+          "mean": 0.03020461188697629,
+          "passed": true
+        },
+        "error": {
+          "interval": [
+            0.010463611446931132,
+            0.02447932015822717
+          ],
+          "mean": 0.017315537959360975,
+          "passed": true
+        }
+      }
+    }
+  }
+}

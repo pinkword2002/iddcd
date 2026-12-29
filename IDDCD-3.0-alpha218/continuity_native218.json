@@ -1,0 +1,3638 @@
+{
+  "backend": "native",
+  "cases": [
+    {
+      "absolute_target_idempotent": true,
+      "actions_sha256": "7603de8c10538f0df5f02f6f0643ed0cee8b3abb40e0b4aa79292a8309c8475c",
+      "active": 32,
+      "actor": "study-A",
+      "backend": "native",
+      "blocks": 156,
+      "boundaries": [
+        {
+          "active": 27,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 15,
+            "contrast": 0,
+            "economy": 50
+          },
+          "closed_opportunities": 27,
+          "cut": "before_intent",
+          "detailed_forecasts": 27,
+          "epoch": 7,
+          "first": 27,
+          "focus": [
+            0,
+            2
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.4698000000000003,
+            0.3260000000000002,
+            0.3780000000000002,
+            0.24000000000000007,
+            0.34400000000000014
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 5,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 1,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 27,
+            "offered": {
+              "cross": 3,
+              "recall": 0
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 2,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 5,
+            "authorized": 0,
+            "benefit_cells": 1,
+            "cancelled": 0,
+            "completed": 1,
+            "credit_price": 0.0,
+            "forecast_brier": 0.35284999999999994,
+            "invited": 3,
+            "labels": 2,
+            "missing": 1,
+            "natural": 2,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 1,
+            "pending": 2,
+            "pool_brier": 0.485255444959176,
+            "positive_residual": 1,
+            "price": 0.00927227143081272,
+            "probability_shift": 0.0,
+            "route_brier": 0.35284999999999994
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": {
+            "after": "global",
+            "at": 64,
+            "before": "global",
+            "current": 0.8867234870842398,
+            "failed": true,
+            "prior": 0.8867234870842398,
+            "site": [
+              true,
+              0,
+              5
+            ]
+          },
+          "routes": {
+            "direct": 0,
+            "familiar": 34,
+            "normal": 31
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 64,
+          "switches": 1,
+          "target": 65,
+          "version": "218",
+          "working_tick": 64
+        },
+        {
+          "active": 36,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 119,
+            "contrast": 40,
+            "economy": 121
+          },
+          "closed_opportunities": 100,
+          "cut": "intent",
+          "detailed_forecasts": 176,
+          "epoch": 7,
+          "first": 100,
+          "focus": [
+            0,
+            4
+          ],
+          "graded": 0,
+          "last_effect217": {
+            "chosen": false,
+            "count": 12,
+            "ctx": [
+              "cross",
+              "local",
+              true
+            ],
+            "gamma": 0.013389216051042702,
+            "initial": 0.3027628752221613,
+            "kind": "cross",
+            "m0": -0.00020098597227095758,
+            "m1": -0.009685212559185367,
+            "mass": 5.4310552576,
+            "p": 0.2646275393811755,
+            "p0": 0.2646275393811755,
+            "q": -0.007760124882788113,
+            "reward": -0.017021485767769018,
+            "start": 268,
+            "stop": 279,
+            "total": 3.8374123318791633
+          },
+          "mode": "adaptive218",
+          "needs": [
+            0.9919144736542376,
+            0.0986222536297442,
+            0.2198836475253575,
+            0.1528582640625742,
+            0.2499813884214777
+          ],
+          "phase": "intent",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 22,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 4,
+              "recall": 0
+            },
+            "credited": 17,
+            "deferred": 0,
+            "flips": 1,
+            "judgments": 100,
+            "offered": {
+              "cross": 14,
+              "recall": 4
+            },
+            "pending_check": true,
+            "successful_checks": 1,
+            "unfinished": 1,
+            "verification_moves": 6,
+            "verified": 3,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 3,
+            "arrival_cells": 17,
+            "authorized": 4,
+            "benefit_cells": 6,
+            "cancelled": 0,
+            "completed": 13,
+            "credit_price": 0.0006997469235503857,
+            "forecast_brier": 0.12018250432362887,
+            "invited": 14,
+            "labels": 13,
+            "missing": 2,
+            "natural": 10,
+            "natural_hits": 6,
+            "negative_residual": 6,
+            "ontime": 3,
+            "pending": 1,
+            "pool_brier": 0.18040930775881694,
+            "positive_residual": 7,
+            "price": 0.01287132142519467,
+            "probability_shift": 0.1783678259418061,
+            "route_brier": 0.1678
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 64,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 15,
+            "familiar": 178,
+            "normal": 87
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 279,
+          "switches": 5,
+          "target": 280,
+          "version": "218",
+          "working_tick": 279
+        },
+        {
+          "active": 34,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 9,
+          "by_strategy": {
+            "common": 636,
+            "contrast": 198,
+            "economy": 190
+          },
+          "closed_opportunities": 372,
+          "cut": "effect",
+          "detailed_forecasts": 967,
+          "epoch": 7,
+          "first": 372,
+          "focus": [
+            0,
+            4
+          ],
+          "graded": 8,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            0.35959869215407514,
+            0.7152843349818454,
+            0.6237172610396179,
+            1.0
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 73,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 4,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 19,
+              "recall": 9
+            },
+            "credited": 94,
+            "deferred": 0,
+            "flips": 14,
+            "judgments": 372,
+            "offered": {
+              "cross": 71,
+              "recall": 25
+            },
+            "pending_check": false,
+            "successful_checks": 6,
+            "unfinished": 2,
+            "verification_moves": 24,
+            "verified": 15,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 19,
+            "arrival_cells": 28,
+            "authorized": 19,
+            "benefit_cells": 12,
+            "cancelled": 0,
+            "completed": 69,
+            "credit_price": 0.0043469906909948935,
+            "forecast_brier": 0.055714676771005806,
+            "invited": 71,
+            "labels": 70,
+            "missing": 3,
+            "natural": 51,
+            "natural_hits": 17,
+            "negative_residual": 24,
+            "ontime": 19,
+            "pending": 2,
+            "pool_brier": 0.0935332678639243,
+            "positive_residual": 45,
+            "price": 0.00795184648453711,
+            "probability_shift": 3.057992649860225,
+            "route_brier": 0.10579019607843126
+          },
+          "queries": 3,
+          "rebuilt": false,
+          "recovered_from": 256,
+          "replayed": 24,
+          "reversals": 0,
+          "revision217": {
+            "after": "unknown",
+            "at": 1023,
+            "before": "local",
+            "current": 0.38810986208568893,
+            "failed": true,
+            "prior": 0.16487463851042372,
+            "site": [
+              false,
+              0,
+              5
+            ]
+          },
+          "routes": {
+            "direct": 75,
+            "familiar": 672,
+            "normal": 277
+          },
+          "scheduler": {},
+          "searches": 9,
+          "settled": 1023,
+          "switches": 21,
+          "target": 1024,
+          "version": "218",
+          "working_tick": 1023
+        },
+        {
+          "active": 26,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 59,
+          "by_strategy": {
+            "common": 2837,
+            "contrast": 754,
+            "economy": 505
+          },
+          "closed_opportunities": 1428,
+          "cut": "before_settle",
+          "detailed_forecasts": 3982,
+          "epoch": 7,
+          "first": 1428,
+          "focus": [
+            1,
+            2
+          ],
+          "graded": 47,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.20350995920059595,
+            1.0,
+            1.0,
+            1.0,
+            0.059765207286188615
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            1
+          ],
+          "port_calls": 220,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 9,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 76,
+              "recall": 64
+            },
+            "credited": 367,
+            "deferred": 0,
+            "flips": 44,
+            "judgments": 1428,
+            "offered": {
+              "cross": 256,
+              "recall": 111
+            },
+            "pending_check": false,
+            "successful_checks": 26,
+            "unfinished": 0,
+            "verification_moves": 95,
+            "verified": 67,
+            "withdrawals": 5
+          },
+          "progress218": {
+            "active_labels": 76,
+            "arrival_cells": 35,
+            "authorized": 76,
+            "benefit_cells": 17,
+            "cancelled": 0,
+            "completed": 256,
+            "credit_price": 0.007460442220070836,
+            "forecast_brier": 0.10719196142221929,
+            "invited": 256,
+            "labels": 256,
+            "missing": 13,
+            "natural": 180,
+            "natural_hits": 68,
+            "negative_residual": 113,
+            "ontime": 60,
+            "pending": 0,
+            "pool_brier": 0.1348489750816732,
+            "positive_residual": 143,
+            "price": 0.006767664710516676,
+            "probability_shift": 17.336609433530793,
+            "route_brier": 0.12248513888888887
+          },
+          "queries": 4,
+          "rebuilt": false,
+          "recovered_from": 960,
+          "replayed": 64,
+          "reversals": 10,
+          "revision217": null,
+          "routes": {
+            "direct": 276,
+            "familiar": 2900,
+            "normal": 920
+          },
+          "scheduler": {},
+          "searches": 64,
+          "settled": 4095,
+          "switches": 64,
+          "target": 4096,
+          "version": "218",
+          "working_tick": 4096
+        },
+        {
+          "active": 34,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 143,
+          "by_strategy": {
+            "common": 5613,
+            "contrast": 1482,
+            "economy": 1097
+          },
+          "closed_opportunities": 2889,
+          "cut": "settled",
+          "detailed_forecasts": 7967,
+          "epoch": 7,
+          "first": 2889,
+          "focus": [
+            0,
+            2
+          ],
+          "graded": 130,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.23793359885755874,
+            0.1006601432702472,
+            0.0,
+            0.1096298629934964,
+            0.021233258900712024
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            0
+          ],
+          "port_calls": 530,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 19,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 159,
+              "recall": 159
+            },
+            "credited": 781,
+            "deferred": 0,
+            "flips": 91,
+            "judgments": 2889,
+            "offered": {
+              "cross": 539,
+              "recall": 243
+            },
+            "pending_check": false,
+            "successful_checks": 53,
+            "unfinished": 1,
+            "verification_moves": 197,
+            "verified": 140,
+            "withdrawals": 6
+          },
+          "progress218": {
+            "active_labels": 159,
+            "arrival_cells": 36,
+            "authorized": 159,
+            "benefit_cells": 19,
+            "cancelled": 0,
+            "completed": 539,
+            "credit_price": 0.002610324535677705,
+            "forecast_brier": 0.11705109726086271,
+            "invited": 539,
+            "labels": 539,
+            "missing": 34,
+            "natural": 380,
+            "natural_hits": 157,
+            "negative_residual": 238,
+            "ontime": 138,
+            "pending": 0,
+            "pool_brier": 0.14511638194963397,
+            "positive_residual": 301,
+            "price": 0.02150866733177952,
+            "probability_shift": 45.51719054790134,
+            "route_brier": 0.13088927631578964
+          },
+          "queries": 7,
+          "rebuilt": false,
+          "recovered_from": 4032,
+          "replayed": 64,
+          "reversals": 20,
+          "revision217": {
+            "after": "clear",
+            "at": 8192,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              true,
+              1,
+              3
+            ]
+          },
+          "routes": {
+            "direct": 691,
+            "familiar": 5743,
+            "normal": 1758
+          },
+          "scheduler": {},
+          "searches": 159,
+          "settled": 8192,
+          "switches": 121,
+          "target": 8192,
+          "version": "218",
+          "working_tick": 8192
+        },
+        {
+          "active": 32,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 156,
+          "by_strategy": {
+            "common": 6763,
+            "contrast": 1735,
+            "economy": 1502
+          },
+          "closed_opportunities": 3536,
+          "detailed_forecasts": 9614,
+          "epoch": 7,
+          "first": 3536,
+          "focus": [
+            1,
+            2
+          ],
+          "graded": 141,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.10882209385394878,
+            0.18562563789534378,
+            0.1579088433981179,
+            0.04457237754721177,
+            0.014323541106399601
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 670,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 22,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 177,
+              "recall": 172
+            },
+            "credited": 951,
+            "deferred": 0,
+            "flips": 112,
+            "judgments": 3536,
+            "offered": {
+              "cross": 654,
+              "recall": 297
+            },
+            "pending_check": false,
+            "successful_checks": 56,
+            "unfinished": 0,
+            "verification_moves": 216,
+            "verified": 155,
+            "withdrawals": 6
+          },
+          "progress218": {
+            "active_labels": 177,
+            "arrival_cells": 36,
+            "authorized": 177,
+            "benefit_cells": 19,
+            "cancelled": 0,
+            "completed": 654,
+            "credit_price": 0.0005719254729441576,
+            "forecast_brier": 0.1135827575072584,
+            "invited": 654,
+            "labels": 654,
+            "missing": 44,
+            "natural": 477,
+            "natural_hits": 198,
+            "negative_residual": 293,
+            "ontime": 172,
+            "pending": 0,
+            "pool_brier": 0.14409277647449234,
+            "positive_residual": 361,
+            "price": 0.023816691747527267,
+            "probability_shift": 53.4004798374998,
+            "route_brier": 0.12905686582809248
+          },
+          "queries": 7,
+          "rebuilt": false,
+          "recovered_from": 8192,
+          "replayed": 0,
+          "reversals": 22,
+          "revision217": null,
+          "routes": {
+            "direct": 882,
+            "familiar": 7021,
+            "normal": 2097
+          },
+          "scheduler": {},
+          "searches": 172,
+          "settled": 10000,
+          "switches": 145,
+          "version": "218",
+          "working_tick": 10000
+        }
+      ],
+      "distinct_keys": 10000,
+      "effect_receipts": 10000,
+      "epoch": 7,
+      "fee": 48.10425200000331,
+      "interruptions": 5,
+      "memory_calls": 172,
+      "memory_peak_bound": 64,
+      "mode": "adaptive218",
+      "paired": 3536,
+      "policies": {
+        "common": 6763,
+        "contrast": 1735,
+        "economy": 1502
+      },
+      "progress217": {
+        "abandoned": 22,
+        "cancelled": 0,
+        "chosen": {
+          "cross": 177,
+          "recall": 172
+        },
+        "credited": 951,
+        "deferred": 0,
+        "flips": 112,
+        "judgments": 3536,
+        "offered": {
+          "cross": 654,
+          "recall": 297
+        },
+        "pending_check": false,
+        "successful_checks": 56,
+        "unfinished": 0,
+        "verification_moves": 216,
+        "verified": 155,
+        "withdrawals": 6
+      },
+      "progress218": {
+        "active_labels": 177,
+        "arrival_cells": 36,
+        "authorized": 177,
+        "benefit_cells": 19,
+        "cancelled": 0,
+        "completed": 654,
+        "credit_price": 0.0005719254729441576,
+        "forecast_brier": 0.1135827575072584,
+        "invited": 654,
+        "labels": 654,
+        "missing": 44,
+        "natural": 477,
+        "natural_hits": 198,
+        "negative_residual": 293,
+        "ontime": 172,
+        "pending": 0,
+        "pool_brier": 0.14409277647449234,
+        "positive_residual": 361,
+        "price": 0.023816691747527267,
+        "probability_shift": 53.4004798374998,
+        "route_brier": 0.12905686582809248
+      },
+      "queries": 7,
+      "referenced": 685,
+      "routes": {
+        "direct": 882,
+        "familiar": 7021,
+        "normal": 2097
+      },
+      "scene": "patch",
+      "scored": 141,
+      "seed": 2184121,
+      "six_views_checked": 10000,
+      "state_sha256": "ed8b44e3e9b447a6defa5eca1a5436943247bf3904fec1cf696b0b110d59dccb",
+      "steps": 10000,
+      "switches": 145,
+      "trace218_sha256": "6c377535aa31f88a9430d5f1f7f772e272f39f47f66a01e4b93d676a1e3ff786",
+      "verified_firsts": 3536
+    },
+    {
+      "absolute_target_idempotent": true,
+      "actions_sha256": "857493032c23e4132be34213aff0cc62f395156e3a45b059b08a27df5524f23e",
+      "active": 32,
+      "actor": "study-A",
+      "backend": "native",
+      "blocks": 18,
+      "boundaries": [
+        {
+          "active": 11,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 9,
+            "economy": 24
+          },
+          "closed_opportunities": 10,
+          "cut": "before_intent",
+          "detailed_forecasts": 20,
+          "epoch": 7,
+          "first": 11,
+          "focus": [
+            1,
+            0
+          ],
+          "graded": 1,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.507441440600242,
+            0.6569808077445485,
+            0.14,
+            0.072,
+            0.28421844718401046
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            0
+          ],
+          "port_calls": 6,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 1
+            },
+            "credited": 0,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 10,
+            "offered": {
+              "cross": 0,
+              "recall": 1
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 0,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": null,
+            "invited": 0,
+            "labels": 0,
+            "missing": 0,
+            "natural": 0,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 0,
+            "pending": 0,
+            "pool_brier": null,
+            "positive_residual": 0,
+            "price": 0.013646746479088657,
+            "probability_shift": 0.0,
+            "route_brier": null
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 3,
+            "familiar": 0,
+            "normal": 30
+          },
+          "scheduler": {},
+          "searches": 1,
+          "settled": 32,
+          "switches": 1,
+          "target": 33,
+          "version": "218",
+          "working_tick": 32
+        },
+        {
+          "active": 18,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 40,
+            "economy": 24
+          },
+          "closed_opportunities": 18,
+          "cut": "intent",
+          "detailed_forecasts": 132,
+          "epoch": 7,
+          "first": 18,
+          "focus": [
+            0,
+            1
+          ],
+          "graded": 1,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            1.0,
+            0.028,
+            0.048,
+            0.6552184471840108
+          ],
+          "phase": "intent",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            0
+          ],
+          "port_calls": 7,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 1
+            },
+            "credited": 4,
+            "deferred": 0,
+            "flips": 1,
+            "judgments": 18,
+            "offered": {
+              "cross": 3,
+              "recall": 2
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 4,
+            "authorized": 0,
+            "benefit_cells": 2,
+            "cancelled": 0,
+            "completed": 2,
+            "credit_price": 0.00020877931054442094,
+            "forecast_brier": 0.019105500625006242,
+            "invited": 3,
+            "labels": 3,
+            "missing": 0,
+            "natural": 3,
+            "natural_hits": 1,
+            "negative_residual": 0,
+            "ontime": 1,
+            "pending": 1,
+            "pool_brier": 0.02558450566255309,
+            "positive_residual": 2,
+            "price": 0.009605162877066004,
+            "probability_shift": 0.0,
+            "route_brier": 0.035800000000000005
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 32,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 7,
+            "familiar": 5,
+            "normal": 52
+          },
+          "scheduler": {},
+          "searches": 1,
+          "settled": 63,
+          "switches": 1,
+          "target": 64,
+          "version": "218",
+          "working_tick": 63
+        },
+        {
+          "active": 29,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 10,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 105,
+            "economy": 24
+          },
+          "closed_opportunities": 40,
+          "cut": "effect",
+          "detailed_forecasts": 332,
+          "epoch": 7,
+          "first": 40,
+          "focus": [
+            1,
+            4
+          ],
+          "graded": 8,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.6564592548552711,
+            1.0,
+            0.30672168059942845,
+            0.3211475185742862,
+            0.9253732358149389
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            0
+          ],
+          "port_calls": 14,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 1,
+              "recall": 11
+            },
+            "credited": 18,
+            "deferred": 0,
+            "flips": 4,
+            "judgments": 40,
+            "offered": {
+              "cross": 12,
+              "recall": 12
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 6,
+            "verification_moves": 1,
+            "verified": 1,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 1,
+            "arrival_cells": 13,
+            "authorized": 1,
+            "benefit_cells": 7,
+            "cancelled": 0,
+            "completed": 10,
+            "credit_price": 0.0007586022344518381,
+            "forecast_brier": 0.0534007728470494,
+            "invited": 12,
+            "labels": 11,
+            "missing": 0,
+            "natural": 10,
+            "natural_hits": 3,
+            "negative_residual": 3,
+            "ontime": 1,
+            "pending": 2,
+            "pool_brier": 0.015849815690397527,
+            "positive_residual": 7,
+            "price": 0.008041972885683047,
+            "probability_shift": 0.053348211570735465,
+            "route_brier": 0.11234999999999999
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 64,
+          "reversals": 1,
+          "revision217": null,
+          "routes": {
+            "direct": 24,
+            "familiar": 34,
+            "normal": 71
+          },
+          "scheduler": {},
+          "searches": 11,
+          "settled": 128,
+          "switches": 1,
+          "target": 129,
+          "version": "218",
+          "working_tick": 128
+        },
+        {
+          "active": 29,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 12,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 279,
+            "economy": 41
+          },
+          "closed_opportunities": 99,
+          "cut": "before_settle",
+          "detailed_forecasts": 692,
+          "epoch": 7,
+          "first": 99,
+          "focus": [
+            0,
+            3
+          ],
+          "graded": 14,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            0.11279448861122326,
+            0.24165014817375396,
+            1.0,
+            0.1819708532330113
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 28,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 4,
+              "recall": 17
+            },
+            "credited": 50,
+            "deferred": 0,
+            "flips": 8,
+            "judgments": 99,
+            "offered": {
+              "cross": 29,
+              "recall": 21
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 0,
+            "verification_moves": 6,
+            "verified": 3,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 4,
+            "arrival_cells": 19,
+            "authorized": 4,
+            "benefit_cells": 9,
+            "cancelled": 0,
+            "completed": 29,
+            "credit_price": 0.00022173113576505872,
+            "forecast_brier": 0.1553939765595594,
+            "invited": 29,
+            "labels": 29,
+            "missing": 0,
+            "natural": 25,
+            "natural_hits": 13,
+            "negative_residual": 15,
+            "ontime": 6,
+            "pending": 0,
+            "pool_brier": 0.16613672340521088,
+            "positive_residual": 14,
+            "price": 0.009269857843811718,
+            "probability_shift": 0.7065387717225216,
+            "route_brier": 0.15658800000000006
+          },
+          "queries": 2,
+          "rebuilt": false,
+          "recovered_from": 128,
+          "replayed": 1,
+          "reversals": 2,
+          "revision217": {
+            "after": "local",
+            "at": 320,
+            "before": "unknown",
+            "current": 0.0748566644376228,
+            "failed": false,
+            "prior": 0.3648503111105868,
+            "site": [
+              true,
+              0,
+              2
+            ]
+          },
+          "routes": {
+            "direct": 55,
+            "familiar": 146,
+            "normal": 119
+          },
+          "scheduler": {},
+          "searches": 17,
+          "settled": 319,
+          "switches": 2,
+          "target": 320,
+          "version": "218",
+          "working_tick": 320
+        },
+        {
+          "active": 34,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 17,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 449,
+            "economy": 62
+          },
+          "closed_opportunities": 163,
+          "cut": "settled",
+          "detailed_forecasts": 1306,
+          "epoch": 7,
+          "first": 163,
+          "focus": [
+            3,
+            0
+          ],
+          "graded": 17,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.3082625239317465,
+            0.09454209835133034,
+            0.17867623692254683,
+            0.5765031714032707,
+            0.06193767854095722
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            1
+          ],
+          "port_calls": 48,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 4,
+              "recall": 24
+            },
+            "credited": 70,
+            "deferred": 0,
+            "flips": 9,
+            "judgments": 163,
+            "offered": {
+              "cross": 37,
+              "recall": 35
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 2,
+            "verification_moves": 6,
+            "verified": 3,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 4,
+            "arrival_cells": 20,
+            "authorized": 4,
+            "benefit_cells": 11,
+            "cancelled": 0,
+            "completed": 37,
+            "credit_price": 0.0003246920081397509,
+            "forecast_brier": 0.15388635984522597,
+            "invited": 37,
+            "labels": 37,
+            "missing": 0,
+            "natural": 33,
+            "natural_hits": 18,
+            "negative_residual": 20,
+            "ontime": 12,
+            "pending": 0,
+            "pool_brier": 0.1633472679373139,
+            "positive_residual": 17,
+            "price": 0.015649547507338442,
+            "probability_shift": 1.0349990697880866,
+            "route_brier": 0.14487575757575763
+          },
+          "queries": 5,
+          "rebuilt": false,
+          "recovered_from": 256,
+          "replayed": 64,
+          "reversals": 2,
+          "revision217": null,
+          "routes": {
+            "direct": 79,
+            "familiar": 259,
+            "normal": 173
+          },
+          "scheduler": {},
+          "searches": 24,
+          "settled": 511,
+          "switches": 3,
+          "target": 511,
+          "version": "218",
+          "working_tick": 511
+        },
+        {
+          "active": 32,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 18,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 514,
+            "economy": 62
+          },
+          "closed_opportunities": 183,
+          "detailed_forecasts": 1560,
+          "epoch": 7,
+          "first": 183,
+          "focus": [
+            3,
+            1
+          ],
+          "graded": 17,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.15039407137847313,
+            0.28714552084062284,
+            0.10990959408759658,
+            0.7503299330453289,
+            0.01651548385009755
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            1
+          ],
+          "port_calls": 50,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 4,
+              "recall": 25
+            },
+            "credited": 76,
+            "deferred": 0,
+            "flips": 9,
+            "judgments": 183,
+            "offered": {
+              "cross": 40,
+              "recall": 36
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 0,
+            "verification_moves": 6,
+            "verified": 3,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 4,
+            "arrival_cells": 20,
+            "authorized": 4,
+            "benefit_cells": 11,
+            "cancelled": 0,
+            "completed": 40,
+            "credit_price": 0.000253163269251605,
+            "forecast_brier": 0.14106253606537242,
+            "invited": 40,
+            "labels": 40,
+            "missing": 0,
+            "natural": 36,
+            "natural_hits": 20,
+            "negative_residual": 21,
+            "ontime": 15,
+            "pending": 0,
+            "pool_brier": 0.1497356254357688,
+            "positive_residual": 19,
+            "price": 0.014835029300930667,
+            "probability_shift": 1.1275861818210744,
+            "route_brier": 0.13281111111111113
+          },
+          "queries": 6,
+          "rebuilt": false,
+          "recovered_from": 448,
+          "replayed": 63,
+          "reversals": 2,
+          "revision217": null,
+          "routes": {
+            "direct": 79,
+            "familiar": 315,
+            "normal": 182
+          },
+          "scheduler": {},
+          "searches": 25,
+          "settled": 576,
+          "switches": 3,
+          "version": "218",
+          "working_tick": 576
+        }
+      ],
+      "distinct_keys": 576,
+      "effect_receipts": 576,
+      "epoch": 7,
+      "fee": 2.8269480000000113,
+      "interruptions": 5,
+      "memory_calls": 25,
+      "memory_peak_bound": 64,
+      "mode": "adaptive218",
+      "paired": 183,
+      "policies": {
+        "common": 0,
+        "contrast": 514,
+        "economy": 62
+      },
+      "progress217": {
+        "abandoned": 1,
+        "cancelled": 0,
+        "chosen": {
+          "cross": 4,
+          "recall": 25
+        },
+        "credited": 76,
+        "deferred": 0,
+        "flips": 9,
+        "judgments": 183,
+        "offered": {
+          "cross": 40,
+          "recall": 36
+        },
+        "pending_check": false,
+        "successful_checks": 0,
+        "unfinished": 0,
+        "verification_moves": 6,
+        "verified": 3,
+        "withdrawals": 0
+      },
+      "progress218": {
+        "active_labels": 4,
+        "arrival_cells": 20,
+        "authorized": 4,
+        "benefit_cells": 11,
+        "cancelled": 0,
+        "completed": 40,
+        "credit_price": 0.000253163269251605,
+        "forecast_brier": 0.14106253606537242,
+        "invited": 40,
+        "labels": 40,
+        "missing": 0,
+        "natural": 36,
+        "natural_hits": 20,
+        "negative_residual": 21,
+        "ontime": 15,
+        "pending": 0,
+        "pool_brier": 0.1497356254357688,
+        "positive_residual": 19,
+        "price": 0.014835029300930667,
+        "probability_shift": 1.1275861818210744,
+        "route_brier": 0.13281111111111113
+      },
+      "queries": 6,
+      "referenced": 97,
+      "routes": {
+        "direct": 79,
+        "familiar": 315,
+        "normal": 182
+      },
+      "scene": "switch",
+      "scored": 17,
+      "seed": 2184101,
+      "six_views_checked": 576,
+      "state_sha256": "64de05244ca47b0a6d342a874fdc69f4101b179c2842c667a22922215c95d4a3",
+      "steps": 576,
+      "switches": 3,
+      "trace218_sha256": "675019dc43842b128f6b50a25b864c3273e8b07138a1df623afdf2afd8f7130f",
+      "verified_firsts": 183
+    },
+    {
+      "absolute_target_idempotent": true,
+      "actions_sha256": "91157f9c7292d7d84bcc69219093d09af3d57a870962df9c3616f1f4e2cfa851",
+      "active": 36,
+      "actor": "study-A",
+      "backend": "native",
+      "blocks": 3,
+      "boundaries": [
+        {
+          "active": 10,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 1,
+            "economy": 32
+          },
+          "closed_opportunities": 10,
+          "cut": "before_intent",
+          "detailed_forecasts": 14,
+          "epoch": 7,
+          "first": 10,
+          "focus": [
+            4,
+            3
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.22936,
+            0.133,
+            0.39200000000000024,
+            0.5578390795497058,
+            0.7245876112760724
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            1
+          ],
+          "port_calls": 4,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 2,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 10,
+            "offered": {
+              "cross": 2,
+              "recall": 1
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 3,
+            "authorized": 0,
+            "benefit_cells": 1,
+            "cancelled": 0,
+            "completed": 1,
+            "credit_price": 0.0,
+            "forecast_brier": 0.001600000000000003,
+            "invited": 2,
+            "labels": 1,
+            "missing": 0,
+            "natural": 1,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 1,
+            "pending": 1,
+            "pool_brier": 0.0004000000000000007,
+            "positive_residual": 1,
+            "price": 0.0113917657916903,
+            "probability_shift": 0.0,
+            "route_brier": 0.001600000000000003
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": {
+            "after": "unknown",
+            "at": 32,
+            "before": "unknown",
+            "current": 0.6393044811971603,
+            "failed": true,
+            "prior": 0.3612040726508518,
+            "site": [
+              false,
+              1,
+              5
+            ]
+          },
+          "routes": {
+            "direct": 0,
+            "familiar": 5,
+            "normal": 28
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 32,
+          "switches": 1,
+          "target": 33,
+          "version": "218",
+          "working_tick": 32
+        },
+        {
+          "active": 22,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 11,
+            "contrast": 21,
+            "economy": 32
+          },
+          "closed_opportunities": 22,
+          "cut": "intent",
+          "detailed_forecasts": 55,
+          "epoch": 7,
+          "first": 22,
+          "focus": [
+            0,
+            2
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.8440920000000005,
+            0.5920000000000004,
+            0.8260000000000006,
+            0.39943472036596434,
+            0.7655438275182707
+          ],
+          "phase": "intent",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 13,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 4,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 22,
+            "offered": {
+              "cross": 5,
+              "recall": 1
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 2,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 8,
+            "authorized": 0,
+            "benefit_cells": 3,
+            "cancelled": 0,
+            "completed": 3,
+            "credit_price": 0.0,
+            "forecast_brier": 0.20002516324224476,
+            "invited": 5,
+            "labels": 4,
+            "missing": 1,
+            "natural": 4,
+            "natural_hits": 1,
+            "negative_residual": 1,
+            "ontime": 3,
+            "pending": 2,
+            "pool_brier": 0.26136687285832916,
+            "positive_residual": 2,
+            "price": 0.006767784281205802,
+            "probability_shift": 0.0,
+            "route_brier": 0.21112499999999995
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 32,
+          "reversals": 0,
+          "revision217": {
+            "after": "global",
+            "at": 63,
+            "before": "global",
+            "current": 0.9243863053588675,
+            "failed": true,
+            "prior": 0.9243863053588675,
+            "site": [
+              true,
+              0,
+              2
+            ]
+          },
+          "routes": {
+            "direct": 4,
+            "familiar": 8,
+            "normal": 52
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 63,
+          "switches": 3,
+          "target": 64,
+          "version": "218",
+          "working_tick": 63
+        },
+        {
+          "active": 36,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 1,
+          "by_strategy": {
+            "common": 76,
+            "contrast": 21,
+            "economy": 32
+          },
+          "closed_opportunities": 46,
+          "cut": "effect",
+          "detailed_forecasts": 84,
+          "epoch": 7,
+          "first": 46,
+          "focus": [
+            3,
+            2
+          ],
+          "graded": 1,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.030831152316313535,
+            0.23889793274051133,
+            0.2533708232573442,
+            0.5987688841900718,
+            0.08878491099419072
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 20,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 2,
+              "recall": 1
+            },
+            "credited": 10,
+            "deferred": 0,
+            "flips": 2,
+            "judgments": 46,
+            "offered": {
+              "cross": 9,
+              "recall": 2
+            },
+            "pending_check": false,
+            "successful_checks": 1,
+            "unfinished": 1,
+            "verification_moves": 3,
+            "verified": 2,
+            "withdrawals": 1
+          },
+          "progress218": {
+            "active_labels": 1,
+            "arrival_cells": 12,
+            "authorized": 2,
+            "benefit_cells": 8,
+            "cancelled": 0,
+            "completed": 8,
+            "credit_price": 0.0002163120976868441,
+            "forecast_brier": 0.14371937407537286,
+            "invited": 9,
+            "labels": 8,
+            "missing": 1,
+            "natural": 7,
+            "natural_hits": 3,
+            "negative_residual": 4,
+            "ontime": 3,
+            "pending": 1,
+            "pool_brier": 0.15493706703631527,
+            "positive_residual": 4,
+            "price": 0.017095516347904117,
+            "probability_shift": 0.0,
+            "route_brier": 0.17849999999999996
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 64,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 15,
+            "familiar": 40,
+            "normal": 74
+          },
+          "scheduler": {},
+          "searches": 1,
+          "settled": 128,
+          "switches": 3,
+          "target": 129,
+          "version": "218",
+          "working_tick": 128
+        },
+        {
+          "active": 38,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 1,
+          "by_strategy": {
+            "common": 224,
+            "contrast": 21,
+            "economy": 75
+          },
+          "closed_opportunities": 119,
+          "cut": "before_settle",
+          "detailed_forecasts": 170,
+          "epoch": 7,
+          "first": 119,
+          "focus": [
+            2,
+            4
+          ],
+          "graded": 1,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.019328598464410887,
+            0.0748842774850453,
+            0.4693432674104661,
+            0.11882036619396656,
+            0.12790987078696345
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 32,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 4,
+              "recall": 1
+            },
+            "credited": 18,
+            "deferred": 0,
+            "flips": 2,
+            "judgments": 119,
+            "offered": {
+              "cross": 14,
+              "recall": 4
+            },
+            "pending_check": false,
+            "successful_checks": 2,
+            "unfinished": 0,
+            "verification_moves": 5,
+            "verified": 4,
+            "withdrawals": 2
+          },
+          "progress218": {
+            "active_labels": 4,
+            "arrival_cells": 19,
+            "authorized": 4,
+            "benefit_cells": 9,
+            "cancelled": 0,
+            "completed": 14,
+            "credit_price": 0.0004587496796695986,
+            "forecast_brier": 0.10072463939856709,
+            "invited": 14,
+            "labels": 14,
+            "missing": 1,
+            "natural": 10,
+            "natural_hits": 5,
+            "negative_residual": 7,
+            "ontime": 6,
+            "pending": 0,
+            "pool_brier": 0.1104860399832484,
+            "positive_residual": 7,
+            "price": 0.01546970742902239,
+            "probability_shift": 0.18663405520673793,
+            "route_brier": 0.12516
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 128,
+          "replayed": 1,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 21,
+            "familiar": 164,
+            "normal": 135
+          },
+          "scheduler": {},
+          "searches": 1,
+          "settled": 319,
+          "switches": 4,
+          "target": 320,
+          "version": "218",
+          "working_tick": 320
+        },
+        {
+          "active": 38,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 3,
+          "by_strategy": {
+            "common": 317,
+            "contrast": 41,
+            "economy": 153
+          },
+          "closed_opportunities": 190,
+          "cut": "settled",
+          "detailed_forecasts": 340,
+          "epoch": 7,
+          "first": 190,
+          "focus": [
+            0,
+            2
+          ],
+          "graded": 2,
+          "last_effect217": {
+            "chosen": false,
+            "count": 12,
+            "ctx": [
+              "recall",
+              "common",
+              true
+            ],
+            "gamma": -0.022994118846343236,
+            "initial": 0.10501247596199252,
+            "kind": "recall",
+            "m0": 0.003309790166746963,
+            "m1": 0.00036317893797062296,
+            "mass": 5.4310552576,
+            "p": 0.11058422871914043,
+            "p0": 0.2,
+            "q": -0.010271955409560996,
+            "reward": 0.021140359616684132,
+            "start": 500,
+            "stop": 511,
+            "total": 1.0064653961437007
+          },
+          "mode": "adaptive218",
+          "needs": [
+            0.0,
+            0.04279773216346094,
+            0.1672619775784368,
+            0.06594142266273219,
+            0.082109467583235
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 40,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 9,
+              "recall": 3
+            },
+            "credited": 38,
+            "deferred": 0,
+            "flips": 6,
+            "judgments": 190,
+            "offered": {
+              "cross": 26,
+              "recall": 12
+            },
+            "pending_check": false,
+            "successful_checks": 4,
+            "unfinished": 0,
+            "verification_moves": 11,
+            "verified": 9,
+            "withdrawals": 2
+          },
+          "progress218": {
+            "active_labels": 9,
+            "arrival_cells": 24,
+            "authorized": 9,
+            "benefit_cells": 12,
+            "cancelled": 0,
+            "completed": 26,
+            "credit_price": 0.001237828892394318,
+            "forecast_brier": 0.05941897689445521,
+            "invited": 26,
+            "labels": 26,
+            "missing": 2,
+            "natural": 17,
+            "natural_hits": 6,
+            "negative_residual": 14,
+            "ontime": 9,
+            "pending": 0,
+            "pool_brier": 0.06986463996116238,
+            "positive_residual": 12,
+            "price": 0.01831570852921808,
+            "probability_shift": 0.38489638343525523,
+            "route_brier": 0.07394117647058823
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 256,
+          "replayed": 64,
+          "reversals": 0,
+          "revision217": {
+            "after": "clear",
+            "at": 511,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              false,
+              0,
+              5
+            ]
+          },
+          "routes": {
+            "direct": 30,
+            "familiar": 297,
+            "normal": 184
+          },
+          "scheduler": {},
+          "searches": 3,
+          "settled": 511,
+          "switches": 12,
+          "target": 511,
+          "version": "218",
+          "working_tick": 511
+        },
+        {
+          "active": 36,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 3,
+          "by_strategy": {
+            "common": 343,
+            "contrast": 41,
+            "economy": 192
+          },
+          "closed_opportunities": 212,
+          "detailed_forecasts": 366,
+          "epoch": 7,
+          "first": 212,
+          "focus": [
+            4,
+            3
+          ],
+          "graded": 2,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.3932985097225654,
+            0.11499433040865235,
+            0.05019930333388374,
+            0.37253615525513273,
+            0.7409255070919936
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 44,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 10,
+              "recall": 3
+            },
+            "credited": 40,
+            "deferred": 0,
+            "flips": 6,
+            "judgments": 212,
+            "offered": {
+              "cross": 29,
+              "recall": 12
+            },
+            "pending_check": false,
+            "successful_checks": 4,
+            "unfinished": 1,
+            "verification_moves": 12,
+            "verified": 9,
+            "withdrawals": 4
+          },
+          "progress218": {
+            "active_labels": 10,
+            "arrival_cells": 24,
+            "authorized": 10,
+            "benefit_cells": 12,
+            "cancelled": 0,
+            "completed": 28,
+            "credit_price": 0.0019766752954721387,
+            "forecast_brier": 0.053165549997569034,
+            "invited": 29,
+            "labels": 29,
+            "missing": 2,
+            "natural": 19,
+            "natural_hits": 7,
+            "negative_residual": 15,
+            "ontime": 11,
+            "pending": 1,
+            "pool_brier": 0.06336673519294833,
+            "positive_residual": 13,
+            "price": 0.014450125061147397,
+            "probability_shift": 0.5400539522367027,
+            "route_brier": 0.06616842105263157
+          },
+          "queries": 1,
+          "rebuilt": false,
+          "recovered_from": 448,
+          "replayed": 63,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 30,
+            "familiar": 346,
+            "normal": 200
+          },
+          "scheduler": {},
+          "searches": 3,
+          "settled": 576,
+          "switches": 13,
+          "version": "218",
+          "working_tick": 576
+        }
+      ],
+      "distinct_keys": 576,
+      "effect_receipts": 576,
+      "epoch": 7,
+      "fee": 2.7752000000000066,
+      "interruptions": 5,
+      "memory_calls": 3,
+      "memory_peak_bound": 64,
+      "mode": "adaptive218",
+      "paired": 212,
+      "policies": {
+        "common": 343,
+        "contrast": 41,
+        "economy": 192
+      },
+      "progress217": {
+        "abandoned": 1,
+        "cancelled": 0,
+        "chosen": {
+          "cross": 10,
+          "recall": 3
+        },
+        "credited": 40,
+        "deferred": 0,
+        "flips": 6,
+        "judgments": 212,
+        "offered": {
+          "cross": 29,
+          "recall": 12
+        },
+        "pending_check": false,
+        "successful_checks": 4,
+        "unfinished": 1,
+        "verification_moves": 12,
+        "verified": 9,
+        "withdrawals": 4
+      },
+      "progress218": {
+        "active_labels": 10,
+        "arrival_cells": 24,
+        "authorized": 10,
+        "benefit_cells": 12,
+        "cancelled": 0,
+        "completed": 28,
+        "credit_price": 0.0019766752954721387,
+        "forecast_brier": 0.053165549997569034,
+        "invited": 29,
+        "labels": 29,
+        "missing": 2,
+        "natural": 19,
+        "natural_hits": 7,
+        "negative_residual": 15,
+        "ontime": 11,
+        "pending": 1,
+        "pool_brier": 0.06336673519294833,
+        "positive_residual": 13,
+        "price": 0.014450125061147397,
+        "probability_shift": 0.5400539522367027,
+        "route_brier": 0.06616842105263157
+      },
+      "queries": 1,
+      "referenced": 12,
+      "routes": {
+        "direct": 30,
+        "familiar": 346,
+        "normal": 200
+      },
+      "scene": "burst",
+      "scored": 2,
+      "seed": 2184102,
+      "six_views_checked": 576,
+      "state_sha256": "6d9705fa715633af0591e90b04d4a7fbd3a1cc7ab73dee09368a76c1125e9ee7",
+      "steps": 576,
+      "switches": 13,
+      "trace218_sha256": "9442408bead6731d57f322dc89462b8b17b772f11e6a5abb53f051179e3f8fca",
+      "verified_firsts": 212
+    },
+    {
+      "absolute_target_idempotent": true,
+      "actions_sha256": "9bf761e6991ed111c763bcb4b59ba35aea4fc39512e7e261c018798298aba168",
+      "active": 42,
+      "actor": "study-A",
+      "backend": "native",
+      "blocks": 11,
+      "boundaries": [
+        {
+          "active": 13,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 0,
+            "economy": 33
+          },
+          "closed_opportunities": 13,
+          "cut": "before_intent",
+          "detailed_forecasts": 13,
+          "epoch": 7,
+          "first": 13,
+          "focus": [
+            2,
+            3
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.0,
+            0.08600000000000001,
+            0.18200000000000005,
+            0.09599999999999999,
+            0.044
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 8,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 0,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 13,
+            "offered": {
+              "cross": 0,
+              "recall": 1
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 0,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": null,
+            "invited": 0,
+            "labels": 0,
+            "missing": 0,
+            "natural": 0,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 0,
+            "pending": 0,
+            "pool_brier": null,
+            "positive_residual": 0,
+            "price": 0.018806884620557653,
+            "probability_shift": 0.0,
+            "route_brier": null
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": {
+            "after": "clear",
+            "at": 32,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              false,
+              0,
+              1
+            ]
+          },
+          "routes": {
+            "direct": 0,
+            "familiar": 2,
+            "normal": 31
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 32,
+          "switches": 0,
+          "target": 33,
+          "version": "218",
+          "working_tick": 32
+        },
+        {
+          "active": 26,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 0,
+            "economy": 64
+          },
+          "closed_opportunities": 26,
+          "cut": "intent",
+          "detailed_forecasts": 30,
+          "epoch": 7,
+          "first": 26,
+          "focus": [
+            2,
+            0
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.1132,
+            0.047,
+            0.18200000000000005,
+            0.012,
+            0.103
+          ],
+          "phase": "intent",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 11,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 1,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 26,
+            "offered": {
+              "cross": 0,
+              "recall": 1
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 0,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 0,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": null,
+            "invited": 0,
+            "labels": 0,
+            "missing": 0,
+            "natural": 0,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 0,
+            "pending": 0,
+            "pool_brier": null,
+            "positive_residual": 0,
+            "price": 0.015206691407501612,
+            "probability_shift": 0.0,
+            "route_brier": null
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 32,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 0,
+            "familiar": 25,
+            "normal": 39
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 63,
+          "switches": 0,
+          "target": 64,
+          "version": "218",
+          "working_tick": 63
+        },
+        {
+          "active": 41,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 7,
+            "contrast": 0,
+            "economy": 122
+          },
+          "closed_opportunities": 54,
+          "cut": "effect",
+          "detailed_forecasts": 59,
+          "epoch": 7,
+          "first": 54,
+          "focus": [
+            1,
+            3
+          ],
+          "graded": 1,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.08490413972415159,
+            0.4434898492091235,
+            0.0,
+            0.15406315410051633,
+            0.026611959468924005
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 11,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 1
+            },
+            "credited": 3,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 54,
+            "offered": {
+              "cross": 1,
+              "recall": 3
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 3,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": 0.00010000000000000018,
+            "invited": 1,
+            "labels": 1,
+            "missing": 0,
+            "natural": 1,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 1,
+            "pending": 1,
+            "pool_brier": 0.0004000000000000007,
+            "positive_residual": 0,
+            "price": 0.012529766292630435,
+            "probability_shift": 0.0,
+            "route_brier": 0.00010000000000000018
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 64,
+          "reversals": 0,
+          "revision217": {
+            "after": "local",
+            "at": 128,
+            "before": "local",
+            "current": 0.060086650174007626,
+            "failed": false,
+            "prior": 0.060086650174007626,
+            "site": [
+              false,
+              1,
+              2
+            ]
+          },
+          "routes": {
+            "direct": 0,
+            "familiar": 82,
+            "normal": 47
+          },
+          "scheduler": {},
+          "searches": 1,
+          "settled": 128,
+          "switches": 1,
+          "target": 129,
+          "version": "218",
+          "working_tick": 128
+        },
+        {
+          "active": 39,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 5,
+          "by_strategy": {
+            "common": 171,
+            "contrast": 0,
+            "economy": 149
+          },
+          "closed_opportunities": 125,
+          "cut": "before_settle",
+          "detailed_forecasts": 148,
+          "epoch": 7,
+          "first": 125,
+          "focus": [
+            2,
+            1
+          ],
+          "graded": 5,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.08792020503294515,
+            0.1897645390588827,
+            0.0,
+            0.08504814749367892,
+            0.042715850193681876
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 20,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 1,
+              "recall": 6
+            },
+            "credited": 15,
+            "deferred": 0,
+            "flips": 1,
+            "judgments": 125,
+            "offered": {
+              "cross": 6,
+              "recall": 10
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 1,
+            "verified": 1,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 1,
+            "arrival_cells": 10,
+            "authorized": 1,
+            "benefit_cells": 4,
+            "cancelled": 0,
+            "completed": 6,
+            "credit_price": 0.000196800259013011,
+            "forecast_brier": 0.03938839424798653,
+            "invited": 6,
+            "labels": 6,
+            "missing": 0,
+            "natural": 5,
+            "natural_hits": 4,
+            "negative_residual": 2,
+            "ontime": 3,
+            "pending": 0,
+            "pool_brier": 0.007422066651819441,
+            "positive_residual": 4,
+            "price": 0.014742854870927972,
+            "probability_shift": 0.01654630896788631,
+            "route_brier": 0.08142
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 128,
+          "replayed": 1,
+          "reversals": 0,
+          "revision217": {
+            "after": "clear",
+            "at": 320,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              false,
+              0,
+              5
+            ]
+          },
+          "routes": {
+            "direct": 14,
+            "familiar": 202,
+            "normal": 104
+          },
+          "scheduler": {},
+          "searches": 6,
+          "settled": 319,
+          "switches": 3,
+          "target": 320,
+          "version": "218",
+          "working_tick": 320
+        },
+        {
+          "active": 35,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 9,
+          "by_strategy": {
+            "common": 326,
+            "contrast": 18,
+            "economy": 167
+          },
+          "closed_opportunities": 199,
+          "cut": "settled",
+          "detailed_forecasts": 282,
+          "epoch": 7,
+          "first": 199,
+          "focus": [
+            2,
+            0
+          ],
+          "graded": 9,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.13166567740213306,
+            0.04938975459088497,
+            0.0,
+            0.11887641659555129,
+            0.08712753802532223
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 38,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 5,
+              "recall": 10
+            },
+            "credited": 29,
+            "deferred": 0,
+            "flips": 3,
+            "judgments": 199,
+            "offered": {
+              "cross": 15,
+              "recall": 14
+            },
+            "pending_check": false,
+            "successful_checks": 3,
+            "unfinished": 0,
+            "verification_moves": 5,
+            "verified": 5,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 5,
+            "arrival_cells": 14,
+            "authorized": 5,
+            "benefit_cells": 8,
+            "cancelled": 0,
+            "completed": 15,
+            "credit_price": 0.0008973662897191828,
+            "forecast_brier": 0.08727311009774572,
+            "invited": 15,
+            "labels": 15,
+            "missing": 0,
+            "natural": 10,
+            "natural_hits": 7,
+            "negative_residual": 7,
+            "ontime": 7,
+            "pending": 0,
+            "pool_brier": 0.07887086009467853,
+            "positive_residual": 8,
+            "price": 0.023686185726664574,
+            "probability_shift": 0.14693536912459707,
+            "route_brier": 0.09394000000000001
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 256,
+          "replayed": 64,
+          "reversals": 0,
+          "revision217": {
+            "after": "clear",
+            "at": 511,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              false,
+              0,
+              2
+            ]
+          },
+          "routes": {
+            "direct": 22,
+            "familiar": 320,
+            "normal": 169
+          },
+          "scheduler": {},
+          "searches": 10,
+          "settled": 511,
+          "switches": 7,
+          "target": 511,
+          "version": "218",
+          "working_tick": 511
+        },
+        {
+          "active": 42,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 11,
+          "by_strategy": {
+            "common": 391,
+            "contrast": 18,
+            "economy": 167
+          },
+          "closed_opportunities": 227,
+          "detailed_forecasts": 314,
+          "epoch": 7,
+          "first": 228,
+          "focus": [
+            3,
+            2
+          ],
+          "graded": 11,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.1272127094629473,
+            0.05738975459088497,
+            0.17622764718857523,
+            0.2837126497256684,
+            0.06977077354418208
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 41,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 5,
+              "recall": 13
+            },
+            "credited": 32,
+            "deferred": 0,
+            "flips": 3,
+            "judgments": 227,
+            "offered": {
+              "cross": 15,
+              "recall": 17
+            },
+            "pending_check": false,
+            "successful_checks": 3,
+            "unfinished": 0,
+            "verification_moves": 5,
+            "verified": 5,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 5,
+            "arrival_cells": 14,
+            "authorized": 5,
+            "benefit_cells": 8,
+            "cancelled": 0,
+            "completed": 15,
+            "credit_price": 0.0008973662897191828,
+            "forecast_brier": 0.08727311009774572,
+            "invited": 15,
+            "labels": 15,
+            "missing": 0,
+            "natural": 10,
+            "natural_hits": 7,
+            "negative_residual": 7,
+            "ontime": 7,
+            "pending": 0,
+            "pool_brier": 0.07887086009467853,
+            "positive_residual": 8,
+            "price": 0.017123712841676814,
+            "probability_shift": 0.14693536912459707,
+            "route_brier": 0.09394000000000001
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 448,
+          "replayed": 63,
+          "reversals": 1,
+          "revision217": null,
+          "routes": {
+            "direct": 22,
+            "familiar": 377,
+            "normal": 177
+          },
+          "scheduler": {},
+          "searches": 13,
+          "settled": 576,
+          "switches": 7,
+          "version": "218",
+          "working_tick": 576
+        }
+      ],
+      "distinct_keys": 576,
+      "effect_receipts": 576,
+      "epoch": 7,
+      "fee": 2.716072000000004,
+      "interruptions": 5,
+      "memory_calls": 13,
+      "memory_peak_bound": 64,
+      "mode": "adaptive218",
+      "paired": 227,
+      "policies": {
+        "common": 391,
+        "contrast": 18,
+        "economy": 167
+      },
+      "progress217": {
+        "abandoned": 0,
+        "cancelled": 0,
+        "chosen": {
+          "cross": 5,
+          "recall": 13
+        },
+        "credited": 32,
+        "deferred": 0,
+        "flips": 3,
+        "judgments": 227,
+        "offered": {
+          "cross": 15,
+          "recall": 17
+        },
+        "pending_check": false,
+        "successful_checks": 3,
+        "unfinished": 0,
+        "verification_moves": 5,
+        "verified": 5,
+        "withdrawals": 0
+      },
+      "progress218": {
+        "active_labels": 5,
+        "arrival_cells": 14,
+        "authorized": 5,
+        "benefit_cells": 8,
+        "cancelled": 0,
+        "completed": 15,
+        "credit_price": 0.0008973662897191828,
+        "forecast_brier": 0.08727311009774572,
+        "invited": 15,
+        "labels": 15,
+        "missing": 0,
+        "natural": 10,
+        "natural_hits": 7,
+        "negative_residual": 7,
+        "ontime": 7,
+        "pending": 0,
+        "pool_brier": 0.07887086009467853,
+        "positive_residual": 8,
+        "price": 0.017123712841676814,
+        "probability_shift": 0.14693536912459707,
+        "route_brier": 0.09394000000000001
+      },
+      "queries": 0,
+      "referenced": 52,
+      "routes": {
+        "direct": 22,
+        "familiar": 377,
+        "normal": 177
+      },
+      "scene": "outage",
+      "scored": 11,
+      "seed": 2184103,
+      "six_views_checked": 576,
+      "state_sha256": "b046e6e20b5b8d630d85c621f5e7ae3d87baa6dd2172b511e951d827e87c800d",
+      "steps": 576,
+      "switches": 7,
+      "trace218_sha256": "d2d18e5e8383c660a0dc7adc10790daabdf669bf9d183b64beb052556a98db37",
+      "verified_firsts": 228
+    },
+    {
+      "absolute_target_idempotent": true,
+      "actions_sha256": "311344f728fee9090eab4930633cc6b71fb99f1dda007870f3ab78fcb42bd2a4",
+      "active": 35,
+      "actor": "study-A",
+      "backend": "native",
+      "blocks": 18,
+      "boundaries": [
+        {
+          "active": 12,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 0,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 0,
+            "economy": 33
+          },
+          "closed_opportunities": 12,
+          "cut": "before_intent",
+          "detailed_forecasts": 13,
+          "epoch": 7,
+          "first": 12,
+          "focus": [
+            3,
+            0
+          ],
+          "graded": 0,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.287232,
+            0.0,
+            0.056,
+            0.5756808374630901,
+            0.12499999999999999
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 6,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 0
+            },
+            "credited": 0,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 12,
+            "offered": {
+              "cross": 0,
+              "recall": 0
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 0,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 0,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": null,
+            "invited": 0,
+            "labels": 0,
+            "missing": 0,
+            "natural": 0,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 0,
+            "pending": 0,
+            "pool_brier": null,
+            "positive_residual": 0,
+            "price": 0.014030032314317703,
+            "probability_shift": 0.0,
+            "route_brier": null
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 0,
+          "reversals": 0,
+          "revision217": {
+            "after": "clear",
+            "at": 32,
+            "before": "clear",
+            "current": 0.5,
+            "failed": false,
+            "prior": 0.5,
+            "site": [
+              true,
+              1,
+              3
+            ]
+          },
+          "routes": {
+            "direct": 0,
+            "familiar": 3,
+            "normal": 30
+          },
+          "scheduler": {},
+          "searches": 0,
+          "settled": 32,
+          "switches": 0,
+          "target": 33,
+          "version": "218",
+          "working_tick": 32
+        },
+        {
+          "active": 21,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 1,
+          "by_strategy": {
+            "common": 0,
+            "contrast": 0,
+            "economy": 64
+          },
+          "closed_opportunities": 21,
+          "cut": "intent",
+          "detailed_forecasts": 31,
+          "epoch": 7,
+          "first": 21,
+          "focus": [
+            3,
+            1
+          ],
+          "graded": 2,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.112784,
+            0.20600000000000004,
+            0.014,
+            0.9476808374630904,
+            0.11499999999999998
+          ],
+          "phase": "intent",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 9,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 0,
+              "recall": 2
+            },
+            "credited": 1,
+            "deferred": 0,
+            "flips": 0,
+            "judgments": 21,
+            "offered": {
+              "cross": 0,
+              "recall": 2
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 1,
+            "verification_moves": 0,
+            "verified": 0,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 0,
+            "authorized": 0,
+            "benefit_cells": 0,
+            "cancelled": 0,
+            "completed": 0,
+            "credit_price": 0.0,
+            "forecast_brier": null,
+            "invited": 0,
+            "labels": 0,
+            "missing": 0,
+            "natural": 0,
+            "natural_hits": 0,
+            "negative_residual": 0,
+            "ontime": 0,
+            "pending": 0,
+            "pool_brier": null,
+            "positive_residual": 0,
+            "price": 0.011945713460530171,
+            "probability_shift": 0.0,
+            "route_brier": null
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 32,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 2,
+            "familiar": 13,
+            "normal": 49
+          },
+          "scheduler": {},
+          "searches": 2,
+          "settled": 63,
+          "switches": 0,
+          "target": 64,
+          "version": "218",
+          "working_tick": 63
+        },
+        {
+          "active": 36,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 1,
+          "by_strategy": {
+            "common": 37,
+            "contrast": 0,
+            "economy": 92
+          },
+          "closed_opportunities": 48,
+          "cut": "effect",
+          "detailed_forecasts": 59,
+          "epoch": 7,
+          "first": 48,
+          "focus": [
+            3,
+            0
+          ],
+          "graded": 2,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            0.8614845147866965,
+            0.26549293455948136,
+            0.18312109772578122,
+            1.0,
+            0.5044727180582175
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 10,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 0,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 1,
+              "recall": 2
+            },
+            "credited": 7,
+            "deferred": 0,
+            "flips": 1,
+            "judgments": 48,
+            "offered": {
+              "cross": 6,
+              "recall": 3
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 2,
+            "verification_moves": 1,
+            "verified": 1,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 0,
+            "arrival_cells": 6,
+            "authorized": 1,
+            "benefit_cells": 2,
+            "cancelled": 0,
+            "completed": 4,
+            "credit_price": 0.00025311312053157193,
+            "forecast_brier": 0.12011585839242275,
+            "invited": 6,
+            "labels": 5,
+            "missing": 2,
+            "natural": 5,
+            "natural_hits": 1,
+            "negative_residual": 0,
+            "ontime": 1,
+            "pending": 2,
+            "pool_brier": 0.18720763144505312,
+            "positive_residual": 4,
+            "price": 0.00760399951791605,
+            "probability_shift": 0.06528047314521424,
+            "route_brier": 0.10100000000000002
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 0,
+          "replayed": 64,
+          "reversals": 0,
+          "revision217": null,
+          "routes": {
+            "direct": 3,
+            "familiar": 61,
+            "normal": 65
+          },
+          "scheduler": {},
+          "searches": 2,
+          "settled": 128,
+          "switches": 1,
+          "target": 129,
+          "version": "218",
+          "working_tick": 128
+        },
+        {
+          "active": 27,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 16,
+          "by_strategy": {
+            "common": 94,
+            "contrast": 134,
+            "economy": 92
+          },
+          "closed_opportunities": 106,
+          "cut": "before_settle",
+          "detailed_forecasts": 596,
+          "epoch": 7,
+          "first": 106,
+          "focus": [
+            0,
+            2
+          ],
+          "graded": 15,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            0.5720048791304282,
+            0.7796927570730872,
+            0.21969057091055,
+            0.23848248950513157
+          ],
+          "phase": "effect",
+          "plugins": {},
+          "policy": [
+            "contrast",
+            1
+          ],
+          "port_calls": 32,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 2,
+              "recall": 17
+            },
+            "credited": 44,
+            "deferred": 0,
+            "flips": 4,
+            "judgments": 106,
+            "offered": {
+              "cross": 22,
+              "recall": 24
+            },
+            "pending_check": false,
+            "successful_checks": 0,
+            "unfinished": 2,
+            "verification_moves": 2,
+            "verified": 1,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 2,
+            "arrival_cells": 17,
+            "authorized": 2,
+            "benefit_cells": 9,
+            "cancelled": 0,
+            "completed": 20,
+            "credit_price": 0.002686014168914017,
+            "forecast_brier": 0.132867889657716,
+            "invited": 22,
+            "labels": 21,
+            "missing": 2,
+            "natural": 19,
+            "natural_hits": 7,
+            "negative_residual": 5,
+            "ontime": 7,
+            "pending": 2,
+            "pool_brier": 0.1465414672997476,
+            "positive_residual": 15,
+            "price": 0.014366181153611116,
+            "probability_shift": 0.5217725766859186,
+            "route_brier": 0.11358947368421055
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 128,
+          "replayed": 1,
+          "reversals": 1,
+          "revision217": null,
+          "routes": {
+            "direct": 36,
+            "familiar": 147,
+            "normal": 137
+          },
+          "scheduler": {},
+          "searches": 17,
+          "settled": 319,
+          "switches": 6,
+          "target": 320,
+          "version": "218",
+          "working_tick": 320
+        },
+        {
+          "active": 32,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 18,
+          "by_strategy": {
+            "common": 215,
+            "contrast": 140,
+            "economy": 156
+          },
+          "closed_opportunities": 172,
+          "cut": "settled",
+          "detailed_forecasts": 681,
+          "epoch": 7,
+          "first": 172,
+          "focus": [
+            0,
+            3
+          ],
+          "graded": 17,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            0.01036066009452042,
+            0.10234458482319121,
+            1.0,
+            0.059302130952880616
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "economy",
+            null
+          ],
+          "port_calls": 42,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 5,
+              "recall": 19
+            },
+            "credited": 61,
+            "deferred": 0,
+            "flips": 5,
+            "judgments": 172,
+            "offered": {
+              "cross": 35,
+              "recall": 26
+            },
+            "pending_check": false,
+            "successful_checks": 1,
+            "unfinished": 0,
+            "verification_moves": 5,
+            "verified": 4,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 5,
+            "arrival_cells": 19,
+            "authorized": 5,
+            "benefit_cells": 10,
+            "cancelled": 0,
+            "completed": 35,
+            "credit_price": 0.005098675580448968,
+            "forecast_brier": 0.1445361538719486,
+            "invited": 35,
+            "labels": 35,
+            "missing": 2,
+            "natural": 30,
+            "natural_hits": 15,
+            "negative_residual": 9,
+            "ontime": 11,
+            "pending": 0,
+            "pool_brier": 0.18574218089006958,
+            "positive_residual": 26,
+            "price": 0.009447178181798462,
+            "probability_shift": 1.5537435629332332,
+            "route_brier": 0.1263733333333334
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 256,
+          "replayed": 64,
+          "reversals": 1,
+          "revision217": null,
+          "routes": {
+            "direct": 58,
+            "familiar": 285,
+            "normal": 168
+          },
+          "scheduler": {},
+          "searches": 19,
+          "settled": 511,
+          "switches": 10,
+          "target": 511,
+          "version": "218",
+          "working_tick": 511
+        },
+        {
+          "active": 35,
+          "actor": "study-A",
+          "backend": "native",
+          "blocks": 18,
+          "by_strategy": {
+            "common": 263,
+            "contrast": 140,
+            "economy": 173
+          },
+          "closed_opportunities": 196,
+          "detailed_forecasts": 705,
+          "epoch": 7,
+          "first": 196,
+          "focus": [
+            0,
+            3
+          ],
+          "graded": 17,
+          "last_effect217": null,
+          "mode": "adaptive218",
+          "needs": [
+            1.0,
+            0.14504924132328584,
+            0.11935949643291241,
+            1.0,
+            0.10178855124297218
+          ],
+          "phase": "settled",
+          "plugins": {},
+          "policy": [
+            "common",
+            null
+          ],
+          "port_calls": 42,
+          "preserved": null,
+          "progress217": {
+            "abandoned": 1,
+            "cancelled": 0,
+            "chosen": {
+              "cross": 5,
+              "recall": 19
+            },
+            "credited": 61,
+            "deferred": 0,
+            "flips": 5,
+            "judgments": 196,
+            "offered": {
+              "cross": 36,
+              "recall": 26
+            },
+            "pending_check": false,
+            "successful_checks": 1,
+            "unfinished": 1,
+            "verification_moves": 5,
+            "verified": 4,
+            "withdrawals": 0
+          },
+          "progress218": {
+            "active_labels": 5,
+            "arrival_cells": 19,
+            "authorized": 5,
+            "benefit_cells": 10,
+            "cancelled": 0,
+            "completed": 35,
+            "credit_price": 0.005135191897837018,
+            "forecast_brier": 0.1445361538719486,
+            "invited": 36,
+            "labels": 35,
+            "missing": 2,
+            "natural": 30,
+            "natural_hits": 15,
+            "negative_residual": 9,
+            "ontime": 11,
+            "pending": 1,
+            "pool_brier": 0.18574218089006958,
+            "positive_residual": 26,
+            "price": 0.005478044473342216,
+            "probability_shift": 1.6373944415532014,
+            "route_brier": 0.1263733333333334
+          },
+          "queries": 0,
+          "rebuilt": false,
+          "recovered_from": 448,
+          "replayed": 63,
+          "reversals": 1,
+          "revision217": null,
+          "routes": {
+            "direct": 58,
+            "familiar": 346,
+            "normal": 172
+          },
+          "scheduler": {},
+          "searches": 19,
+          "settled": 576,
+          "switches": 11,
+          "version": "218",
+          "working_tick": 576
+        }
+      ],
+      "distinct_keys": 576,
+      "effect_receipts": 576,
+      "epoch": 7,
+      "fee": 2.646776000000011,
+      "interruptions": 5,
+      "memory_calls": 19,
+      "memory_peak_bound": 64,
+      "mode": "adaptive218",
+      "paired": 196,
+      "policies": {
+        "common": 263,
+        "contrast": 140,
+        "economy": 173
+      },
+      "progress217": {
+        "abandoned": 1,
+        "cancelled": 0,
+        "chosen": {
+          "cross": 5,
+          "recall": 19
+        },
+        "credited": 61,
+        "deferred": 0,
+        "flips": 5,
+        "judgments": 196,
+        "offered": {
+          "cross": 36,
+          "recall": 26
+        },
+        "pending_check": false,
+        "successful_checks": 1,
+        "unfinished": 1,
+        "verification_moves": 5,
+        "verified": 4,
+        "withdrawals": 0
+      },
+      "progress218": {
+        "active_labels": 5,
+        "arrival_cells": 19,
+        "authorized": 5,
+        "benefit_cells": 10,
+        "cancelled": 0,
+        "completed": 35,
+        "credit_price": 0.005135191897837018,
+        "forecast_brier": 0.1445361538719486,
+        "invited": 36,
+        "labels": 35,
+        "missing": 2,
+        "natural": 30,
+        "natural_hits": 15,
+        "negative_residual": 9,
+        "ontime": 11,
+        "pending": 1,
+        "pool_brier": 0.18574218089006958,
+        "positive_residual": 26,
+        "price": 0.005478044473342216,
+        "probability_shift": 1.6373944415532014,
+        "route_brier": 0.1263733333333334
+      },
+      "queries": 0,
+      "referenced": 76,
+      "routes": {
+        "direct": 58,
+        "familiar": 346,
+        "normal": 172
+      },
+      "scene": "patch",
+      "scored": 17,
+      "seed": 2184104,
+      "six_views_checked": 576,
+      "state_sha256": "feeebd957ccf4890771febd854edcae9b035ce2e3a133bbb0b1ca589a6975a49",
+      "steps": 576,
+      "switches": 11,
+      "trace218_sha256": "f9f44fbeaf7b7e1b59262eef08d1bfad720f1db32ff376c8086276e033a5b59a",
+      "verified_firsts": 196
+    }
+  ],
+  "exits": 25,
+  "steps": 12304
+}

@@ -4,6 +4,25 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 218 · 何时值得主动核验？
+
+**[源码与运行方法](IDDCD-3.0-alpha218/)** · [简短研究记录](IDDCD-3.0-alpha218/Alpha-218-notes.md) · [三层结构与数学模型](IDDCD-3.0-alpha218/model218.md) · [独立复核](IDDCD-3.0-alpha218/check218.md)
+
+[下载单文件运行包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha218/downloads/IDDCD-3.0-Alpha-218.pyz?download=1) · [下载完整工程与实验数据](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha218/downloads/IDDCD-3.0-Alpha-218.zip?download=1)
+
+模拟个体预测按原计划行动时，多久能自然获得新证据，再权衡专程核验的收益、绕行代价与放弃的服务。模型保留[六项核心设计](IDDCD-3.0-alpha218/IDDCD-core-designs.md)和[六元交互理论](IDDCD-3.0-alpha218/IDDCD-six-way-interaction.md)。
+
+在 3,079 对故障范围明确的模拟决策中，主动核验使到期判断正确率从 59.47% 提高到 62.49%。在万步试验中，相比 Alpha 217，平均需要缺口未见稳定改善。
+
+在 Linux 下使用 CPython 3.12，从仓库根目录运行演示并核对实验数据。
+
+```sh
+python3 -BIS downloads/IDDCD-3.0-Alpha-218.pyz demo --mode adaptive218 --scene patch --seed 2184121 --until 512
+cd IDDCD-3.0-alpha218
+sha256sum -c SHA256SUMS
+python3 -B verify218.py --quick
+```
+
 ## IDDCD 3.0 Alpha 131 · 最小自主智能体与动力反转实验
 
 **[结构图、公式与运行方法](IDDCD-3.0-alpha131/)** · [研究记录](IDDCD-3.0-alpha131/Alpha-131-notes.md) · [下载离线包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha131/downloads/IDDCD-3.0-alpha.131.zip?download=1) · [实验演练页](IDDCD-3.0-alpha131/task131.html)

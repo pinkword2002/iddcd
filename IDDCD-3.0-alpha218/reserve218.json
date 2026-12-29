@@ -1,0 +1,120 @@
+{
+  "all_passed": false,
+  "family": 5,
+  "longrun": {
+    "draw_seed": 2189292,
+    "groups": {
+      "adaptive218": {
+        "cross": 16886,
+        "gap": 0.31180622733066254,
+        "invitations": 70423,
+        "longest": 366.11875,
+        "reads": 26793,
+        "severe": 0.36277625
+      },
+      "without_reserve": {
+        "cross": 17540,
+        "gap": 0.31031906422661654,
+        "invitations": 70262,
+        "longest": 378.1,
+        "reads": 26664,
+        "severe": 0.36034062499999997
+      }
+    },
+    "positive": 29766,
+    "same_actions": 35,
+    "same_assignments": 32,
+    "source_sha256": "5ed3cc1b3efc40eed7d8acaeaa6e1dd9cf230c452c3f8a76ec8ad7419e1d37ac",
+    "steps": 10000,
+    "tests": {
+      "gap": {
+        "ci": [
+          -0.004650875799097108,
+          0.0018451812848742789
+        ],
+        "equal": 0,
+        "higher": 12,
+        "lower": 20,
+        "mean": -0.0014871631040460109,
+        "passed": false
+      },
+      "longest": {
+        "ci": [
+          -28.16253125,
+          51.86884374999995
+        ],
+        "equal": 0,
+        "higher": 14,
+        "lower": 18,
+        "mean": 11.98125,
+        "passed": false
+      },
+      "severe": {
+        "ci": [
+          -0.00924625,
+          0.005028146874999988
+        ],
+        "equal": 0,
+        "higher": 13,
+        "lower": 19,
+        "mean": -0.002435625,
+        "passed": true
+      }
+    },
+    "worlds": 160
+  },
+  "main": {
+    "draw_seed": 2189291,
+    "groups": {
+      "adaptive218": {
+        "cross": 2231,
+        "gap": 0.2804334066664079,
+        "invitations": 10124,
+        "longest": 103.8375,
+        "reads": 3912,
+        "severe": 0.29507242838541664
+      },
+      "without_reserve": {
+        "cross": 2274,
+        "gap": 0.2800829877652416,
+        "invitations": 10106,
+        "longest": 103.92916666666666,
+        "reads": 3876,
+        "severe": 0.2941975911458333
+      }
+    },
+    "positive": 3633,
+    "same_actions": 221,
+    "same_assignments": 210,
+    "source_sha256": "bb0f319880a0f18512eb888280a2a4a9460661a26b5e310ad3c93402365e632f",
+    "steps": 1024,
+    "tests": {
+      "gap": {
+        "ci": [
+          -0.000896872316827917,
+          0.0001272745629068126
+        ],
+        "equal": 29,
+        "higher": 8,
+        "lower": 11,
+        "mean": -0.00035041890116630224,
+        "passed": false
+      },
+      "severe": {
+        "ci": [
+          -0.00277099609375,
+          0.0006144205729166667
+        ],
+        "equal": 30,
+        "higher": 10,
+        "lower": 8,
+        "mean": -0.0008748372395833334,
+        "passed": true
+      }
+    },
+    "worlds": 240
+  },
+  "plan_sha256": "6e2416f044dde930454fce2dd955bb6330e931f45cbb6a78a62d7abc1bff3941",
+  "reps": 50000,
+  "reserve_sha256": "2998721d44f84fccd114101d5c2ee73786c97c20ed47aa70be3a0626c8576699"
+}

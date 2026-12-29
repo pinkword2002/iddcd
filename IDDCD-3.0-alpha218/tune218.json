@@ -1,0 +1,4945 @@
+{
+  "rows": [
+    {
+      "arms": [
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.16,
+          "checks": 0,
+          "high": 785,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.16,
+          "checks": 0,
+          "high": 785,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.24,
+          "checks": 0,
+          "high": 785,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.24,
+          "checks": 0,
+          "high": 785,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.38,
+          "checks": 0,
+          "high": 785,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28463678066010706,
+          "L": 526,
+          "actions": "c8f6722a170b1f095f08823a62b9617c178136e24674d13c405421d68d815e1c",
+          "base": 0.38,
+          "checks": 0,
+          "high": 785,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180140,
+      "stream": 7123543980378900817
+    },
+    {
+      "arms": [
+        {
+          "D": 0.42616921252317747,
+          "L": 384,
+          "actions": "08ae67d9e7b9cbd8cde56e73fc7b7287d9ca0cd565f582ab17ca55e9327df100",
+          "base": 0.16,
+          "checks": 22,
+          "high": 1399,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4205996493236733,
+          "L": 384,
+          "actions": "51095fb7632a4d6f5044219151846d440ba6e086085e563bd108be3aafa145fe",
+          "base": 0.16,
+          "checks": 25,
+          "high": 1399,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4078868882970142,
+          "L": 292,
+          "actions": "51e7b1a09e803a9caef7543538481e56c46fa462f1e06d094e1839e6e6e9e35f",
+          "base": 0.24,
+          "checks": 35,
+          "high": 1368,
+          "slope": 60.0
+        },
+        {
+          "D": 0.40862800004171085,
+          "L": 401,
+          "actions": "7a49479db1fd4456d902d8cf501a7b0a634dceca15f6f77a70c88ce91c97b8ed",
+          "base": 0.24,
+          "checks": 28,
+          "high": 1328,
+          "slope": 105.0
+        },
+        {
+          "D": 0.38098018789771154,
+          "L": 254,
+          "actions": "645c8f90a818479af1e7daf025691f9e6b7985897ff345263f67d579dd8a490f",
+          "base": 0.38,
+          "checks": 54,
+          "high": 1266,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3519169540665727,
+          "L": 153,
+          "actions": "de8cbd6ced25bb2d1228c7074aa1889ea41584a84fa5f38b18b0adda2e4861e2",
+          "base": 0.38,
+          "checks": 45,
+          "high": 1067,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180140,
+      "stream": 3936887275862812502
+    },
+    {
+      "arms": [
+        {
+          "D": 0.36292601156439636,
+          "L": 557,
+          "actions": "b7c37567013037948693ecc826cef47dd818e267917994f865ab4b54201c57b0",
+          "base": 0.16,
+          "checks": 10,
+          "high": 879,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2688351170253312,
+          "L": 64,
+          "actions": "c934029d2ec8928961d719175e4495ece9255e8072a4d389b85ae98539ffd1bd",
+          "base": 0.16,
+          "checks": 14,
+          "high": 436,
+          "slope": 105.0
+        },
+        {
+          "D": 0.31099646977598444,
+          "L": 521,
+          "actions": "16c166682890483ba195181dba519b723b3115bf141cb1331ffafeb2ba2e75ca",
+          "base": 0.24,
+          "checks": 14,
+          "high": 825,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2421850088136858,
+          "L": 49,
+          "actions": "84dec8ce55e8d0aeaa56ae0d8ddacf33a1834476f94f70c5fd90a1dce8404722",
+          "base": 0.24,
+          "checks": 23,
+          "high": 266,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2542377976412385,
+          "L": 77,
+          "actions": "ea5f337a06bfb744c59b933c7a33540117290a06d1dd9e667a656283e180b103",
+          "base": 0.38,
+          "checks": 23,
+          "high": 466,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2602085640402527,
+          "L": 144,
+          "actions": "0d4c7cd3427b0509bb1423b65a36765ab513eb1eeca05506666f222187caccd5",
+          "base": 0.38,
+          "checks": 27,
+          "high": 414,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180140,
+      "stream": 13040806693992129899
+    },
+    {
+      "arms": [
+        {
+          "D": 0.32842225838906247,
+          "L": 353,
+          "actions": "bda8969680cf17e4e3bb250a6e1b63a355764fea07eb6a0fde6dd69d16dd8102",
+          "base": 0.16,
+          "checks": 5,
+          "high": 887,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2766178274698215,
+          "L": 89,
+          "actions": "c2fc660f6b1ef59ba22def0520db56d53e2088e7f9a49a33863322dff3e41add",
+          "base": 0.16,
+          "checks": 10,
+          "high": 584,
+          "slope": 105.0
+        },
+        {
+          "D": 0.29578422402942006,
+          "L": 275,
+          "actions": "2f2d8845fea12f61925752cf01b68699719576500b5a0609174db379f160952b",
+          "base": 0.24,
+          "checks": 10,
+          "high": 699,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2766076141885713,
+          "L": 89,
+          "actions": "cd88f09a70f2a6dfeafebb5e6d42d3ee20272ae04f25b10073414a575ead9fd5",
+          "base": 0.24,
+          "checks": 10,
+          "high": 584,
+          "slope": 105.0
+        },
+        {
+          "D": 0.31177538803569516,
+          "L": 442,
+          "actions": "c112c89985469f8399c564cd48287a5c9bf8d732d34096c56ae7a2e2e2e06219",
+          "base": 0.38,
+          "checks": 19,
+          "high": 892,
+          "slope": 60.0
+        },
+        {
+          "D": 0.29867910856631225,
+          "L": 367,
+          "actions": "5d7c07fbecbcc9158575d98a847a0a43922c234f04dba8c50a4cf21445bae928",
+          "base": 0.38,
+          "checks": 18,
+          "high": 788,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180140,
+      "stream": 14024017427001800404
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4007235536240495,
+          "L": 174,
+          "actions": "762ff284ce338450ca3e3efe6b79594da3d03c4da91d8f34e865d7eb30f39f6a",
+          "base": 0.16,
+          "checks": 22,
+          "high": 874,
+          "slope": 60.0
+        },
+        {
+          "D": 0.39156389708346506,
+          "L": 174,
+          "actions": "ec271a14f4398b4d48a849b2cf90d13c1ecec87a01d0b637e38f14f51058f280",
+          "base": 0.16,
+          "checks": 23,
+          "high": 869,
+          "slope": 105.0
+        },
+        {
+          "D": 0.40331703819925113,
+          "L": 162,
+          "actions": "af582cba11c65729460d876703d4d0915c7804d0da260ddfa12366f14099b716",
+          "base": 0.24,
+          "checks": 31,
+          "high": 879,
+          "slope": 60.0
+        },
+        {
+          "D": 0.40331703819925113,
+          "L": 162,
+          "actions": "af582cba11c65729460d876703d4d0915c7804d0da260ddfa12366f14099b716",
+          "base": 0.24,
+          "checks": 31,
+          "high": 879,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3625163996030015,
+          "L": 151,
+          "actions": "a02a80e434d93aed3e7227d46a3c3b5787ed0e1dbfbe536d90cd497923e88709",
+          "base": 0.38,
+          "checks": 51,
+          "high": 803,
+          "slope": 60.0
+        },
+        {
+          "D": 0.39818646963919785,
+          "L": 343,
+          "actions": "daec3006282013426b62e58234b81e3168d8b5447652f4b700f5e7ef89596fdc",
+          "base": 0.38,
+          "checks": 57,
+          "high": 917,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180140,
+      "stream": 6451974917350193136
+    },
+    {
+      "arms": [
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.16,
+          "checks": 0,
+          "high": 115,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.16,
+          "checks": 0,
+          "high": 115,
+          "slope": 105.0
+        },
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.24,
+          "checks": 0,
+          "high": 115,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.24,
+          "checks": 0,
+          "high": 115,
+          "slope": 105.0
+        },
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.38,
+          "checks": 0,
+          "high": 115,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1321301621485371,
+          "L": 113,
+          "actions": "8481ae7ebd2409cf03d7a7665ba336555d85223a403db482bbedc73deb6ab5e8",
+          "base": 0.38,
+          "checks": 0,
+          "high": 115,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180141,
+      "stream": 14480466438828113606
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4228590620371431,
+          "L": 325,
+          "actions": "b481fbacac25adc3d548568acb1df197beda4a6286f9230d90869f0494e5582a",
+          "base": 0.16,
+          "checks": 39,
+          "high": 1483,
+          "slope": 60.0
+        },
+        {
+          "D": 0.44353303818188944,
+          "L": 266,
+          "actions": "e8acf87fe400f512a1d53d14b0ec814f456cb02449d92c45a0e536ca02977109",
+          "base": 0.16,
+          "checks": 48,
+          "high": 1653,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3970036427495333,
+          "L": 120,
+          "actions": "03ba279daca380cbaefdfdefd4b74f6c640cdb5291873ec478676cc99db8802e",
+          "base": 0.24,
+          "checks": 41,
+          "high": 1147,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3935114253957528,
+          "L": 126,
+          "actions": "991ae41897324b7b379f05782b369559bb7e70fba1e0575aec02bd78f6c20fb0",
+          "base": 0.24,
+          "checks": 50,
+          "high": 1220,
+          "slope": 105.0
+        },
+        {
+          "D": 0.41273860797683004,
+          "L": 272,
+          "actions": "a87d06e51ba2bc15518d06e04b175ec72786f599aedec7bc7ac9a776e07184df",
+          "base": 0.38,
+          "checks": 56,
+          "high": 1375,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4126418106724232,
+          "L": 258,
+          "actions": "b7fec1d50e7f074c16756e0a75dc8ec296934d7ac0d61d26496acd7302b00e9e",
+          "base": 0.38,
+          "checks": 60,
+          "high": 1302,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180141,
+      "stream": 3745050002374529820
+    },
+    {
+      "arms": [
+        {
+          "D": 0.23938826385350334,
+          "L": 65,
+          "actions": "7e8a9fa320a02d7458af5e708fc81ef3921799b99ff8e0b91ce092fca0a1e95a",
+          "base": 0.16,
+          "checks": 20,
+          "high": 296,
+          "slope": 60.0
+        },
+        {
+          "D": 0.23938826385350334,
+          "L": 65,
+          "actions": "7e8a9fa320a02d7458af5e708fc81ef3921799b99ff8e0b91ce092fca0a1e95a",
+          "base": 0.16,
+          "checks": 20,
+          "high": 296,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2373332605662002,
+          "L": 65,
+          "actions": "6f68a099b51ac69996bf6807d20547f4bc3f8a5f4daf26e6b03e1db56cb31056",
+          "base": 0.24,
+          "checks": 25,
+          "high": 273,
+          "slope": 60.0
+        },
+        {
+          "D": 0.23938826385350334,
+          "L": 65,
+          "actions": "7e8a9fa320a02d7458af5e708fc81ef3921799b99ff8e0b91ce092fca0a1e95a",
+          "base": 0.24,
+          "checks": 23,
+          "high": 296,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3041559721051529,
+          "L": 216,
+          "actions": "8180f6c713a264791db5df66e78f34209b85acb7694a152733e63cebe0dff8c6",
+          "base": 0.38,
+          "checks": 28,
+          "high": 595,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24529413885061732,
+          "L": 95,
+          "actions": "c182899cbd76aaa6502b61595b595654481a2a6a8fe1c28e0cdf31290d4d9794",
+          "base": 0.38,
+          "checks": 35,
+          "high": 332,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180141,
+      "stream": 9483011926648576852
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2325481214552885,
+          "L": 72,
+          "actions": "985a0fba566a12c0f3436068f421c699c3fcbde8f3ffce6a8fb5e0ad27fd13bf",
+          "base": 0.16,
+          "checks": 6,
+          "high": 388,
+          "slope": 60.0
+        },
+        {
+          "D": 0.23154791484263113,
+          "L": 87,
+          "actions": "0aa3cd6f5a15b860ee435411ab1664b353c4ebba331f1bdc81d5def4dc695746",
+          "base": 0.16,
+          "checks": 11,
+          "high": 389,
+          "slope": 105.0
+        },
+        {
+          "D": 0.21899902377148645,
+          "L": 66,
+          "actions": "03a40c6b3ee67d635372bf14810ca44c726e640da13fe5ef8648f275a03ea7b5",
+          "base": 0.24,
+          "checks": 15,
+          "high": 287,
+          "slope": 60.0
+        },
+        {
+          "D": 0.22664266323030574,
+          "L": 87,
+          "actions": "c564be9c01c20abfc9a641b21dfeabb5440b744e57f67f161b6434d41f9dd3d9",
+          "base": 0.24,
+          "checks": 12,
+          "high": 337,
+          "slope": 105.0
+        },
+        {
+          "D": 0.22671368582810125,
+          "L": 79,
+          "actions": "1bbca167b7b0453a6f8cdbce9fc7e2ec483085ea23de1b1c70a8befa9e2b1c42",
+          "base": 0.38,
+          "checks": 17,
+          "high": 316,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2055020762854906,
+          "L": 66,
+          "actions": "d7793213ea3da3cd5ff0e3c8308df412795f49095169d907ffd2198741bb2738",
+          "base": 0.38,
+          "checks": 15,
+          "high": 271,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180141,
+      "stream": 17614918121357642528
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4593068198069541,
+          "L": 154,
+          "actions": "4ae6b1f3d8b53cdca2ebf65e6d0892d2758da158b92bfc99be4f5344a1ba584d",
+          "base": 0.16,
+          "checks": 17,
+          "high": 1072,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4583799882790751,
+          "L": 154,
+          "actions": "35bdba0ae621811e6121dbfb05b8035edb0cce3bd399304183387892d0d5c5f0",
+          "base": 0.16,
+          "checks": 18,
+          "high": 1061,
+          "slope": 105.0
+        },
+        {
+          "D": 0.472996184866714,
+          "L": 294,
+          "actions": "4c877834fa908e4ac22008376b22b73edeb1c237f6d961ae5136b92429e7e44b",
+          "base": 0.24,
+          "checks": 33,
+          "high": 1160,
+          "slope": 60.0
+        },
+        {
+          "D": 0.46400111857700216,
+          "L": 161,
+          "actions": "1fe36b38a1d5fee9c3efc664cfc2b42001e3b28b591c94bdb09215ba28e2d0c6",
+          "base": 0.24,
+          "checks": 42,
+          "high": 1071,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4535408116748518,
+          "L": 198,
+          "actions": "509414d8becad28e53fd07b97c05f14f297c17b57da33d3ba3c0f3bda3f288a9",
+          "base": 0.38,
+          "checks": 44,
+          "high": 1066,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4499073036033919,
+          "L": 165,
+          "actions": "0bea9b0c4bcc89e089e78336be5e2f8d88393cfef6919259721a492198e9259d",
+          "base": 0.38,
+          "checks": 46,
+          "high": 996,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180141,
+      "stream": 15317642451957112688
+    },
+    {
+      "arms": [
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.16,
+          "checks": 0,
+          "high": 40,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.16,
+          "checks": 0,
+          "high": 40,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.24,
+          "checks": 0,
+          "high": 40,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.24,
+          "checks": 0,
+          "high": 40,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.38,
+          "checks": 0,
+          "high": 40,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11846590832751859,
+          "L": 27,
+          "actions": "a64629a2da60d9b6cac8e01b0e934afaf7723fae2e233133208e16209cccda76",
+          "base": 0.38,
+          "checks": 0,
+          "high": 40,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180142,
+      "stream": 1437855492257612073
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3350178514062108,
+          "L": 175,
+          "actions": "9eff80a1359b6833501074b739f9532f85b902384298a861241a4b264d695124",
+          "base": 0.16,
+          "checks": 21,
+          "high": 790,
+          "slope": 60.0
+        },
+        {
+          "D": 0.34350154093590535,
+          "L": 139,
+          "actions": "8e79dab64325b93c6bf19478d286647622f8bcca6ffd59094ca55e0444e36ece",
+          "base": 0.16,
+          "checks": 21,
+          "high": 806,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3146836761317961,
+          "L": 139,
+          "actions": "0799719c95759b39f560f680ae32cb3f7248751c0bd5c2468ff77486347f3a19",
+          "base": 0.24,
+          "checks": 24,
+          "high": 777,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3236617099106169,
+          "L": 139,
+          "actions": "5edbf54632fc190b8d71b30fe0d62ff4cefaa459bb8e7ccff262107c3dbd4331",
+          "base": 0.24,
+          "checks": 38,
+          "high": 833,
+          "slope": 105.0
+        },
+        {
+          "D": 0.34646378566066866,
+          "L": 169,
+          "actions": "76347e5f5ed8c32bfd6a811697dba39e8b1900da26c05b592617cfa29c34d130",
+          "base": 0.38,
+          "checks": 42,
+          "high": 1007,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3894477894667167,
+          "L": 291,
+          "actions": "ea5d030f7c40ac3bce836cb9bea91a3b65821b5529e067ee49074d0522729014",
+          "base": 0.38,
+          "checks": 49,
+          "high": 1075,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180142,
+      "stream": 15262697054711783233
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3154824590111639,
+          "L": 134,
+          "actions": "f5f286ae528eff8876a12aecf972ae5f38babe894b2b119aed151618d1a8a9e4",
+          "base": 0.16,
+          "checks": 20,
+          "high": 577,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30846575903663,
+          "L": 134,
+          "actions": "8c19b96494cd523b737d16e0a2b4368f53a0884679c559ce8cc238066b7ca3e5",
+          "base": 0.16,
+          "checks": 22,
+          "high": 570,
+          "slope": 105.0
+        },
+        {
+          "D": 0.30157288588413117,
+          "L": 129,
+          "actions": "fff1dfc3a714f77e1048224d469e72ad64875a3ac4d06d9eaf18215b365a22fd",
+          "base": 0.24,
+          "checks": 33,
+          "high": 606,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3174523153090602,
+          "L": 129,
+          "actions": "3fef9b9490c46ba5b7f6afa4a1658eceae73e6749429d2ceb9fbe2a765ee7c7a",
+          "base": 0.24,
+          "checks": 35,
+          "high": 642,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2979943976541508,
+          "L": 129,
+          "actions": "44149603638450b2065b231134e603f811a1026e2fa43acbc5293e4f2ada5ae7",
+          "base": 0.38,
+          "checks": 45,
+          "high": 520,
+          "slope": 60.0
+        },
+        {
+          "D": 0.31716259549932535,
+          "L": 129,
+          "actions": "95eafe91936306a36f53ea5ca2b115b88f7237447a28c96fdb0bab9a740decab",
+          "base": 0.38,
+          "checks": 43,
+          "high": 596,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180142,
+      "stream": 13799644786556571226
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2537791698531001,
+          "L": 159,
+          "actions": "184f530ad2c0e8b042c33e64a6eedb485997a6cce49aea263be2268ac08e1086",
+          "base": 0.16,
+          "checks": 12,
+          "high": 521,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2537190932388675,
+          "L": 90,
+          "actions": "d8b31da8f84825c75e14e702f3df5c5a504707475ff6d1351fe654c6ba579cc7",
+          "base": 0.16,
+          "checks": 15,
+          "high": 460,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2541488418660691,
+          "L": 159,
+          "actions": "7aac14eb24a12f93f6b2a2ecd5d37670c018e0bee2509ae9f09a14cbbb89cf55",
+          "base": 0.24,
+          "checks": 15,
+          "high": 521,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2541488418660691,
+          "L": 159,
+          "actions": "7aac14eb24a12f93f6b2a2ecd5d37670c018e0bee2509ae9f09a14cbbb89cf55",
+          "base": 0.24,
+          "checks": 16,
+          "high": 521,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25106892967214195,
+          "L": 113,
+          "actions": "31a839b6026c195b5cbb8819e1cdd9b736b8df1fabeb776ca54a2f27b3e65b47",
+          "base": 0.38,
+          "checks": 25,
+          "high": 433,
+          "slope": 60.0
+        },
+        {
+          "D": 0.25867558169925786,
+          "L": 159,
+          "actions": "d04ac7a613f027f1db5553d794c4dbd95db1b5344890b484e4e95a22eaf83a5c",
+          "base": 0.38,
+          "checks": 22,
+          "high": 551,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180142,
+      "stream": 1213051818039834326
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4234441817982428,
+          "L": 216,
+          "actions": "a81ffabbd1ed8e171bb3e721f3f6cce65444eec69c70e096a6c743c1fd57e50b",
+          "base": 0.16,
+          "checks": 22,
+          "high": 1005,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4234441817982428,
+          "L": 216,
+          "actions": "a81ffabbd1ed8e171bb3e721f3f6cce65444eec69c70e096a6c743c1fd57e50b",
+          "base": 0.16,
+          "checks": 23,
+          "high": 1005,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4418850409023145,
+          "L": 208,
+          "actions": "5eeccc5c27b85aa8a6e5457605b9ec37710fbdb052e2b844e1a6da2423dec5cd",
+          "base": 0.24,
+          "checks": 30,
+          "high": 1025,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4388964746007491,
+          "L": 172,
+          "actions": "dc25f828830b333ef812ce1fcdb8ea5eab5efd4937fa731b5d6f6fe984a293ec",
+          "base": 0.24,
+          "checks": 29,
+          "high": 1051,
+          "slope": 105.0
+        },
+        {
+          "D": 0.43084454545230233,
+          "L": 205,
+          "actions": "3d936c1cc17581643950228fcbd1d7333c3bad35467de989bb42db500fb118ae",
+          "base": 0.38,
+          "checks": 43,
+          "high": 968,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4725522307602316,
+          "L": 211,
+          "actions": "29f010f8e7b3a08876de576f74c0f13726e26a1264239fd0b254a609e0f9eeb6",
+          "base": 0.38,
+          "checks": 42,
+          "high": 1116,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180142,
+      "stream": 16727651574884115402
+    },
+    {
+      "arms": [
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.16,
+          "checks": 0,
+          "high": 91,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.16,
+          "checks": 0,
+          "high": 91,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.24,
+          "checks": 0,
+          "high": 91,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.24,
+          "checks": 0,
+          "high": 91,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.38,
+          "checks": 0,
+          "high": 91,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11835521964911955,
+          "L": 75,
+          "actions": "6416ab58172abe4ce03495d59227f1bf588c428b2ac9f5b55834679e8df01a1c",
+          "base": 0.38,
+          "checks": 0,
+          "high": 91,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180143,
+      "stream": 13801102363222910296
+    },
+    {
+      "arms": [
+        {
+          "D": 0.30970462187820436,
+          "L": 134,
+          "actions": "7568db3fb90cbd488784db862591fbffb841bac28a69ddc0695d7187eacb7ae3",
+          "base": 0.16,
+          "checks": 17,
+          "high": 975,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30970462187820436,
+          "L": 134,
+          "actions": "7568db3fb90cbd488784db862591fbffb841bac28a69ddc0695d7187eacb7ae3",
+          "base": 0.16,
+          "checks": 17,
+          "high": 975,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3128795510503933,
+          "L": 134,
+          "actions": "dbc29c723b9fdd1f34b557503ddbaf3cb9fcd885bec2a4bced8c5342fcfb764f",
+          "base": 0.24,
+          "checks": 20,
+          "high": 903,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3178063243673586,
+          "L": 169,
+          "actions": "7177be7574ecfabde2a61872d87ed710c80427c0d85accda3fd151c1acd6202d",
+          "base": 0.24,
+          "checks": 21,
+          "high": 999,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3508445737922216,
+          "L": 245,
+          "actions": "beb7881ab6516672d2cb4cf2285ea087c24aeec012b0a8d11a6c1ed382c34f7c",
+          "base": 0.38,
+          "checks": 41,
+          "high": 1337,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30705357424631075,
+          "L": 153,
+          "actions": "3abadb5af6aff39dc139de00482cf5d9e1ea1cd26931ed064e7aba20b465a9cb",
+          "base": 0.38,
+          "checks": 49,
+          "high": 957,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180143,
+      "stream": 17894233581774403992
+    },
+    {
+      "arms": [
+        {
+          "D": 0.24890254075593912,
+          "L": 59,
+          "actions": "6fc8f89d13ad883bfb9dabf8586ad5d9bb00711d97726ace69f6b00945ed9f0a",
+          "base": 0.16,
+          "checks": 16,
+          "high": 342,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24890254075593912,
+          "L": 59,
+          "actions": "6fc8f89d13ad883bfb9dabf8586ad5d9bb00711d97726ace69f6b00945ed9f0a",
+          "base": 0.16,
+          "checks": 17,
+          "high": 342,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2499694940098421,
+          "L": 145,
+          "actions": "d2d06c1c507550ba924fd1c5d7d20d9a4706d080d05091d189dbb6d59e80f3fd",
+          "base": 0.24,
+          "checks": 15,
+          "high": 406,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2500142757560899,
+          "L": 145,
+          "actions": "077905b484977344c7cbd14be4f365713c344d43b10bd33c4564ef5d03217441",
+          "base": 0.24,
+          "checks": 19,
+          "high": 406,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25372497603965044,
+          "L": 124,
+          "actions": "19592d390d537f52d4b2320be043ea05437638126729c20cb11b54dfe2048495",
+          "base": 0.38,
+          "checks": 23,
+          "high": 414,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2511658356255424,
+          "L": 124,
+          "actions": "40d5dbd414c7d54bb963e56fb5de96cc00fdb25830bffcc66d2ae16282d84010",
+          "base": 0.38,
+          "checks": 24,
+          "high": 419,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180143,
+      "stream": 8307375086645743268
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2495313289157929,
+          "L": 98,
+          "actions": "0d77c54d48a91b2fb02fd1142fcbfea5797fb3f42198f0ee9f9445c36a1e77f9",
+          "base": 0.16,
+          "checks": 13,
+          "high": 488,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2495313289157929,
+          "L": 98,
+          "actions": "0d77c54d48a91b2fb02fd1142fcbfea5797fb3f42198f0ee9f9445c36a1e77f9",
+          "base": 0.16,
+          "checks": 13,
+          "high": 488,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25390456851443755,
+          "L": 103,
+          "actions": "6030309f68743e4b0a55e17e9ce146e69e79373dc2e8370a1036c5e6791092a7",
+          "base": 0.24,
+          "checks": 15,
+          "high": 534,
+          "slope": 60.0
+        },
+        {
+          "D": 0.25390456851443755,
+          "L": 103,
+          "actions": "6030309f68743e4b0a55e17e9ce146e69e79373dc2e8370a1036c5e6791092a7",
+          "base": 0.24,
+          "checks": 15,
+          "high": 534,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25556141952383915,
+          "L": 103,
+          "actions": "8badb28ad37f024868695d4992ef1e5d6827a666ac5465075d278e48c35d9029",
+          "base": 0.38,
+          "checks": 23,
+          "high": 519,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2552835374574518,
+          "L": 103,
+          "actions": "b3195d762f51343a6a3c9854004524ce1bc1bc09be943ba8e5c2528f481b3635",
+          "base": 0.38,
+          "checks": 24,
+          "high": 519,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180143,
+      "stream": 3893312848444767221
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3751132994810896,
+          "L": 214,
+          "actions": "ccbd9a952b45e81dedb1bef08d57640b0dc23825bc33056219d8ebc9683a77c6",
+          "base": 0.16,
+          "checks": 25,
+          "high": 739,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3751132994810896,
+          "L": 214,
+          "actions": "ccbd9a952b45e81dedb1bef08d57640b0dc23825bc33056219d8ebc9683a77c6",
+          "base": 0.16,
+          "checks": 31,
+          "high": 739,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3751129674498397,
+          "L": 214,
+          "actions": "50403e49ed4eb56acf4585648cba13982a27d67ea74e5b2e3f7df471ab9923b1",
+          "base": 0.24,
+          "checks": 35,
+          "high": 739,
+          "slope": 60.0
+        },
+        {
+          "D": 0.37655019351255015,
+          "L": 204,
+          "actions": "52b488133d0907bc7e90963e0a327e22512525a8ce9269b5ddebbee6bfab2db1",
+          "base": 0.24,
+          "checks": 40,
+          "high": 745,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3471461058037881,
+          "L": 131,
+          "actions": "1b48feae9184499ea15111e59efbee19acc3840c4b04c594d6b6b33c2623ee0b",
+          "base": 0.38,
+          "checks": 48,
+          "high": 704,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3449090409018456,
+          "L": 131,
+          "actions": "3d50bc3ee2274097baa3e6c926a6c13c08ff42eccc6e7a3e173cc1d9a2c74d1e",
+          "base": 0.38,
+          "checks": 50,
+          "high": 688,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180143,
+      "stream": 12145917125075416470
+    },
+    {
+      "arms": [
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.16,
+          "checks": 0,
+          "high": 364,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.16,
+          "checks": 0,
+          "high": 364,
+          "slope": 105.0
+        },
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.24,
+          "checks": 0,
+          "high": 364,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.24,
+          "checks": 0,
+          "high": 364,
+          "slope": 105.0
+        },
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.38,
+          "checks": 0,
+          "high": 364,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15613170175949406,
+          "L": 230,
+          "actions": "ab6543ff7964e5cc99477862279feed1da468e78d84e7598db6db78ff474d115",
+          "base": 0.38,
+          "checks": 0,
+          "high": 364,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180144,
+      "stream": 6269185199512750882
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3775050364224206,
+          "L": 241,
+          "actions": "34cebb43e6490a6949af51829da9074e38f4d01fb647570226dbbd4f5841da58",
+          "base": 0.16,
+          "checks": 19,
+          "high": 1058,
+          "slope": 60.0
+        },
+        {
+          "D": 0.37813135008484516,
+          "L": 249,
+          "actions": "bad46fc2a54357f72ad5341a5ac9ef18ee261db345d7cf9e79ea1d79d8d600a3",
+          "base": 0.16,
+          "checks": 36,
+          "high": 1074,
+          "slope": 105.0
+        },
+        {
+          "D": 0.378973739743423,
+          "L": 237,
+          "actions": "c533240a2084789cf66311fc5081fc2290d9ed86fb320ae1947b8319193a9b72",
+          "base": 0.24,
+          "checks": 22,
+          "high": 1053,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3692864157380233,
+          "L": 241,
+          "actions": "cac196c21cd69de4274228c707158945bc2b1c2d85e6a7300745a648cf01a45d",
+          "base": 0.24,
+          "checks": 23,
+          "high": 1053,
+          "slope": 105.0
+        },
+        {
+          "D": 0.36089113253453026,
+          "L": 163,
+          "actions": "dbf4fb056c4885e41b050ac3084bc82d8ecda219e79ad5587e09cfa968222a48",
+          "base": 0.38,
+          "checks": 59,
+          "high": 962,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4005911925451051,
+          "L": 278,
+          "actions": "ac118dd724c519343496048dd1ca4623bf03ad2c62b119ef6d9d60d582653398",
+          "base": 0.38,
+          "checks": 66,
+          "high": 1345,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180144,
+      "stream": 11328198613107090333
+    },
+    {
+      "arms": [
+        {
+          "D": 0.38750244698758696,
+          "L": 551,
+          "actions": "406c4b01365c63050b5f0fc1f84826a21d25af4f940b55cf3e53df59bbbfbd16",
+          "base": 0.16,
+          "checks": 13,
+          "high": 1121,
+          "slope": 60.0
+        },
+        {
+          "D": 0.33100503326777253,
+          "L": 174,
+          "actions": "f3b18d6bbc58ed519d312c60ccf61f958a0b3d6fd1f57ebaa63ddab8ae36524b",
+          "base": 0.16,
+          "checks": 12,
+          "high": 908,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3808394654699677,
+          "L": 548,
+          "actions": "6f76066839e57e6ab61263b59ad022c83fdec02e90ea2fd8b8932ab82c3d5041",
+          "base": 0.24,
+          "checks": 21,
+          "high": 1134,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3622328748814067,
+          "L": 385,
+          "actions": "e50dd604e0160ed3d8bbbb2b84e5cade40cbea395c4e5462fe7e362a353f81f8",
+          "base": 0.24,
+          "checks": 20,
+          "high": 1056,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2598036724770704,
+          "L": 45,
+          "actions": "3b20f9617743933caf517bd262554f1c31ae6d7c0fc9e21fcfee06d2be8eaaa6",
+          "base": 0.38,
+          "checks": 33,
+          "high": 321,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26536928836026874,
+          "L": 75,
+          "actions": "2b23d1c61428d71e4e493d1a52ba761fdbe3b474ee6620a73fe7e1b04e0b860f",
+          "base": 0.38,
+          "checks": 35,
+          "high": 486,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180144,
+      "stream": 6309312302643253246
+    },
+    {
+      "arms": [
+        {
+          "D": 0.298964433449664,
+          "L": 232,
+          "actions": "9486ac12ed290596706c3f51392530b448577fcb4e2b8fb8e1ab4d4e0b8f4cd2",
+          "base": 0.16,
+          "checks": 11,
+          "high": 747,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2989193718065302,
+          "L": 232,
+          "actions": "68feae46ef676e00fd9ac06c222ecb5fc5980aa48bacd43a81340263dabfa09a",
+          "base": 0.16,
+          "checks": 13,
+          "high": 747,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2989193718065302,
+          "L": 232,
+          "actions": "68feae46ef676e00fd9ac06c222ecb5fc5980aa48bacd43a81340263dabfa09a",
+          "base": 0.24,
+          "checks": 16,
+          "high": 747,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3074773097923577,
+          "L": 363,
+          "actions": "716ba693c4266ae250aef29f6fc66430375202bd5ec936fb1d773f202994b470",
+          "base": 0.24,
+          "checks": 21,
+          "high": 868,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2544464906082379,
+          "L": 97,
+          "actions": "e7eab27f05d702f1850ce5f6c3defabf5be071a9fb8d8318894fcdfb13e27f83",
+          "base": 0.38,
+          "checks": 22,
+          "high": 482,
+          "slope": 60.0
+        },
+        {
+          "D": 0.32885587550694145,
+          "L": 370,
+          "actions": "2f668f0289ae53ebd08065d79e20108df024a78897eff33195b60b73303f92eb",
+          "base": 0.38,
+          "checks": 24,
+          "high": 1067,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180144,
+      "stream": 4908439655577524632
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4632325352388515,
+          "L": 228,
+          "actions": "c6a2470aff0eddcf8e6e772b562516811817f1d7c3163bc79dd266b117d3ca99",
+          "base": 0.16,
+          "checks": 21,
+          "high": 1368,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4558023374560131,
+          "L": 255,
+          "actions": "1e14807dbd9f7570855763dc1a17d8204aad88efbc98974d52a86e3dd9cd8a19",
+          "base": 0.16,
+          "checks": 23,
+          "high": 1412,
+          "slope": 105.0
+        },
+        {
+          "D": 0.43948312033446496,
+          "L": 228,
+          "actions": "e2b0d25eacf0b09efab14401a6113ee0af0ed6a1c43027eff970aedb395e006c",
+          "base": 0.24,
+          "checks": 33,
+          "high": 1220,
+          "slope": 60.0
+        },
+        {
+          "D": 0.515746732682235,
+          "L": 793,
+          "actions": "59a8627ea1fc5e857f6da74bc207ce882eb7bd24cdd20178a74d5cbbe62f8533",
+          "base": 0.24,
+          "checks": 23,
+          "high": 1447,
+          "slope": 105.0
+        },
+        {
+          "D": 0.46003869549770077,
+          "L": 261,
+          "actions": "92802afd7fe0a0f33c51685986902618bfc949a7f05516fef7ce8a2fc393475c",
+          "base": 0.38,
+          "checks": 45,
+          "high": 1290,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4295437969532369,
+          "L": 265,
+          "actions": "1b012c52f165e354b58a70b33104d8e6cfff837aebd9548d01e4c1245f477017",
+          "base": 0.38,
+          "checks": 32,
+          "high": 1202,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180144,
+      "stream": 7717487422660468184
+    },
+    {
+      "arms": [
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.16,
+          "checks": 0,
+          "high": 211,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.16,
+          "checks": 0,
+          "high": 211,
+          "slope": 105.0
+        },
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.24,
+          "checks": 0,
+          "high": 211,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.24,
+          "checks": 0,
+          "high": 211,
+          "slope": 105.0
+        },
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.38,
+          "checks": 0,
+          "high": 211,
+          "slope": 60.0
+        },
+        {
+          "D": 0.15705636527067382,
+          "L": 187,
+          "actions": "c6b3a7b03b4a600fa091177909c62b6239c566537657d6b3ab1c1c3d096af0d1",
+          "base": 0.38,
+          "checks": 0,
+          "high": 211,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180145,
+      "stream": 2988403502613946103
+    },
+    {
+      "arms": [
+        {
+          "D": 0.382245098507043,
+          "L": 226,
+          "actions": "ba8563a0ee0471b980b84e9293cd39cc89a4e821496dc455d3eee581e37e243b",
+          "base": 0.16,
+          "checks": 16,
+          "high": 943,
+          "slope": 60.0
+        },
+        {
+          "D": 0.36732571100528144,
+          "L": 199,
+          "actions": "9e6e0ca159bf45b2d4a6209de3dd2179e75ca58587abc746df7c1390379f6050",
+          "base": 0.16,
+          "checks": 33,
+          "high": 1292,
+          "slope": 105.0
+        },
+        {
+          "D": 0.31770418741687073,
+          "L": 191,
+          "actions": "57630b4b963e33309c8bac0ff9292b841956b2248e8983f6469b0922e74e2727",
+          "base": 0.24,
+          "checks": 33,
+          "high": 789,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38809420631345737,
+          "L": 357,
+          "actions": "7aa6cac81a4772ed407fbc95bb26bd0ba495c5f557c065d4397d5d3c49a6c8d3",
+          "base": 0.24,
+          "checks": 31,
+          "high": 1294,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3789758483495049,
+          "L": 194,
+          "actions": "5efd3475c1e73731abfec0138dbf95f0acf35d97b40098a135d136a29b7466f4",
+          "base": 0.38,
+          "checks": 50,
+          "high": 1290,
+          "slope": 60.0
+        },
+        {
+          "D": 0.36035636729832315,
+          "L": 214,
+          "actions": "5caba42332dbf785a70e8bb66887ef64a467ecf1007e590f1900e944ab2994fb",
+          "base": 0.38,
+          "checks": 40,
+          "high": 1248,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180145,
+      "stream": 17754107706502277287
+    },
+    {
+      "arms": [
+        {
+          "D": 0.36069362501891694,
+          "L": 83,
+          "actions": "257777cfe8591136e0143baf06ee7a87158851776a47d1c2e52ec61e8d0bef3f",
+          "base": 0.16,
+          "checks": 23,
+          "high": 802,
+          "slope": 60.0
+        },
+        {
+          "D": 0.36069362501891694,
+          "L": 83,
+          "actions": "257777cfe8591136e0143baf06ee7a87158851776a47d1c2e52ec61e8d0bef3f",
+          "base": 0.16,
+          "checks": 25,
+          "high": 802,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3606459735967463,
+          "L": 104,
+          "actions": "1f27bb133c2a3102bdc6dbcbf93ac405fcd8e4d268ba450eefb61cd14be6f91d",
+          "base": 0.24,
+          "checks": 23,
+          "high": 810,
+          "slope": 60.0
+        },
+        {
+          "D": 0.384548379476074,
+          "L": 122,
+          "actions": "131a2c4a333d5760542d7fef4162945e05b0a26a87bb2893b4ff8de65fb3f183",
+          "base": 0.24,
+          "checks": 32,
+          "high": 925,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3732144689800067,
+          "L": 87,
+          "actions": "b1d12a8e3421abe298c2a902de1cd4281a12519fb8e2baadad04508a89f33798",
+          "base": 0.38,
+          "checks": 37,
+          "high": 750,
+          "slope": 60.0
+        },
+        {
+          "D": 0.37809109085765513,
+          "L": 108,
+          "actions": "7afd81a9ec3d42d6901a08f09d58150fb756e126829f4c22079991e057661d11",
+          "base": 0.38,
+          "checks": 33,
+          "high": 912,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180145,
+      "stream": 14113939901791689330
+    },
+    {
+      "arms": [
+        {
+          "D": 0.27913572430625505,
+          "L": 240,
+          "actions": "35ad6142f1cee2ea02c91e887a0f2189cd48874353c3ffcc38fb0dda3b51d18b",
+          "base": 0.16,
+          "checks": 10,
+          "high": 777,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27143115735069506,
+          "L": 157,
+          "actions": "12421e5d844b9657aff37ade97c6459576f1d26a377f68ad128e9f775fa01731",
+          "base": 0.16,
+          "checks": 13,
+          "high": 654,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2705128855800438,
+          "L": 92,
+          "actions": "01de22a6f9a29177c4c2f657267c8717fc6696e2346638dfe710f53460fc6bf2",
+          "base": 0.24,
+          "checks": 13,
+          "high": 551,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2705128855800438,
+          "L": 92,
+          "actions": "01de22a6f9a29177c4c2f657267c8717fc6696e2346638dfe710f53460fc6bf2",
+          "base": 0.24,
+          "checks": 16,
+          "high": 551,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2723309716057758,
+          "L": 234,
+          "actions": "c67c0f0973666211977361ea8f272021392b671adce10a79f0812c608b49cc97",
+          "base": 0.38,
+          "checks": 22,
+          "high": 790,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2723309716057758,
+          "L": 234,
+          "actions": "c67c0f0973666211977361ea8f272021392b671adce10a79f0812c608b49cc97",
+          "base": 0.38,
+          "checks": 23,
+          "high": 790,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180145,
+      "stream": 2501640657834340112
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4476385437774319,
+          "L": 219,
+          "actions": "1362383250e595edf038f9a69ea633ec00e9e251ac2a7d2956c7644f74dca368",
+          "base": 0.16,
+          "checks": 30,
+          "high": 1058,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4364114509879218,
+          "L": 139,
+          "actions": "3b92bdb27b29ba5c14e7645a9193d94d6896807707475682731f361ede76b9a1",
+          "base": 0.16,
+          "checks": 28,
+          "high": 1053,
+          "slope": 105.0
+        },
+        {
+          "D": 0.44587499121016966,
+          "L": 179,
+          "actions": "eb815fadf760a5cf0cf6ec080083e30a994da86039cabd2d2f757305aec83aad",
+          "base": 0.24,
+          "checks": 42,
+          "high": 1042,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4425801270139431,
+          "L": 147,
+          "actions": "922cc3a20abe64e2297b45eca93ba9010409a953e1f07b621ad54e5031dcc74b",
+          "base": 0.24,
+          "checks": 42,
+          "high": 1060,
+          "slope": 105.0
+        },
+        {
+          "D": 0.45893091174895373,
+          "L": 200,
+          "actions": "71b603564723e71061673ce2ab3d29929a0cb230c771b9f0b6029b437f61a329",
+          "base": 0.38,
+          "checks": 53,
+          "high": 1027,
+          "slope": 60.0
+        },
+        {
+          "D": 0.43827685914460623,
+          "L": 166,
+          "actions": "68a7d4603422010e860ea5529420aa40075a050ae10f83e45d69afd5866becdd",
+          "base": 0.38,
+          "checks": 68,
+          "high": 1032,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180145,
+      "stream": 10979104182701181312
+    },
+    {
+      "arms": [
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.16,
+          "checks": 0,
+          "high": 136,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.16,
+          "checks": 0,
+          "high": 136,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.24,
+          "checks": 0,
+          "high": 136,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.24,
+          "checks": 0,
+          "high": 136,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.38,
+          "checks": 0,
+          "high": 136,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12760386585477165,
+          "L": 119,
+          "actions": "5371e86a7028e18914f6ea8e8d3ca5b89f5e2a1b9d8d32c441433c557ca0f17b",
+          "base": 0.38,
+          "checks": 0,
+          "high": 136,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180146,
+      "stream": 4070704246067206051
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2883295871966612,
+          "L": 237,
+          "actions": "c0db2a3052b9f25bffdadc1c3d0442bf0a95e54d179f34ad61f5ec0b193bd391",
+          "base": 0.16,
+          "checks": 15,
+          "high": 912,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26372639005413523,
+          "L": 237,
+          "actions": "46c0f963712d61ba14514a1fc3122c1d3de535d148ec260f6f24f64a417998f8",
+          "base": 0.16,
+          "checks": 21,
+          "high": 660,
+          "slope": 105.0
+        },
+        {
+          "D": 0.26376963785918905,
+          "L": 237,
+          "actions": "31b24b1d22cda1ceecf35b2a8da61dbb8a691418b53febc745cf9deb27fe7ad6",
+          "base": 0.24,
+          "checks": 25,
+          "high": 701,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26372639005413523,
+          "L": 237,
+          "actions": "46c0f963712d61ba14514a1fc3122c1d3de535d148ec260f6f24f64a417998f8",
+          "base": 0.24,
+          "checks": 23,
+          "high": 660,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2696080094175185,
+          "L": 279,
+          "actions": "cea5a967c2bedd5a420a5fb50a88d5424201f17cb79e455edd07150f8fd685d0",
+          "base": 0.38,
+          "checks": 34,
+          "high": 721,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26444106040609083,
+          "L": 279,
+          "actions": "6e78007295914062be131a6432bf63f471f227e3d1f87921e36f8ab7a9af5004",
+          "base": 0.38,
+          "checks": 33,
+          "high": 677,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180146,
+      "stream": 12049545632216025840
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2539866475802998,
+          "L": 118,
+          "actions": "bbe4bb72f6cdbb5644ba64563b112de791dca3672556009887fe9461c14885bf",
+          "base": 0.16,
+          "checks": 14,
+          "high": 428,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24936286397151522,
+          "L": 118,
+          "actions": "3f40da3f890be8229a96794eac59f6298470958cbbe42b970407e0afa83f6d87",
+          "base": 0.16,
+          "checks": 12,
+          "high": 393,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2747096125557264,
+          "L": 118,
+          "actions": "9e6f7f553109e5b4ffc1a64952afe5250a60686ce2d759916db81e0a3a820af1",
+          "base": 0.24,
+          "checks": 36,
+          "high": 451,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2897094829326549,
+          "L": 118,
+          "actions": "e0795e8b5756d69f2964ef297e78ac9018e40d9651288a484da157cd572bdf56",
+          "base": 0.24,
+          "checks": 46,
+          "high": 566,
+          "slope": 105.0
+        },
+        {
+          "D": 0.29339193097915844,
+          "L": 136,
+          "actions": "268329cd0a633368fb4111b810859ea47c7cea18e9a1a67d74203a4e8ea12350",
+          "base": 0.38,
+          "checks": 38,
+          "high": 549,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2586014651298933,
+          "L": 136,
+          "actions": "0cbb902f8dad50776b0b9e4238520ec27d8a55525765d8b78a46e9be56f00724",
+          "base": 0.38,
+          "checks": 34,
+          "high": 356,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180146,
+      "stream": 5869464891113746898
+    },
+    {
+      "arms": [
+        {
+          "D": 0.28878760402842024,
+          "L": 199,
+          "actions": "c0dc055028c853441459c290e6b0b2671a8250b59c6dd625a0574ff52e154e02",
+          "base": 0.16,
+          "checks": 9,
+          "high": 695,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2835124039243918,
+          "L": 199,
+          "actions": "cc71a17b5450ccd2b846b532b7e52c0f610d283c6f31663fdc44319b812aff1b",
+          "base": 0.16,
+          "checks": 9,
+          "high": 656,
+          "slope": 105.0
+        },
+        {
+          "D": 0.27996893495073355,
+          "L": 188,
+          "actions": "c3b8fbb1ca8bbb83734b08d48ed08bbcaa5d352238ebf6562ae6c46d00971394",
+          "base": 0.24,
+          "checks": 14,
+          "high": 598,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27996893495073355,
+          "L": 188,
+          "actions": "c3b8fbb1ca8bbb83734b08d48ed08bbcaa5d352238ebf6562ae6c46d00971394",
+          "base": 0.24,
+          "checks": 14,
+          "high": 598,
+          "slope": 105.0
+        },
+        {
+          "D": 0.29616899940202734,
+          "L": 172,
+          "actions": "fc8028ffdea12a95353214bec36247bca82d247d72c86c4174bd7f1f00dc2384",
+          "base": 0.38,
+          "checks": 29,
+          "high": 702,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24819279526376972,
+          "L": 121,
+          "actions": "8e1ca6064ec6f204239a166920a61ace91f58c0ecfb794e0c200d454386bf9b3",
+          "base": 0.38,
+          "checks": 26,
+          "high": 473,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180146,
+      "stream": 2373094341975528260
+    },
+    {
+      "arms": [
+        {
+          "D": 0.44249477915914537,
+          "L": 221,
+          "actions": "4212c751476913e8c24bc5b307e1dbda1a2fdc64d108ba852c059b371edaa07b",
+          "base": 0.16,
+          "checks": 29,
+          "high": 1038,
+          "slope": 60.0
+        },
+        {
+          "D": 0.44191172673638984,
+          "L": 221,
+          "actions": "db6348b5de65cf049c8b885473c3df6dd913950de38300e24c534b3007959452",
+          "base": 0.16,
+          "checks": 29,
+          "high": 1037,
+          "slope": 105.0
+        },
+        {
+          "D": 0.41608460087931803,
+          "L": 187,
+          "actions": "73fc894e54227039702e568168972b2bd36321e4a1dbf3d59ed3824be0d4d41e",
+          "base": 0.24,
+          "checks": 40,
+          "high": 935,
+          "slope": 60.0
+        },
+        {
+          "D": 0.42578774937697367,
+          "L": 193,
+          "actions": "1446de61138f4b6c52375763064aef66d7ff1e8d89f98089dfb0190b2266273d",
+          "base": 0.24,
+          "checks": 41,
+          "high": 984,
+          "slope": 105.0
+        },
+        {
+          "D": 0.42479417564054145,
+          "L": 193,
+          "actions": "31283d9f5a5768e8aefb98c986747bc56e0a74f1c1891ad233ec7df0bdce5b6c",
+          "base": 0.38,
+          "checks": 50,
+          "high": 980,
+          "slope": 60.0
+        },
+        {
+          "D": 0.44057863293272637,
+          "L": 169,
+          "actions": "64d0ffb8be5c6ac0f7d462776551a1202f2aa3b2dc1cdf10de3ff1963e695540",
+          "base": 0.38,
+          "checks": 40,
+          "high": 1094,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180146,
+      "stream": 7994136109108178864
+    },
+    {
+      "arms": [
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.16,
+          "checks": 0,
+          "high": 10,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.16,
+          "checks": 0,
+          "high": 10,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.24,
+          "checks": 0,
+          "high": 10,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.24,
+          "checks": 0,
+          "high": 10,
+          "slope": 105.0
+        },
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.38,
+          "checks": 0,
+          "high": 10,
+          "slope": 60.0
+        },
+        {
+          "D": 0.11681464206142934,
+          "L": 10,
+          "actions": "e7322c61164dcde19b65fd4e2ae53aecb4b6ab7d8b2c3c2ce5a1eca08a92776d",
+          "base": 0.38,
+          "checks": 0,
+          "high": 10,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180147,
+      "stream": 8636757346558104388
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3442350662456904,
+          "L": 132,
+          "actions": "e2a58fec58ffbf311e3591bdb6d2ed61bc3f3400baeab3719c3e5cfeedd4e2d3",
+          "base": 0.16,
+          "checks": 9,
+          "high": 858,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3442350662456904,
+          "L": 132,
+          "actions": "e2a58fec58ffbf311e3591bdb6d2ed61bc3f3400baeab3719c3e5cfeedd4e2d3",
+          "base": 0.16,
+          "checks": 9,
+          "high": 858,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3393532057877479,
+          "L": 194,
+          "actions": "0090a5129d9b90440a606d328228546162b7cc60173d7338cc9491be83ddc07f",
+          "base": 0.24,
+          "checks": 28,
+          "high": 858,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3393532057877479,
+          "L": 194,
+          "actions": "0090a5129d9b90440a606d328228546162b7cc60173d7338cc9491be83ddc07f",
+          "base": 0.24,
+          "checks": 27,
+          "high": 858,
+          "slope": 105.0
+        },
+        {
+          "D": 0.36870695408425924,
+          "L": 241,
+          "actions": "3d58e5005d2d57f744eac5241681b419d7d9637cf7d1bdf174014e284e7fd8eb",
+          "base": 0.38,
+          "checks": 47,
+          "high": 1119,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3980942905143967,
+          "L": 237,
+          "actions": "21bc704e2579d9927061091f9f0ad254e28e52efadcf10918bec98ac064518fb",
+          "base": 0.38,
+          "checks": 62,
+          "high": 1035,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180147,
+      "stream": 9956945182743272920
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2878946408429562,
+          "L": 69,
+          "actions": "bd9f718b267a25a3a36d28b3b852b2b0fc46c0b07fb97d4bc028194bbe7ea7bb",
+          "base": 0.16,
+          "checks": 21,
+          "high": 481,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2907761910808342,
+          "L": 69,
+          "actions": "7a3f11884d79c14de3306419e0cb2ee49b5a9b8554ddfc33e3a12d7c2c5d9af0",
+          "base": 0.16,
+          "checks": 22,
+          "high": 516,
+          "slope": 105.0
+        },
+        {
+          "D": 0.300870917252729,
+          "L": 69,
+          "actions": "f4a324422aff1d8710d23aebc7bba9bcafda534f10c3534f877edcd11c264db0",
+          "base": 0.24,
+          "checks": 25,
+          "high": 593,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3012170850503752,
+          "L": 69,
+          "actions": "d45db460e8da1594cdf2fc8a122841b886222552d46934e0a0798b980bac89d6",
+          "base": 0.24,
+          "checks": 26,
+          "high": 571,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28596069822240155,
+          "L": 61,
+          "actions": "523e247719a2498d3a6b601f286153f9bfaa38e461e06b5215d4e8bacb43e16a",
+          "base": 0.38,
+          "checks": 34,
+          "high": 518,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2726665455734173,
+          "L": 117,
+          "actions": "27ec4ff270713f3ac7c3113ccefa2ad9beff3856da0bd0c212779b40270c6ab4",
+          "base": 0.38,
+          "checks": 30,
+          "high": 362,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180147,
+      "stream": 2526497958877229778
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2668383999667951,
+          "L": 90,
+          "actions": "f1c8f13e73181da26480dd1c7833f05b49da5a2854d81f1c9fbad3c2eabce115",
+          "base": 0.16,
+          "checks": 11,
+          "high": 493,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2610971962177595,
+          "L": 79,
+          "actions": "364f67fcd49bb8106c5aac6df2d65f2f50d8a0de4b8048728abab2d038486e31",
+          "base": 0.16,
+          "checks": 11,
+          "high": 479,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2630025279108648,
+          "L": 78,
+          "actions": "0ed38b5faf5543eb54a25239e6c0094e99a85126e694b5f1db80fc0c989c5d21",
+          "base": 0.24,
+          "checks": 8,
+          "high": 479,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2630025279108648,
+          "L": 78,
+          "actions": "0ed38b5faf5543eb54a25239e6c0094e99a85126e694b5f1db80fc0c989c5d21",
+          "base": 0.24,
+          "checks": 9,
+          "high": 479,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25460397936657947,
+          "L": 94,
+          "actions": "fbe13fe3588605ba9673bb8e5b3575df998159ddfca9206357090db508003d7b",
+          "base": 0.38,
+          "checks": 24,
+          "high": 464,
+          "slope": 60.0
+        },
+        {
+          "D": 0.25460397936657947,
+          "L": 94,
+          "actions": "fbe13fe3588605ba9673bb8e5b3575df998159ddfca9206357090db508003d7b",
+          "base": 0.38,
+          "checks": 24,
+          "high": 464,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180147,
+      "stream": 10078631098760873368
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4063888876531655,
+          "L": 139,
+          "actions": "f3b2e13b22b671483d1d61e312228031fff1074e38d7149f8a692e418269069f",
+          "base": 0.16,
+          "checks": 18,
+          "high": 1008,
+          "slope": 60.0
+        },
+        {
+          "D": 0.39896162008082564,
+          "L": 141,
+          "actions": "4137502ef80793191df93c6018681e7a16e23d95ab6a3085292c329cbfd840eb",
+          "base": 0.16,
+          "checks": 13,
+          "high": 951,
+          "slope": 105.0
+        },
+        {
+          "D": 0.367329713630849,
+          "L": 263,
+          "actions": "c60ae5fdd127b78b1919c0006fa5c25e25e3108b7d1c8c69afb3d868183c5163",
+          "base": 0.24,
+          "checks": 25,
+          "high": 879,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4063888876531655,
+          "L": 139,
+          "actions": "f3b2e13b22b671483d1d61e312228031fff1074e38d7149f8a692e418269069f",
+          "base": 0.24,
+          "checks": 25,
+          "high": 1008,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3896773217751095,
+          "L": 133,
+          "actions": "0ee2fb614468bf840c55a191633de0907529e517b250b6c316018ac49ccd506f",
+          "base": 0.38,
+          "checks": 50,
+          "high": 971,
+          "slope": 60.0
+        },
+        {
+          "D": 0.37846264139423624,
+          "L": 142,
+          "actions": "ac75ad41153c45668665bfd02152507595fb56b521775eebfc54cdfcb34820fb",
+          "base": 0.38,
+          "checks": 50,
+          "high": 884,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180147,
+      "stream": 7156498535989277647
+    },
+    {
+      "arms": [
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.16,
+          "checks": 0,
+          "high": 203,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.16,
+          "checks": 0,
+          "high": 203,
+          "slope": 105.0
+        },
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.24,
+          "checks": 0,
+          "high": 203,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.24,
+          "checks": 0,
+          "high": 203,
+          "slope": 105.0
+        },
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.38,
+          "checks": 0,
+          "high": 203,
+          "slope": 60.0
+        },
+        {
+          "D": 0.1439829537170337,
+          "L": 113,
+          "actions": "b71c3cc1b499a048644093bad3468a241499810a9999cb8c8577dbf919bea3ad",
+          "base": 0.38,
+          "checks": 0,
+          "high": 203,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180148,
+      "stream": 2605947091613966951
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4005414444004935,
+          "L": 178,
+          "actions": "5d320db83ef5ce774b97f8ec9188a5e4e2aea89fd54ca29ab716cddb36126996",
+          "base": 0.16,
+          "checks": 22,
+          "high": 1382,
+          "slope": 60.0
+        },
+        {
+          "D": 0.40820332151303385,
+          "L": 459,
+          "actions": "605cd3ce066ddf02e8202c3c5d006993a6d664beba4dd1ab82dde17dff52eea1",
+          "base": 0.16,
+          "checks": 20,
+          "high": 1634,
+          "slope": 105.0
+        },
+        {
+          "D": 0.36954464556626854,
+          "L": 333,
+          "actions": "42487ab8b01a659ea7d26a90890fd2ba6e854925e263bd2c64a82295e40431a7",
+          "base": 0.24,
+          "checks": 38,
+          "high": 1283,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38148733366270043,
+          "L": 482,
+          "actions": "eb382434aa629e0151c984f4617dac88893175033b52d3769a503d44715030df",
+          "base": 0.24,
+          "checks": 38,
+          "high": 1263,
+          "slope": 105.0
+        },
+        {
+          "D": 0.42689613156239703,
+          "L": 235,
+          "actions": "6876de1c04809704141b23cabee1453e1fc644453bf5467501a71f5d0a9bbf2c",
+          "base": 0.38,
+          "checks": 55,
+          "high": 1364,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3818149903786562,
+          "L": 207,
+          "actions": "265c905e6318e9c6bcc4a6bcb132903bf1f2a15f1b48479b2a283efb204e2e11",
+          "base": 0.38,
+          "checks": 62,
+          "high": 1334,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180148,
+      "stream": 15153925445571499130
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3194573955733615,
+          "L": 81,
+          "actions": "11bbb5112403da01f8fa7374c8884a143cab37ab71f335a032993864e99a12a9",
+          "base": 0.16,
+          "checks": 19,
+          "high": 681,
+          "slope": 60.0
+        },
+        {
+          "D": 0.31258086749681063,
+          "L": 187,
+          "actions": "965f34407d914bdb3154d22c2a927c982f76c920f349cbbebc5aa26dd5f0b352",
+          "base": 0.16,
+          "checks": 22,
+          "high": 605,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2989482567952337,
+          "L": 102,
+          "actions": "b973877a37803ce02daeaa313f38419e6382cbdfac1f2a0ab2c44aa47840aa82",
+          "base": 0.24,
+          "checks": 23,
+          "high": 579,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3126331855966413,
+          "L": 97,
+          "actions": "70b6e47e818ce1ef77f9f9d7df0ff978a5666d4ca0d9d7de75a542c3fbabf15d",
+          "base": 0.24,
+          "checks": 27,
+          "high": 662,
+          "slope": 105.0
+        },
+        {
+          "D": 0.31639373865415565,
+          "L": 112,
+          "actions": "db35676834c9bea30fdda92901e935e9c0527dbc5dff72e794a65075fa4cf8ca",
+          "base": 0.38,
+          "checks": 33,
+          "high": 544,
+          "slope": 60.0
+        },
+        {
+          "D": 0.31864893448846393,
+          "L": 102,
+          "actions": "1d810bf25415d0febaf7f67e856d857ba4254fc846c3eda7ec45979c0f51ca85",
+          "base": 0.38,
+          "checks": 20,
+          "high": 493,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180148,
+      "stream": 2348869351818809883
+    },
+    {
+      "arms": [
+        {
+          "D": 0.28593421675575287,
+          "L": 120,
+          "actions": "a6ebb54f11c671a5625fed9efd7e36a568e281ca09d2dd367d4e7585c3814a1a",
+          "base": 0.16,
+          "checks": 12,
+          "high": 568,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28593421675575287,
+          "L": 120,
+          "actions": "a6ebb54f11c671a5625fed9efd7e36a568e281ca09d2dd367d4e7585c3814a1a",
+          "base": 0.16,
+          "checks": 12,
+          "high": 568,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3180955710721818,
+          "L": 120,
+          "actions": "3cd3027051364c3f909600e76401b90787b437d3cd3ddfc5b6ddf0ba79c8eeed",
+          "base": 0.24,
+          "checks": 13,
+          "high": 623,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2881383406390712,
+          "L": 106,
+          "actions": "f0542a941e31adda283e21259eff637b4574bb8a4fc2e072170399659a16a76e",
+          "base": 0.24,
+          "checks": 15,
+          "high": 594,
+          "slope": 105.0
+        },
+        {
+          "D": 0.27972295870708397,
+          "L": 106,
+          "actions": "160ccf29e3133f9486b07e6ae5589c7d0e35f22a7617342e6e1f4a68959ab557",
+          "base": 0.38,
+          "checks": 26,
+          "high": 516,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2909664250535983,
+          "L": 119,
+          "actions": "939b5473bd90f76625bb7d90ba3a82d031ddd50a163a8cc37fc7b4acd28689b2",
+          "base": 0.38,
+          "checks": 26,
+          "high": 569,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180148,
+      "stream": 13501940542994132359
+    },
+    {
+      "arms": [
+        {
+          "D": 0.32118652997969716,
+          "L": 139,
+          "actions": "e86abebdfe63b5247c1c36f89a8a858de8c2eb6605b6c773c14046a14d15f033",
+          "base": 0.16,
+          "checks": 25,
+          "high": 811,
+          "slope": 60.0
+        },
+        {
+          "D": 0.35400870354675223,
+          "L": 173,
+          "actions": "1bac9d79f8d51ac1dac16ca772c9ce93aff63c6222449a743a130b23ffe214df",
+          "base": 0.16,
+          "checks": 31,
+          "high": 972,
+          "slope": 105.0
+        },
+        {
+          "D": 0.33799128960273034,
+          "L": 168,
+          "actions": "9641cdf908258f08eb8bb6863efad0cfe06449b495a7997399ebd9cb9debe774",
+          "base": 0.24,
+          "checks": 35,
+          "high": 929,
+          "slope": 60.0
+        },
+        {
+          "D": 0.33531973519016045,
+          "L": 145,
+          "actions": "192360ef840387310ff186e122e9b0f17c24eba136306d88b3c46b932f16f90a",
+          "base": 0.24,
+          "checks": 29,
+          "high": 829,
+          "slope": 105.0
+        },
+        {
+          "D": 0.36987096337303993,
+          "L": 170,
+          "actions": "a387aeffb55633f87bbdb99361c8b19c3eac09eadf2dc1f2d81a114f08bc954c",
+          "base": 0.38,
+          "checks": 50,
+          "high": 1059,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3719120455613067,
+          "L": 182,
+          "actions": "00eab55f2117a7cb89d3e3c8df589d297bd2aaf9baa0eb045bf619106ec4164d",
+          "base": 0.38,
+          "checks": 56,
+          "high": 991,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180148,
+      "stream": 15174058587857523671
+    },
+    {
+      "arms": [
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.16,
+          "checks": 1,
+          "high": 8,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.16,
+          "checks": 1,
+          "high": 8,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.24,
+          "checks": 1,
+          "high": 8,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.24,
+          "checks": 1,
+          "high": 8,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.38,
+          "checks": 1,
+          "high": 8,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12798862128969032,
+          "L": 5,
+          "actions": "dd3e58a7fbabe0b5ee5572315538d2cfab325573c2bdaa437a7ecfc8ad56f290",
+          "base": 0.38,
+          "checks": 1,
+          "high": 8,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180149,
+      "stream": 13292094223237858439
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4351793085295457,
+          "L": 189,
+          "actions": "9ddecdb2840ff10310e47fd7b53130754a92b446e21d890cae5de0093ba1304f",
+          "base": 0.16,
+          "checks": 27,
+          "high": 1267,
+          "slope": 60.0
+        },
+        {
+          "D": 0.397752373656924,
+          "L": 178,
+          "actions": "66498bc614beab7be8237f56d30f8360d7a96ad5a460d21b5fe5e81002acdcb8",
+          "base": 0.16,
+          "checks": 29,
+          "high": 1221,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4296080074534461,
+          "L": 241,
+          "actions": "705e1c4457fe5e8e56388c281f0144b821e010d5796f2efa0a337ed7ac7782fc",
+          "base": 0.24,
+          "checks": 40,
+          "high": 1263,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38932330296331985,
+          "L": 178,
+          "actions": "b23f9e7c5ac3c3927c06d6f9a6d531191da9b87f53487fe38a90cb08ff53f389",
+          "base": 0.24,
+          "checks": 45,
+          "high": 1173,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4285105310346341,
+          "L": 365,
+          "actions": "c1144f7c07f650e4105ccf54010be9a76747a06264413d16193500cd63ded845",
+          "base": 0.38,
+          "checks": 56,
+          "high": 1169,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38500859144491545,
+          "L": 211,
+          "actions": "8f2c286c1dff2721e3a40c4759e825272f85ff6842c3356fea572ba6156e21fa",
+          "base": 0.38,
+          "checks": 58,
+          "high": 1278,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180149,
+      "stream": 9475890705441990112
+    },
+    {
+      "arms": [
+        {
+          "D": 0.32689696165034776,
+          "L": 158,
+          "actions": "65fb100adc85a12d1f4dd83c2b377ff342a7b1a6ea04226ea53d7339ef7dfcef",
+          "base": 0.16,
+          "checks": 16,
+          "high": 633,
+          "slope": 60.0
+        },
+        {
+          "D": 0.32689696165034776,
+          "L": 158,
+          "actions": "65fb100adc85a12d1f4dd83c2b377ff342a7b1a6ea04226ea53d7339ef7dfcef",
+          "base": 0.16,
+          "checks": 17,
+          "high": 633,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3215625328383643,
+          "L": 135,
+          "actions": "8b6e16b2a78a16d5aba4eccfee89f2cd15ddbc73d8f9aa1542f610812ec7973b",
+          "base": 0.24,
+          "checks": 30,
+          "high": 611,
+          "slope": 60.0
+        },
+        {
+          "D": 0.32551295690060805,
+          "L": 122,
+          "actions": "534ece1be26450184b77344e3f1f88f740765e4378b4ac386d7dcb36df3ec6eb",
+          "base": 0.24,
+          "checks": 31,
+          "high": 622,
+          "slope": 105.0
+        },
+        {
+          "D": 0.32261602913801685,
+          "L": 88,
+          "actions": "6cc90bfa79c0e08456f1049878bbadf9578450cff40d2798cefcd3ebcae58586",
+          "base": 0.38,
+          "checks": 33,
+          "high": 635,
+          "slope": 60.0
+        },
+        {
+          "D": 0.32360083286619284,
+          "L": 132,
+          "actions": "fa8249cc16e13b37605f6ddd1da8cef0b70b1f8bbb4c639acb998b51f9d0d497",
+          "base": 0.38,
+          "checks": 31,
+          "high": 663,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180149,
+      "stream": 6961533629352993188
+    },
+    {
+      "arms": [
+        {
+          "D": 0.24550803980657954,
+          "L": 100,
+          "actions": "12043711be5cff2f4b3fb8f869dc2be20769612d583699b1a9341f47d3633177",
+          "base": 0.16,
+          "checks": 9,
+          "high": 410,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2505987565685393,
+          "L": 119,
+          "actions": "e77fbdd41c226512e8d24e235e01e6498a4820cabd21be50ace8ca2b4141d9d7",
+          "base": 0.16,
+          "checks": 13,
+          "high": 450,
+          "slope": 105.0
+        },
+        {
+          "D": 0.24550247827912045,
+          "L": 100,
+          "actions": "5f73450e8c4423fc96ed614dbabf32b87655efc6e71a5236405d1bf839fada08",
+          "base": 0.24,
+          "checks": 17,
+          "high": 410,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2368161551315749,
+          "L": 66,
+          "actions": "59c40db92f0b5eadbfe04329d1ba6eb2e309575ed25fb1259f9f15e49aa4ab6d",
+          "base": 0.24,
+          "checks": 7,
+          "high": 379,
+          "slope": 105.0
+        },
+        {
+          "D": 0.23513287068498015,
+          "L": 83,
+          "actions": "c4d41e901919b5cce02dcf3c9c182f4f5f7d90912f9fd35a2d33b17e0845d431",
+          "base": 0.38,
+          "checks": 23,
+          "high": 370,
+          "slope": 60.0
+        },
+        {
+          "D": 0.23513287068498015,
+          "L": 83,
+          "actions": "c4d41e901919b5cce02dcf3c9c182f4f5f7d90912f9fd35a2d33b17e0845d431",
+          "base": 0.38,
+          "checks": 23,
+          "high": 370,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180149,
+      "stream": 1691740128958674994
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4181445935494561,
+          "L": 188,
+          "actions": "67cafe49b85bbb114372155c9ef38d854d9f8b88449fafe82aa31ef5ff0cddf3",
+          "base": 0.16,
+          "checks": 20,
+          "high": 1013,
+          "slope": 60.0
+        },
+        {
+          "D": 0.39511478349311163,
+          "L": 174,
+          "actions": "490add9cb6aeefdf38bd7b672cbdd4b0711b8eac7635ba8c9fff085dcb9896cc",
+          "base": 0.16,
+          "checks": 20,
+          "high": 887,
+          "slope": 105.0
+        },
+        {
+          "D": 0.39627037659784253,
+          "L": 176,
+          "actions": "89341401ae9f52bf34cc72d4b96418cdc9bc5c3e181ef3ae8d8d3676f6539144",
+          "base": 0.24,
+          "checks": 21,
+          "high": 912,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4315227014794884,
+          "L": 186,
+          "actions": "fdc6000f2f380e00f5e7f489001cc00bc1b96097976f2f1f42c720749dbffbdb",
+          "base": 0.24,
+          "checks": 39,
+          "high": 1057,
+          "slope": 105.0
+        },
+        {
+          "D": 0.39619818604454854,
+          "L": 237,
+          "actions": "bbb2744af760b0fda7e8e44d642c833f08211adc22cc0cf7d9903ef94a138bd2",
+          "base": 0.38,
+          "checks": 50,
+          "high": 896,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3900838108573559,
+          "L": 205,
+          "actions": "aaa7c38f6f50349b56efaf2044e49f58efb6be7a02486fe54e31788c6001d503",
+          "base": 0.38,
+          "checks": 47,
+          "high": 999,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180149,
+      "stream": 15409076798932717598
+    },
+    {
+      "arms": [
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.16,
+          "checks": 0,
+          "high": 85,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.16,
+          "checks": 0,
+          "high": 85,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.24,
+          "checks": 0,
+          "high": 85,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.24,
+          "checks": 0,
+          "high": 85,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.38,
+          "checks": 0,
+          "high": 85,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12952205740571748,
+          "L": 20,
+          "actions": "b81e9cbf7d8ef8cab31a2b5dc892a55a2b3a9ed1a3e368c832b12bc2cae937dc",
+          "base": 0.38,
+          "checks": 0,
+          "high": 85,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180150,
+      "stream": 15013793164366703786
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3460794391630594,
+          "L": 138,
+          "actions": "34dc336ae9cea5bc6135682f400cfa9cda94a3898229ab90e0071a5a683e4572",
+          "base": 0.16,
+          "checks": 22,
+          "high": 1076,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3828605455677168,
+          "L": 134,
+          "actions": "b166e2b21e0dcbe2f99658793782b7f4001c5dea988b99734a5cd12f1e183fb7",
+          "base": 0.16,
+          "checks": 28,
+          "high": 1161,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3782696816930019,
+          "L": 289,
+          "actions": "5ffea2207eb2ca145e72b3105df369a828f90c56b98178746b1c9707a0c13a29",
+          "base": 0.24,
+          "checks": 34,
+          "high": 1230,
+          "slope": 60.0
+        },
+        {
+          "D": 0.36753012481172287,
+          "L": 289,
+          "actions": "8c07748be94ed727a9749ef9f64a6c31d31b5c5e68b3187b193dc66e8043b85d",
+          "base": 0.24,
+          "checks": 30,
+          "high": 1074,
+          "slope": 105.0
+        },
+        {
+          "D": 0.35212462967349184,
+          "L": 115,
+          "actions": "7f16ed2c260a2bb625d552ff41b6e52ebbf4617f0d54e930c99a352dcd8bebae",
+          "base": 0.38,
+          "checks": 38,
+          "high": 1077,
+          "slope": 60.0
+        },
+        {
+          "D": 0.35286335621908943,
+          "L": 173,
+          "actions": "10b2b256cff7a4f7705235cdeb499657e28c649eaaa51a576d9cc33ca3dc8a39",
+          "base": 0.38,
+          "checks": 41,
+          "high": 1048,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180150,
+      "stream": 282219440933100112
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2581851294820772,
+          "L": 73,
+          "actions": "a57b9a5cbcf8b810e6142028cf9ab5088a580bd7b6603fa02dfe862baf7588f1",
+          "base": 0.16,
+          "checks": 20,
+          "high": 366,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2581851294820772,
+          "L": 73,
+          "actions": "a57b9a5cbcf8b810e6142028cf9ab5088a580bd7b6603fa02dfe862baf7588f1",
+          "base": 0.16,
+          "checks": 21,
+          "high": 366,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2543540346891875,
+          "L": 75,
+          "actions": "e03f2d81c8404c8dd301af56e0f3ae501b80a0b93f9d1712a76fc85b883dafe8",
+          "base": 0.24,
+          "checks": 23,
+          "high": 305,
+          "slope": 60.0
+        },
+        {
+          "D": 0.25009954359958364,
+          "L": 77,
+          "actions": "b311e408823e73c8ea246e198e8143b3eaf3b5956f7a3f85a4ad3178deea487f",
+          "base": 0.24,
+          "checks": 25,
+          "high": 336,
+          "slope": 105.0
+        },
+        {
+          "D": 0.27375152384920054,
+          "L": 72,
+          "actions": "33edd73c52fed07f97501f70055d2217a864e4014ca016fde9f8fa45a41efb38",
+          "base": 0.38,
+          "checks": 34,
+          "high": 443,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24944142710397904,
+          "L": 75,
+          "actions": "bde8c4b69f9f5f3de119d51465a90d5fc2ca78f250c432286f2a48c525f07c87",
+          "base": 0.38,
+          "checks": 38,
+          "high": 298,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180150,
+      "stream": 9575616645450040963
+    },
+    {
+      "arms": [
+        {
+          "D": 0.26929981201780917,
+          "L": 148,
+          "actions": "89c72ab393495d32b4b7040b72018ba9bc541a06d1fc424a92ce5ebfd3067eb1",
+          "base": 0.16,
+          "checks": 17,
+          "high": 635,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26929981201780917,
+          "L": 148,
+          "actions": "89c72ab393495d32b4b7040b72018ba9bc541a06d1fc424a92ce5ebfd3067eb1",
+          "base": 0.16,
+          "checks": 17,
+          "high": 635,
+          "slope": 105.0
+        },
+        {
+          "D": 0.258544628329552,
+          "L": 99,
+          "actions": "4b7e4e7686d8d998800bbd31470c5fa016d6bbd565840c10bd0415ead8d9e133",
+          "base": 0.24,
+          "checks": 16,
+          "high": 471,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26829239192381443,
+          "L": 113,
+          "actions": "d7a78635478719c0f73760f571481a83a16f42bf20295609f1763977d56e4edf",
+          "base": 0.24,
+          "checks": 17,
+          "high": 546,
+          "slope": 105.0
+        },
+        {
+          "D": 0.27600661684795413,
+          "L": 109,
+          "actions": "ef7d80445326b010ff5ec76e0cb793d07aa9ad3dd6f8fd307f0995b1c63551e0",
+          "base": 0.38,
+          "checks": 24,
+          "high": 530,
+          "slope": 60.0
+        },
+        {
+          "D": 0.258544628329552,
+          "L": 99,
+          "actions": "4b7e4e7686d8d998800bbd31470c5fa016d6bbd565840c10bd0415ead8d9e133",
+          "base": 0.38,
+          "checks": 22,
+          "high": 471,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180150,
+      "stream": 4614068261601181723
+    },
+    {
+      "arms": [
+        {
+          "D": 0.4855803571632271,
+          "L": 300,
+          "actions": "d722d3707f26cb0ca075ffc6962a463f6b255299873b35e31e7fa4e09782c8cb",
+          "base": 0.16,
+          "checks": 24,
+          "high": 1180,
+          "slope": 60.0
+        },
+        {
+          "D": 0.500376212020009,
+          "L": 206,
+          "actions": "a57ce55f11b33b5d9c31e37dd015dfd547697bff1cfccec74a5a17530adc87ae",
+          "base": 0.16,
+          "checks": 39,
+          "high": 1139,
+          "slope": 105.0
+        },
+        {
+          "D": 0.5018483749877474,
+          "L": 232,
+          "actions": "a0a7b7b7fde5d6ca2f872ddad4def8bd23f4949d0d8e11041c59fecd4993123c",
+          "base": 0.24,
+          "checks": 49,
+          "high": 1305,
+          "slope": 60.0
+        },
+        {
+          "D": 0.498593277870857,
+          "L": 211,
+          "actions": "f7111adb17f617d5fda1aa41c00206b3ace2e90978640d0d661b6f4e2133bdf7",
+          "base": 0.24,
+          "checks": 44,
+          "high": 1234,
+          "slope": 105.0
+        },
+        {
+          "D": 0.47960234061247947,
+          "L": 211,
+          "actions": "fa77633bd8f9e0122b3009b4d7860d3787f1fa6f82b549656dfc7f72ac70c313",
+          "base": 0.38,
+          "checks": 54,
+          "high": 1135,
+          "slope": 60.0
+        },
+        {
+          "D": 0.48411675863102593,
+          "L": 211,
+          "actions": "c14f52d767f6494bb84d49814f5dd731779eb8f5e23e17d56676c7cfe1ba21aa",
+          "base": 0.38,
+          "checks": 58,
+          "high": 1156,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180150,
+      "stream": 9629185467458309380
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.16,
+          "checks": 0,
+          "high": 642,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.16,
+          "checks": 0,
+          "high": 642,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.24,
+          "checks": 0,
+          "high": 642,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.24,
+          "checks": 0,
+          "high": 642,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.38,
+          "checks": 0,
+          "high": 642,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2940444278151172,
+          "L": 591,
+          "actions": "2ea435c26c8948b1849030dd1257642b32c1afdd1480d1ff590358c88b90de79",
+          "base": 0.38,
+          "checks": 0,
+          "high": 642,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180151,
+      "stream": 2143115975497125707
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3434835835697471,
+          "L": 262,
+          "actions": "f3ea8862a4ed2fafc8b28431bfca03d247a1471deb3fd5790b7233bc103fe5c3",
+          "base": 0.16,
+          "checks": 20,
+          "high": 1046,
+          "slope": 60.0
+        },
+        {
+          "D": 0.391074266340749,
+          "L": 310,
+          "actions": "9ae7fbaedd60b9a600c0d1e712766aff2b5f2a86f22410253c1f0e7ad5c9ffe7",
+          "base": 0.16,
+          "checks": 27,
+          "high": 1183,
+          "slope": 105.0
+        },
+        {
+          "D": 0.32628785954792405,
+          "L": 157,
+          "actions": "93f8557dac59454c7256d59c0a8d8deab0d3f64f4e8c920884eb61d6050509ba",
+          "base": 0.24,
+          "checks": 20,
+          "high": 759,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38933161369890307,
+          "L": 336,
+          "actions": "c0fa5c6dd2df950d0b46328d8f943382d867accf92ea2c261807d23cba7a3b33",
+          "base": 0.24,
+          "checks": 29,
+          "high": 1216,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4089223062635583,
+          "L": 288,
+          "actions": "99b3e3f49f02d8ab6700fb2a29fa26ed82c28395dcfd2abc8911384457143627",
+          "base": 0.38,
+          "checks": 50,
+          "high": 1265,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3956799385748753,
+          "L": 314,
+          "actions": "8d793488afbd1f76607e62438fee68cf8556159d4c8736d44e49c88a1c005ca6",
+          "base": 0.38,
+          "checks": 55,
+          "high": 1254,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180151,
+      "stream": 525687847149879029
+    },
+    {
+      "arms": [
+        {
+          "D": 0.32764255271125925,
+          "L": 255,
+          "actions": "2ef5a4b49e4018b468f1c5385be9b0d5126350b1fc5cb779002f71a3552ba6d3",
+          "base": 0.16,
+          "checks": 24,
+          "high": 642,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2934079696982901,
+          "L": 206,
+          "actions": "bf6267bfa4752e870aa6a1263bc94c2d67acbb462e2dbf9eb9f79e01ba34a117",
+          "base": 0.16,
+          "checks": 20,
+          "high": 545,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25906037265243353,
+          "L": 65,
+          "actions": "53be48599ff43bb53aa14898044bedf4a00ea1145a88b5cf77c6b713492b1965",
+          "base": 0.24,
+          "checks": 25,
+          "high": 405,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2860456509440754,
+          "L": 102,
+          "actions": "3934645b79fcefc0ffad16474d7765ad85d975ff1a16d876de97a3651b6dc168",
+          "base": 0.24,
+          "checks": 28,
+          "high": 471,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2896897444762176,
+          "L": 83,
+          "actions": "68ecc80735f589ebaa311d919eeffbe9711bb1ca002983f41bbed6e0fbe9a381",
+          "base": 0.38,
+          "checks": 36,
+          "high": 476,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2903652266029024,
+          "L": 73,
+          "actions": "149276f0f29e5a3be3f441c362f22e1dac69936ed200859a611ca82fe519e672",
+          "base": 0.38,
+          "checks": 35,
+          "high": 502,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180151,
+      "stream": 6659223553635473660
+    },
+    {
+      "arms": [
+        {
+          "D": 0.26737278878308546,
+          "L": 134,
+          "actions": "3c061a134976d3e720c8b67b13b444fa99835532eac2989c816f20c587b0492b",
+          "base": 0.16,
+          "checks": 10,
+          "high": 499,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2665781308638531,
+          "L": 134,
+          "actions": "e37c20fe31298f7577dd30acfa396d56ad95c254485085670f1b619d71be5b72",
+          "base": 0.16,
+          "checks": 12,
+          "high": 493,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2677086218591842,
+          "L": 134,
+          "actions": "44da273dd4bc66851f62ba74dd684058f5525b4004e7817325ca55c9843889d9",
+          "base": 0.24,
+          "checks": 13,
+          "high": 497,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2677086218591842,
+          "L": 134,
+          "actions": "44da273dd4bc66851f62ba74dd684058f5525b4004e7817325ca55c9843889d9",
+          "base": 0.24,
+          "checks": 13,
+          "high": 497,
+          "slope": 105.0
+        },
+        {
+          "D": 0.26775045162670286,
+          "L": 128,
+          "actions": "e43360437c05f56529f4199467231302924016f07559620f1cb3ffb15685f093",
+          "base": 0.38,
+          "checks": 22,
+          "high": 577,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2733120598420196,
+          "L": 128,
+          "actions": "1332e5654f39533199d748d7eed0abda0a04353f67a904917bb3dca7656cf3f5",
+          "base": 0.38,
+          "checks": 32,
+          "high": 596,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180151,
+      "stream": 3870837043708704237
+    },
+    {
+      "arms": [
+        {
+          "D": 0.40146241836919305,
+          "L": 128,
+          "actions": "d4299d7609e1528e4598339e5080277c2a9c706113628d6bff0ef57ad7dd2fb4",
+          "base": 0.16,
+          "checks": 16,
+          "high": 1050,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38479487209408536,
+          "L": 128,
+          "actions": "a637195c632d7baff22fb533bfa95153e0a7602881e37a5806d7b93a77829fe4",
+          "base": 0.16,
+          "checks": 16,
+          "high": 975,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4089360976673652,
+          "L": 148,
+          "actions": "cf69323a893b3a8327a5619387b40750c0d145b56cd1018355b537d437eeaa6a",
+          "base": 0.24,
+          "checks": 25,
+          "high": 1155,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4031639018916673,
+          "L": 165,
+          "actions": "d8c807756c99ce89c852bd9b33ed0f92cd7e10d40666e011f143d8fc82ad17fc",
+          "base": 0.24,
+          "checks": 22,
+          "high": 1081,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4305541367029378,
+          "L": 128,
+          "actions": "fafd4bd9440653cb11e719a05c303abb455a89561133f47c7f5e47bc8b5bb6a6",
+          "base": 0.38,
+          "checks": 40,
+          "high": 1116,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3822010493726197,
+          "L": 134,
+          "actions": "611d8b8dff917079d49a6a72e4398aea9a3bcefa6e7066d3d7bba31460f82a0c",
+          "base": 0.38,
+          "checks": 47,
+          "high": 970,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180151,
+      "stream": 9376418137586507538
+    },
+    {
+      "arms": [
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.16,
+          "checks": 0,
+          "high": 121,
+          "slope": 60.0
+        },
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.16,
+          "checks": 0,
+          "high": 121,
+          "slope": 105.0
+        },
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.24,
+          "checks": 0,
+          "high": 121,
+          "slope": 60.0
+        },
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.24,
+          "checks": 0,
+          "high": 121,
+          "slope": 105.0
+        },
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.38,
+          "checks": 1,
+          "high": 121,
+          "slope": 60.0
+        },
+        {
+          "D": 0.13117456058465202,
+          "L": 121,
+          "actions": "d9bdffc5c43782efe93e180655ed335466f51f357cbb2405aa70f0f32334daa8",
+          "base": 0.38,
+          "checks": 1,
+          "high": 121,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180152,
+      "stream": 14589655486770886801
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3470601089616295,
+          "L": 218,
+          "actions": "8e1b25ba96bf556972ac07387585f328dcb14d8151bc848c645af61cf87904c2",
+          "base": 0.16,
+          "checks": 28,
+          "high": 1035,
+          "slope": 60.0
+        },
+        {
+          "D": 0.35837305835032107,
+          "L": 215,
+          "actions": "466f4462a4bc11ecde53b91f32751ff5f3b956071f311fc648d691b6f5ede3e9",
+          "base": 0.16,
+          "checks": 24,
+          "high": 1171,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3721185359394705,
+          "L": 290,
+          "actions": "727f016f24d4b68ffa7e4f3a70f5723684eedb8e55b1c2ef5454f9dc8f0fb4d6",
+          "base": 0.24,
+          "checks": 28,
+          "high": 1244,
+          "slope": 60.0
+        },
+        {
+          "D": 0.38054175040145294,
+          "L": 290,
+          "actions": "b8da337227a14df4c54ff5db3dbccf5d78ffc89c152ea7867bfb89523f6782a3",
+          "base": 0.24,
+          "checks": 16,
+          "high": 1294,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3703281753527814,
+          "L": 221,
+          "actions": "ea3c40b3874ea57c5f0248540596e68571ca0d18d5b16181069f650df193ffa7",
+          "base": 0.38,
+          "checks": 36,
+          "high": 1273,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3733113946580496,
+          "L": 317,
+          "actions": "70055d257e1936bad02dc8c49acbe4a7f79e12f1e7ff845033272e7e620d4958",
+          "base": 0.38,
+          "checks": 39,
+          "high": 1259,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180152,
+      "stream": 16468866420014039700
+    },
+    {
+      "arms": [
+        {
+          "D": 0.26729274751211296,
+          "L": 131,
+          "actions": "1e7be8fa95fcf87fb510e1ca84499934009df2118ba89f10389a230fd9b87677",
+          "base": 0.16,
+          "checks": 19,
+          "high": 474,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2678556517611302,
+          "L": 123,
+          "actions": "01017180430a4bfbe644dabe990e442a8b90d9292e2c89040d2f7b839d425e0a",
+          "base": 0.16,
+          "checks": 16,
+          "high": 469,
+          "slope": 105.0
+        },
+        {
+          "D": 0.26943564247035456,
+          "L": 124,
+          "actions": "6ce7b823a4fbaa78aec03f8dc3a07edb89e119fb607226bd98110f13b492e7bf",
+          "base": 0.24,
+          "checks": 19,
+          "high": 476,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2678556517611302,
+          "L": 123,
+          "actions": "01017180430a4bfbe644dabe990e442a8b90d9292e2c89040d2f7b839d425e0a",
+          "base": 0.24,
+          "checks": 18,
+          "high": 469,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2808619091060623,
+          "L": 123,
+          "actions": "2e9f0c6d694628b7969433846bf73b2078a4896802197f0f67183da271c1954d",
+          "base": 0.38,
+          "checks": 33,
+          "high": 522,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27168770733519465,
+          "L": 123,
+          "actions": "d85bbcf4dc16aeb784981a6bd2574f1508b648849139319a4c9ea69ac0a1c3f2",
+          "base": 0.38,
+          "checks": 33,
+          "high": 486,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180152,
+      "stream": 1901615328336424849
+    },
+    {
+      "arms": [
+        {
+          "D": 0.28195417559719843,
+          "L": 122,
+          "actions": "dea2d782b84749d9e1cb02582704753b7a359630046a6020e06ddf7d652be842",
+          "base": 0.16,
+          "checks": 8,
+          "high": 623,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28758924851870193,
+          "L": 122,
+          "actions": "6e4115f6f715ee8e09454cb770f8b2338ee5c5856e8a41aa770935ccc65f3c77",
+          "base": 0.16,
+          "checks": 9,
+          "high": 641,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2801223096156987,
+          "L": 122,
+          "actions": "3091c33a2df8d4afa244306ce9475fb059df7b210cc37502ea724ef3f8aff296",
+          "base": 0.24,
+          "checks": 9,
+          "high": 694,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2801223096156987,
+          "L": 122,
+          "actions": "3091c33a2df8d4afa244306ce9475fb059df7b210cc37502ea724ef3f8aff296",
+          "base": 0.24,
+          "checks": 9,
+          "high": 694,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28388663514300433,
+          "L": 122,
+          "actions": "f2417a19a1612940733f9fa31c0a3fb29f13c4d55dcaa11edad614585b6359eb",
+          "base": 0.38,
+          "checks": 25,
+          "high": 634,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27281707911735686,
+          "L": 122,
+          "actions": "6f3b1a96041a8b35eee2fd3040b62ff01bf54904e507b1aaec6b32d87cf1b8c4",
+          "base": 0.38,
+          "checks": 22,
+          "high": 606,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180152,
+      "stream": 9621786525436679594
+    },
+    {
+      "arms": [
+        {
+          "D": 0.43420007105213154,
+          "L": 215,
+          "actions": "862f48dc6c7a5fa8de96610539654c8fb15a1de74efc35a9428b34feeba703ce",
+          "base": 0.16,
+          "checks": 17,
+          "high": 1159,
+          "slope": 60.0
+        },
+        {
+          "D": 0.43420007105213154,
+          "L": 215,
+          "actions": "862f48dc6c7a5fa8de96610539654c8fb15a1de74efc35a9428b34feeba703ce",
+          "base": 0.16,
+          "checks": 19,
+          "high": 1159,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4233208511493289,
+          "L": 215,
+          "actions": "f49b98d78b5c8688bfda7dc1239fde386fcca777a401695864f289c9200a9954",
+          "base": 0.24,
+          "checks": 29,
+          "high": 1079,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4014676303492023,
+          "L": 215,
+          "actions": "13deb2f723553af1a2a4d5a338420749bc24e6aef7668b3dd37359d3af8505ce",
+          "base": 0.24,
+          "checks": 33,
+          "high": 1034,
+          "slope": 105.0
+        },
+        {
+          "D": 0.44760425599819575,
+          "L": 391,
+          "actions": "424776d16c6deb58135f50abd0e6a198124c03bcca83b3ab90070cd4e4dd7240",
+          "base": 0.38,
+          "checks": 39,
+          "high": 1281,
+          "slope": 60.0
+        },
+        {
+          "D": 0.43782908757305256,
+          "L": 384,
+          "actions": "a01f6f97860a54194322f154438e0129f919c5cc3c537ee3188b255c8c21f26f",
+          "base": 0.38,
+          "checks": 37,
+          "high": 1279,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180152,
+      "stream": 17758810194636659485
+    },
+    {
+      "arms": [
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.16,
+          "checks": 0,
+          "high": 183,
+          "slope": 60.0
+        },
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.16,
+          "checks": 0,
+          "high": 183,
+          "slope": 105.0
+        },
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.24,
+          "checks": 0,
+          "high": 183,
+          "slope": 60.0
+        },
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.24,
+          "checks": 0,
+          "high": 183,
+          "slope": 105.0
+        },
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.38,
+          "checks": 0,
+          "high": 183,
+          "slope": 60.0
+        },
+        {
+          "D": 0.14249561686378379,
+          "L": 149,
+          "actions": "288ef81287912100fad1e7110542d77d53fa3195bb55bcfe67cb260c21e037c2",
+          "base": 0.38,
+          "checks": 0,
+          "high": 183,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180153,
+      "stream": 4899137941495909116
+    },
+    {
+      "arms": [
+        {
+          "D": 0.33503151424548583,
+          "L": 133,
+          "actions": "93d21d8ac72aac18755ba47db6defb5744cf74904510050145985fe6bcfd7520",
+          "base": 0.16,
+          "checks": 28,
+          "high": 893,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3493702740900536,
+          "L": 164,
+          "actions": "72f9a57eab8180eb33dfa61496d5d7a002c59d3d5fc0e8fca786e5a5fc354fe8",
+          "base": 0.16,
+          "checks": 36,
+          "high": 1009,
+          "slope": 105.0
+        },
+        {
+          "D": 0.34287498753141293,
+          "L": 133,
+          "actions": "db8650656f5231c6bf09d34488f767247fd0318260e6112e5311d42e1cab5315",
+          "base": 0.24,
+          "checks": 50,
+          "high": 940,
+          "slope": 60.0
+        },
+        {
+          "D": 0.35623034751036325,
+          "L": 166,
+          "actions": "8cb25818d5dcf19112f13478fbcf7ae6367a91fa214e499d04f5217bd300be6b",
+          "base": 0.24,
+          "checks": 44,
+          "high": 1114,
+          "slope": 105.0
+        },
+        {
+          "D": 0.30865182755499476,
+          "L": 122,
+          "actions": "bac8a5d26ab3b3c08d4c29b82223efb5d6cc9cc394078826028a0deaf977c632",
+          "base": 0.38,
+          "checks": 49,
+          "high": 752,
+          "slope": 60.0
+        },
+        {
+          "D": 0.32968522915974874,
+          "L": 281,
+          "actions": "045107e61bb3715a41f80904e62aac193057f2b4c1cc45c2232c8b1ea84209d8",
+          "base": 0.38,
+          "checks": 57,
+          "high": 1003,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180153,
+      "stream": 6500748145739690146
+    },
+    {
+      "arms": [
+        {
+          "D": 0.27739465832280147,
+          "L": 130,
+          "actions": "a6ac6447cf81baf00eccc977f0b541c024dbec123e0717f98db54adf693d3561",
+          "base": 0.16,
+          "checks": 13,
+          "high": 422,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2780853293075564,
+          "L": 130,
+          "actions": "485a69e38bc9869642ad41696421120a55ee5e721b0f4ee7657a30534a6a6af5",
+          "base": 0.16,
+          "checks": 14,
+          "high": 425,
+          "slope": 105.0
+        },
+        {
+          "D": 0.27701839022954394,
+          "L": 120,
+          "actions": "f9f41494b9b1d76f020855fd93a85468b58c49c958b8540aea000ef8e0dd3ba9",
+          "base": 0.24,
+          "checks": 18,
+          "high": 369,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30747073527791896,
+          "L": 237,
+          "actions": "b11ffbe985b3615a5c1a6e2494f069b01a9388323f4dc53317495ba6d08fe97e",
+          "base": 0.24,
+          "checks": 21,
+          "high": 699,
+          "slope": 105.0
+        },
+        {
+          "D": 0.29020227885656197,
+          "L": 106,
+          "actions": "60b0bd0b88d8f79e67a4903dc9fbad9a424e3085a52b05c74d8103684f2fbc73",
+          "base": 0.38,
+          "checks": 32,
+          "high": 475,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2880385214803352,
+          "L": 112,
+          "actions": "214c729bdf013781aa9661446486801d3246d34b5ea651b568f131053a6a0f16",
+          "base": 0.38,
+          "checks": 27,
+          "high": 515,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180153,
+      "stream": 2394115575016666103
+    },
+    {
+      "arms": [
+        {
+          "D": 0.28008589966497033,
+          "L": 98,
+          "actions": "20c2221202672c47873c2d77c83723cfcb65bf7b5d0d56c4aa69f6e564d16677",
+          "base": 0.16,
+          "checks": 7,
+          "high": 553,
+          "slope": 60.0
+        },
+        {
+          "D": 0.26639332569643603,
+          "L": 95,
+          "actions": "96b14d565508b92613714b598dae6f5b1c6015c483d2549f7a0206302bfce32b",
+          "base": 0.16,
+          "checks": 6,
+          "high": 479,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2774714088301549,
+          "L": 108,
+          "actions": "e91170bd95cb5d0674cb375df9f8a44114c8611d6b0f5e56d4db3b2ee3044dc1",
+          "base": 0.24,
+          "checks": 14,
+          "high": 510,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27718191592562935,
+          "L": 92,
+          "actions": "14da0cfd23a05108658f387cd2ae00d63f768af81b44b5c646361311195ba66b",
+          "base": 0.24,
+          "checks": 15,
+          "high": 531,
+          "slope": 105.0
+        },
+        {
+          "D": 0.29551461838192045,
+          "L": 265,
+          "actions": "0794844bde2fdf41b5b0c7c10fdbe03701246c588bb9bcfd61ef85be1c2e4d17",
+          "base": 0.38,
+          "checks": 29,
+          "high": 671,
+          "slope": 60.0
+        },
+        {
+          "D": 0.27747524298078624,
+          "L": 92,
+          "actions": "c84c4707c40231fa54bacd07cc5877d1950442c0971fe3d12933e24f806d4439",
+          "base": 0.38,
+          "checks": 17,
+          "high": 534,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180153,
+      "stream": 10204240035105543557
+    },
+    {
+      "arms": [
+        {
+          "D": 0.44179676114649563,
+          "L": 306,
+          "actions": "6df13e959722c0f5aeaf3a0280458713f0788747179590b46f110f2bd3d0cd33",
+          "base": 0.16,
+          "checks": 23,
+          "high": 1033,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3706583873273654,
+          "L": 168,
+          "actions": "ec5145fa710883cf03a4bf36af3cd7e60876edfea0acb1f97bba0f62d3142547",
+          "base": 0.16,
+          "checks": 28,
+          "high": 781,
+          "slope": 105.0
+        },
+        {
+          "D": 0.4109683660994474,
+          "L": 170,
+          "actions": "6bdd6c10b4cae1f801ec558f24635b70c356c8bf0a2115b3f3f11964f6708974",
+          "base": 0.24,
+          "checks": 37,
+          "high": 825,
+          "slope": 60.0
+        },
+        {
+          "D": 0.41224384904224676,
+          "L": 170,
+          "actions": "6a7db53db4fa14b3df541d7b08a5aa9198a8c19d3b498747e288e8ea0842508a",
+          "base": 0.24,
+          "checks": 43,
+          "high": 863,
+          "slope": 105.0
+        },
+        {
+          "D": 0.41434444842330903,
+          "L": 165,
+          "actions": "709ee4c81ea5a7b783521fc4dfec0e54c41cb10cb268b61e41dbda63c3139102",
+          "base": 0.38,
+          "checks": 54,
+          "high": 821,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4056960884506613,
+          "L": 154,
+          "actions": "1b5149684cca10e58bea7f8424937935d98d582a032d58dcb2f2c79f5b76c9cd",
+          "base": 0.38,
+          "checks": 54,
+          "high": 793,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180153,
+      "stream": 10705364185587543857
+    },
+    {
+      "arms": [
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.16,
+          "checks": 0,
+          "high": 34,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.16,
+          "checks": 0,
+          "high": 34,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.24,
+          "checks": 0,
+          "high": 34,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.24,
+          "checks": 0,
+          "high": 34,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.38,
+          "checks": 0,
+          "high": 34,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12623802223382632,
+          "L": 12,
+          "actions": "f750a7c84894ca4830782bc642996bbb691a94735d5c954275c23c9702e700cc",
+          "base": 0.38,
+          "checks": 0,
+          "high": 34,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180154,
+      "stream": 2046570194229477955
+    },
+    {
+      "arms": [
+        {
+          "D": 0.35802539325995114,
+          "L": 214,
+          "actions": "b16665376c2cd3adc6fd5def7a841c98f4ad841915c4d727259bdde0ab911816",
+          "base": 0.16,
+          "checks": 22,
+          "high": 982,
+          "slope": 60.0
+        },
+        {
+          "D": 0.31210832704244057,
+          "L": 115,
+          "actions": "72cea12cb52815c0c83ea73401ab14ffd0ce0f527aa7331ea4ed9c616556c08f",
+          "base": 0.16,
+          "checks": 30,
+          "high": 748,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3039641960633024,
+          "L": 86,
+          "actions": "ab5355f9fabf7830e1dce4d96494784b71f1b916fd8fe987fd6944d09805cdf2",
+          "base": 0.24,
+          "checks": 30,
+          "high": 658,
+          "slope": 60.0
+        },
+        {
+          "D": 0.305227269735679,
+          "L": 115,
+          "actions": "260253f80863d563af71e06c8ae3139b6967c5de9f28957da5cd7dce4d082c74",
+          "base": 0.24,
+          "checks": 39,
+          "high": 742,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28658483271234525,
+          "L": 118,
+          "actions": "0de72b422f5e07ed51d0c6f2e94e07589fc5d36866b9aca14a98649c5bdb4dea",
+          "base": 0.38,
+          "checks": 46,
+          "high": 647,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30500276707336893,
+          "L": 118,
+          "actions": "86bb997fca3c5647f899ba3c6d21bbc4e9c4e7c1c17c1777fdf4dcddb0c5e9a4",
+          "base": 0.38,
+          "checks": 46,
+          "high": 726,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180154,
+      "stream": 2948042782304131066
+    },
+    {
+      "arms": [
+        {
+          "D": 0.27308543501130034,
+          "L": 114,
+          "actions": "07b43b4b64b2555171bed3ac81c61e23cce7bea105ff771806d7cde319137aad",
+          "base": 0.16,
+          "checks": 13,
+          "high": 481,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2873930303563919,
+          "L": 114,
+          "actions": "b5645df6989a98a3739d7159803567e9c0ee9efc38bcad27a61a4ba9c0464150",
+          "base": 0.16,
+          "checks": 11,
+          "high": 501,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3010487868349951,
+          "L": 123,
+          "actions": "42a0df57d7057cd1b8fa78ac75582ab0edbb7a4c35a23820e6d68fcc17c224f6",
+          "base": 0.24,
+          "checks": 18,
+          "high": 679,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28009524314557444,
+          "L": 114,
+          "actions": "e9f170b2923ed7cdcb11027acdd681e735a48f2e6b0901d5f370acb12d470440",
+          "base": 0.24,
+          "checks": 15,
+          "high": 495,
+          "slope": 105.0
+        },
+        {
+          "D": 0.30798321738964196,
+          "L": 114,
+          "actions": "205d04b03baf857462a476f0e927d9e9c75f3e81334b500c586903ff58a2c4cb",
+          "base": 0.38,
+          "checks": 35,
+          "high": 634,
+          "slope": 60.0
+        },
+        {
+          "D": 0.313668408149297,
+          "L": 164,
+          "actions": "7cc41a26782ca80f939b318ce6981158b8af98cf723bbb8a0113ebcdadeb042a",
+          "base": 0.38,
+          "checks": 34,
+          "high": 709,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180154,
+      "stream": 11689779716868273806
+    },
+    {
+      "arms": [
+        {
+          "D": 0.24948638560380632,
+          "L": 101,
+          "actions": "e60b5ab2dbc4be5b02b6a4231d16e76b85431468bebd235aeee8627f269ff893",
+          "base": 0.16,
+          "checks": 9,
+          "high": 425,
+          "slope": 60.0
+        },
+        {
+          "D": 0.24948638560380632,
+          "L": 101,
+          "actions": "e60b5ab2dbc4be5b02b6a4231d16e76b85431468bebd235aeee8627f269ff893",
+          "base": 0.16,
+          "checks": 9,
+          "high": 425,
+          "slope": 105.0
+        },
+        {
+          "D": 0.26324230246644964,
+          "L": 90,
+          "actions": "2c940d6e3a6fc7295187da93e8c6da9ceceda7c40fb00541307b9e37d4cd35c8",
+          "base": 0.24,
+          "checks": 13,
+          "high": 495,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2549622187977644,
+          "L": 101,
+          "actions": "c7148ae7e58d0015a5b143d270b3f8c8772967c784df93a0c0bb989029917981",
+          "base": 0.24,
+          "checks": 14,
+          "high": 434,
+          "slope": 105.0
+        },
+        {
+          "D": 0.25297616620879415,
+          "L": 96,
+          "actions": "7e90f9e829500e04b3e8dfa4f38d8748f1be0fa01d606036f3ead49058d13b6c",
+          "base": 0.38,
+          "checks": 24,
+          "high": 443,
+          "slope": 60.0
+        },
+        {
+          "D": 0.23834461526940534,
+          "L": 134,
+          "actions": "2f7194f9796c43d416695aa62ddd1344d7d24fde81b6c35568d46b2fb55ae2be",
+          "base": 0.38,
+          "checks": 29,
+          "high": 429,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180154,
+      "stream": 9241672280953948055
+    },
+    {
+      "arms": [
+        {
+          "D": 0.42787139556204135,
+          "L": 151,
+          "actions": "e50bf5bc3bc63d7bbdd7aabf8e1ffe32dcf1a581113501038491d86e441b850f",
+          "base": 0.16,
+          "checks": 23,
+          "high": 1043,
+          "slope": 60.0
+        },
+        {
+          "D": 0.43541371962983555,
+          "L": 151,
+          "actions": "1c9725f9ed41ac8e2814d8e93bc55710498510a9320f8a0ef98ce163487d32a6",
+          "base": 0.16,
+          "checks": 23,
+          "high": 1076,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3986322575809486,
+          "L": 132,
+          "actions": "79c63a5af95168a20fe6df0be8778e79a8280651db5f46bdc58e05b726d87713",
+          "base": 0.24,
+          "checks": 35,
+          "high": 915,
+          "slope": 60.0
+        },
+        {
+          "D": 0.41807818768511257,
+          "L": 147,
+          "actions": "c4716a607812a1075148ebdc67ddd58d6795182b33c7f36cbc1da4d4e0fafe72",
+          "base": 0.24,
+          "checks": 43,
+          "high": 1015,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3946371335975344,
+          "L": 190,
+          "actions": "91f9fad62c1e1df8f6c3ecb48e779f0143f470aa25c467f605bdb239add6d2f6",
+          "base": 0.38,
+          "checks": 53,
+          "high": 950,
+          "slope": 60.0
+        },
+        {
+          "D": 0.4256645666063264,
+          "L": 227,
+          "actions": "839e4fccc9191dadec255cbb3fcfc4cf24070e84fb21ca33a86658fa7b55dee6",
+          "base": 0.38,
+          "checks": 51,
+          "high": 1077,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180154,
+      "stream": 15000812026679093648
+    },
+    {
+      "arms": [
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.16,
+          "checks": 0,
+          "high": 112,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.16,
+          "checks": 0,
+          "high": 112,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.24,
+          "checks": 0,
+          "high": 112,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.24,
+          "checks": 0,
+          "high": 112,
+          "slope": 105.0
+        },
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.38,
+          "checks": 0,
+          "high": 112,
+          "slope": 60.0
+        },
+        {
+          "D": 0.12526700590377707,
+          "L": 69,
+          "actions": "2f02faf33510e9068ff8e754762f31805b32e943ef24e2c22a38b9fa60a63866",
+          "base": 0.38,
+          "checks": 0,
+          "high": 112,
+          "slope": 105.0
+        }
+      ],
+      "scene": "clean",
+      "seed": 2180155,
+      "stream": 12268746770099197911
+    },
+    {
+      "arms": [
+        {
+          "D": 0.3166844608174854,
+          "L": 69,
+          "actions": "34a81bb3ec0e0770bbbd9718be8809950ca133075bb31764e4dfcdc8ed712fe3",
+          "base": 0.16,
+          "checks": 21,
+          "high": 961,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3346734939129382,
+          "L": 78,
+          "actions": "61f37099f9baa93e3e738a767335551ae7c028a7f78bbc5e6dc27ab4a2d5fcb9",
+          "base": 0.16,
+          "checks": 21,
+          "high": 1130,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3431505146519565,
+          "L": 86,
+          "actions": "1c752213de13e61a033511dab3cb0ccb42f4e839897783ac77a6887c0da51b09",
+          "base": 0.24,
+          "checks": 27,
+          "high": 1095,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3172248131801956,
+          "L": 78,
+          "actions": "89ebe4e454d8ca4870137491bd51123e0e8a10c5b41735e6bac8cddf372978cb",
+          "base": 0.24,
+          "checks": 24,
+          "high": 1050,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3571446390795207,
+          "L": 101,
+          "actions": "b7db670221d94f94c3256ce2637b35f563c2cf3075883161562047301fd4d331",
+          "base": 0.38,
+          "checks": 48,
+          "high": 1141,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3580297646241073,
+          "L": 132,
+          "actions": "fa6604fa024a489ca4fea4b3f3bbde6a52aa24c5cede7f05ed2def1a3f16c7e6",
+          "base": 0.38,
+          "checks": 49,
+          "high": 1117,
+          "slope": 105.0
+        }
+      ],
+      "scene": "switch",
+      "seed": 2180155,
+      "stream": 16608517665434453586
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2884273174945749,
+          "L": 90,
+          "actions": "78f6f9d67cfd336243ad47257b8314c311a44cb0dc77f263d91f67a852faccb7",
+          "base": 0.16,
+          "checks": 22,
+          "high": 491,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2813112778888246,
+          "L": 72,
+          "actions": "6d85bbd509479154f89033598f90a4aaaf509533d89ca35c833a29c9a59e2f43",
+          "base": 0.16,
+          "checks": 26,
+          "high": 463,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28509946415827025,
+          "L": 78,
+          "actions": "e5dd76002f829229c954910bf387fba9d6598f59abd06f903adf9b0c2b391a04",
+          "base": 0.24,
+          "checks": 22,
+          "high": 473,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2912265973900566,
+          "L": 90,
+          "actions": "5b1c9bda5bd9f7cbf5419adfe96767733ed9e3c696dcd506c6e52acf26a7675b",
+          "base": 0.24,
+          "checks": 24,
+          "high": 511,
+          "slope": 105.0
+        },
+        {
+          "D": 0.30766903728846134,
+          "L": 97,
+          "actions": "305b8e3a704f36b99375c0a8473fab5b0d59e9deb5a7a3c90af7f0190b6f6394",
+          "base": 0.38,
+          "checks": 37,
+          "high": 531,
+          "slope": 60.0
+        },
+        {
+          "D": 0.30617722559422317,
+          "L": 106,
+          "actions": "53c0995275561159b69bef5d30fa08012ee87a20b6fec70b50db4fc0ccef83d7",
+          "base": 0.38,
+          "checks": 39,
+          "high": 541,
+          "slope": 105.0
+        }
+      ],
+      "scene": "burst",
+      "seed": 2180155,
+      "stream": 12863539689482032506
+    },
+    {
+      "arms": [
+        {
+          "D": 0.2778029984733318,
+          "L": 94,
+          "actions": "7a631bd293c04e0132222ba4ce469bff3188f27fe5f2db671fa6b5c0d6201d07",
+          "base": 0.16,
+          "checks": 8,
+          "high": 640,
+          "slope": 60.0
+        },
+        {
+          "D": 0.2778029984733318,
+          "L": 94,
+          "actions": "7a631bd293c04e0132222ba4ce469bff3188f27fe5f2db671fa6b5c0d6201d07",
+          "base": 0.16,
+          "checks": 9,
+          "high": 640,
+          "slope": 105.0
+        },
+        {
+          "D": 0.28826448526886134,
+          "L": 252,
+          "actions": "abcd28a0b333a4157b8f236f296bcdb85ec77e022416574949a08a872a60d306",
+          "base": 0.24,
+          "checks": 19,
+          "high": 724,
+          "slope": 60.0
+        },
+        {
+          "D": 0.28826448526886134,
+          "L": 252,
+          "actions": "abcd28a0b333a4157b8f236f296bcdb85ec77e022416574949a08a872a60d306",
+          "base": 0.24,
+          "checks": 17,
+          "high": 724,
+          "slope": 105.0
+        },
+        {
+          "D": 0.2583155828723299,
+          "L": 86,
+          "actions": "1276b0a02a224eca37e8e173dc0c66ecec7da2c5e40ca6f07b829b70aa1bc4df",
+          "base": 0.38,
+          "checks": 20,
+          "high": 491,
+          "slope": 60.0
+        },
+        {
+          "D": 0.25816040891462233,
+          "L": 91,
+          "actions": "3f91314dac7b69b4e1af1d7d21ec9dd2914574ae30bf311e067e0a657cc96288",
+          "base": 0.38,
+          "checks": 22,
+          "high": 491,
+          "slope": 105.0
+        }
+      ],
+      "scene": "outage",
+      "seed": 2180155,
+      "stream": 15185894924083733895
+    },
+    {
+      "arms": [
+        {
+          "D": 0.35857092946421093,
+          "L": 114,
+          "actions": "700a05b8a6c2fc9c3b20222c6978b55c9fc74fcce761388f2765234a71b97e7f",
+          "base": 0.16,
+          "checks": 22,
+          "high": 760,
+          "slope": 60.0
+        },
+        {
+          "D": 0.35857092946421093,
+          "L": 114,
+          "actions": "700a05b8a6c2fc9c3b20222c6978b55c9fc74fcce761388f2765234a71b97e7f",
+          "base": 0.16,
+          "checks": 26,
+          "high": 760,
+          "slope": 105.0
+        },
+        {
+          "D": 0.39739250203681925,
+          "L": 114,
+          "actions": "45c5ef243819cf285b8421c01c16341d2f5f10d376de1a6a191a14742cd6b70f",
+          "base": 0.24,
+          "checks": 27,
+          "high": 873,
+          "slope": 60.0
+        },
+        {
+          "D": 0.3712386926177951,
+          "L": 152,
+          "actions": "4ca4b380f019e0552d75cfab75a060daac4ee2efd8003c6fa415b2568ebaf00a",
+          "base": 0.24,
+          "checks": 25,
+          "high": 895,
+          "slope": 105.0
+        },
+        {
+          "D": 0.3844623463488235,
+          "L": 154,
+          "actions": "0ec05757bd7df586f2a5e855037fac0137d1e924c0f9dc1eb7db54ac232072ea",
+          "base": 0.38,
+          "checks": 49,
+          "high": 777,
+          "slope": 60.0
+        },
+        {
+          "D": 0.39953470684474773,
+          "L": 198,
+          "actions": "48cbb1318ffb55e7c725d0aad3220d48d4c79e75a8e93d112c41ab2a08af0030",
+          "base": 0.38,
+          "checks": 44,
+          "high": 866,
+          "slope": 105.0
+        }
+      ],
+      "scene": "patch",
+      "seed": 2180155,
+      "stream": 10929557734417387889
+    }
+  ],
+  "selection": [
+    0.24,
+    60.0
+  ],
+  "steps": 983040,
+  "table": [
+    {
+      "D": 0.3007228068496761,
+      "L": 171.95,
+      "S": 0.3349365234375,
+      "base": 0.16,
+      "checks": 14.2875,
+      "loss": 0.3763076115371761,
+      "slope": 60.0
+    },
+    {
+      "D": 0.2966876487522021,
+      "L": 154.95,
+      "S": 0.3298828125,
+      "base": 0.16,
+      "checks": 16.1125,
+      "loss": 0.3704117112522021,
+      "slope": 105.0
+    },
+    {
+      "D": 0.29606352982692064,
+      "L": 166.9375,
+      "S": 0.322967529296875,
+      "base": 0.24,
+      "checks": 20.1625,
+      "loss": 0.3690039106862956,
+      "slope": 60.0
+    },
+    {
+      "D": 0.2983650934843026,
+      "L": 171.45,
+      "S": 0.3322021484375,
+      "base": 0.24,
+      "checks": 21.1375,
+      "loss": 0.37337802317180263,
+      "slope": 105.0
+    },
+    {
+      "D": 0.29835837525202064,
+      "L": 160.825,
+      "S": 0.3294189453125,
+      "base": 0.38,
+      "checks": 30.55,
+      "loss": 0.3722834143145206,
+      "slope": 60.0
+    },
+    {
+      "D": 0.2960545891952754,
+      "L": 168.3375,
+      "S": 0.32957763671875,
+      "base": 0.38,
+      "checks": 30.9875,
+      "loss": 0.3703869915390254,
+      "slope": 105.0
+    }
+  ]
+}
