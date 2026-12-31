@@ -1,0 +1,37 @@
+{
+  "models": 2,
+  "states_each": 8,
+  "changes_per_class": [
+    2,
+    2
+  ],
+  "matched_marginals": 8,
+  "matched_site_pairs": 28,
+  "observed": [
+    "U1",
+    "U3"
+  ],
+  "event_probability": "1/4",
+  "actions": [
+    "V1",
+    "V2"
+  ],
+  "conditional_hit": [
+    [
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "minimax": "1/2",
+  "probe_accuracy": "9/10",
+  "probe_cost": "1/5",
+  "probe_increment_by_retention": {
+    "1/4": "-1/10",
+    "1/2": "0",
+    "3/4": "1/10"
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "amplification": [
+    {
+      "low_estimate": {
+        "chosen": "keep",
+        "regret": "1/5"
+      },
+      "trusted": {
+        "chosen": "keep",
+        "regret": "1/5"
+      },
+      "urgency": "1"
+    },
+    {
+      "low_estimate": {
+        "chosen": "keep",
+        "regret": "8/25"
+      },
+      "trusted": {
+        "chosen": "keep",
+        "regret": "8/25"
+      },
+      "urgency": "6/5"
+    },
+    {
+      "low_estimate": {
+        "chosen": "suspend",
+        "regret": "0"
+      },
+      "trusted": {
+        "chosen": "keep",
+        "regret": "4/5"
+      },
+      "urgency": "2"
+    },
+    {
+      "low_estimate": {
+        "chosen": "suspend",
+        "regret": "0"
+      },
+      "trusted": {
+        "chosen": "keep",
+        "regret": "2"
+      },
+      "urgency": "4"
+    }
+  ],
+  "duration_coupling": [
+    "7/20",
+    "3/5"
+  ],
+  "equal_loss_minimax": {
+    "keep": "1/5",
+    "regret": "1/15",
+    "suspend": "1/10",
+    "suspend_probability": "2/3"
+  },
+  "model": "Alpha 221 finite identification and timing counterexamples",
+  "no_correction": [
+    {
+      "constant": "3/4",
+      "harmonic": "1/2",
+      "offers": 1,
+      "summable": "3/4"
+    },
+    {
+      "constant": "531441/16777216",
+      "harmonic": "1/13",
+      "offers": 12,
+      "summable": "7/13"
+    },
+    {
+      "constant": "1853020188851841/18446744073709551616",
+      "harmonic": "1/33",
+      "offers": 32,
+      "summable": "17/33"
+    },
+    {
+      "constant": "515377520732011331036461129765621272702107522001/1606938044258990275541962092341162602522202993782792835301376",
+      "harmonic": "1/101",
+      "offers": 100,
+      "summable": "51/101"
+    }
+  ],
+  "one": {
+    "examples": [
+      {
+        "by_first": {
+          "keep": "9/64",
+          "probe": "11/64",
+          "suspend": "7/16",
+          "wait": "19/128"
+        },
+        "optima": [
+          "keep"
+        ],
+        "risk": "9/64",
+        "urgency": "1/4"
+      },
+      {
+        "by_first": {
+          "keep": "9/16",
+          "probe": "5/16",
+          "suspend": "7/16",
+          "wait": "11/32"
+        },
+        "optima": [
+          "probe"
+        ],
+        "risk": "5/16",
+        "urgency": "1"
+      },
+      {
+        "by_first": {
+          "keep": "3/4",
+          "probe": "17/48",
+          "suspend": "7/16",
+          "wait": "17/48"
+        },
+        "optima": [
+          "probe",
+          "wait"
+        ],
+        "risk": "17/48",
+        "urgency": "4/3"
+      },
+      {
+        "by_first": {
+          "keep": "9/8",
+          "probe": "7/16",
+          "suspend": "7/16",
+          "wait": "3/8"
+        },
+        "optima": [
+          "wait"
+        ],
+        "risk": "3/8",
+        "urgency": "2"
+      },
+      {
+        "by_first": {
+          "keep": "9/4",
+          "probe": "11/16",
+          "suspend": "7/16",
+          "wait": "7/16"
+        },
+        "optima": [
+          "suspend",
+          "wait"
+        ],
+        "risk": "7/16",
+        "urgency": "4"
+      },
+      {
+        "by_first": {
+          "keep": "45/16",
+          "probe": "13/16",
+          "suspend": "7/16",
+          "wait": "15/32"
+        },
+        "optima": [
+          "suspend"
+        ],
+        "risk": "7/16",
+        "urgency": "5"
+      }
+    ],
+    "lines": 13,
+    "segments": [
+      {
+        "end": "3/8",
+        "first": [
+          "keep"
+        ],
+        "intercept": "0",
+        "slope": "9/16",
+        "start": "0"
+      },
+      {
+        "end": "1/2",
+        "first": [
+          "wait"
+        ],
+        "intercept": "3/32",
+        "slope": "5/16",
+        "start": "3/8"
+      },
+      {
+        "end": "4/3",
+        "first": [
+          "probe"
+        ],
+        "intercept": "3/16",
+        "slope": "1/8",
+        "start": "1/2"
+      },
+      {
+        "end": "4",
+        "first": [
+          "wait"
+        ],
+        "intercept": "5/16",
+        "slope": "1/32",
+        "start": "4/3"
+      },
+      {
+        "end": null,
+        "first": [
+          "suspend"
+        ],
+        "intercept": "7/16",
+        "slope": "0",
+        "start": "4"
+      }
+    ],
+    "trees": 14
+  },
+  "risk_interval": [
+    "9/20",
+    "3/5"
+  ],
+  "same_observations": [
+    {
+      "changed_given_both": "9/20",
+      "observed": {
+        "++": "15/64",
+        "+-": "9/64",
+        "-+": "9/64",
+        "--": "31/64"
+      },
+      "q_local": "1/3",
+      "q_wide": "0",
+      "wide_given_both": "3/5"
+    },
+    {
+      "changed_given_both": "3/5",
+      "observed": {
+        "++": "15/64",
+        "+-": "9/64",
+        "-+": "9/64",
+        "--": "31/64"
+      },
+      "q_local": "0",
+      "q_wide": "1",
+      "wide_given_both": "4/5"
+    }
+  ],
+  "two": {
+    "examples": [
+      {
+        "by_first": {
+          "keep": "9/64",
+          "probe": "55/512",
+          "suspend": "7/16",
+          "wait": "23/256"
+        },
+        "optima": [
+          "wait"
+        ],
+        "risk": "23/256",
+        "urgency": "1/4"
+      },
+      {
+        "by_first": {
+          "keep": "9/16",
+          "probe": "31/128",
+          "suspend": "7/16",
+          "wait": "15/64"
+        },
+        "optima": [
+          "wait"
+        ],
+        "risk": "15/64",
+        "urgency": "1"
+      },
+      {
+        "by_first": {
+          "keep": "3/4",
+          "probe": "7/24",
+          "suspend": "7/16",
+          "wait": "9/32"
+        },
+        "optima": [
+          "wait"
+        ],
+        "risk": "9/32",
+        "urgency": "4/3"
+      },
+      {
+        "by_first": {
+          "keep": "9/8",
+          "probe": "25/64",
+          "suspend": "7/16",
+          "wait": "3/8"
+        },
+        "optima": [
+          "wait"
+        ],
+        "risk": "3/8",
+        "urgency": "2"
+      },
+      {
+        "by_first": {
+          "keep": "9/4",
+          "probe": "11/16",
+          "suspend": "7/16",
+          "wait": "7/16"
+        },
+        "optima": [
+          "suspend",
+          "wait"
+        ],
+        "risk": "7/16",
+        "urgency": "4"
+      },
+      {
+        "by_first": {
+          "keep": "45/16",
+          "probe": "13/16",
+          "suspend": "7/16",
+          "wait": "15/32"
+        },
+        "optima": [
+          "suspend"
+        ],
+        "risk": "7/16",
+        "urgency": "5"
+      }
+    ],
+    "lines": 171,
+    "segments": [
+      {
+        "end": "3/7",
+        "first": [
+          "wait"
+        ],
+        "intercept": "0",
+        "slope": "23/64",
+        "start": "0"
+      },
+      {
+        "end": "2",
+        "first": [
+          "wait"
+        ],
+        "intercept": "3/32",
+        "slope": "9/64",
+        "start": "3/7"
+      },
+      {
+        "end": "4",
+        "first": [
+          "wait"
+        ],
+        "intercept": "5/16",
+        "slope": "1/32",
+        "start": "2"
+      },
+      {
+        "end": null,
+        "first": [
+          "suspend"
+        ],
+        "intercept": "7/16",
+        "slope": "0",
+        "start": "4"
+      }
+    ],
+    "trees": 318
+  },
+  "two_positive": [
+    {
+      "changed_given_both": "9/16",
+      "observed": {
+        "++": "3/16",
+        "+-": "3/16",
+        "-+": "3/16",
+        "--": "7/16"
+      },
+      "q_local": "0",
+      "q_wide": "0",
+      "wide_given_both": "3/4"
+    },
+    {
+      "changed_given_both": "1/2",
+      "observed": {
+        "++": "9/40",
+        "+-": "3/20",
+        "-+": "3/20",
+        "--": "19/40"
+      },
+      "q_local": "1/5",
+      "q_wide": "1/5",
+      "wide_given_both": "2/3"
+    },
+    {
+      "changed_given_both": "3/8",
+      "observed": {
+        "++": "3/8",
+        "+-": "0",
+        "-+": "0",
+        "--": "5/8"
+      },
+      "q_local": "1",
+      "q_wide": "1",
+      "wide_given_both": "1/2"
+    }
+  ]
+}

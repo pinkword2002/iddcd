@@ -1,0 +1,17 @@
+{
+  "before_validation": {
+    "rival221.py": "50b04354903b54008f461a2f30c5b6a41f8b40aa5091e8936689e1cabf55ffaa",
+    "rival_bound221.json": "25ec71a3827fc7ad7b4e21376ba3258196641354bd3a1a253f4b6e0e3c589e28",
+    "rival_bound221.md": "6a46f47065043df9a0dff194e4add9aac025ede59b64f824b55639df536ad8db",
+    "rival_bound221.py": "ec923f14b81c9f425c63970f8c96992bcc27214c94f03c6418cc7350dee17af5",
+    "rival_develop221.json": "0e47b47f99ba55757a4f3e18976ab8be2801f136b0d59d346f6eb900a2df6752",
+    "rival_develop221.jsonl.gz": "dfad7c33cdc9cceb057adcf32dcc83f003ae158caaa7524a5cc2dbf656c20ddf",
+    "rival_plan221.md": "be4cf897322cd3f39e1b5b2a268d16bcfa7abf660639697c4c564a6121c2623a",
+    "rival_probe221.py": "2f927e7588c4123de2a52034a9d8888218cc7f06d6dcf7f5efafee795af4f066",
+    "rival_probe_plan221.md": "c50f5737ec006ba821b4438422b515117f3a56ae4089dcb8792f516c69ca2be3",
+    "rival_rules221.py": "6d42a19de55f5f230ac9cd85d0dc96b235a83ba88a33ababf13883a2e44bbdec",
+    "rival_study221.py": "15ad77a73bdf8d660647dfccf8c51754f1cf663b9a04ff4898fe6fb796ccb590"
+  },
+  "development": 8,
+  "selection": "hide24"
+}

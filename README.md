@@ -4,6 +4,24 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 221 · 旧经验何时应当暂停使用？
+
+**[下载模型源码（ZIP，约 1.6 MB）](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha221/downloads/IDDCD-3.0-Alpha-221-model.zip?download=1)** · [单文件运行包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha221/downloads/IDDCD-3.0-Alpha-221.pyz?download=1) · [完整研究工程与数据还原](IDDCD-3.0-alpha221/README.md) · [下载本分支全部文件](https://github.com/pinkword2002/iddcd/archive/refs/heads/research/iddcd-3.0-alpha221.zip)
+
+[实测结构图](IDDCD-3.0-alpha221/src/runtime221.png) · [三层结构与公式](IDDCD-3.0-alpha221/src/model221.md) · [简短研究记录](IDDCD-3.0-alpha221/src/Alpha-221-notes.md) · [结果表](IDDCD-3.0-alpha221/src/tables221.md) · [独立反向审查](IDDCD-3.0-alpha221/src/audit221.md)
+
+模拟个体发现补给站改变用途时，需要估计还有哪些站受影响、变化能持续多久，以及是否值得绕路核验。研究保留[六项核心设计](IDDCD-3.0-alpha221/src/definitions/IDDCD-core-designs.md)与[六元交互理论](IDDCD-3.0-alpha221/src/definitions/IDDCD-six-way-interaction.md)。
+
+在八种换位情境中，任一需要缺口达到 0.75 的时间占比从 Alpha 220 的 7.96% 降至 5.85%。改善集中在八站同时换位时。独立审查中，出现多组变化时，简单警示规则表现更好。221 仍为研究候选。数据来自模拟，主试验没有调用在线大模型。
+
+在模型源码包解压目录运行 `python3 -B example221.py`。若下载了本分支，在仓库根目录运行以下命令。原生模式已用 Linux 与 Python 3.12 验证。
+
+~~~sh
+python3 -B IDDCD-3.0-alpha221/src/example221.py
+python3 -B IDDCD-3.0-alpha221/src/verify221.py --quick
+python3 -B IDDCD-3.0-alpha221/restore221.py --zip
+~~~
+
 ## IDDCD 3.0 Alpha 218 · 何时值得主动核验？
 
 **[源码与运行方法](IDDCD-3.0-alpha218/)** · [简短研究记录](IDDCD-3.0-alpha218/Alpha-218-notes.md) · [三层结构与数学模型](IDDCD-3.0-alpha218/model218.md) · [独立复核](IDDCD-3.0-alpha218/check218.md)

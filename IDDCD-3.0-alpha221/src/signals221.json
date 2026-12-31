@@ -1,0 +1,107 @@
+{
+  "domain": {
+    "inputs": 3072,
+    "sha256": "47b9aa779d62a7d9ab21e6f998b7768d8cf58c47c7f0c7dbb2adcdbcd02c3e77"
+  },
+  "inputs": {
+    "cache": "fee5c411e6ada1a62afb4662609baa1b2650571f8919cd6d63d00b7b4c48a71c",
+    "implementation": "CPython",
+    "official": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+    "python": "3.12.14"
+  },
+  "speed_saving": 0.16968987406334013,
+  "total": 576000,
+  "trials": [
+    {
+      "arms": [
+        "adaptive221",
+        "adaptive220",
+        "local",
+        "confirm",
+        "rival221",
+        "mute12",
+        "unprotected220",
+        "repair220",
+        "shadow",
+        "independent221",
+        "fixedscope221",
+        "fixedtime221",
+        "nolearn221",
+        "undamped221",
+        "passive221",
+        "nocross221",
+        "early221",
+        "later221",
+        "noassist221",
+        "blank221"
+      ],
+      "case": "wide48",
+      "cpu_ns": [
+        25971632238,
+        24614469586,
+        24369723127,
+        28716329752
+      ],
+      "name": "matrix",
+      "record": "c3809e56344fae258651913d96be27fd680e2f938196d9ab15094dacefdbc934",
+      "saving": 0.1042966142721311,
+      "seed": 32100069,
+      "steps": 3600,
+      "stream": 2170120
+    },
+    {
+      "arms": [
+        "adaptive221",
+        "adaptive220",
+        "local",
+        "confirm",
+        "rival221",
+        "mute12",
+        "unprotected220",
+        "repair220",
+        "shadow",
+        "independent221",
+        "undamped221",
+        "passive221",
+        "nocross221"
+      ],
+      "case": "patch",
+      "cpu_ns": [
+        18741539798,
+        15052908908,
+        14888134871,
+        20644014599
+      ],
+      "name": "retention",
+      "record": "702706a28e2bca7200f9d95faa23689842f4030bab349e67badf4fa090d4aa14",
+      "saving": 0.23979631015983338,
+      "seed": 32100070,
+      "steps": 3600,
+      "stream": 2170121
+    },
+    {
+      "arms": [
+        "adaptive221",
+        "adaptive220",
+        "local",
+        "confirm",
+        "rival221",
+        "passive221",
+        "undamped221"
+      ],
+      "case": "renewal",
+      "cpu_ns": [
+        11001799782,
+        7524274213,
+        8236080452,
+        8961100104
+      ],
+      "name": "sustained",
+      "record": "4dbb6beb00dc2d9db03adfdc1dcd544fc5cc4830b1be1c8676773dbb8aa65e99",
+      "saving": 0.21051777271834382,
+      "seed": 32100071,
+      "steps": 3600,
+      "stream": 2170122
+    }
+  ]
+}

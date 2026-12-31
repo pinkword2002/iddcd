@@ -1,0 +1,316 @@
+{
+  "reference": "9d3d2b837a16e16b9958558cb511651b16531091",
+  "rows": [
+    {
+      "commands": "eaefacb07d3979bf99d59fda70a51e4405811d97fc5e4f03f3a86a7b2d1387e9",
+      "counts": {
+        "actions": 512,
+        "candidates": 0,
+        "censored": 0,
+        "completed": 0,
+        "launched": 0,
+        "offers": 0
+      },
+      "scene": "clean",
+      "seed": 2195802,
+      "stream": 2195702
+    },
+    {
+      "commands": "8bd30020b704657aef96e11df180f88146c32d1b6c2347646a1f3520a92446be",
+      "counts": {
+        "actions": 512,
+        "candidates": 67,
+        "censored": 1,
+        "completed": 33,
+        "launched": 3,
+        "offers": 34
+      },
+      "scene": "switch",
+      "seed": 2195802,
+      "stream": 2195702
+    },
+    {
+      "commands": "2c85214ad7d550eb66c800a9aa433af33800c0506c91aecd34d53ea1c14fb0ac",
+      "counts": {
+        "actions": 512,
+        "candidates": 50,
+        "censored": 0,
+        "completed": 27,
+        "launched": 4,
+        "offers": 27
+      },
+      "scene": "burst",
+      "seed": 2195802,
+      "stream": 2195702
+    },
+    {
+      "commands": "47ecbaa041a1f48a68614293e134f2c5cef8346efcacca0f6fb4510850528fee",
+      "counts": {
+        "actions": 512,
+        "candidates": 36,
+        "censored": 1,
+        "completed": 17,
+        "launched": 3,
+        "offers": 18
+      },
+      "scene": "outage",
+      "seed": 2195802,
+      "stream": 2195702
+    },
+    {
+      "commands": "4aed0000a8a1beaa369a6167ba1af470285616be658269726f96c570343633d7",
+      "counts": {
+        "actions": 512,
+        "candidates": 77,
+        "censored": 0,
+        "completed": 39,
+        "launched": 4,
+        "offers": 39
+      },
+      "scene": "patch",
+      "seed": 2195802,
+      "stream": 2195702
+    },
+    {
+      "commands": "5ff2be15d69bc2249242e865a177a57d48509905df54f9cc5c91bcf95c4f0ac0",
+      "counts": {
+        "actions": 512,
+        "candidates": 0,
+        "censored": 0,
+        "completed": 0,
+        "launched": 0,
+        "offers": 0
+      },
+      "scene": "clean",
+      "seed": 2195803,
+      "stream": 2195703
+    },
+    {
+      "commands": "fd8a03c90a13e699e160fb665907bb79cf2c67e93b6d2603fba3f7a23008fe28",
+      "counts": {
+        "actions": 512,
+        "candidates": 55,
+        "censored": 1,
+        "completed": 28,
+        "launched": 7,
+        "offers": 29
+      },
+      "scene": "switch",
+      "seed": 2195803,
+      "stream": 2195703
+    },
+    {
+      "commands": "832246f2ee9f162f34cbe7731920ae9806d8afe9e8e7f894884a20dfa2979965",
+      "counts": {
+        "actions": 512,
+        "candidates": 36,
+        "censored": 1,
+        "completed": 17,
+        "launched": 2,
+        "offers": 18
+      },
+      "scene": "burst",
+      "seed": 2195803,
+      "stream": 2195703
+    },
+    {
+      "commands": "e60733a946598461630b47f88b44481b23c741a1fd581c2ce5eac0c52065a9d2",
+      "counts": {
+        "actions": 512,
+        "candidates": 23,
+        "censored": 0,
+        "completed": 12,
+        "launched": 2,
+        "offers": 12
+      },
+      "scene": "outage",
+      "seed": 2195803,
+      "stream": 2195703
+    },
+    {
+      "commands": "7a8a264e03770026727221e05022974c5369eb6dc7ffc295b2a9302aa4c95480",
+      "counts": {
+        "actions": 512,
+        "candidates": 53,
+        "censored": 1,
+        "completed": 26,
+        "launched": 3,
+        "offers": 27
+      },
+      "scene": "patch",
+      "seed": 2195803,
+      "stream": 2195703
+    },
+    {
+      "commands": "a90c7fd8ea32584971e21789cc5c6ec5041ce20d18b84839d61167af95a73e4a",
+      "counts": {
+        "actions": 512,
+        "candidates": 0,
+        "censored": 0,
+        "completed": 0,
+        "launched": 0,
+        "offers": 0
+      },
+      "scene": "clean",
+      "seed": 2195804,
+      "stream": 2195704
+    },
+    {
+      "commands": "c54ea080f3874a2d76856b4f224dbd331dcf0e20b2d11f486393d01cc8710cdb",
+      "counts": {
+        "actions": 512,
+        "candidates": 57,
+        "censored": 1,
+        "completed": 28,
+        "launched": 3,
+        "offers": 29
+      },
+      "scene": "switch",
+      "seed": 2195804,
+      "stream": 2195704
+    },
+    {
+      "commands": "4616317dd05893985596d5f2204e57fa3e5d2c32d6645190977488819cdf3d79",
+      "counts": {
+        "actions": 512,
+        "candidates": 35,
+        "censored": 2,
+        "completed": 16,
+        "launched": 2,
+        "offers": 18
+      },
+      "scene": "burst",
+      "seed": 2195804,
+      "stream": 2195704
+    },
+    {
+      "commands": "6613145acd090b2b17b72fc63acab12ad8213f07d6f565e94d24866f646d10bf",
+      "counts": {
+        "actions": 512,
+        "candidates": 37,
+        "censored": 1,
+        "completed": 18,
+        "launched": 4,
+        "offers": 19
+      },
+      "scene": "outage",
+      "seed": 2195804,
+      "stream": 2195704
+    },
+    {
+      "commands": "a07f9fbd5029526589ccb0760dc4709887a470bc5e66b003d69938c334838c29",
+      "counts": {
+        "actions": 512,
+        "candidates": 55,
+        "censored": 1,
+        "completed": 27,
+        "launched": 4,
+        "offers": 28
+      },
+      "scene": "patch",
+      "seed": 2195804,
+      "stream": 2195704
+    },
+    {
+      "commands": "6ac89932da529278d8c6b370a480fc84f51e6d78a7118431ac289e894d5113a9",
+      "counts": {
+        "actions": 512,
+        "candidates": 0,
+        "censored": 0,
+        "completed": 0,
+        "launched": 0,
+        "offers": 0
+      },
+      "scene": "clean",
+      "seed": 2195805,
+      "stream": 2195705
+    },
+    {
+      "commands": "ea405cfe2d81a868aa544cd3c25587d7f330f99acccfcf661e97d4b9cb3ea508",
+      "counts": {
+        "actions": 512,
+        "candidates": 54,
+        "censored": 0,
+        "completed": 28,
+        "launched": 3,
+        "offers": 28
+      },
+      "scene": "switch",
+      "seed": 2195805,
+      "stream": 2195705
+    },
+    {
+      "commands": "f698eabcfcdd9272b08889c9ed8e8908072be0a7fd838140e0a3492efc2e7fa3",
+      "counts": {
+        "actions": 512,
+        "candidates": 66,
+        "censored": 0,
+        "completed": 34,
+        "launched": 6,
+        "offers": 34
+      },
+      "scene": "burst",
+      "seed": 2195805,
+      "stream": 2195705
+    },
+    {
+      "commands": "ef568e0069656148582b4a811a715e3f9d072468a28202485e92a6c827c8b79f",
+      "counts": {
+        "actions": 512,
+        "candidates": 30,
+        "censored": 2,
+        "completed": 13,
+        "launched": 2,
+        "offers": 15
+      },
+      "scene": "outage",
+      "seed": 2195805,
+      "stream": 2195705
+    },
+    {
+      "commands": "ba802777c7e0e500d81854587ef395761ded2834f35073b450c9296d6f00b798",
+      "counts": {
+        "actions": 512,
+        "candidates": 56,
+        "censored": 1,
+        "completed": 27,
+        "launched": 3,
+        "offers": 28
+      },
+      "scene": "patch",
+      "seed": 2195805,
+      "stream": 2195705
+    }
+  ],
+  "sources": {
+    "IDDCD-core-designs.md": "7b2a03f065878a78723df1ddb050668be5b463eac35791efd3ed199744cc6811",
+    "IDDCD-six-way-interaction.md": "7de7a5013ddb02eef59803eadf09f53e42fa07fc0f3d4cb2974e97d803dceee7",
+    "benefit217.py": "9b73194b777d2c9f555f685e6646b985ae5fd735d9392c26b914c78ba231278a",
+    "foresight218.py": "1bd9513fda7f006fd177ef506a17b16329281c250d0e6c3574e8e67bd4a20684",
+    "guard219.py": "d6fb1e6fa87d715b6c1780a575fd3b9efb416a596596ee3959390344c54baa8d",
+    "mind215.py": "581ef5a36b460a08c4516cba94147476553f21d26997482ff8bb619799bca872",
+    "mind216.py": "19bb79d5e88aa8f8bb7f7fa36b335ffe16be8685f20d865abf3c8049955b4890",
+    "mind217.py": "fc5b09d20029fb327113cb294a0a0e6a435ff124b44ff5d400549abdd984dd8c",
+    "mind218.py": "9e64a54259e51870d4d894efbf32ba6a3b500793bc83b89f3985fe21cd52ca09",
+    "mind219.py": "cb70fcd36a98e86e4c0c1a697c8bb4cfdb4f945c48b9c00856fcb0be543ed52c",
+    "offer219.py": "e62dd3237fbcf9c46bfc0bc4cb30e2a6a60143690ecb0db750f3266d83fd4b31",
+    "predict219.py": "45d52c1ed6958ac9138755ba824726ccb5261f385a5ce67ac3e54ce9775fdf6d",
+    "prev212.py": "c30cd616591b6aaf4d17f84bf5c749c8f3a75db4bd8d5761d24dd4864afdabfd",
+    "prior219.json": "b6d247c96a74e8e938566ce1778d398f76fc291606d50d00cc169320e9fc00cc",
+    "routing219.py": "40f1131eedc0fc28f8358f4bce9f8272aea0c3121c6fb8f03016e3f462edc0e3",
+    "scenes214.py": "c675bce3af439e289e7ce57f803df27477893ef25c1abedb1e39e97a241299a7",
+    "scenes217.py": "0340362062f89f158dc81a32e9dd8946d6b181c77c8e29549042e15893207d25",
+    "scope217.py": "c8e3c60e1e7f49c75a64741c642c9a9a001fdc979b1655912e3f84afe7e5b438",
+    "world213.py": "38ea925148e9baddb0e2773702c698123eee4a8f689b788bc9fdb04825380d5e",
+    "world214.py": "bf0df61108e2fbf2ca633edd42d7349babeb3faefe8ad08b992a17db04b3ded8"
+  },
+  "totals": {
+    "actions": 10240,
+    "candidates": 787,
+    "censored": 13,
+    "completed": 390,
+    "launched": 55,
+    "offers": 403
+  },
+  "worlds": 20
+}

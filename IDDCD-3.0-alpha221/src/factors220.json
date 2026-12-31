@@ -1,0 +1,856 @@
+{
+  "longrun": {
+    "cells": [
+      "adaptive219",
+      "repair220",
+      "rescue220",
+      "bothonly220",
+      "oldboth220",
+      "oldreturn220",
+      "oldmap220",
+      "adaptive220"
+    ],
+    "metrics": {
+      "cap": {
+        "coordination": {
+          "alone": -0.017968124999999998,
+          "equal": 0,
+          "higher": 11,
+          "improved": true,
+          "interval": [
+            -0.020013643272569447,
+            -0.014230876649305557
+          ],
+          "last": -0.0154078125,
+          "lower": 117,
+          "margin": 0.0,
+          "mean": -0.017158385416666668,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.11765984374999999,
+        "map": {
+          "alone": -0.1028821875,
+          "equal": 0,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -0.10893300499131944,
+            -0.09471712899305554
+          ],
+          "last": -0.09903046875,
+          "lower": 128,
+          "margin": 0.0,
+          "mean": -0.10142674479166666,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": 0.0030653125000000073,
+          "equal": 0,
+          "higher": 67,
+          "improved": false,
+          "interval": [
+            -0.0016255715711805542,
+            0.0035798704427083368
+          ],
+          "last": -0.0002739062499999991,
+          "lower": 61,
+          "margin": 0.0,
+          "mean": 0.0009252864583333356,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "gap": {
+        "coordination": {
+          "alone": -0.00046175275817019476,
+          "equal": 0,
+          "higher": 52,
+          "improved": false,
+          "interval": [
+            -0.0022875416661568867,
+            0.00014843888514032744
+          ],
+          "last": -0.0016065018447743839,
+          "lower": 76,
+          "margin": 0.0,
+          "mean": -0.0010896906312892246,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.041110499718134526,
+        "map": {
+          "alone": -0.03778607997808939,
+          "equal": 0,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -0.04057315176987201,
+            -0.03583907418130826
+          ],
+          "last": -0.03834983309358073,
+          "lower": 128,
+          "margin": 0.0,
+          "mean": -0.038123519865651996,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": -0.0009690939919583816,
+          "equal": 0,
+          "higher": 38,
+          "improved": true,
+          "interval": [
+            -0.002931200155748921,
+            -0.0008263838405261611
+          ],
+          "last": -0.0027143577907943633,
+          "lower": 90,
+          "margin": 0.0,
+          "mean": -0.0018972892211933077,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "longest": {
+        "coordination": {
+          "alone": -13.3203125,
+          "equal": 0,
+          "higher": 52,
+          "improved": false,
+          "interval": [
+            -22.623714843749998,
+            6.388990451388905
+          ],
+          "last": -8.96875,
+          "lower": 76,
+          "margin": 0.0,
+          "mean": -8.448177083333333,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -236.65625,
+        "map": {
+          "alone": -227.721875,
+          "equal": 0,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -256.46642664930556,
+            -212.4530590277776
+          ],
+          "last": -245.3,
+          "lower": 128,
+          "margin": 0.0,
+          "mean": -233.81458333333333,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": 6.026562499999999,
+          "equal": 0,
+          "higher": 71,
+          "improved": false,
+          "interval": [
+            -5.532380642361111,
+            16.991631076388934
+          ],
+          "last": -0.20624999999999982,
+          "lower": 57,
+          "margin": 0.0,
+          "mean": 5.606510416666667,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "severe": {
+        "coordination": {
+          "alone": -0.024662968749999993,
+          "equal": 0,
+          "higher": 2,
+          "improved": true,
+          "interval": [
+            -0.026689915798611106,
+            -0.020722004600694434
+          ],
+          "last": -0.02214671875,
+          "lower": 126,
+          "margin": 0.0,
+          "mean": -0.02369450520833333,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.1316109375,
+        "map": {
+          "alone": -0.10919593749999999,
+          "equal": 0,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -0.11470376488715278,
+            -0.10145476453993053
+          ],
+          "last": -0.105808125,
+          "lower": 128,
+          "margin": 0.0,
+          "mean": -0.10779169270833333,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": 0.001887343750000004,
+          "equal": 0,
+          "higher": 63,
+          "improved": false,
+          "interval": [
+            -0.002535255295138887,
+            0.002343075520833338
+          ],
+          "last": -0.0015574999999999968,
+          "lower": 65,
+          "margin": 0.0,
+          "mean": -0.00012473958333333063,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "single": {
+        "coordination": {
+          "alone": -1.2968749999999987,
+          "equal": 0,
+          "higher": 53,
+          "improved": false,
+          "interval": [
+            -15.57724392361111,
+            11.295932725694454
+          ],
+          "last": -7.184374999999999,
+          "lower": 75,
+          "margin": 0.0,
+          "mean": -2.4109375,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -204.4109375,
+        "map": {
+          "alone": -199.7,
+          "equal": 0,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -228.46503993055555,
+            -189.78678038194442
+          ],
+          "last": -221.11249999999998,
+          "lower": 128,
+          "margin": 0.0,
+          "mean": -208.5765625,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": 7.7046874999999995,
+          "equal": 0,
+          "higher": 76,
+          "improved": false,
+          "interval": [
+            -3.573255208333334,
+            16.949240885416685
+          ],
+          "last": 1.7890624999999996,
+          "lower": 52,
+          "margin": 0.0,
+          "mean": 6.576562499999999,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      }
+    },
+    "scenes": {
+      "burst": {
+        "cap": {
+          "coordination": -0.012745442708333334,
+          "map": -0.08066302083333333,
+          "service": -0.004663411458333333
+        },
+        "gap": {
+          "coordination": -0.007127579367954952,
+          "map": -0.02946858835453021,
+          "service": -0.0011327392190358214
+        },
+        "longest": {
+          "coordination": 11.59765625,
+          "map": -209.4375,
+          "service": -0.98828125
+        },
+        "severe": {
+          "coordination": -0.02519765625,
+          "map": -0.0916328125,
+          "service": -0.005815624999999999
+        },
+        "single": {
+          "coordination": 12.946614583333334,
+          "map": -206.76041666666666,
+          "service": 1.4466145833333328
+        }
+      },
+      "clean": {
+        "cap": {
+          "coordination": -0.002100260416666667,
+          "map": -0.07138971354166666,
+          "service": -4.51822916666667e-05
+        },
+        "gap": {
+          "coordination": -0.000744163320181369,
+          "map": -0.03699243332123523,
+          "service": -2.809209852515476e-05
+        },
+        "longest": {
+          "coordination": -2.333333333333333,
+          "map": -291.5716145833333,
+          "service": -1.5403645833333333
+        },
+        "severe": {
+          "coordination": -0.006633723958333333,
+          "map": -0.08587356770833333,
+          "service": -1.536458333333318e-05
+        },
+        "single": {
+          "coordination": -1.3111979166666667,
+          "map": -281.8893229166667,
+          "service": -1.8776041666666667
+        }
+      },
+      "outage": {
+        "cap": {
+          "coordination": -0.004506640625000001,
+          "map": -0.077900390625,
+          "service": -0.0014664062499999998
+        },
+        "gap": {
+          "coordination": 9.012983291797285e-05,
+          "map": -0.030684179012117927,
+          "service": -0.002779252112921992
+        },
+        "longest": {
+          "coordination": 3.545572916666667,
+          "map": -199.89973958333334,
+          "service": 16.611979166666668
+        },
+        "severe": {
+          "coordination": -0.010377473958333331,
+          "map": -0.08514544270833334,
+          "service": -0.0027208333333333325
+        },
+        "single": {
+          "coordination": 2.881510416666666,
+          "map": -189.22005208333334,
+          "service": 14.627604166666666
+        }
+      },
+      "patch": {
+        "cap": {
+          "coordination": -0.015072526041666668,
+          "map": -0.09391393229166667,
+          "service": -0.002180729166666666
+        },
+        "gap": {
+          "coordination": -0.0021049801201522777,
+          "map": -0.027861925719735104,
+          "service": -0.004437236875457288
+        },
+        "longest": {
+          "coordination": -10.55078125,
+          "map": -189.70703125,
+          "service": 0.2421874999999997
+        },
+        "severe": {
+          "coordination": -0.022581119791666666,
+          "map": -0.09047252604166667,
+          "service": -0.0019002604166666642
+        },
+        "single": {
+          "coordination": -6.671874999999999,
+          "map": -176.41015625,
+          "service": 3.18359375
+        }
+      },
+      "switch": {
+        "cap": {
+          "coordination": -0.05136705729166667,
+          "map": -0.18326666666666666,
+          "service": 0.012982161458333336
+        },
+        "gap": {
+          "coordination": 0.004438139818924497,
+          "map": -0.06561047292064151,
+          "service": -0.0011091258000262795
+        },
+        "longest": {
+          "coordination": -44.5,
+          "map": -278.45703125,
+          "service": 13.70703125
+        },
+        "severe": {
+          "coordination": -0.053682552083333335,
+          "map": -0.18583411458333335,
+          "service": 0.00982838541666667
+        },
+        "single": {
+          "coordination": -19.899739583333332,
+          "map": -188.60286458333334,
+          "service": 15.502604166666666
+        }
+      }
+    },
+    "seeds": 128,
+    "stages": [
+      "coordination",
+      "service",
+      "map"
+    ]
+  },
+  "main": {
+    "cells": [
+      "adaptive219",
+      "repair220",
+      "rescue220",
+      "bothonly220",
+      "oldboth220",
+      "oldreturn220",
+      "oldmap220",
+      "adaptive220"
+    ],
+    "metrics": {
+      "cap": {
+        "coordination": {
+          "alone": -0.015322875976562502,
+          "equal": 0,
+          "higher": 35,
+          "improved": true,
+          "interval": [
+            -0.019597546471489802,
+            -0.010216262817382808
+          ],
+          "last": -0.0140777587890625,
+          "lower": 93,
+          "margin": 0.0,
+          "mean": -0.01486053466796875,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.04147186279296875,
+        "map": {
+          "alone": -0.02488861083984375,
+          "equal": 0,
+          "higher": 12,
+          "improved": true,
+          "interval": [
+            -0.02930951393975152,
+            -0.01853281529744466
+          ],
+          "last": -0.022381591796875,
+          "lower": 116,
+          "margin": 0.0,
+          "mean": -0.023795318603515626,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": -0.0029708862304687516,
+          "equal": 0,
+          "higher": 56,
+          "improved": false,
+          "interval": [
+            -0.006919372558593749,
+            0.0012594443427191837
+          ],
+          "last": -0.0023406982421875,
+          "lower": 72,
+          "margin": 0.0,
+          "mean": -0.0028160095214843756,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "gap": {
+        "coordination": {
+          "alone": -0.00045629335158748675,
+          "equal": 0,
+          "higher": 63,
+          "improved": false,
+          "interval": [
+            -0.0019840972042952285,
+            0.0013737300966322598
+          ],
+          "last": 0.0003675270157077403,
+          "lower": 65,
+          "margin": 0.0,
+          "mean": -0.0002858953030147703,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.010359466094350442,
+        "map": {
+          "alone": -0.008938011377704136,
+          "equal": 0,
+          "higher": 17,
+          "improved": true,
+          "interval": [
+            -0.0110159858290012,
+            -0.0068857718779010415
+          ],
+          "last": -0.008409355331218326,
+          "lower": 111,
+          "margin": 0.0,
+          "mean": -0.00891519548953613,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": -0.0007516406135687384,
+          "equal": 0,
+          "higher": 50,
+          "improved": false,
+          "interval": [
+            -0.002881330437903675,
+            0.000574578083591142
+          ],
+          "last": -0.0010820857198805534,
+          "lower": 78,
+          "margin": 0.0,
+          "mean": -0.001158375301799543,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "longest": {
+        "coordination": {
+          "alone": -3.1515625000000007,
+          "equal": 0,
+          "higher": 42,
+          "improved": true,
+          "interval": [
+            -7.5978302951388885,
+            -0.37985243055554757
+          ],
+          "last": -3.984374999999999,
+          "lower": 86,
+          "margin": 0.0,
+          "mean": -3.9927083333333333,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -15.49375,
+        "map": {
+          "alone": -9.4953125,
+          "equal": 0,
+          "higher": 26,
+          "improved": true,
+          "interval": [
+            -13.452173611111112,
+            -6.507796874999985
+          ],
+          "last": -9.31875,
+          "lower": 102,
+          "margin": 0.0,
+          "mean": -9.831770833333334,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": -0.5937500000000002,
+          "equal": 0,
+          "higher": 62,
+          "improved": false,
+          "interval": [
+            -5.217979166666667,
+            1.722398437500003
+          ],
+          "last": -1.8953124999999993,
+          "lower": 66,
+          "margin": 0.0,
+          "mean": -1.6692708333333333,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "severe": {
+        "coordination": {
+          "alone": -0.020181274414062502,
+          "equal": 0,
+          "higher": 19,
+          "improved": true,
+          "interval": [
+            -0.025346888224283853,
+            -0.015099403805202891
+          ],
+          "last": -0.019453430175781248,
+          "lower": 109,
+          "margin": 0.0,
+          "mean": -0.020153554280598958,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -0.05044708251953125,
+        "map": {
+          "alone": -0.027539062500000003,
+          "equal": 0,
+          "higher": 8,
+          "improved": true,
+          "interval": [
+            -0.03235109159681532,
+            -0.021438928392198343
+          ],
+          "last": -0.025248718261718747,
+          "lower": 120,
+          "margin": 0.0,
+          "mean": -0.026730092366536458,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": -0.00312042236328125,
+          "equal": 0,
+          "higher": 51,
+          "improved": false,
+          "interval": [
+            -0.007830138312445745,
+            0.0006862225002712704
+          ],
+          "last": -0.0033340454101562483,
+          "lower": 77,
+          "margin": 0.0,
+          "mean": -0.0035634358723958324,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "single": {
+        "coordination": {
+          "alone": -3.4359375,
+          "equal": 0,
+          "higher": 47,
+          "improved": true,
+          "interval": [
+            -7.510686197916667,
+            -1.0541666666666667
+          ],
+          "last": -5.0125,
+          "lower": 81,
+          "margin": 0.0,
+          "mean": -4.297916666666667,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "difference": -13.8203125,
+        "map": {
+          "alone": -9.34375,
+          "equal": 0,
+          "higher": 25,
+          "improved": true,
+          "interval": [
+            -12.505133680555556,
+            -5.891145833333333
+          ],
+          "last": -8.496875,
+          "lower": 103,
+          "margin": 0.0,
+          "mean": -8.994010416666667,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "service": {
+          "alone": 0.19062500000000016,
+          "equal": 0,
+          "higher": 64,
+          "improved": false,
+          "interval": [
+            -3.630755208333333,
+            2.542713541666671
+          ],
+          "last": -1.1,
+          "lower": 64,
+          "margin": 0.0,
+          "mean": -0.5283854166666667,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      }
+    },
+    "scenes": {
+      "burst": {
+        "cap": {
+          "coordination": -0.012523651123046875,
+          "map": -0.01549530029296875,
+          "service": -0.008419036865234375
+        },
+        "gap": {
+          "coordination": -0.007812741645125862,
+          "map": -0.007130437892967732,
+          "service": -0.0014905039047037082
+        },
+        "longest": {
+          "coordination": -2.93359375,
+          "map": -5.109375,
+          "service": -4.94140625
+        },
+        "severe": {
+          "coordination": -0.023283640543619793,
+          "map": -0.021681467692057293,
+          "service": -0.007074991861979167
+        },
+        "single": {
+          "coordination": -2.7721354166666665,
+          "map": -7.736979166666667,
+          "service": -4.092447916666667
+        }
+      },
+      "clean": {
+        "cap": {
+          "coordination": -0.0016021728515625,
+          "map": -0.0080413818359375,
+          "service": 0.0
+        },
+        "gap": {
+          "coordination": -0.0003547045064631057,
+          "map": -0.004844598284757789,
+          "service": 4.78151430531083e-07
+        },
+        "longest": {
+          "coordination": -1.04296875,
+          "map": -7.15234375,
+          "service": -0.0078125
+        },
+        "severe": {
+          "coordination": -0.00568389892578125,
+          "map": -0.01137542724609375,
+          "service": -7.62939453125e-06
+        },
+        "single": {
+          "coordination": -1.0625,
+          "map": -7.1015625,
+          "service": -0.0078125
+        }
+      },
+      "outage": {
+        "cap": {
+          "coordination": -0.0014648437499999998,
+          "map": -0.013645172119140625,
+          "service": -0.005573272705078125
+        },
+        "gap": {
+          "coordination": 0.0015114999173908197,
+          "map": -0.00557373994360853,
+          "service": -0.0021537952626669117
+        },
+        "longest": {
+          "coordination": 2.0729166666666665,
+          "map": -5.352864583333333,
+          "service": -1.5638020833333333
+        },
+        "severe": {
+          "coordination": -0.006730397542317708,
+          "map": -0.015824635823567707,
+          "service": -0.007710774739583333
+        },
+        "single": {
+          "coordination": 0.45703125,
+          "map": -4.8984375,
+          "service": -0.9804687499999999
+        }
+      },
+      "patch": {
+        "cap": {
+          "coordination": -0.012109120686848959,
+          "map": -0.025677998860677082,
+          "service": -0.006989796956380208
+        },
+        "gap": {
+          "coordination": -0.0018051629020102255,
+          "map": -0.008757397275454812,
+          "service": -0.0017097400452604605
+        },
+        "longest": {
+          "coordination": -0.2135416666666665,
+          "map": -10.545572916666666,
+          "service": -7.225260416666667
+        },
+        "severe": {
+          "coordination": -0.018707275390625,
+          "map": -0.027050018310546875,
+          "service": -0.005970001220703125
+        },
+        "single": {
+          "coordination": -1.6653645833333335,
+          "map": -8.778645833333334,
+          "service": -2.048177083333333
+        }
+      },
+      "switch": {
+        "cap": {
+          "coordination": -0.046602884928385414,
+          "map": -0.056116739908854164,
+          "service": 0.006902058919270833
+        },
+        "gap": {
+          "coordination": 0.007031632621134524,
+          "map": -0.018269804050891788,
+          "service": -0.00043831544779716637
+        },
+        "longest": {
+          "coordination": -17.846354166666668,
+          "map": -20.998697916666668,
+          "service": 5.391927083333333
+        },
+        "severe": {
+          "coordination": -0.04636255900065104,
+          "map": -0.057718912760416664,
+          "service": 0.0029462178548177085
+        },
+        "single": {
+          "coordination": -16.446614583333332,
+          "map": -16.454427083333332,
+          "service": 4.486979166666667
+        }
+      }
+    },
+    "seeds": 128,
+    "stages": [
+      "coordination",
+      "service",
+      "map"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "checksums": {
+    "alerts221.json": "c174b5d16c158a1f0ee84d1622ba03890123203876b53d2455e01ca293f0bf97",
+    "alerts221.jsonl.gz": "8a2f1930d00cc4faa42a7bb8d2308b2a1fcef0dba80cc2afb81d4f7a70e5707d",
+    "alerts_lock221.json": "a9179962653840973692059dee33ae6b3384c8d7367a3b85e2ea4ed4806b020e",
+    "attribution221.json": "c48970842a6529aaba2e033b8f864ee82502e70af5080a9234f7fba14a4f96b3",
+    "attribution221.jsonl.gz": "73935f8c8577d983e69f517a5f2c759d0a5acd587698d6f87f728ca469195392",
+    "attribution_lock221.json": "a3383f6891beefcb740136c9004291078b4481f512bf1b5f0bae3a1284e20f7b",
+    "audit221.json": "df168bd385016730a532d395259b3cb730cc872be79a0a71cf54e40796bf8dcb",
+    "audit221.jsonl.gz": "9cab9b00e9f6a46b478bbcfa292ce731751202dbb9bba9c2d167115dc537d44e",
+    "audit_protocol221.json": "fbd1b6ab560f64519868ace3260ddf6606027f40018c3419e8ed0c38e387e2c2",
+    "calibrate221.json": "d38857789f14cbcb77a8cd1762663341e70211c3d7657041e8110a6ab5ac38d2",
+    "calibrate221.jsonl.gz": "7e111da29631c412331fbcd453fbbfcf7c56e08e334a2bb95825e53f078cb62c",
+    "calibrate_lock221.json": "b1c3215879ad52ffca4766dd2d7d136e4316f088d4c2c99dbb404bc01aeae0dd",
+    "continuity_graph221.json": "81b58aea51c62c97af094cba8748a61b431e9e36215d6f388662871f10d87027",
+    "continuity_native221.json": "0a09153214b6130b76c1e521c1332d73024029452a2e322e87d1a5d67a799838",
+    "continuity_rolling221.json": "5aef5129a61b1ef6d36b93b28661408b1e7b88d1ac43fb0c897486f2d8b77742",
+    "continuity_sdk221.json": "8f484b73dea40e402c123960b0f146e2b514306ee56de7661256cb80ab017019",
+    "cost221.json": "499f123de2e20b4a9a45e4513c83a1c78fa21b62c1c23f10f251a8d9e11484a6",
+    "decompose221.json": "58b1481b3f804201f0cde3f89d087dd7b7974747aae0c08b9dc1452c5ca6688c",
+    "decompose221.jsonl.gz": "05ec3e61897a6d2ce3bb204d9f51376ac48a9d0b1ae124ff51225cec830d42fe",
+    "decompose_lock221.json": "6c84cae4d354f0a437aeae4c9ad7294308b723adb8f69d482c1987b01a0d9096",
+    "develop221.json": "18f7eae8c2e155c1bf2a1603a3b480f1f77d5290a60b4e55276c68f8f4943575",
+    "develop221.jsonl.gz": "d6ce71795dcb817c8b3c5bc0c5ceae5fe0152fe79a5a0b7e649ceeae5215da28",
+    "fork221.json": "d8ed1a8a224c5252f1687d8b977cd11540ffec8c18b8d61d44e551ac061d5bb4",
+    "fork221.jsonl.gz": "2ce34d857729e36c829a468a21ad1cec8551070f0485d060846b97019b6ed642",
+    "fork_lock221.json": "ce6156668068586592b90228e83394e1fedd4081c3c1bb99e839fea550f3b8f2",
+    "frozen221.json": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+    "independent_stats221.json": "0dbe19105df37c1ea9d86abbd7ba88786dd7b7a268b2031a22096b731aacf402",
+    "interfaces221.json": "9bf05d5ac2b4029a595d80356ddfd9ee811ab066f6b09a6033f50c870d18f51c",
+    "location221.json": "42c09fa19d0a6ae32c3e0eaf800dbad54a34628cbdcd02afbb988201e5166561",
+    "location221.jsonl.gz": "57fa79f4525d4ec78272f0cb8e1525b497ae76b66d4e04a8699f19a2b238ac21",
+    "location_lock221.json": "a00dd1d400d0beaff12adaaa27de89c83d1d95ab608fc10ca249841c18927333",
+    "long_rolling221.json": "622cbd6af228030e7a9245d488835d521df5a4f681484d106451cefaa46df5db",
+    "long_sdk221.json": "d67cc1c7b9544abb1eb21c6291537be77a8a90bc22217c9bf8198f0964790524",
+    "matrix221.jsonl.gz": "edb1c1faaeb11a43ec2ef81629f5001d250ee0dab673ac330db32a73ef7837b8",
+    "matrix_physical221.json": "4c04b8431c97de97324aceca8b25e0269c6bf41b479b85cd2fd7a70e9f824419",
+    "matrix_seeds221.jsonl.gz": "18a598b728c5d01b6ef54611b32ae27664d8f690375876d2ed93a6910cdcab97",
+    "matrix_stats221.json": "958775df7cb74a9afcc500f0bd91145790f3dbf6857163c65788ff2ef97e1107",
+    "observer221.json": "a1bb9dc5a2c592e97a99ebd6bfe1721a1614a45358d29d2a09f2a57fe4967eb6",
+    "observer221.jsonl.gz": "05e92e3dfb275cb00336a057bb4dd511042a92df066ee43c383f466189cdf4bd",
+    "observer_lock221.json": "67d0424f8762e674282eb3b3110b20954bf5c1d8e602a1f16f19fd368c2c904b",
+    "opening221.json": "bed6e44cf8441b289f19979d9900caa05b9c5f6d8d14666ba47528fc942a5804",
+    "opening221.jsonl.gz": "fd677e0877dab557087184d4be381a8246bf2d8d298c05d3caffe3fa3ab1f0e1",
+    "opening_lock221.json": "1670235c011f190b770a7b3497b6c8996587510a606767a6e33d81e0f6cf04e7",
+    "parallel_ledger221.jsonl.gz": "3b39a766e1facde8ee9c55c030ff6e2a7640e8f9582f1a8295bb088d52f4c697",
+    "parallel_summary221.json": "7d217da666e0dd8f746ed81f977d5bfe2d4ee685fd4ae97b8550dbb5ff93d651",
+    "replay221.json": "ee7db6b1e9dd3af602e3d0e4d02ae69182743922cc875be23e0b67db8e6ee3d9",
+    "retention221.jsonl.gz": "8ebbcb946ac13f056b7e9f8555e7a35305ac9a00a2eb213a59536771f1edda7c",
+    "retention_physical221.json": "b8605ea080cdef45b9f922b995343ff51b0646d01ecb3062e7a0ff7b5c2e298f",
+    "retention_seeds221.jsonl.gz": "e1ddfd85a81d5a067ecad514c8e0a83cb0e1046ab5e5c513d572267ada0000f5",
+    "retention_stats221.json": "65efdf31e57ebc3722a60fccb0a2a43252fa0382c565aa9c5b31c9d7b39b1dcc",
+    "rival_bound221.json": "25ec71a3827fc7ad7b4e21376ba3258196641354bd3a1a253f4b6e0e3c589e28",
+    "rival_develop221.json": "0e47b47f99ba55757a4f3e18976ab8be2801f136b0d59d346f6eb900a2df6752",
+    "rival_develop221.jsonl.gz": "dfad7c33cdc9cceb057adcf32dcc83f003ae158caaa7524a5cc2dbf656c20ddf",
+    "rival_lock221.json": "fcddedca47472bae9e96cd44f34042d40f9084cbc85bf26b4cec1a8362670f53",
+    "rival_probe221.json": "7b87059853d0dfdd4b8d275c81b118e5fc5a0997a6ef656de9ce074798ca5087",
+    "rival_validate221.json": "55f56f087466998e42f2c2ba60ff6ff60dd8b590c16c51c464c4e25b71e0a2f1",
+    "rival_validate221.jsonl.gz": "1b3d220c758fdecf37aa64cb100629cfa589d7ea41762df940e2dd359d82c3d9",
+    "signals221.json": "cd68f00f9f7c3c76901b69207e0e64ab21fb866b99abb9fb5576c9adcb07a310",
+    "source221.json": "6640ba769527539ec92190c658fc4a292b4ce3fd659609604e74fbe514b7acd6",
+    "source221.jsonl.gz": "2616426703acdf5c4507d593b10177786245e04ad0696c9bf9d9b4bc9b0789f2",
+    "source_lock221.json": "5932df9d80c2fd008bd405c27a6fe4508a252652aa3eb21592d14c85c90f93a2",
+    "sustained221.jsonl.gz": "73639d16d9a4b89e968537c5811ba6c7382a2d311be9e29e8c1e23da8d031e53",
+    "sustained_physical221.json": "e65c4d196b9d54b989739a1c7d972ade96aaee4845e0338964514d9397e56cb9",
+    "sustained_seeds221.jsonl.gz": "8df98c5886989caca3cb24aeb9df9ab751b9f27989cf5c9192f1eb925ae90ac9",
+    "sustained_stats221.json": "a04612e8e6fa97cba49905a76454ac768daf92febd63e06c2821c71adf5985e5",
+    "theory221.json": "244cfbef1254a5721eb733400b33395c1c9e754be5b3a5996ae6d2f0ef244803",
+    "timing221.json": "f8cc2c1007eb61d45e39f9cc87c3148310f80ca1e703c139ea2b180245e48538",
+    "timing_lock221.json": "c0e38806be79d0c6a982a264f1b509790d8d23cddc6ef3f25e9d4200b96c10e2",
+    "urgency221.json": "ed80a27ab7a852dc089763cdc44bd51629305278a2b12e69829aa4c6f4dead65",
+    "urgency221.jsonl.gz": "172e1feb2d3f8c2bf9398c345b3b64cfa9b875112fb92963fc6d4f7862b768f3",
+    "urgency_lock221.json": "88ebbc1dbbee313f44a297327bcb7398bc16e3cccf6456cb3c7a3e4211ef6398",
+    "usage221.json": "04f2d0c871f7e1cfb7ef445b1caab73bfbf45ea0bb8a489e4e0eadbf718f6072"
+  },
+  "verified": {
+    "all_primary_met": false,
+    "audit_risk_met": false,
+    "current_default": "shadow",
+    "engineering": {
+      "backend_checks": 21520,
+      "cost_steps": 576000,
+      "extended": 20000,
+      "forced_exits": 85,
+      "unique_scenarios": 5
+    },
+    "primary": {
+      "matrix": {
+        "intervals": 251,
+        "n": 128,
+        "passed": 221,
+        "paths": 28160,
+        "rational_notes": [],
+        "tested": 227,
+        "ticks": 281600000
+      },
+      "retention": {
+        "intervals": 60,
+        "n": 128,
+        "passed": 60,
+        "paths": 8320,
+        "rational_notes": [],
+        "tested": 60,
+        "ticks": 83200000
+      },
+      "sustained": {
+        "intervals": 144,
+        "n": 32,
+        "passed": 144,
+        "paths": 672,
+        "rational_notes": [],
+        "tested": 144,
+        "ticks": 67200000
+      }
+    },
+    "schedule": {
+      "benchmark": "cd68f00f9f7c3c76901b69207e0e64ab21fb866b99abb9fb5576c9adcb07a310",
+      "evidence": "3b39a766e1facde8ee9c55c030ff6e2a7640e8f9582f1a8295bb088d52f4c697",
+      "groups": {
+        "matrix": {
+          "actions": {
+            "cache": 44200000,
+            "original": 237400000
+          },
+          "shards": {
+            "cache": 221,
+            "original": 1187
+          }
+        },
+        "retention": {
+          "actions": {
+            "cache": 83200000
+          },
+          "shards": {
+            "cache": 640
+          }
+        },
+        "sustained": {
+          "actions": {
+            "cache": 67200000
+          },
+          "shards": {
+            "cache": 96
+          }
+        }
+      },
+      "official": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+      "schedule": "6a165898cd112b09a09d12ac5a87ff16944a841a6c133541af41ab4891f6a70d",
+      "total": 432000000
+    },
+    "source": {
+      "development": 3960000,
+      "freeze": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+      "study": "a0c3992ae8b255e2d0c5e9e161a39ef6bf56634116b9a16069dbf3642a8cdbb8"
+    },
+    "support": {
+      "alerts": 5058560,
+      "attribution": 12057600,
+      "audit_forks": 368640,
+      "audit_primary": 3440640,
+      "audit_risk": 25,
+      "audit_risk_total": 60,
+      "audit_window": 15,
+      "audit_window_groups_passed": 0,
+      "audit_window_groups_total": 12,
+      "audit_window_total": 36,
+      "calibration": 44467200,
+      "location": 529920,
+      "observer": 4492800,
+      "opening": 2933760,
+      "probe_offers": 14083,
+      "rerun": 1230000,
+      "same_history": 1843200,
+      "timing": 7927648
+    }
+  }
+}

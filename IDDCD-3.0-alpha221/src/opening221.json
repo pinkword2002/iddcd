@@ -1,0 +1,3408 @@
+{
+  "actions": 2933760,
+  "build": "1670235c011f190b770a7b3497b6c8996587510a606767a6e33d81e0f6cf04e7",
+  "calendars": {
+    "near12": {
+      "discovery_wait": 20.475,
+      "divergence": 1011,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 27,
+              "improved": false,
+              "interval": [
+                -0.0054028862162840635,
+                0.0007604500080516827
+              ],
+              "lower": 37,
+              "margin": 0.0,
+              "mean": -0.0023405014279842913,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3151938221911779,
+            "on": 0.3128533207631936
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 11,
+              "improved": true,
+              "interval": [
+                -0.07650926994554924,
+                -0.02244906338778397
+              ],
+              "lower": 51,
+              "margin": 0.0,
+              "mean": -0.0490234375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.4410807291666667,
+            "on": 0.39205729166666664
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5453124999999996
+            },
+            "off": 5.0765625,
+            "on": 4.53125
+          },
+          "expense": {
+            "difference": {
+              "mean": 9.679687499999923e-05
+            },
+            "off": 0.026085878125,
+            "on": 0.026182675
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.031360083872031375
+            },
+            "off": 0.6292258829380654,
+            "on": 0.597865799066034
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004914394183027471
+            },
+            "off": 0.23668580700445604,
+            "on": 0.24160020118748352
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 32,
+              "improved": false,
+              "interval": [
+                -0.004337042625695473,
+                0.004571415271113079
+              ],
+              "lower": 32,
+              "margin": 0.0,
+              "mean": 0.0001924283961019011,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.23821513032417174,
+            "on": 0.23840755872027364
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 16,
+              "improved": true,
+              "interval": [
+                -0.045670572916666666,
+                -0.0035481770833333333
+              ],
+              "lower": 46,
+              "margin": 0.0,
+              "mean": -0.023860677083333334,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.24742838541666665,
+            "on": 0.22356770833333334
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5632812500000002
+            },
+            "off": 5.46640625,
+            "on": 4.903125
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0001886968750000051
+            },
+            "off": 0.052052396875,
+            "on": 0.05224109375
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.02289122137896671
+            },
+            "off": 0.4450446586211732,
+            "on": 0.4221534372422065
+          },
+          "others": {
+            "difference": {
+              "mean": 0.005963340839869047
+            },
+            "off": 0.1865077482499214,
+            "on": 0.19247108908979044
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 35,
+              "improved": false,
+              "interval": [
+                -0.004130536086185623,
+                0.0044600012466461105
+              ],
+              "lower": 29,
+              "margin": 0.0,
+              "mean": 0.00026583883983334486,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.20449653115602534,
+            "on": 0.20476236999585867
+          },
+          "S": {
+            "difference": {
+              "equal": 1,
+              "higher": 18,
+              "improved": true,
+              "interval": [
+                -0.03535601529208097,
+                -0.002197265625
+              ],
+              "lower": 45,
+              "margin": 0.0,
+              "mean": -0.01796875,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1869140625,
+            "on": 0.1689453125
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5523437500000004
+            },
+            "off": 5.46875,
+            "on": 4.91640625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00019774687499998778
+            },
+            "off": 0.06941218125000001,
+            "on": 0.069609928125
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.019410492519613853
+            },
+            "off": 0.3652767948614072,
+            "on": 0.34586630234179333
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0051849216796951425
+            },
+            "off": 0.1643014652296799,
+            "on": 0.16948638690937504
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 37,
+              "improved": false,
+              "interval": [
+                -0.0018844731490761672,
+                0.0015553179836435948
+              ],
+              "lower": 27,
+              "margin": 0.0,
+              "mean": -9.565956652695819e-05,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.12141180083202072,
+            "on": 0.12131614126549377
+          },
+          "S": {
+            "difference": {
+              "equal": 1,
+              "higher": 18,
+              "improved": true,
+              "interval": [
+                -0.011819374778053978,
+                -0.0007390756318063296
+              ],
+              "lower": 45,
+              "margin": 0.0,
+              "mean": -0.006013997395833333,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.06238606770833334,
+            "on": 0.0563720703125
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5476562500000002
+            },
+            "off": 5.46875,
+            "on": 4.92109375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00020743749999999062
+            },
+            "off": 0.206890371875,
+            "on": 0.207097809375
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.008306306434968741
+            },
+            "off": 0.1770189816509198,
+            "on": 0.16871267521595107
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0019570021505835034
+            },
+            "off": 0.10751000562729596,
+            "on": 0.10946700777787946
+          }
+        }
+      },
+      "false_fraction": 0.4834737357343432,
+      "first_phase": {
+        "none": 231,
+        "returned": 2,
+        "swapped": 1047
+      },
+      "first_when_detected": 4.843660629170639,
+      "first_when_diverged": 7.43026706231454,
+      "observed": 1049,
+      "restricted_delay": 4.333333333333333,
+      "station_counts": {
+        "assertion": 28321,
+        "delay": 5668,
+        "false": 37534,
+        "observed_alternative": 1850,
+        "released": 1308,
+        "restored": 5120,
+        "revised": 77634,
+        "still_denied": 1308,
+        "true_in_book": 3110,
+        "unknown": 160,
+        "wrong_assertion": 20316
+      },
+      "target_changes": 81683
+    },
+    "near48": {
+      "discovery_wait": 8.69609375,
+      "divergence": 1227,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 27,
+              "improved": false,
+              "interval": [
+                -0.0054028862162840635,
+                0.0007604500080516827
+              ],
+              "lower": 37,
+              "margin": 0.0,
+              "mean": -0.0023405014279842913,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3151938221911779,
+            "on": 0.3128533207631936
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 11,
+              "improved": true,
+              "interval": [
+                -0.07650926994554924,
+                -0.02244906338778397
+              ],
+              "lower": 51,
+              "margin": 0.0,
+              "mean": -0.0490234375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.4410807291666667,
+            "on": 0.39205729166666664
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5453124999999996
+            },
+            "off": 5.0765625,
+            "on": 4.53125
+          },
+          "expense": {
+            "difference": {
+              "mean": 9.679687499999923e-05
+            },
+            "off": 0.026085878125,
+            "on": 0.026182675
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.031360083872031375
+            },
+            "off": 0.6292258829380654,
+            "on": 0.597865799066034
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004914394183027471
+            },
+            "off": 0.23668580700445604,
+            "on": 0.24160020118748352
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 29,
+              "improved": false,
+              "interval": [
+                -0.007562684855020072,
+                0.0014883235127259558
+              ],
+              "lower": 35,
+              "margin": 0.0,
+              "mean": -0.0028332364344249065,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.2417535685916016,
+            "on": 0.23892033215717667
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.053619218306107955,
+                -0.011094323360558652
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.03167317708333333,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.25390625,
+            "on": 0.22223307291666666
+          },
+          "T": {
+            "difference": {
+              "mean": -0.6742187499999996
+            },
+            "off": 5.51875,
+            "on": 4.84453125
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0003283593749999966
+            },
+            "off": 0.052002165625,
+            "on": 0.052330524999999996
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.03497440584460554
+            },
+            "off": 0.4568222564021209,
+            "on": 0.42184785055751534
+          },
+          "others": {
+            "difference": {
+              "mean": 0.00520205591812023
+            },
+            "off": 0.18798639663897176,
+            "on": 0.193188452557092
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 30,
+              "improved": false,
+              "interval": [
+                -0.007165280276669602,
+                0.0017290622296085778
+              ],
+              "lower": 34,
+              "margin": 0.0,
+              "mean": -0.0025677823651285058,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.20885421279932753,
+            "on": 0.20628643043419906
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.04236730402166193,
+                -0.008833437832918989
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.025048828125,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1931884765625,
+            "on": 0.1681396484375
+          },
+          "T": {
+            "difference": {
+              "mean": -0.68359375
+            },
+            "off": 5.5296875,
+            "on": 4.84609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0004334656250000041
+            },
+            "off": 0.069305234375,
+            "on": 0.0697387
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.030739145213166175
+            },
+            "off": 0.3786032431997791,
+            "on": 0.34786409798661294
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004475058346880889
+            },
+            "off": 0.16641695519921468,
+            "on": 0.17089201354609557
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 32,
+              "improved": false,
+              "interval": [
+                -0.00292457675299656,
+                0.001069862238645941
+              ],
+              "lower": 32,
+              "margin": 0.0,
+              "mean": -0.000884100261942021,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1254874115099096,
+            "on": 0.12460331124796757
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.0146728515625,
+                -0.0031804818818063295
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.0087646484375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.06490885416666667,
+            "on": 0.05614420572916666
+          },
+          "T": {
+            "difference": {
+              "mean": -0.6851562500000004
+            },
+            "off": 5.53125,
+            "on": 4.84609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00042824375000000137
+            },
+            "off": 0.207555525,
+            "on": 0.20798376875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.014143132095109173
+            },
+            "off": 0.18622642846573667,
+            "on": 0.1720832963706275
+          },
+          "others": {
+            "difference": {
+              "mean": 0.002430657696349786
+            },
+            "off": 0.11030265727095283,
+            "on": 0.11273331496730261
+          }
+        }
+      },
+      "false_fraction": 0.5152038301586487,
+      "first_phase": {
+        "none": 34,
+        "returned": 2,
+        "swapped": 1244
+      },
+      "first_when_detected": 7.313804173354735,
+      "first_when_diverged": 10.13121434392828,
+      "observed": 1246,
+      "restricted_delay": 5.977917981072555,
+      "station_counts": {
+        "assertion": 59697,
+        "delay": 1895,
+        "false": 80277,
+        "observed_alternative": 3665,
+        "released": 317,
+        "restored": 5120,
+        "revised": 155816,
+        "still_denied": 317,
+        "true_in_book": 1336,
+        "unknown": 119,
+        "wrong_assertion": 41887
+      },
+      "target_changes": 97491
+    },
+    "near96": {
+      "discovery_wait": 8.6125,
+      "divergence": 1232,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 27,
+              "improved": false,
+              "interval": [
+                -0.0054028862162840635,
+                0.0007604500080516827
+              ],
+              "lower": 37,
+              "margin": 0.0,
+              "mean": -0.0023405014279842913,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3151938221911779,
+            "on": 0.3128533207631936
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 11,
+              "improved": true,
+              "interval": [
+                -0.07650926994554924,
+                -0.02244906338778397
+              ],
+              "lower": 51,
+              "margin": 0.0,
+              "mean": -0.0490234375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.4410807291666667,
+            "on": 0.39205729166666664
+          },
+          "T": {
+            "difference": {
+              "mean": -0.5453124999999996
+            },
+            "off": 5.0765625,
+            "on": 4.53125
+          },
+          "expense": {
+            "difference": {
+              "mean": 9.679687499999923e-05
+            },
+            "off": 0.026085878125,
+            "on": 0.026182675
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.031360083872031375
+            },
+            "off": 0.6292258829380654,
+            "on": 0.597865799066034
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004914394183027471
+            },
+            "off": 0.23668580700445604,
+            "on": 0.24160020118748352
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 29,
+              "improved": false,
+              "interval": [
+                -0.007562684855020072,
+                0.0014883235127259558
+              ],
+              "lower": 35,
+              "margin": 0.0,
+              "mean": -0.0028332364344249065,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.2417535685916016,
+            "on": 0.23892033215717667
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.053619218306107955,
+                -0.011094323360558652
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.03167317708333333,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.25390625,
+            "on": 0.22223307291666666
+          },
+          "T": {
+            "difference": {
+              "mean": -0.6742187499999996
+            },
+            "off": 5.51875,
+            "on": 4.84453125
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0003283593749999966
+            },
+            "off": 0.052002165625,
+            "on": 0.052330524999999996
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.03497440584460554
+            },
+            "off": 0.4568222564021209,
+            "on": 0.42184785055751534
+          },
+          "others": {
+            "difference": {
+              "mean": 0.00520205591812023
+            },
+            "off": 0.18798639663897176,
+            "on": 0.193188452557092
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 30,
+              "improved": false,
+              "interval": [
+                -0.007165280276669602,
+                0.0017290622296085778
+              ],
+              "lower": 34,
+              "margin": 0.0,
+              "mean": -0.0025677823651285058,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.20885421279932753,
+            "on": 0.20628643043419906
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.04236730402166193,
+                -0.008833437832918989
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.025048828125,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1931884765625,
+            "on": 0.1681396484375
+          },
+          "T": {
+            "difference": {
+              "mean": -0.68359375
+            },
+            "off": 5.5296875,
+            "on": 4.84609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0004334656250000041
+            },
+            "off": 0.069305234375,
+            "on": 0.0697387
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.030739145213166175
+            },
+            "off": 0.3786032431997791,
+            "on": 0.34786409798661294
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004475058346880889
+            },
+            "off": 0.16641695519921468,
+            "on": 0.17089201354609557
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 31,
+              "improved": false,
+              "interval": [
+                -0.003145421173765333,
+                0.0009505898248093626
+              ],
+              "lower": 33,
+              "margin": 0.0,
+              "mean": -0.0010402676911209707,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.12439278921521894,
+            "on": 0.123352521524098
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 15,
+              "improved": true,
+              "interval": [
+                -0.014700234153053977,
+                -0.0031804818818063295
+              ],
+              "lower": 49,
+              "margin": 0.0,
+              "mean": -0.008748372395833334,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.0649169921875,
+            "on": 0.056168619791666666
+          },
+          "T": {
+            "difference": {
+              "mean": -0.6851562500000004
+            },
+            "off": 5.53125,
+            "on": 4.84609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0007502937499999918
+            },
+            "off": 0.20713768125,
+            "on": 0.207887975
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.013593500848044504
+            },
+            "off": 0.1844495695977537,
+            "on": 0.17085606874970918
+          },
+          "others": {
+            "difference": {
+              "mean": 0.002098040598109918
+            },
+            "off": 0.10937859411958525,
+            "on": 0.11147663471769517
+          }
+        }
+      },
+      "false_fraction": 0.6882526945266131,
+      "first_phase": {
+        "none": 31,
+        "swapped": 1249
+      },
+      "first_when_detected": 7.4435548438751,
+      "first_when_diverged": 10.385551948051948,
+      "observed": 1249,
+      "restricted_delay": null,
+      "station_counts": {
+        "assertion": 76200,
+        "false": 107726,
+        "revised": 156521,
+        "wrong_assertion": 53651
+      },
+      "target_changes": 97381
+    },
+    "pulses": {
+      "discovery_wait": 1.98828125,
+      "divergence": 1280,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.049538392849109186,
+                -0.04146426371240921
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.045316624726508645,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3495703446330366,
+            "on": 0.304253719906528
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.4317176032788826,
+                -0.38092447916666666
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.4052734375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.8063802083333333,
+            "on": 0.4011067708333333
+          },
+          "T": {
+            "difference": {
+              "mean": -4.61328125
+            },
+            "off": 9.3296875,
+            "on": 4.71640625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0004182499999999985
+            },
+            "off": 0.025866496875,
+            "on": 0.026284746874999997
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.23499342199731932
+            },
+            "off": 0.8148178472025895,
+            "on": 0.5798244252052702
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0021025745911940064
+            },
+            "off": 0.23325846899064842,
+            "on": 0.23536104358184243
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.06930470384764195,
+                -0.05900084669962814
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.0640938301914605,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.29327526406129845,
+            "on": 0.2291814338698379
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.3887488532788826,
+                -0.33827531294389196
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.36328125,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.5846028645833333,
+            "on": 0.22132161458333335
+          },
+          "T": {
+            "difference": {
+              "mean": -7.99375
+            },
+            "off": 12.94921875,
+            "on": 4.95546875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.000978168750000001
+            },
+            "off": 0.0513965,
+            "on": 0.05237466875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.28603190288270297
+            },
+            "off": 0.687136472468137,
+            "on": 0.40110456958543406
+          },
+          "others": {
+            "difference": {
+              "mean": -0.008609312018649867
+            },
+            "off": 0.19480996195958872,
+            "on": 0.18620064994093885
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.0699488013946941,
+                -0.05983028779388763
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.06488843805119597,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.2649528419378486,
+            "on": 0.20006440388665267
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.3468151161887429,
+                -0.2993408203125
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.3228759765625,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.49228515625,
+            "on": 0.1694091796875
+          },
+          "T": {
+            "difference": {
+              "mean": -8.75078125
+            },
+            "off": 13.72734375,
+            "on": 4.9765625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0013189218750000037
+            },
+            "off": 0.06844117499999999,
+            "on": 0.069760096875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.2775928453628184
+            },
+            "off": 0.6138123001643137,
+            "on": 0.33621945480149523
+          },
+          "others": {
+            "difference": {
+              "mean": -0.011712336223290348
+            },
+            "off": 0.17773797738123237,
+            "on": 0.16602564115794202
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.04889374912993912,
+                -0.04099111424265988
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.044876071666634765,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1779513072129027,
+            "on": 0.13307523554626793
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.20690252593069364,
+                -0.17137709646513966
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.18896484375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.25302734375,
+            "on": 0.0640625
+          },
+          "T": {
+            "difference": {
+              "mean": -9.82734375
+            },
+            "off": 14.8078125,
+            "on": 4.98046875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.004063296874999983
+            },
+            "off": 0.204394953125,
+            "on": 0.20845824999999998
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.18511338012753054
+            },
+            "off": 0.37273609883789616,
+            "on": 0.18762271871036562
+          },
+          "others": {
+            "difference": {
+              "mean": -0.009816744551410822
+            },
+            "off": 0.12925510930665435,
+            "on": 0.11943836475524353
+          }
+        }
+      },
+      "false_fraction": 0.36553803463272766,
+      "first_phase": {
+        "returned": 3,
+        "swapped": 1277
+      },
+      "first_when_detected": 2.98828125,
+      "first_when_diverged": 5.25625,
+      "observed": 1280,
+      "restricted_delay": 4.442152394658991,
+      "station_counts": {
+        "assertion": 123001,
+        "censored": 494,
+        "delay": 55558,
+        "false": 95900,
+        "observed_alternative": 17448,
+        "released": 12013,
+        "restored": 40960,
+        "revised": 262353,
+        "still_denied": 12507,
+        "true_in_book": 22407,
+        "unknown": 1105,
+        "wrong_assertion": 43377
+      },
+      "target_changes": 110477
+    },
+    "single12": {
+      "discovery_wait": 46.31875,
+      "divergence": 663,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 59,
+              "improved": false,
+              "interval": [
+                0.0030381981299932885,
+                0.006034920775509998
+              ],
+              "lower": 5,
+              "margin": 0.0,
+              "mean": 0.004524330513961074,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.3029308241479827,
+            "on": 0.30745515466194384
+          },
+          "S": {
+            "difference": {
+              "equal": 6,
+              "higher": 32,
+              "improved": false,
+              "interval": [
+                -0.004752604166666666,
+                0.0205078125
+              ],
+              "lower": 26,
+              "margin": 0.0,
+              "mean": 0.0072265625,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.32513020833333334,
+            "on": 0.33235677083333337
+          },
+          "T": {
+            "difference": {
+              "mean": 0.08124999999999982
+            },
+            "off": 3.72734375,
+            "on": 3.80859375
+          },
+          "expense": {
+            "difference": {
+              "mean": 5.2425000000001776e-05
+            },
+            "off": 0.026198734374999998,
+            "on": 0.026251159375
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0037031069705913966
+            },
+            "off": 0.5535057247042446,
+            "on": 0.557208831674836
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004729636399803505
+            },
+            "off": 0.24028709900891726,
+            "on": 0.24501673540872076
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 62,
+              "improved": false,
+              "interval": [
+                0.00618051902374157,
+                0.010146016467181971
+              ],
+              "lower": 2,
+              "margin": 0.0,
+              "mean": 0.008147548233686,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.22158675559974678,
+            "on": 0.2297343038334328
+          },
+          "S": {
+            "difference": {
+              "equal": 5,
+              "higher": 44,
+              "improved": false,
+              "interval": [
+                0.0026692708333333334,
+                0.021138176195549363
+              ],
+              "lower": 15,
+              "margin": 0.0,
+              "mean": 0.011490885416666667,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.17347005208333333,
+            "on": 0.1849609375
+          },
+          "T": {
+            "difference": {
+              "mean": 0.17656250000000018
+            },
+            "off": 3.85546875,
+            "on": 4.03203125
+          },
+          "expense": {
+            "difference": {
+              "mean": -2.161250000000392e-05
+            },
+            "off": 0.052308078125000004,
+            "on": 0.052286465625
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.010676689843695186
+            },
+            "off": 0.3760598950091717,
+            "on": 0.3867365848528669
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0075152628311837
+            },
+            "off": 0.18296847074739053,
+            "on": 0.19048373357857423
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 63,
+              "improved": false,
+              "interval": [
+                0.005244013083567905,
+                0.008891705580638776
+              ],
+              "lower": 1,
+              "margin": 0.0,
+              "mean": 0.007021281077122442,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.18965446695506483,
+            "on": 0.19667574803218726
+          },
+          "S": {
+            "difference": {
+              "equal": 5,
+              "higher": 45,
+              "improved": false,
+              "interval": [
+                0.0017333984375,
+                0.016020077792081013
+              ],
+              "lower": 14,
+              "margin": 0.0,
+              "mean": 0.0086669921875,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.1306884765625,
+            "on": 0.13935546875
+          },
+          "T": {
+            "difference": {
+              "mean": 0.1796875
+            },
+            "off": 3.859375,
+            "on": 4.0390625
+          },
+          "expense": {
+            "difference": {
+              "mean": -3.73406250000069e-05
+            },
+            "off": 0.069676721875,
+            "on": 0.06963938125
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0081304040269633
+            },
+            "off": 0.30858162473502976,
+            "on": 0.31671202876199306
+          },
+          "others": {
+            "difference": {
+              "mean": 0.006744000339662215
+            },
+            "off": 0.1599226775100736,
+            "on": 0.16666667784973582
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 61,
+              "improved": false,
+              "interval": [
+                0.0018283977898447437,
+                0.0033429703811101103
+              ],
+              "lower": 3,
+              "margin": 0.0,
+              "mean": 0.0025520474693387363,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.11579105614719805,
+            "on": 0.11834310361653677
+          },
+          "S": {
+            "difference": {
+              "equal": 5,
+              "higher": 45,
+              "improved": false,
+              "interval": [
+                0.0005696614583333334,
+                0.005338541666666667
+              ],
+              "lower": 14,
+              "margin": 0.0,
+              "mean": 0.002872721354166667,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.0435791015625,
+            "on": 0.04645182291666667
+          },
+          "T": {
+            "difference": {
+              "mean": 0.1796875
+            },
+            "off": 3.859375,
+            "on": 4.0390625
+          },
+          "expense": {
+            "difference": {
+              "mean": 4.4721874999958944e-05
+            },
+            "off": 0.20704879687500002,
+            "on": 0.20709351874999998
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0019788573453374536
+            },
+            "off": 0.15710227671908417,
+            "on": 0.15908113406442162
+          },
+          "others": {
+            "difference": {
+              "mean": 0.00269534500033905
+            },
+            "off": 0.10546325100422652,
+            "on": 0.10815859600456557
+          }
+        }
+      },
+      "false_fraction": 0.6385620102002737,
+      "first_phase": {
+        "none": 583,
+        "returned": 2,
+        "swapped": 695
+      },
+      "first_when_detected": 5.763271162123386,
+      "first_when_diverged": 8.666666666666666,
+      "observed": 697,
+      "restricted_delay": 4.0456852791878175,
+      "station_counts": {
+        "assertion": 12636,
+        "delay": 797,
+        "false": 25667,
+        "observed_alternative": 930,
+        "released": 197,
+        "restored": 2560,
+        "revised": 40195,
+        "still_denied": 197,
+        "true_in_book": 1560,
+        "unknown": 70,
+        "wrong_assertion": 11493
+      },
+      "target_changes": 52196
+    },
+    "single48": {
+      "discovery_wait": 25.99296875,
+      "divergence": 985,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 59,
+              "improved": false,
+              "interval": [
+                0.0030381981299932885,
+                0.006034920775509998
+              ],
+              "lower": 5,
+              "margin": 0.0,
+              "mean": 0.004524330513961074,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.3029308241479827,
+            "on": 0.30745515466194384
+          },
+          "S": {
+            "difference": {
+              "equal": 6,
+              "higher": 32,
+              "improved": false,
+              "interval": [
+                -0.004752604166666666,
+                0.0205078125
+              ],
+              "lower": 26,
+              "margin": 0.0,
+              "mean": 0.0072265625,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.32513020833333334,
+            "on": 0.33235677083333337
+          },
+          "T": {
+            "difference": {
+              "mean": 0.08124999999999982
+            },
+            "off": 3.72734375,
+            "on": 3.80859375
+          },
+          "expense": {
+            "difference": {
+              "mean": 5.2425000000001776e-05
+            },
+            "off": 0.026198734374999998,
+            "on": 0.026251159375
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0037031069705913966
+            },
+            "off": 0.5535057247042446,
+            "on": 0.557208831674836
+          },
+          "others": {
+            "difference": {
+              "mean": 0.004729636399803505
+            },
+            "off": 0.24028709900891726,
+            "on": 0.24501673540872076
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 62,
+              "improved": false,
+              "interval": [
+                0.005511654997538577,
+                0.009504148461849623
+              ],
+              "lower": 2,
+              "margin": 0.0,
+              "mean": 0.00750190881518161,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.2223561753746202,
+            "on": 0.22985808418980183
+          },
+          "S": {
+            "difference": {
+              "equal": 5,
+              "higher": 40,
+              "improved": false,
+              "interval": [
+                2.6615027225379098e-05,
+                0.018912760416666667
+              ],
+              "lower": 19,
+              "margin": 0.0,
+              "mean": 0.009147135416666667,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.17395833333333333,
+            "on": 0.18310546875
+          },
+          "T": {
+            "difference": {
+              "mean": 0.14765624999999982
+            },
+            "off": 3.8484375,
+            "on": 3.99609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 1.4690625000000901e-05
+            },
+            "off": 0.052293584375,
+            "on": 0.052308275
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0068896026267580845
+            },
+            "off": 0.37721082826885755,
+            "on": 0.38410043089561563
+          },
+          "others": {
+            "difference": {
+              "mean": 0.007654985362287509
+            },
+            "off": 0.1836425121510609,
+            "on": 0.1912974975133484
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 61,
+              "improved": false,
+              "interval": [
+                0.00495824527609,
+                0.008714159141249666
+              ],
+              "lower": 3,
+              "margin": 0.0,
+              "mean": 0.006815793873527169,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.1905894447785367,
+            "on": 0.19740523865206389
+          },
+          "S": {
+            "difference": {
+              "equal": 4,
+              "higher": 39,
+              "improved": false,
+              "interval": [
+                -0.0006103515625,
+                0.0146484375
+              ],
+              "lower": 21,
+              "margin": 0.0,
+              "mean": 0.0068115234375,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1311767578125,
+            "on": 0.13798828125
+          },
+          "T": {
+            "difference": {
+              "mean": 0.14374999999999982
+            },
+            "off": 3.85234375,
+            "on": 3.99609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 5.7206249999997016e-05
+            },
+            "off": 0.0696599,
+            "on": 0.06971710625
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.005693585798136946
+            },
+            "off": 0.30993920978506717,
+            "on": 0.3156327955832041
+          },
+          "others": {
+            "difference": {
+              "mean": 0.007096345892374706
+            },
+            "off": 0.16075200352690408,
+            "on": 0.1678483494192788
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 60,
+              "improved": false,
+              "interval": [
+                0.0019236643085671053,
+                0.003485175628847046
+              ],
+              "lower": 4,
+              "margin": 0.0,
+              "mean": 0.0026885815520522553,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.11710275640096723,
+            "on": 0.11979133795301948
+          },
+          "S": {
+            "difference": {
+              "equal": 4,
+              "higher": 39,
+              "improved": false,
+              "interval": [
+                -0.000244140625,
+                0.004874674479166666
+              ],
+              "lower": 21,
+              "margin": 0.0,
+              "mean": 0.002254231770833333,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.04375813802083333,
+            "on": 0.04601236979166667
+          },
+          "T": {
+            "difference": {
+              "mean": 0.14374999999999982
+            },
+            "off": 3.85234375,
+            "on": 3.99609375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00014701249999998778
+            },
+            "off": 0.20741108125,
+            "on": 0.20755809374999998
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0002780400307774433
+            },
+            "off": 0.15917640128406052,
+            "on": 0.15945444131483796
+          },
+          "others": {
+            "difference": {
+              "mean": 0.003291216932370944
+            },
+            "off": 0.10658434518019391,
+            "on": 0.10987556211256486
+          }
+        }
+      },
+      "false_fraction": 0.7248029076836586,
+      "first_phase": {
+        "none": 230,
+        "returned": 2,
+        "swapped": 1048
+      },
+      "first_when_detected": 11.658095238095239,
+      "first_when_diverged": 14.079187817258884,
+      "observed": 1050,
+      "restricted_delay": 5.125,
+      "station_counts": {
+        "assertion": 24690,
+        "delay": 82,
+        "false": 55438,
+        "observed_alternative": 1675,
+        "released": 16,
+        "restored": 2560,
+        "revised": 76487,
+        "still_denied": 16,
+        "true_in_book": 828,
+        "unknown": 57,
+        "wrong_assertion": 22703
+      },
+      "target_changes": 74083
+    },
+    "split12": {
+      "discovery_wait": 18.93359375,
+      "divergence": 1035,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 46,
+              "improved": false,
+              "interval": [
+                0.0009563214772198444,
+                0.006612953906229357
+              ],
+              "lower": 18,
+              "margin": 0.0,
+              "mean": 0.0038107257996455625,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.3108183361422716,
+            "on": 0.31462906194191714
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 28,
+              "improved": false,
+              "interval": [
+                -0.027213541666666667,
+                0.02051968661221603
+              ],
+              "lower": 34,
+              "margin": 0.0,
+              "mean": -0.004231770833333333,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.39375,
+            "on": 0.3895182291666667
+          },
+          "T": {
+            "difference": {
+              "mean": -0.04843749999999947
+            },
+            "off": 4.5578125,
+            "on": 4.509375
+          },
+          "expense": {
+            "difference": {
+              "mean": 3.817812499999976e-05
+            },
+            "off": 0.02611623125,
+            "on": 0.026154409375
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.007538880262746628
+            },
+            "off": 0.6098119774647627,
+            "on": 0.602273097202016
+          },
+          "others": {
+            "difference": {
+              "mean": 0.006648127315243613
+            },
+            "off": 0.23606992581164882,
+            "on": 0.24271805312689243
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 49,
+              "improved": false,
+              "interval": [
+                0.004104518441765757,
+                0.0114460092614712
+              ],
+              "lower": 15,
+              "margin": 0.0,
+              "mean": 0.007811743275711562,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.2329396162379605,
+            "on": 0.24075135951367205
+          },
+          "S": {
+            "difference": {
+              "equal": 1,
+              "higher": 37,
+              "improved": false,
+              "interval": [
+                -0.0109375,
+                0.02393765536221603
+              ],
+              "lower": 26,
+              "margin": 0.0,
+              "mean": 0.006477864583333334,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.2203125,
+            "on": 0.22679036458333335
+          },
+          "T": {
+            "difference": {
+              "mean": 0.028906250000000355
+            },
+            "off": 4.865625,
+            "on": 4.89453125
+          },
+          "expense": {
+            "difference": {
+              "mean": -8.393749999999894e-05
+            },
+            "off": 0.052241275,
+            "on": 0.0521573375
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0036609760471981723
+            },
+            "off": 0.42740489068056686,
+            "on": 0.43106586672776503
+          },
+          "others": {
+            "difference": {
+              "mean": 0.008849435082839918
+            },
+            "off": 0.1843232976273089,
+            "on": 0.19317273271014881
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 47,
+              "improved": false,
+              "interval": [
+                0.003421218638277373,
+                0.010086025271917102
+              ],
+              "lower": 17,
+              "margin": 0.0,
+              "mean": 0.006760585288925015,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.20010222885067508,
+            "on": 0.20686281413960012
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 38,
+              "improved": false,
+              "interval": [
+                -0.009477109042080965,
+                0.0188720703125
+              ],
+              "lower": 24,
+              "margin": 0.0,
+              "mean": 0.0048095703125,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1672119140625,
+            "on": 0.172021484375
+          },
+          "T": {
+            "difference": {
+              "mean": 0.029687500000000533
+            },
+            "off": 4.878125,
+            "on": 4.9078125
+          },
+          "expense": {
+            "difference": {
+              "mean": -0.00016941249999999353
+            },
+            "off": 0.0697107625,
+            "on": 0.06954135
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.002203521884458326
+            },
+            "off": 0.35177778625925626,
+            "on": 0.3539813081437146
+          },
+          "others": {
+            "difference": {
+              "mean": 0.007899851140041686
+            },
+            "off": 0.16218333949852978,
+            "on": 0.17008319063857147
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 46,
+              "improved": false,
+              "interval": [
+                0.0006552147985623215,
+                0.003243166259758738
+              ],
+              "lower": 18,
+              "margin": 0.0,
+              "mean": 0.0019665540124961345,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.12011243457631951,
+            "on": 0.12207898858881563
+          },
+          "S": {
+            "difference": {
+              "equal": 3,
+              "higher": 37,
+              "improved": false,
+              "interval": [
+                -0.003483072916666667,
+                0.0061767578125
+              ],
+              "lower": 24,
+              "margin": 0.0,
+              "mean": 0.001416015625,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.055948893229166664,
+            "on": 0.05736490885416666
+          },
+          "T": {
+            "difference": {
+              "mean": 0.029687500000000533
+            },
+            "off": 4.878125,
+            "on": 4.9078125
+          },
+          "expense": {
+            "difference": {
+              "mean": -8.825312499999294e-05
+            },
+            "off": 0.20719728437499998,
+            "on": 0.20710903125
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.0013857927286648197
+            },
+            "off": 0.17348701910682482,
+            "on": 0.17210122637816
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0028046406977863814
+            },
+            "off": 0.10676878844369316,
+            "on": 0.10957342914147954
+          }
+        }
+      },
+      "false_fraction": 0.46990801907566093,
+      "first_phase": {
+        "none": 210,
+        "returned": 3,
+        "swapped": 1067
+      },
+      "first_when_detected": 4.808411214953271,
+      "first_when_diverged": 7.663768115942029,
+      "observed": 1070,
+      "restricted_delay": 4.006655574043261,
+      "station_counts": {
+        "assertion": 27377,
+        "delay": 4816,
+        "false": 37345,
+        "observed_alternative": 1811,
+        "released": 1202,
+        "restored": 5120,
+        "revised": 79473,
+        "still_denied": 1202,
+        "true_in_book": 3138,
+        "unknown": 171,
+        "wrong_assertion": 20249
+      },
+      "target_changes": 83430
+    },
+    "split48": {
+      "discovery_wait": 7.84609375,
+      "divergence": 1239,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 46,
+              "improved": false,
+              "interval": [
+                0.0009563214772198444,
+                0.006612953906229357
+              ],
+              "lower": 18,
+              "margin": 0.0,
+              "mean": 0.0038107257996455625,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.3108183361422716,
+            "on": 0.31462906194191714
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 28,
+              "improved": false,
+              "interval": [
+                -0.027213541666666667,
+                0.02051968661221603
+              ],
+              "lower": 34,
+              "margin": 0.0,
+              "mean": -0.004231770833333333,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.39375,
+            "on": 0.3895182291666667
+          },
+          "T": {
+            "difference": {
+              "mean": -0.04843749999999947
+            },
+            "off": 4.5578125,
+            "on": 4.509375
+          },
+          "expense": {
+            "difference": {
+              "mean": 3.817812499999976e-05
+            },
+            "off": 0.02611623125,
+            "on": 0.026154409375
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.007538880262746628
+            },
+            "off": 0.6098119774647627,
+            "on": 0.602273097202016
+          },
+          "others": {
+            "difference": {
+              "mean": 0.006648127315243613
+            },
+            "off": 0.23606992581164882,
+            "on": 0.24271805312689243
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 46,
+              "improved": false,
+              "interval": [
+                0.0007595380660280061,
+                0.00873579814979178
+              ],
+              "lower": 18,
+              "margin": 0.0,
+              "mean": 0.004840294899808177,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.23634697525544784,
+            "on": 0.24118727015525604
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 31,
+              "improved": false,
+              "interval": [
+                -0.019797603722774622,
+                0.01393822872277468
+              ],
+              "lower": 31,
+              "margin": 0.0,
+              "mean": -0.0028971354166666668,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.22548828125,
+            "on": 0.22259114583333334
+          },
+          "T": {
+            "difference": {
+              "mean": -0.014062499999999645
+            },
+            "off": 4.89375,
+            "on": 4.8796875
+          },
+          "expense": {
+            "difference": {
+              "mean": 8.286874999999944e-05
+            },
+            "off": 0.05214809375,
+            "on": 0.0522309625
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.00894011581738341
+            },
+            "off": 0.4395624571647071,
+            "on": 0.4306223413473237
+          },
+          "others": {
+            "difference": {
+              "mean": 0.008285397579106069
+            },
+            "off": 0.18554310477813307,
+            "on": 0.19382850235723914
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 42,
+              "improved": false,
+              "interval": [
+                0.0004352514996018208,
+                0.008001760793482809
+              ],
+              "lower": 22,
+              "margin": 0.0,
+              "mean": 0.004279433368204358,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": true
+            },
+            "off": 0.20390477403369003,
+            "on": 0.2081842074018944
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 31,
+              "improved": false,
+              "interval": [
+                -0.01656163995916193,
+                0.010697812167081011
+              ],
+              "lower": 31,
+              "margin": 0.0,
+              "mean": -0.002783203125,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1713623046875,
+            "on": 0.1685791015625
+          },
+          "T": {
+            "difference": {
+              "mean": -0.012500000000000178
+            },
+            "off": 4.90546875,
+            "on": 4.89296875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00010110312500000163
+            },
+            "off": 0.0696044125,
+            "on": 0.069705515625
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.008514894090858427
+            },
+            "off": 0.36392762774597315,
+            "on": 0.3554127336551147
+          },
+          "others": {
+            "difference": {
+              "mean": 0.007478015232970037
+            },
+            "off": 0.16389906060561923,
+            "on": 0.17137707583858927
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 40,
+              "improved": false,
+              "interval": [
+                -0.00031738549563931225,
+                0.0028453695273469434
+              ],
+              "lower": 24,
+              "margin": 0.0,
+              "mean": 0.0012844624256110532,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.12389344485117906,
+            "on": 0.12517790727679012
+          },
+          "S": {
+            "difference": {
+              "equal": 2,
+              "higher": 31,
+              "improved": false,
+              "interval": [
+                -0.0059163411458333336,
+                0.00348455718069367
+              ],
+              "lower": 31,
+              "margin": 0.0,
+              "mean": -0.0011474609375,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.057373046875,
+            "on": 0.0562255859375
+          },
+          "T": {
+            "difference": {
+              "mean": -0.01171875
+            },
+            "off": 4.90546875,
+            "on": 4.89375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.00025639687500000896
+            },
+            "off": 0.207840590625,
+            "on": 0.2080969875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.007034314742070752
+            },
+            "off": 0.18103774476462928,
+            "on": 0.17400343002255853
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0033641567175314857
+            },
+            "off": 0.10960736987281652,
+            "on": 0.11297152659034801
+          }
+        }
+      },
+      "false_fraction": 0.5169701219996296,
+      "first_phase": {
+        "none": 26,
+        "swapped": 1254
+      },
+      "first_when_detected": 7.018341307814992,
+      "first_when_diverged": 10.192090395480227,
+      "observed": 1254,
+      "restricted_delay": 4.370689655172414,
+      "station_counts": {
+        "assertion": 55776,
+        "delay": 1014,
+        "false": 78139,
+        "observed_alternative": 3563,
+        "released": 232,
+        "restored": 5120,
+        "revised": 151148,
+        "still_denied": 232,
+        "true_in_book": 1432,
+        "unknown": 125,
+        "wrong_assertion": 40681
+      },
+      "target_changes": 98546
+    },
+    "stable": {
+      "discovery_wait": 96.0,
+      "divergence": 0,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.29521427464030314,
+            "on": 0.29521427464030314
+          },
+          "S": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.24811197916666666,
+            "on": 0.24811197916666666
+          },
+          "T": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 2.8359375,
+            "on": 2.8359375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.026307765625,
+            "on": 0.026307765625
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.499963177292751,
+            "on": 0.499963177292751
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.24402704897719113,
+            "on": 0.24402704897719113
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.21232783473569833,
+            "on": 0.21232783473569833
+          },
+          "S": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.12766927083333332,
+            "on": 0.12766927083333332
+          },
+          "T": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 2.87265625,
+            "on": 2.87265625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.052486215625,
+            "on": 0.052486215625
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.3327219108961833,
+            "on": 0.3327219108961833
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.18222931569557707,
+            "on": 0.18222931569557707
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1812779462478578,
+            "on": 0.1812779462478578
+          },
+          "S": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.095849609375,
+            "on": 0.095849609375
+          },
+          "T": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 2.87265625,
+            "on": 2.87265625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.06984326874999999,
+            "on": 0.06984326874999999
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.2730987497726036,
+            "on": 0.2730987497726036
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.15832274536667135,
+            "on": 0.15832274536667135
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1124794651745229,
+            "on": 0.1124794651745229
+          },
+          "S": {
+            "difference": {
+              "equal": 64,
+              "higher": 0,
+              "improved": false,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "lower": 0,
+              "margin": 0.0,
+              "mean": 0.0,
+              "n": 64,
+              "passed": false,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.03194986979166667,
+            "on": 0.03194986979166667
+          },
+          "T": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 2.87265625,
+            "on": 2.87265625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.2070804,
+            "on": 0.2070804
+          },
+          "focus": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.14409332178093626,
+            "on": 0.14409332178093626
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0
+            },
+            "off": 0.10457600102291956,
+            "on": 0.10457600102291956
+          }
+        }
+      },
+      "false_fraction": null,
+      "first_phase": {
+        "none": 1280
+      },
+      "first_when_detected": null,
+      "first_when_diverged": null,
+      "observed": 0,
+      "restricted_delay": null,
+      "station_counts": {},
+      "target_changes": 0
+    },
+    "wide12": {
+      "discovery_wait": 2.153125,
+      "divergence": 1274,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.049538392849109186,
+                -0.04146426371240921
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.045316624726508645,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3495703446330366,
+            "on": 0.304253719906528
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.4317176032788826,
+                -0.38092447916666666
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.4052734375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.8063802083333333,
+            "on": 0.4011067708333333
+          },
+          "T": {
+            "difference": {
+              "mean": -4.61328125
+            },
+            "off": 9.3296875,
+            "on": 4.71640625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0004182499999999985
+            },
+            "off": 0.025866496875,
+            "on": 0.026284746874999997
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.23499342199731932
+            },
+            "off": 0.8148178472025895,
+            "on": 0.5798244252052702
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0021025745911940064
+            },
+            "off": 0.23325846899064842,
+            "on": 0.23536104358184243
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.06930470384764195,
+                -0.05900084669962814
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.0640938301914605,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.29327526406129845,
+            "on": 0.2291814338698379
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.3887488532788826,
+                -0.33827531294389196
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.36328125,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.5846028645833333,
+            "on": 0.22132161458333335
+          },
+          "T": {
+            "difference": {
+              "mean": -7.99375
+            },
+            "off": 12.94921875,
+            "on": 4.95546875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.000978168750000001
+            },
+            "off": 0.0513965,
+            "on": 0.05237466875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.28603190288270297
+            },
+            "off": 0.687136472468137,
+            "on": 0.40110456958543406
+          },
+          "others": {
+            "difference": {
+              "mean": -0.008609312018649867
+            },
+            "off": 0.19480996195958872,
+            "on": 0.18620064994093885
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.06972668856368182,
+                -0.05968202153301501
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.06470979767787036,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.26238045589452713,
+            "on": 0.1976706582166568
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.34033648404208094,
+                -0.291987734707919
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.3158447265625,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.4833740234375,
+            "on": 0.167529296875
+          },
+          "T": {
+            "difference": {
+              "mean": -8.8546875
+            },
+            "off": 13.81640625,
+            "on": 4.96171875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0012139843750000046
+            },
+            "off": 0.0684537625,
+            "on": 0.069667746875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.27451082913731906
+            },
+            "off": 0.6045625150012188,
+            "on": 0.33005168586389977
+          },
+          "others": {
+            "difference": {
+              "mean": -0.012259539813008175
+            },
+            "off": 0.17683494111785422,
+            "on": 0.16457540130484605
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.03623032993632644,
+                -0.0298907107594915
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.03292511061477693,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.1523608428647338,
+            "on": 0.11943573224995688
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.1469334504098603,
+                -0.12098498720111266
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.1336181640625,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.18946940104166668,
+            "on": 0.05585123697916666
+          },
+          "T": {
+            "difference": {
+              "mean": -10.53515625
+            },
+            "off": 15.496875,
+            "on": 4.96171875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.001990168749999993
+            },
+            "off": 0.20543019999999998,
+            "on": 0.20742036874999997
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.12888569689252738
+            },
+            "off": 0.29400914429527497,
+            "on": 0.1651234474027476
+          },
+          "others": {
+            "difference": {
+              "mean": -0.00893496404533932
+            },
+            "off": 0.11694876750709851,
+            "on": 0.10801380346175919
+          }
+        }
+      },
+      "false_fraction": 0.17523355197773802,
+      "first_phase": {
+        "none": 3,
+        "returned": 4,
+        "swapped": 1273
+      },
+      "first_when_detected": 2.93265465935787,
+      "first_when_diverged": 5.168759811616955,
+      "observed": 1277,
+      "restricted_delay": 4.153145959757266,
+      "station_counts": {
+        "assertion": 71985,
+        "delay": 26007,
+        "false": 26448,
+        "observed_alternative": 3582,
+        "released": 6262,
+        "restored": 10240,
+        "revised": 150930,
+        "still_denied": 6262,
+        "true_in_book": 6291,
+        "unknown": 367,
+        "wrong_assertion": 22492
+      },
+      "target_changes": 108214
+    },
+    "wide48": {
+      "discovery_wait": 1.959375,
+      "divergence": 1280,
+      "events": 1280,
+      "exposure": {
+        "12": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.049538392849109186,
+                -0.04146426371240921
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.045316624726508645,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3495703446330366,
+            "on": 0.304253719906528
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.4317176032788826,
+                -0.38092447916666666
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.4052734375,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.8063802083333333,
+            "on": 0.4011067708333333
+          },
+          "T": {
+            "difference": {
+              "mean": -4.61328125
+            },
+            "off": 9.3296875,
+            "on": 4.71640625
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0004182499999999985
+            },
+            "off": 0.025866496875,
+            "on": 0.026284746874999997
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.23499342199731932
+            },
+            "off": 0.8148178472025895,
+            "on": 0.5798244252052702
+          },
+          "others": {
+            "difference": {
+              "mean": 0.0021025745911940064
+            },
+            "off": 0.23325846899064842,
+            "on": 0.23536104358184243
+          }
+        },
+        "24": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.09568581844793254,
+                -0.08597875199039486
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.09082325093772566,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.3118550089545932,
+            "on": 0.2210317580168676
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.5708067183061079,
+                -0.5137191679983426
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.5416666666666666,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.7510416666666667,
+            "on": 0.209375
+          },
+          "T": {
+            "difference": {
+              "mean": -11.7671875
+            },
+            "off": 16.596875,
+            "on": 4.8296875
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0012639375000000064
+            },
+            "off": 0.05120741875,
+            "on": 0.052471356250000004
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.39719468009605036
+            },
+            "off": 0.7717974742720803,
+            "on": 0.37460279417603
+          },
+          "others": {
+            "difference": {
+              "mean": -0.014230393648144463
+            },
+            "off": 0.19686939262522146,
+            "on": 0.182638998977077
+          }
+        },
+        "32": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.1048481413717811,
+                -0.09480716834637799
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.09979829695673259,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.28846122733825663,
+            "on": 0.18866293038152407
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.5330366793545809,
+                -0.475459414395419
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.5034423828125,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.6607666015625,
+            "on": 0.15732421875
+          },
+          "T": {
+            "difference": {
+              "mean": -14.1625
+            },
+            "off": 18.996875,
+            "on": 4.834375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0016939593749999982
+            },
+            "off": 0.0681695625,
+            "on": 0.069863521875
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.4091410746088622
+            },
+            "off": 0.7142911504720405,
+            "on": 0.3051500758631783
+          },
+          "others": {
+            "difference": {
+              "mean": -0.022462602543700194
+            },
+            "off": 0.18200374655481072,
+            "on": 0.15954114401111053
+          }
+        },
+        "96": {
+          "D": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.05865481343504788,
+                -0.05094762114077236
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.054702333305818716,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.17370984097525405,
+            "on": 0.11900750766943535
+          },
+          "S": {
+            "difference": {
+              "equal": 0,
+              "higher": 0,
+              "improved": true,
+              "interval": [
+                -0.22368312488902697,
+                -0.19173177083333334
+              ],
+              "lower": 64,
+              "margin": 0.0,
+              "mean": -0.20740559895833333,
+              "n": 64,
+              "passed": true,
+              "strict": true,
+              "worse": false
+            },
+            "off": 0.25984700520833337,
+            "on": 0.05244140625
+          },
+          "T": {
+            "difference": {
+              "mean": -15.29140625
+            },
+            "off": 20.12578125,
+            "on": 4.834375
+          },
+          "expense": {
+            "difference": {
+              "mean": 0.0026716499999999976
+            },
+            "off": 0.20521158125,
+            "on": 0.20788323125
+          },
+          "focus": {
+            "difference": {
+              "mean": -0.20541753793647005
+            },
+            "off": 0.3617616419168126,
+            "on": 0.15634410398034254
+          },
+          "others": {
+            "difference": {
+              "mean": -0.017023532148155884
+            },
+            "off": 0.12669689073986443,
+            "on": 0.10967335859170854
+          }
+        }
+      },
+      "false_fraction": 0.04019165464948597,
+      "first_phase": {
+        "swapped": 1280
+      },
+      "first_when_detected": 2.959375,
+      "first_when_diverged": 5.17578125,
+      "observed": 1280,
+      "restricted_delay": 3.936642717178315,
+      "station_counts": {
+        "assertion": 211897,
+        "delay": 12054,
+        "false": 12960,
+        "observed_alternative": 6860,
+        "released": 3062,
+        "restored": 10240,
+        "revised": 322455,
+        "still_denied": 3062,
+        "true_in_book": 3066,
+        "unknown": 314,
+        "wrong_assertion": 12598
+      },
+      "target_changes": 110704
+    }
+  },
+  "cloned": 2703360,
+  "draw": 32169001,
+  "n": 64,
+  "parent": 230400,
+  "resamples": 100000,
+  "source": "fd677e0877dab557087184d4be381a8246bf2d8d298c05d3caffe3fa3ab1f0e1"
+}

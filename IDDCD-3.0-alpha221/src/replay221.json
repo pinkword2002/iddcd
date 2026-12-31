@@ -1,0 +1,38 @@
+{
+  "actions": 1230000,
+  "examples": [
+    {
+      "actions": 200000,
+      "case": "wide48",
+      "identity": "95698bb787489579dfa5b6d28aebe5a20d3f322245bc4de3779bde7fc65c5757",
+      "policies": 20,
+      "seed": 32110060,
+      "stage": "matrix"
+    },
+    {
+      "actions": 200000,
+      "case": "split12",
+      "identity": "a1d3d07f6528f1045de58f9c1300c91371e67eeac567c3be493a751fd31543cf",
+      "policies": 20,
+      "seed": 32110082,
+      "stage": "matrix"
+    },
+    {
+      "actions": 130000,
+      "case": "patch",
+      "identity": "c8efb1a0d7ec733b7994a39b24821d1cb1c86a5eedaf265cd6ae9e9061441041",
+      "policies": 13,
+      "seed": 32120095,
+      "stage": "retention"
+    },
+    {
+      "actions": 700000,
+      "case": "unmarked",
+      "identity": "824e3ad7efe07b4215ef18cb3011e19d60cd1d2e9a456cecb87d52a2d208cacd",
+      "policies": 7,
+      "seed": 32130017,
+      "stage": "sustained"
+    }
+  ],
+  "trial": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835"
+}

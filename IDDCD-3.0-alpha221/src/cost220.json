@@ -1,0 +1,2990 @@
+{
+  "os": "Linux",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "7612b7f12f24045dad4c57a6cab9a81a8421e19de86fb3eefe5be39189dc2727",
+          "decide_us": 101.56991666666666,
+          "end_bytes": 24713,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 56.92706640625,
+          "tokens": 1379,
+          "us": 158.49698307291666
+        },
+        "adaptive220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 114.48526692708333,
+          "end_bytes": 27731,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 57.64251041666666,
+          "tokens": 2112,
+          "us": 172.12777734375
+        },
+        "oldreturn220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 121.89287760416666,
+          "end_bytes": 27727,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 67.59913020833334,
+          "tokens": 2112,
+          "us": 189.4920078125
+        },
+        "passive220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 113.76411458333332,
+          "end_bytes": 27731,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 57.5686875,
+          "tokens": 2112,
+          "us": 171.33280208333335
+        },
+        "repair220": {
+          "commands": "875a415cac6fedaafbeb2c4009b2eca6f84740c9cc7ac5033bc016fb0b3f83f4",
+          "decide_us": 96.87946354166667,
+          "end_bytes": 27452,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 51.69575520833333,
+          "tokens": 2115,
+          "us": 148.57521875
+        },
+        "rival220": {
+          "commands": "30215b86f60502bc6aace29b53506285901e487fd406b297306f87ca14a258a5",
+          "decide_us": 72.03485026041666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 40.690677083333334,
+          "tokens": 952,
+          "us": 112.72552734375
+        },
+        "shadow": {
+          "commands": "56b4f4245435c11fdbef3268bf7ebd3554cb2f6e517d3367d915d958f1f92989",
+          "decide_us": 393.3409544270833,
+          "end_bytes": 16686,
+          "paid": 0,
+          "reads": 1621,
+          "receive_us": 46.824354166666666,
+          "tokens": 3800,
+          "us": 440.16530859375
+        },
+        "unprotected220": {
+          "commands": "9b4c616d7ce4948a0c1c0a2bea86c4d4d51e1fdc2bad5226e86f229f24ece1ea",
+          "decide_us": 131.68153255208333,
+          "end_bytes": 27401,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 68.25504947916666,
+          "tokens": 2006,
+          "us": 199.93658203125003
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "repair220",
+        "shadow",
+        "unprotected220",
+        "passive220",
+        "rival220",
+        "adaptive220",
+        "adaptive219"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "219e7df36ba80525efd3265bf52992702dd317fc775b0e54eb6073954a446e28",
+          "decide_us": 146.36623697916667,
+          "end_bytes": 30019,
+          "paid": 4,
+          "reads": 17,
+          "receive_us": 63.857729166666665,
+          "tokens": 6167,
+          "us": 210.22396614583332
+        },
+        "adaptive220": {
+          "commands": "1f00c3d711c647c970f043e70e0d71e2b0263e307e44042d11a6636cf36148c4",
+          "decide_us": 205.56991406249998,
+          "end_bytes": 33850,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 77.25532812499999,
+          "tokens": 5633,
+          "us": 282.8252421875
+        },
+        "oldreturn220": {
+          "commands": "dfa8fdc05c6d2740bf390c1dd67d4826496613c243af223e3e500af315443d17",
+          "decide_us": 220.5761953125,
+          "end_bytes": 33462,
+          "paid": 5,
+          "reads": 12,
+          "receive_us": 84.05222395833333,
+          "tokens": 5322,
+          "us": 304.6284192708333
+        },
+        "passive220": {
+          "commands": "29e6d9a0831319ed6152937f21f48ed1238e2a4ca78a72ffebff5890e7960ad9",
+          "decide_us": 177.09529947916667,
+          "end_bytes": 30798,
+          "paid": 6,
+          "reads": 11,
+          "receive_us": 91.11942838541667,
+          "tokens": 4917,
+          "us": 268.2147278645833
+        },
+        "repair220": {
+          "commands": "4edb6a64d3a381222db4ab57abf23cd3f7ffe8fed5b0b6598954777fdfd128bc",
+          "decide_us": 188.88300911458336,
+          "end_bytes": 31000,
+          "paid": 3,
+          "reads": 24,
+          "receive_us": 76.01683072916667,
+          "tokens": 5014,
+          "us": 264.89983984375
+        },
+        "rival220": {
+          "commands": "99b857d9d08bb04ec4cb755d7df1fd6e2011204d894a8a9b5cee6db6ca3afd52",
+          "decide_us": 90.49126041666666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.075277343749995,
+          "tokens": 1776,
+          "us": 132.56653776041665
+        },
+        "shadow": {
+          "commands": "5cf1cf072a7d2047872f87153050de1189a2c7f70162982402ffc67edf0c84d5",
+          "decide_us": 300.05612239583337,
+          "end_bytes": 17685,
+          "paid": 3,
+          "reads": 1088,
+          "receive_us": 48.80998567708334,
+          "tokens": 11915,
+          "us": 348.86610807291663
+        },
+        "unprotected220": {
+          "commands": "5370607f3ff54a8d1ac591e25106bd5e696000e9b5cf069408712046650339ec",
+          "decide_us": 230.27259375000003,
+          "end_bytes": 32688,
+          "paid": 2,
+          "reads": 4,
+          "receive_us": 76.45682161458333,
+          "tokens": 6588,
+          "us": 306.7294153645833
+        }
+      },
+      "order": [
+        "adaptive219",
+        "oldreturn220",
+        "adaptive220",
+        "rival220",
+        "shadow",
+        "passive220",
+        "repair220",
+        "unprotected220"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "bc36729c8346d332414ef721f48c1a3d4ac97631842c0abe6c3a841845c30290",
+          "decide_us": 131.48036458333334,
+          "end_bytes": 30001,
+          "paid": 4,
+          "reads": 11,
+          "receive_us": 58.62021614583333,
+          "tokens": 5850,
+          "us": 190.1005807291667
+        },
+        "adaptive220": {
+          "commands": "dd3f230beb0c81d6ddb72b7f593ca89511b81a2c54eb9723da717f4760f2f776",
+          "decide_us": 172.38590624999998,
+          "end_bytes": 32307,
+          "paid": 8,
+          "reads": 3,
+          "receive_us": 72.10882682291667,
+          "tokens": 7312,
+          "us": 244.49473307291666
+        },
+        "oldreturn220": {
+          "commands": "a2b4cb1bfa9aefbe09bd960c2d7cd4c028b723ecd041e6d39186ea4db5900e4a",
+          "decide_us": 155.12816927083333,
+          "end_bytes": 32218,
+          "paid": 4,
+          "reads": 4,
+          "receive_us": 66.64129817708333,
+          "tokens": 6594,
+          "us": 221.76946744791667
+        },
+        "passive220": {
+          "commands": "05b921e59efe04681f5bcde7fdecbc34518cebf1b4e68d6a9c17abbcdc26c0a7",
+          "decide_us": 135.95530598958334,
+          "end_bytes": 30013,
+          "paid": 4,
+          "reads": 3,
+          "receive_us": 62.68999739583333,
+          "tokens": 6375,
+          "us": 198.64530338541667
+        },
+        "repair220": {
+          "commands": "4c6de5a371436421ef130efe4248a257e90a0a3c29a1d48cf05d6cad7c190207",
+          "decide_us": 128.28731119791667,
+          "end_bytes": 31452,
+          "paid": 3,
+          "reads": 10,
+          "receive_us": 58.7686015625,
+          "tokens": 5747,
+          "us": 187.05591276041665
+        },
+        "rival220": {
+          "commands": "291b5849e9b8f555f671322eaf73926cc16acd3cf500f48d9a424a6505d767a5",
+          "decide_us": 68.63456380208333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 36.38499348958333,
+          "tokens": 1670,
+          "us": 105.01955729166667
+        },
+        "shadow": {
+          "commands": "5ba1af6c5caaef5c36cd450dd305f42ce30cf314596cc9e51a1e9aa16babf161",
+          "decide_us": 305.35476822916667,
+          "end_bytes": 18663,
+          "paid": 4,
+          "reads": 995,
+          "receive_us": 65.74635286458333,
+          "tokens": 10553,
+          "us": 371.10112109375
+        },
+        "unprotected220": {
+          "commands": "55728f4bcd1a3f7089408d2a138fac563c228437055d391f75538c9383aaeb0c",
+          "decide_us": 187.48687500000003,
+          "end_bytes": 32190,
+          "paid": 4,
+          "reads": 1,
+          "receive_us": 80.40695572916667,
+          "tokens": 6373,
+          "us": 267.89383072916667
+        }
+      },
+      "order": [
+        "shadow",
+        "adaptive220",
+        "repair220",
+        "passive220",
+        "adaptive219",
+        "rival220",
+        "oldreturn220",
+        "unprotected220"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "58e69b3cf5e8bf7dd11db5a953f77c3b42b8fb9d116e56e7687b2c6b4ec6e3f2",
+          "decide_us": 144.30123307291666,
+          "end_bytes": 30189,
+          "paid": 0,
+          "reads": 20,
+          "receive_us": 71.83342578125,
+          "tokens": 4745,
+          "us": 216.13465885416667
+        },
+        "adaptive220": {
+          "commands": "176334fed3f0813a1902cc7921fd631c00a6a72c16c9cedbd07ad63264d6531f",
+          "decide_us": 137.04101432291665,
+          "end_bytes": 29731,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 62.16354296875,
+          "tokens": 3585,
+          "us": 199.20455729166667
+        },
+        "oldreturn220": {
+          "commands": "1ca5529b2abe6efb057a9e4012e5211076b776ad5ff9e9fa81e8263df03b9508",
+          "decide_us": 135.73219401041666,
+          "end_bytes": 31709,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 59.66521354166667,
+          "tokens": 6224,
+          "us": 195.39740755208334
+        },
+        "passive220": {
+          "commands": "395e0cb2f0edb56d32052573d2cdc97ac7e4639edac3ecf3fd545098934ba1c3",
+          "decide_us": 113.83954296875,
+          "end_bytes": 28508,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 55.128761718750006,
+          "tokens": 4230,
+          "us": 168.9683046875
+        },
+        "repair220": {
+          "commands": "819d25c4b6acfd9932e99079cfda570e0ff2b507a535788a6c72d1d5459a33b9",
+          "decide_us": 117.02161067708333,
+          "end_bytes": 31718,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 56.479328125,
+          "tokens": 4429,
+          "us": 173.5009388020833
+        },
+        "rival220": {
+          "commands": "7160af22abf89a8bd9dc50580c482d6baf5b1df839e966580ac8375b70d925de",
+          "decide_us": 69.19073437499999,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 37.22439453125,
+          "tokens": 1892,
+          "us": 106.41512890625
+        },
+        "shadow": {
+          "commands": "62a38b1e7d8fabd80f4cc15993ca883c0655e1dfb560a90cd237bc1affbbcd5c",
+          "decide_us": 325.18323307291666,
+          "end_bytes": 18425,
+          "paid": 0,
+          "reads": 1258,
+          "receive_us": 46.07519270833333,
+          "tokens": 11293,
+          "us": 371.25842578125
+        },
+        "unprotected220": {
+          "commands": "bb58d2b2d1a65e4a629bf831b95b3e65a22008254948a900b17678ad85694647",
+          "decide_us": 137.94319140625,
+          "end_bytes": 32077,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 57.93109375,
+          "tokens": 5182,
+          "us": 195.87428515625
+        }
+      },
+      "order": [
+        "shadow",
+        "adaptive219",
+        "adaptive220",
+        "rival220",
+        "passive220",
+        "repair220",
+        "unprotected220",
+        "oldreturn220"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "f403fd91881e904cbccaa8f0e5bbce15eb6a21b1c88bfadcd6cf69f91fb07da7",
+          "decide_us": 145.00449739583334,
+          "end_bytes": 30739,
+          "paid": 0,
+          "reads": 12,
+          "receive_us": 79.47112890625,
+          "tokens": 5504,
+          "us": 224.47562630208333
+        },
+        "adaptive220": {
+          "commands": "d893cfefbaafe76d48f508dbe7585eb69386d252ee2050e99826d717f8d2d9ce",
+          "decide_us": 174.69438671875,
+          "end_bytes": 33370,
+          "paid": 1,
+          "reads": 9,
+          "receive_us": 70.56077473958334,
+          "tokens": 6661,
+          "us": 245.25516145833333
+        },
+        "oldreturn220": {
+          "commands": "7d3778cc9bda90de03bcc4f1a1d0e7721bccc727bb1b1404e45fff2b82850060",
+          "decide_us": 180.50842317708336,
+          "end_bytes": 32899,
+          "paid": 2,
+          "reads": 11,
+          "receive_us": 78.85777473958333,
+          "tokens": 7189,
+          "us": 259.36619791666664
+        },
+        "passive220": {
+          "commands": "e889ee498316c761ff09c95afdf4841a833fadc2e0164aab2618764ddfa134e6",
+          "decide_us": 145.69360026041667,
+          "end_bytes": 29586,
+          "paid": 1,
+          "reads": 9,
+          "receive_us": 66.34371875000001,
+          "tokens": 6974,
+          "us": 212.03731901041667
+        },
+        "repair220": {
+          "commands": "3185a905e986406b88ccbe8c17489f42e14ae6f3cd72a9bec0d23225632929f1",
+          "decide_us": 129.1732734375,
+          "end_bytes": 31199,
+          "paid": 0,
+          "reads": 11,
+          "receive_us": 59.8665,
+          "tokens": 6560,
+          "us": 189.0397734375
+        },
+        "rival220": {
+          "commands": "7a0e4c5272cdfd43d5deab118b68a79430e6118cb40d9fdf2af041f9d491c797",
+          "decide_us": 71.4992109375,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 38.58279817708333,
+          "tokens": 1265,
+          "us": 110.08200911458333
+        },
+        "shadow": {
+          "commands": "32bdfdb799859a0a7d39bb727e004dd8f4856166f3dd48eb9b812d2df56d14da",
+          "decide_us": 255.6162903645833,
+          "end_bytes": 18530,
+          "paid": 1,
+          "reads": 1003,
+          "receive_us": 43.6493671875,
+          "tokens": 11109,
+          "us": 299.2656575520833
+        },
+        "unprotected220": {
+          "commands": "a0c3ae591cc7eae631aa9beefa97cbc4b74f7949b47807bf199f407b4d8a0f1f",
+          "decide_us": 158.44092447916668,
+          "end_bytes": 32711,
+          "paid": 0,
+          "reads": 1,
+          "receive_us": 65.26524348958334,
+          "tokens": 5814,
+          "us": 223.70616796875
+        }
+      },
+      "order": [
+        "adaptive220",
+        "adaptive219",
+        "oldreturn220",
+        "unprotected220",
+        "shadow",
+        "rival220",
+        "passive220",
+        "repair220"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "18b78d8fc86271f0bea2a83d78a10b01f1548070a8fd5efc05b44a169d96c0f9",
+          "decide_us": 123.53715494791668,
+          "end_bytes": 28635,
+          "paid": 1,
+          "reads": 2,
+          "receive_us": 80.72901041666667,
+          "tokens": 3708,
+          "us": 204.26616536458334
+        },
+        "adaptive220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 128.55802213541668,
+          "end_bytes": 29700,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 66.50222526041667,
+          "tokens": 3062,
+          "us": 195.06024739583333
+        },
+        "oldreturn220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 136.90211197916668,
+          "end_bytes": 29694,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 71.0043984375,
+          "tokens": 3062,
+          "us": 207.9065104166667
+        },
+        "passive220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 133.13389713541667,
+          "end_bytes": 29699,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 70.91995703125001,
+          "tokens": 3062,
+          "us": 204.05385416666664
+        },
+        "repair220": {
+          "commands": "b328070818040a7b523f6a259cbba2bee74811ea7923dd46ac2287d38d87605f",
+          "decide_us": 128.74347526041666,
+          "end_bytes": 28098,
+          "paid": 1,
+          "reads": 2,
+          "receive_us": 73.59921223958334,
+          "tokens": 2747,
+          "us": 202.3426875
+        },
+        "rival220": {
+          "commands": "cea7c8b6840067d7ce69a90a579e4520219dc886559e4f3ed943309a6d9471de",
+          "decide_us": 89.51970833333333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 48.28479036458333,
+          "tokens": 1058,
+          "us": 137.80449869791667
+        },
+        "shadow": {
+          "commands": "9ce8fbd18a52834f98fe5a00bea01358b151be11750a53c74fea17f3a670ebff",
+          "decide_us": 348.0361796875,
+          "end_bytes": 18872,
+          "paid": 0,
+          "reads": 1419,
+          "receive_us": 50.063734374999996,
+          "tokens": 8574,
+          "us": 398.0999140625
+        },
+        "unprotected220": {
+          "commands": "cc25e27b8f8d2063c65842e2f5f8459b5b4e6d72995828eaed515850f8a43bbf",
+          "decide_us": 132.47890494791667,
+          "end_bytes": 29407,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 68.32458854166667,
+          "tokens": 2537,
+          "us": 200.80349348958336
+        }
+      },
+      "order": [
+        "unprotected220",
+        "passive220",
+        "adaptive220",
+        "shadow",
+        "repair220",
+        "rival220",
+        "oldreturn220",
+        "adaptive219"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "cdb80630f745f6db4455024c0bb2610e7ac40afa464f59359d1b21572795dc1e",
+          "decide_us": 172.97860677083335,
+          "end_bytes": 30804,
+          "paid": 4,
+          "reads": 13,
+          "receive_us": 74.17856119791666,
+          "tokens": 4077,
+          "us": 247.15716796874997
+        },
+        "adaptive220": {
+          "commands": "13547cc3c9bd2837ac6cc0833e37c965863caf85fa68691f84e283dfb93adbfd",
+          "decide_us": 233.37232161458334,
+          "end_bytes": 32609,
+          "paid": 3,
+          "reads": 15,
+          "receive_us": 81.01059114583333,
+          "tokens": 5335,
+          "us": 314.3829127604167
+        },
+        "oldreturn220": {
+          "commands": "bbe6ff7dd30b67fbd0bef25e2c6b992eb4e5b3fe6d8604c8021dbfac82a5539e",
+          "decide_us": 188.08455598958335,
+          "end_bytes": 33012,
+          "paid": 5,
+          "reads": 23,
+          "receive_us": 89.48506901041667,
+          "tokens": 6067,
+          "us": 277.56962500000003
+        },
+        "passive220": {
+          "commands": "5a232b38457009112941cf815fc6ae5a18b01c8dda819fa363a88666cd8b7b8b",
+          "decide_us": 198.3409309895833,
+          "end_bytes": 31150,
+          "paid": 3,
+          "reads": 20,
+          "receive_us": 81.80471354166666,
+          "tokens": 5334,
+          "us": 280.14564453125
+        },
+        "repair220": {
+          "commands": "dfb252577add255141ffc76586e6aa244eb7c5fda4c169951bef7233381668c7",
+          "decide_us": 194.3576015625,
+          "end_bytes": 31589,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 83.76119401041667,
+          "tokens": 3769,
+          "us": 278.11879557291667
+        },
+        "rival220": {
+          "commands": "1d3a063304387dfe78cd9cea2fae566e8e4d7d26f1bf0a2e82e877bcaa7d6f8e",
+          "decide_us": 83.54440364583333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 39.14510026041667,
+          "tokens": 1882,
+          "us": 122.68950390625001
+        },
+        "shadow": {
+          "commands": "994ea847e88d6f36a66cfee81ccbbcc1b4af3794c83219e7aca8f570a3b68e69",
+          "decide_us": 216.2887591145833,
+          "end_bytes": 19659,
+          "paid": 4,
+          "reads": 921,
+          "receive_us": 41.513276041666664,
+          "tokens": 11398,
+          "us": 257.80203515625
+        },
+        "unprotected220": {
+          "commands": "6ed50563f0004468bebfd05796eaa51039a5031f019095ccdd01610f79e8ad25",
+          "decide_us": 193.89909114583335,
+          "end_bytes": 32904,
+          "paid": 2,
+          "reads": 10,
+          "receive_us": 73.85744270833334,
+          "tokens": 5123,
+          "us": 267.75653385416666
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "rival220",
+        "shadow",
+        "adaptive219",
+        "unprotected220",
+        "passive220",
+        "repair220",
+        "adaptive220"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "2220c4eaf9eec4b672f15247bb434cc480f1e5eef5ff826cdf3fd6d1b1c874ed",
+          "decide_us": 121.75953385416666,
+          "end_bytes": 31538,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 60.652665364583335,
+          "tokens": 6267,
+          "us": 182.41219921874998
+        },
+        "adaptive220": {
+          "commands": "1cf62bf75eff53c68f6f788dc630ca595799beb50977e397cd085de12d480b15",
+          "decide_us": 157.3482109375,
+          "end_bytes": 32259,
+          "paid": 2,
+          "reads": 3,
+          "receive_us": 70.87678125000001,
+          "tokens": 3556,
+          "us": 228.2249921875
+        },
+        "oldreturn220": {
+          "commands": "28bf22b7035b6e639d78d16865d4c129752a557d9fcc84f21819af9aad33f54b",
+          "decide_us": 183.86156640624998,
+          "end_bytes": 32926,
+          "paid": 4,
+          "reads": 1,
+          "receive_us": 84.54727604166666,
+          "tokens": 4705,
+          "us": 268.4088424479167
+        },
+        "passive220": {
+          "commands": "b1cfd5c0ee91b6d6c1d2fb313db2bae1009d39bb3ee048981dffe302cd017d72",
+          "decide_us": 115.85567057291667,
+          "end_bytes": 30676,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 58.37201041666666,
+          "tokens": 5443,
+          "us": 174.22768098958332
+        },
+        "repair220": {
+          "commands": "fd8f5883d7c956524da1fe14892acf207e9d4c5ab8d076076894762f4f09f937",
+          "decide_us": 156.08263932291666,
+          "end_bytes": 32612,
+          "paid": 4,
+          "reads": 10,
+          "receive_us": 76.66684244791666,
+          "tokens": 6372,
+          "us": 232.74948177083334
+        },
+        "rival220": {
+          "commands": "95856776ed2283a29ef1d4ad034ca2b12f8dd686ed682fc2fa5fd1a781ea6ec7",
+          "decide_us": 90.30297916666666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.748664062500005,
+          "tokens": 1148,
+          "us": 141.05164322916667
+        },
+        "shadow": {
+          "commands": "89c2fc1768e582ab726da07f18c8461af310ecf406e27fa86353a28ef35006be",
+          "decide_us": 244.72277864583336,
+          "end_bytes": 18885,
+          "paid": 1,
+          "reads": 1156,
+          "receive_us": 39.327596354166666,
+          "tokens": 8573,
+          "us": 284.050375
+        },
+        "unprotected220": {
+          "commands": "96397d8858568ec930def5aba8265748dedea13e6e85a3bd0a926a0007cb5888",
+          "decide_us": 176.50926692708333,
+          "end_bytes": 31967,
+          "paid": 2,
+          "reads": 2,
+          "receive_us": 83.16645182291667,
+          "tokens": 3344,
+          "us": 259.67571875
+        }
+      },
+      "order": [
+        "unprotected220",
+        "oldreturn220",
+        "adaptive220",
+        "rival220",
+        "shadow",
+        "passive220",
+        "repair220",
+        "adaptive219"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "540effe7621e32cfc3bdb29980501ec9ad89716bc9f18d3f747f6025c25f3607",
+          "decide_us": 149.80251692708333,
+          "end_bytes": 31618,
+          "paid": 0,
+          "reads": 7,
+          "receive_us": 70.66502083333333,
+          "tokens": 4971,
+          "us": 220.46753776041666
+        },
+        "adaptive220": {
+          "commands": "8a7df3fea10eb7656008a63ddd71488925c876b0b920d8c226d00216d356a320",
+          "decide_us": 178.6140716145833,
+          "end_bytes": 32416,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 83.774296875,
+          "tokens": 4758,
+          "us": 262.38836848958334
+        },
+        "oldreturn220": {
+          "commands": "d5a951bb0703adcf35a5ca286e18909f5d015d5b890d99589d3fbe6b3235c38b",
+          "decide_us": 134.453328125,
+          "end_bytes": 33220,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 61.170347656249994,
+          "tokens": 4963,
+          "us": 195.62367578125
+        },
+        "passive220": {
+          "commands": "405bdac91a23156acf2215968c7fcadbc84cd3dacb2c84282b5b4cc642e369af",
+          "decide_us": 152.54444791666666,
+          "end_bytes": 29760,
+          "paid": 3,
+          "reads": 5,
+          "receive_us": 75.578421875,
+          "tokens": 3699,
+          "us": 228.12286979166666
+        },
+        "repair220": {
+          "commands": "8c4bbc24a756d9c5aaaaab0af2e50246aa835375e7a12683a413bad6a896d549",
+          "decide_us": 165.2648203125,
+          "end_bytes": 31555,
+          "paid": 1,
+          "reads": 11,
+          "receive_us": 69.57465755208334,
+          "tokens": 4437,
+          "us": 234.83947786458336
+        },
+        "rival220": {
+          "commands": "9b469bc0215fa7dd335fe3c8f636cffa764d804ddd4a5f7bc8014212512a1b27",
+          "decide_us": 75.32490755208333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.1226328125,
+          "tokens": 635,
+          "us": 117.44754036458333
+        },
+        "shadow": {
+          "commands": "6ab38e6c48da4ff39cf404364af93de19aa3da5f4ac15c244d59d1f6bc5bc646",
+          "decide_us": 320.82994010416667,
+          "end_bytes": 19168,
+          "paid": 4,
+          "reads": 1144,
+          "receive_us": 52.25877213541667,
+          "tokens": 8881,
+          "us": 373.08871223958334
+        },
+        "unprotected220": {
+          "commands": "4ec132ba2cd477493bc63a016fe2cc87e4b778e97561c66e40a615b18dfbc4c8",
+          "decide_us": 135.13661979166667,
+          "end_bytes": 32757,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 59.72043098958333,
+          "tokens": 4329,
+          "us": 194.85705078125
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "adaptive220",
+        "repair220",
+        "shadow",
+        "adaptive219",
+        "passive220",
+        "unprotected220",
+        "rival220"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "4c560e1a17860a0144b98c855d143267ae5d9611e59f22276a68d8d85d5cf111",
+          "decide_us": 152.6640703125,
+          "end_bytes": 32136,
+          "paid": 2,
+          "reads": 33,
+          "receive_us": 62.88935807291667,
+          "tokens": 6980,
+          "us": 215.55342838541665
+        },
+        "adaptive220": {
+          "commands": "01ceb4bb2564386f1db09c8a2b536e2cdb47d007233c72d920e69d645d625ebc",
+          "decide_us": 163.27909114583335,
+          "end_bytes": 33244,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 62.24692708333333,
+          "tokens": 8335,
+          "us": 225.52601822916665
+        },
+        "oldreturn220": {
+          "commands": "cdd70fbc263f4729c7f3ebe01c4682f8de2dc9d4dea2b8a2a72c3947619d5b3c",
+          "decide_us": 177.25306119791665,
+          "end_bytes": 33619,
+          "paid": 1,
+          "reads": 5,
+          "receive_us": 73.83511067708334,
+          "tokens": 7408,
+          "us": 251.08817187499997
+        },
+        "passive220": {
+          "commands": "00047759efe5721c343a3e99b075a4a5b39e82ae3bce173c2613ef6a7b8f001b",
+          "decide_us": 132.15230989583333,
+          "end_bytes": 31418,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 61.31005598958333,
+          "tokens": 8024,
+          "us": 193.4623658854167
+        },
+        "repair220": {
+          "commands": "87133583f86a2ce8e02ebef0195179ccdea01b7221197c0bfca027d94cde863e",
+          "decide_us": 133.9246484375,
+          "end_bytes": 33423,
+          "paid": 1,
+          "reads": 29,
+          "receive_us": 60.01561848958334,
+          "tokens": 7593,
+          "us": 193.94026692708334
+        },
+        "rival220": {
+          "commands": "db79b49f9a49fc2c4b3e00cc2e3c0a7ad167eb81996183cd05cc976b678d9c28",
+          "decide_us": 64.80858203125,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 35.487864583333334,
+          "tokens": 2112,
+          "us": 100.29644661458333
+        },
+        "shadow": {
+          "commands": "016bff24a5a5eef8c74af722ec6d772322d2da834b28f350f5647a06e47292e9",
+          "decide_us": 238.17653645833332,
+          "end_bytes": 18577,
+          "paid": 0,
+          "reads": 820,
+          "receive_us": 51.98545703125,
+          "tokens": 11322,
+          "us": 290.1619934895833
+        },
+        "unprotected220": {
+          "commands": "bbddc88d0e4a9bd0eed2a46c91a13676a96185c683d7b2c4dcaf46a39f237b91",
+          "decide_us": 176.08258723958332,
+          "end_bytes": 33610,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 68.12692187500001,
+          "tokens": 6755,
+          "us": 244.2095091145833
+        }
+      },
+      "order": [
+        "adaptive220",
+        "oldreturn220",
+        "passive220",
+        "adaptive219",
+        "shadow",
+        "repair220",
+        "unprotected220",
+        "rival220"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "a0341889b35b334d39d29c1e07c27a0443aec1717c95cd9241daf0366f760a75",
+          "decide_us": 101.39685677083332,
+          "end_bytes": 29135,
+          "paid": 1,
+          "reads": 8,
+          "receive_us": 54.36290885416667,
+          "tokens": 4438,
+          "us": 155.759765625
+        },
+        "adaptive220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 151.79454557291666,
+          "end_bytes": 30402,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 76.90691276041666,
+          "tokens": 4015,
+          "us": 228.70145833333333
+        },
+        "oldreturn220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 107.91800390625001,
+          "end_bytes": 30398,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 54.3054140625,
+          "tokens": 4015,
+          "us": 162.22341796875
+        },
+        "passive220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 166.5134375,
+          "end_bytes": 30403,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 77.54176953125,
+          "tokens": 4015,
+          "us": 244.05520703125
+        },
+        "repair220": {
+          "commands": "c35d84bf0224b7c6ec2c9f537e65992b1a36bee2d560f95af7aceb97a44bba72",
+          "decide_us": 132.6112265625,
+          "end_bytes": 29139,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 75.54016927083333,
+          "tokens": 3800,
+          "us": 208.15139583333334
+        },
+        "rival220": {
+          "commands": "3cdfe315938065daa1a77f0be9d42df80f1929d66d45e8f91875cdfbfeec6232",
+          "decide_us": 67.0215625,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 37.180584635416665,
+          "tokens": 849,
+          "us": 104.20214713541667
+        },
+        "shadow": {
+          "commands": "0664d8f37dd1bca707d6b49cd46304efbab8c8f53aec20ef595223d8b581cbd2",
+          "decide_us": 364.52471614583334,
+          "end_bytes": 18687,
+          "paid": 0,
+          "reads": 1589,
+          "receive_us": 44.94984505208333,
+          "tokens": 8986,
+          "us": 409.47456119791667
+        },
+        "unprotected220": {
+          "commands": "ac036e048ca415d45ad21e10eea4678480642aa274fa65583df16ecc2d5dac6c",
+          "decide_us": 141.78367447916665,
+          "end_bytes": 30309,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 77.05921744791667,
+          "tokens": 3270,
+          "us": 218.84289192708331
+        }
+      },
+      "order": [
+        "rival220",
+        "oldreturn220",
+        "shadow",
+        "unprotected220",
+        "passive220",
+        "repair220",
+        "adaptive219",
+        "adaptive220"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "4656b77fc099a698a9d749a92c9fed65c491c4c59b2336cef80d49a8aca7c936",
+          "decide_us": 193.07380729166667,
+          "end_bytes": 30586,
+          "paid": 2,
+          "reads": 21,
+          "receive_us": 78.43044921875,
+          "tokens": 6263,
+          "us": 271.50425651041667
+        },
+        "adaptive220": {
+          "commands": "83ce50dae46604aa96aeafddb0e44d56465d73a2439a1283f8c07624ba4449d3",
+          "decide_us": 210.11742708333335,
+          "end_bytes": 32710,
+          "paid": 5,
+          "reads": 17,
+          "receive_us": 78.00294791666667,
+          "tokens": 5856,
+          "us": 288.120375
+        },
+        "oldreturn220": {
+          "commands": "9e8d13588477088a299e0af2d860ae87c1e0a5374fc56351e7cfbf45f4601703",
+          "decide_us": 251.95983072916667,
+          "end_bytes": 33653,
+          "paid": 5,
+          "reads": 21,
+          "receive_us": 101.28157552083333,
+          "tokens": 7002,
+          "us": 353.24140625
+        },
+        "passive220": {
+          "commands": "25f6817c3b36d7b7ffd2e136333f0db24ad5f670ca8788caa962c615179caefb",
+          "decide_us": 151.71318098958332,
+          "end_bytes": 31413,
+          "paid": 4,
+          "reads": 10,
+          "receive_us": 64.83579817708333,
+          "tokens": 5228,
+          "us": 216.54897916666667
+        },
+        "repair220": {
+          "commands": "7a652b58bf44ba356d0087f1edd7978f5541fd4e72081eb5eb767cedd204212c",
+          "decide_us": 184.08907682291667,
+          "end_bytes": 32058,
+          "paid": 2,
+          "reads": 30,
+          "receive_us": 67.26342057291667,
+          "tokens": 6473,
+          "us": 251.35249739583332
+        },
+        "rival220": {
+          "commands": "7e74f2ea07f5c7ca2de5310576ad513d1ff45ae653cc6418450369d68308af06",
+          "decide_us": 109.41904947916667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.541666666666664,
+          "tokens": 2716,
+          "us": 151.96071614583335
+        },
+        "shadow": {
+          "commands": "37da1aa9c108702d677c60efd3bc1f22408782a416ddf379370bfa387c08c6cb",
+          "decide_us": 235.128078125,
+          "end_bytes": 18653,
+          "paid": 2,
+          "reads": 796,
+          "receive_us": 43.771638020833336,
+          "tokens": 9400,
+          "us": 278.89971614583334
+        },
+        "unprotected220": {
+          "commands": "3e8df12432ca79af75f34b1d878eaba4d561745b9f46acf81074770511331a39",
+          "decide_us": 198.63239453125001,
+          "end_bytes": 33688,
+          "paid": 4,
+          "reads": 12,
+          "receive_us": 66.67506640625,
+          "tokens": 6686,
+          "us": 265.3074609375
+        }
+      },
+      "order": [
+        "rival220",
+        "adaptive220",
+        "unprotected220",
+        "repair220",
+        "passive220",
+        "shadow",
+        "oldreturn220",
+        "adaptive219"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "a5dd4b3d6ae1c0a8f323cbe57cf6875850d746c44bd8e7e3fdfcb8f08e945182",
+          "decide_us": 167.851328125,
+          "end_bytes": 32118,
+          "paid": 2,
+          "reads": 22,
+          "receive_us": 73.53030598958334,
+          "tokens": 4810,
+          "us": 241.38163411458333
+        },
+        "adaptive220": {
+          "commands": "e993c4f201b8afac6429a8e81d6c7d95b18a31a2bdbd8de4b40e139fbb459153",
+          "decide_us": 192.4274322916667,
+          "end_bytes": 33455,
+          "paid": 0,
+          "reads": 9,
+          "receive_us": 76.73917708333333,
+          "tokens": 5116,
+          "us": 269.166609375
+        },
+        "oldreturn220": {
+          "commands": "5e3818c5a655119e708f427fc3a41909f5ea72a721aa641e2954defc58180cfb",
+          "decide_us": 186.77410416666666,
+          "end_bytes": 32978,
+          "paid": 5,
+          "reads": 6,
+          "receive_us": 79.34034114583334,
+          "tokens": 5433,
+          "us": 266.1144453125
+        },
+        "passive220": {
+          "commands": "a3e9bc201ab1db2c5621919cfca8d9a6a16a50e51a4512ea8d93b282d707f6b1",
+          "decide_us": 128.88234505208334,
+          "end_bytes": 31428,
+          "paid": 2,
+          "reads": 3,
+          "receive_us": 65.94835546875,
+          "tokens": 5639,
+          "us": 194.83070052083335
+        },
+        "repair220": {
+          "commands": "173a96ee6bf8cdce31d6ba0061134740a79d8d5d727986a6a543bfe5419bf400",
+          "decide_us": 160.94215885416665,
+          "end_bytes": 34034,
+          "paid": 1,
+          "reads": 26,
+          "receive_us": 73.26649348958334,
+          "tokens": 5335,
+          "us": 234.20865234375
+        },
+        "rival220": {
+          "commands": "fc145cf1fca1c95089a5af47c2eba399db89622e4a2ea2beea0843f1e3c77d2b",
+          "decide_us": 101.48631380208333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 56.51957942708333,
+          "tokens": 1148,
+          "us": 158.00589322916667
+        },
+        "shadow": {
+          "commands": "fcc5b0fea0cc31f230199a2b2c2652865b0b5d5636f66061eda148696c6e41d9",
+          "decide_us": 267.07263671875,
+          "end_bytes": 19626,
+          "paid": 1,
+          "reads": 1218,
+          "receive_us": 41.163328125,
+          "tokens": 10238,
+          "us": 308.23596484374997
+        },
+        "unprotected220": {
+          "commands": "63493f7897109914730909178e21d9f741ff4535658b47d628147b27bbc7837e",
+          "decide_us": 192.73191276041666,
+          "end_bytes": 33639,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 108.7288359375,
+          "tokens": 4806,
+          "us": 301.4607486979167
+        }
+      },
+      "order": [
+        "rival220",
+        "unprotected220",
+        "oldreturn220",
+        "adaptive219",
+        "shadow",
+        "adaptive220",
+        "passive220",
+        "repair220"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "597466c2b4e6118dea8753269b8e77d313adc440e7f6bd71d6020a9967685e6e",
+          "decide_us": 107.76246223958333,
+          "end_bytes": 30961,
+          "paid": 0,
+          "reads": 14,
+          "receive_us": 50.75909505208333,
+          "tokens": 5274,
+          "us": 158.52155729166665
+        },
+        "adaptive220": {
+          "commands": "3b12542b91b244e87242544d502db772b689f006539f82e9661a5440e579b04c",
+          "decide_us": 139.86116145833333,
+          "end_bytes": 32727,
+          "paid": 2,
+          "reads": 2,
+          "receive_us": 60.92903125,
+          "tokens": 6559,
+          "us": 200.7901927083333
+        },
+        "oldreturn220": {
+          "commands": "367e7936dc238356f8c5c083c3e85e9bee784b09b1f988f513794caed1619ecc",
+          "decide_us": 139.78596223958334,
+          "end_bytes": 32806,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 65.67672395833334,
+          "tokens": 5171,
+          "us": 205.46268619791667
+        },
+        "passive220": {
+          "commands": "5d8e83928050b89ad5a39e17011d37198c8ed6c98138d001b5319f1c22acc84c",
+          "decide_us": 111.40079296875,
+          "end_bytes": 30697,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 53.93557552083333,
+          "tokens": 4965,
+          "us": 165.33636848958335
+        },
+        "repair220": {
+          "commands": "6cbcb7db3ddfdf9f0fbf227db8d17eb1624180114ffd091193b66ccf1f1c85fd",
+          "decide_us": 132.94388151041667,
+          "end_bytes": 31973,
+          "paid": 2,
+          "reads": 14,
+          "receive_us": 62.80923177083333,
+          "tokens": 6131,
+          "us": 195.75311328125
+        },
+        "rival220": {
+          "commands": "0cfde9d9e79f7346cd660376987d4514f04ce4844c489b843d4e14bd01b7e60c",
+          "decide_us": 113.30952734375,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 57.39007942708333,
+          "tokens": 1269,
+          "us": 170.69960677083336
+        },
+        "shadow": {
+          "commands": "57e602a18543fb82e4bb7d8c1fac75aa73f544c74e22741c65a55f208261fc71",
+          "decide_us": 314.742671875,
+          "end_bytes": 19326,
+          "paid": 0,
+          "reads": 1315,
+          "receive_us": 43.61003125,
+          "tokens": 11099,
+          "us": 358.352703125
+        },
+        "unprotected220": {
+          "commands": "1ae5dc1c1c20cee219a0c58db666c4c49be88452fcbd0e52be40f66a0211fbce",
+          "decide_us": 151.28689973958333,
+          "end_bytes": 33607,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 65.08337109375,
+          "tokens": 4649,
+          "us": 216.3702708333333
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "repair220",
+        "unprotected220",
+        "adaptive219",
+        "passive220",
+        "shadow",
+        "rival220",
+        "adaptive220"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "0c7465579f0d85b5f76bc46e7a53c4c4b40b76a6fa5100b8084917d2c7c0c6a7",
+          "decide_us": 175.37651822916666,
+          "end_bytes": 31731,
+          "paid": 2,
+          "reads": 12,
+          "receive_us": 74.66408333333334,
+          "tokens": 6140,
+          "us": 250.0406015625
+        },
+        "adaptive220": {
+          "commands": "86a84a0c20e87f51ce6f68caf0f455f31c04338b912efe9328ae4394052eef33",
+          "decide_us": 185.6191640625,
+          "end_bytes": 34480,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 69.16709895833334,
+          "tokens": 5283,
+          "us": 254.78626302083333
+        },
+        "oldreturn220": {
+          "commands": "edb3cf2ce7af91e1cf6a6f74526bc8b608f241163a1c29903761fd5cfbdfdfd1",
+          "decide_us": 158.995515625,
+          "end_bytes": 34152,
+          "paid": 1,
+          "reads": 5,
+          "receive_us": 65.09427734375,
+          "tokens": 5713,
+          "us": 224.08979296875
+        },
+        "passive220": {
+          "commands": "983bba92fa9658b3376af1fae14ccbef7ef9d8c5d947659820168844605c18a0",
+          "decide_us": 131.14498828125,
+          "end_bytes": 31264,
+          "paid": 0,
+          "reads": 7,
+          "receive_us": 59.42708984375,
+          "tokens": 5176,
+          "us": 190.572078125
+        },
+        "repair220": {
+          "commands": "48ea774956db5a33132c6dcf128cb2dcd8a61b052b00e5e74b58cb448574e9ee",
+          "decide_us": 147.14999348958335,
+          "end_bytes": 33752,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 64.69914453125,
+          "tokens": 6024,
+          "us": 211.84913802083335
+        },
+        "rival220": {
+          "commands": "02aadc82fc9175ea37e400153ba43a093d69fbef70b5b93ccfcc983e90b109d5",
+          "decide_us": 85.97578776041667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 41.71183072916667,
+          "tokens": 1585,
+          "us": 127.68761848958333
+        },
+        "shadow": {
+          "commands": "ed3a9f53afdc68127222bf1cfa2347e2aa5b64631022ed6755cd5c20566b1d4a",
+          "decide_us": 299.63749348958333,
+          "end_bytes": 18290,
+          "paid": 2,
+          "reads": 789,
+          "receive_us": 49.038446614583336,
+          "tokens": 10572,
+          "us": 348.6759401041666
+        },
+        "unprotected220": {
+          "commands": "d7e877303b8df7c676f55e0c0e79ca8ff912658767b7dbb2da3bf7138443e15e",
+          "decide_us": 167.20219140625,
+          "end_bytes": 33469,
+          "paid": 1,
+          "reads": 3,
+          "receive_us": 68.189609375,
+          "tokens": 6244,
+          "us": 235.39180078125
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "unprotected220",
+        "passive220",
+        "adaptive219",
+        "shadow",
+        "adaptive220",
+        "rival220",
+        "repair220"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "7612b7f12f24045dad4c57a6cab9a81a8421e19de86fb3eefe5be39189dc2727",
+          "decide_us": 93.18330338541666,
+          "end_bytes": 24713,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 53.45354427083333,
+          "tokens": 1379,
+          "us": 146.63684765625
+        },
+        "adaptive220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 154.98295052083333,
+          "end_bytes": 27731,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 78.72810677083334,
+          "tokens": 2112,
+          "us": 233.71105729166666
+        },
+        "oldreturn220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 136.37776822916666,
+          "end_bytes": 27727,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 68.99408463541667,
+          "tokens": 2112,
+          "us": 205.37185286458336
+        },
+        "passive220": {
+          "commands": "6050dd247cbebf0cca58301cd5ec6e6595d8f2de5bb63c4a613d4a7610bfadf2",
+          "decide_us": 125.27773697916666,
+          "end_bytes": 27731,
+          "paid": 1,
+          "reads": 0,
+          "receive_us": 63.42511848958333,
+          "tokens": 2112,
+          "us": 188.70285546875002
+        },
+        "repair220": {
+          "commands": "875a415cac6fedaafbeb2c4009b2eca6f84740c9cc7ac5033bc016fb0b3f83f4",
+          "decide_us": 110.377484375,
+          "end_bytes": 27452,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 62.086347656250005,
+          "tokens": 2115,
+          "us": 172.46383203125
+        },
+        "rival220": {
+          "commands": "30215b86f60502bc6aace29b53506285901e487fd406b297306f87ca14a258a5",
+          "decide_us": 96.00468229166667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 53.491019531250004,
+          "tokens": 952,
+          "us": 149.49570182291666
+        },
+        "shadow": {
+          "commands": "56b4f4245435c11fdbef3268bf7ebd3554cb2f6e517d3367d915d958f1f92989",
+          "decide_us": 366.2481783854167,
+          "end_bytes": 16686,
+          "paid": 0,
+          "reads": 1621,
+          "receive_us": 42.33023697916666,
+          "tokens": 3800,
+          "us": 408.57841536458335
+        },
+        "unprotected220": {
+          "commands": "9b4c616d7ce4948a0c1c0a2bea86c4d4d51e1fdc2bad5226e86f229f24ece1ea",
+          "decide_us": 141.2560390625,
+          "end_bytes": 27401,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 56.636748697916666,
+          "tokens": 2006,
+          "us": 197.89278776041667
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "adaptive219",
+        "passive220",
+        "adaptive220",
+        "shadow",
+        "unprotected220",
+        "rival220",
+        "repair220"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "219e7df36ba80525efd3265bf52992702dd317fc775b0e54eb6073954a446e28",
+          "decide_us": 165.53220703125,
+          "end_bytes": 30019,
+          "paid": 4,
+          "reads": 17,
+          "receive_us": 67.36405989583334,
+          "tokens": 6167,
+          "us": 232.89626692708336
+        },
+        "adaptive220": {
+          "commands": "1f00c3d711c647c970f043e70e0d71e2b0263e307e44042d11a6636cf36148c4",
+          "decide_us": 212.96386328125,
+          "end_bytes": 33850,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 78.9116875,
+          "tokens": 5633,
+          "us": 291.87555078125
+        },
+        "oldreturn220": {
+          "commands": "dfa8fdc05c6d2740bf390c1dd67d4826496613c243af223e3e500af315443d17",
+          "decide_us": 189.73400651041666,
+          "end_bytes": 33462,
+          "paid": 5,
+          "reads": 12,
+          "receive_us": 66.4082109375,
+          "tokens": 5322,
+          "us": 256.14221744791666
+        },
+        "passive220": {
+          "commands": "29e6d9a0831319ed6152937f21f48ed1238e2a4ca78a72ffebff5890e7960ad9",
+          "decide_us": 142.10718489583334,
+          "end_bytes": 30798,
+          "paid": 6,
+          "reads": 11,
+          "receive_us": 62.07652734375,
+          "tokens": 4917,
+          "us": 204.18371223958331
+        },
+        "repair220": {
+          "commands": "4edb6a64d3a381222db4ab57abf23cd3f7ffe8fed5b0b6598954777fdfd128bc",
+          "decide_us": 188.66884114583334,
+          "end_bytes": 31000,
+          "paid": 3,
+          "reads": 24,
+          "receive_us": 77.51681510416667,
+          "tokens": 5014,
+          "us": 266.18565625
+        },
+        "rival220": {
+          "commands": "99b857d9d08bb04ec4cb755d7df1fd6e2011204d894a8a9b5cee6db6ca3afd52",
+          "decide_us": 116.37400651041666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 52.846320312500005,
+          "tokens": 1776,
+          "us": 169.22032682291666
+        },
+        "shadow": {
+          "commands": "5cf1cf072a7d2047872f87153050de1189a2c7f70162982402ffc67edf0c84d5",
+          "decide_us": 285.04051822916665,
+          "end_bytes": 17685,
+          "paid": 3,
+          "reads": 1088,
+          "receive_us": 46.5053515625,
+          "tokens": 11915,
+          "us": 331.5458697916667
+        },
+        "unprotected220": {
+          "commands": "5370607f3ff54a8d1ac591e25106bd5e696000e9b5cf069408712046650339ec",
+          "decide_us": 227.77748567708332,
+          "end_bytes": 32688,
+          "paid": 2,
+          "reads": 4,
+          "receive_us": 88.0257265625,
+          "tokens": 6588,
+          "us": 315.80321223958333
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "adaptive219",
+        "passive220",
+        "shadow",
+        "repair220",
+        "adaptive220",
+        "rival220",
+        "unprotected220"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "bc36729c8346d332414ef721f48c1a3d4ac97631842c0abe6c3a841845c30290",
+          "decide_us": 191.81925130208333,
+          "end_bytes": 30001,
+          "paid": 4,
+          "reads": 11,
+          "receive_us": 83.45248828125,
+          "tokens": 5850,
+          "us": 275.27173958333333
+        },
+        "adaptive220": {
+          "commands": "dd3f230beb0c81d6ddb72b7f593ca89511b81a2c54eb9723da717f4760f2f776",
+          "decide_us": 179.86264843749998,
+          "end_bytes": 32307,
+          "paid": 8,
+          "reads": 3,
+          "receive_us": 75.36499088541667,
+          "tokens": 7312,
+          "us": 255.22763932291664
+        },
+        "oldreturn220": {
+          "commands": "a2b4cb1bfa9aefbe09bd960c2d7cd4c028b723ecd041e6d39186ea4db5900e4a",
+          "decide_us": 176.52171744791667,
+          "end_bytes": 32218,
+          "paid": 4,
+          "reads": 4,
+          "receive_us": 77.20102213541666,
+          "tokens": 6594,
+          "us": 253.72273958333335
+        },
+        "passive220": {
+          "commands": "05b921e59efe04681f5bcde7fdecbc34518cebf1b4e68d6a9c17abbcdc26c0a7",
+          "decide_us": 123.42304166666666,
+          "end_bytes": 30013,
+          "paid": 4,
+          "reads": 3,
+          "receive_us": 56.90862239583333,
+          "tokens": 6375,
+          "us": 180.33166406249998
+        },
+        "repair220": {
+          "commands": "4c6de5a371436421ef130efe4248a257e90a0a3c29a1d48cf05d6cad7c190207",
+          "decide_us": 191.12675130208333,
+          "end_bytes": 31452,
+          "paid": 3,
+          "reads": 10,
+          "receive_us": 84.44563020833333,
+          "tokens": 5747,
+          "us": 275.5723815104167
+        },
+        "rival220": {
+          "commands": "291b5849e9b8f555f671322eaf73926cc16acd3cf500f48d9a424a6505d767a5",
+          "decide_us": 96.07802213541667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.731265625,
+          "tokens": 1670,
+          "us": 146.80928776041665
+        },
+        "shadow": {
+          "commands": "5ba1af6c5caaef5c36cd450dd305f42ce30cf314596cc9e51a1e9aa16babf161",
+          "decide_us": 288.4250130208333,
+          "end_bytes": 18663,
+          "paid": 4,
+          "reads": 995,
+          "receive_us": 50.62359895833333,
+          "tokens": 10553,
+          "us": 339.04861197916665
+        },
+        "unprotected220": {
+          "commands": "55728f4bcd1a3f7089408d2a138fac563c228437055d391f75538c9383aaeb0c",
+          "decide_us": 224.84447395833334,
+          "end_bytes": 32190,
+          "paid": 4,
+          "reads": 1,
+          "receive_us": 90.91446744791666,
+          "tokens": 6373,
+          "us": 315.75894140625
+        }
+      },
+      "order": [
+        "adaptive219",
+        "unprotected220",
+        "repair220",
+        "shadow",
+        "rival220",
+        "adaptive220",
+        "oldreturn220",
+        "passive220"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "58e69b3cf5e8bf7dd11db5a953f77c3b42b8fb9d116e56e7687b2c6b4ec6e3f2",
+          "decide_us": 136.55355598958332,
+          "end_bytes": 30189,
+          "paid": 0,
+          "reads": 20,
+          "receive_us": 65.32368619791667,
+          "tokens": 4745,
+          "us": 201.8772421875
+        },
+        "adaptive220": {
+          "commands": "176334fed3f0813a1902cc7921fd631c00a6a72c16c9cedbd07ad63264d6531f",
+          "decide_us": 141.4251640625,
+          "end_bytes": 29731,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 62.0747734375,
+          "tokens": 3585,
+          "us": 203.4999375
+        },
+        "oldreturn220": {
+          "commands": "1ca5529b2abe6efb057a9e4012e5211076b776ad5ff9e9fa81e8263df03b9508",
+          "decide_us": 143.83604947916666,
+          "end_bytes": 31709,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 61.77204296874999,
+          "tokens": 6224,
+          "us": 205.60809244791668
+        },
+        "passive220": {
+          "commands": "395e0cb2f0edb56d32052573d2cdc97ac7e4639edac3ecf3fd545098934ba1c3",
+          "decide_us": 125.65741927083333,
+          "end_bytes": 28508,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 60.870143229166665,
+          "tokens": 4230,
+          "us": 186.52756250000002
+        },
+        "repair220": {
+          "commands": "819d25c4b6acfd9932e99079cfda570e0ff2b507a535788a6c72d1d5459a33b9",
+          "decide_us": 152.11672135416669,
+          "end_bytes": 31718,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 73.75879166666667,
+          "tokens": 4429,
+          "us": 225.87551302083332
+        },
+        "rival220": {
+          "commands": "7160af22abf89a8bd9dc50580c482d6baf5b1df839e966580ac8375b70d925de",
+          "decide_us": 98.73529036458332,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 53.27410807291667,
+          "tokens": 1892,
+          "us": 152.00939843749998
+        },
+        "shadow": {
+          "commands": "62a38b1e7d8fabd80f4cc15993ca883c0655e1dfb560a90cd237bc1affbbcd5c",
+          "decide_us": 331.56760546875,
+          "end_bytes": 18425,
+          "paid": 0,
+          "reads": 1258,
+          "receive_us": 51.57008463541666,
+          "tokens": 11293,
+          "us": 383.13769010416667
+        },
+        "unprotected220": {
+          "commands": "bb58d2b2d1a65e4a629bf831b95b3e65a22008254948a900b17678ad85694647",
+          "decide_us": 172.94191145833335,
+          "end_bytes": 32077,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 77.33246223958334,
+          "tokens": 5182,
+          "us": 250.27437369791667
+        }
+      },
+      "order": [
+        "repair220",
+        "rival220",
+        "passive220",
+        "oldreturn220",
+        "shadow",
+        "adaptive220",
+        "adaptive219",
+        "unprotected220"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "f403fd91881e904cbccaa8f0e5bbce15eb6a21b1c88bfadcd6cf69f91fb07da7",
+          "decide_us": 169.27877213541666,
+          "end_bytes": 30739,
+          "paid": 0,
+          "reads": 12,
+          "receive_us": 74.45667708333333,
+          "tokens": 5504,
+          "us": 243.73544921875
+        },
+        "adaptive220": {
+          "commands": "d893cfefbaafe76d48f508dbe7585eb69386d252ee2050e99826d717f8d2d9ce",
+          "decide_us": 194.06236979166667,
+          "end_bytes": 33370,
+          "paid": 1,
+          "reads": 9,
+          "receive_us": 81.63283984375,
+          "tokens": 6661,
+          "us": 275.6952096354167
+        },
+        "oldreturn220": {
+          "commands": "7d3778cc9bda90de03bcc4f1a1d0e7721bccc727bb1b1404e45fff2b82850060",
+          "decide_us": 149.46559895833335,
+          "end_bytes": 32899,
+          "paid": 2,
+          "reads": 11,
+          "receive_us": 65.13501302083334,
+          "tokens": 7189,
+          "us": 214.60061197916664
+        },
+        "passive220": {
+          "commands": "e889ee498316c761ff09c95afdf4841a833fadc2e0164aab2618764ddfa134e6",
+          "decide_us": 174.33082552083332,
+          "end_bytes": 29586,
+          "paid": 1,
+          "reads": 9,
+          "receive_us": 74.35597786458334,
+          "tokens": 6974,
+          "us": 248.68680338541665
+        },
+        "repair220": {
+          "commands": "3185a905e986406b88ccbe8c17489f42e14ae6f3cd72a9bec0d23225632929f1",
+          "decide_us": 222.3730859375,
+          "end_bytes": 31199,
+          "paid": 0,
+          "reads": 11,
+          "receive_us": 80.74499348958334,
+          "tokens": 6560,
+          "us": 303.11807942708333
+        },
+        "rival220": {
+          "commands": "7a0e4c5272cdfd43d5deab118b68a79430e6118cb40d9fdf2af041f9d491c797",
+          "decide_us": 84.47022395833334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 45.404424479166664,
+          "tokens": 1265,
+          "us": 129.87464843749999
+        },
+        "shadow": {
+          "commands": "32bdfdb799859a0a7d39bb727e004dd8f4856166f3dd48eb9b812d2df56d14da",
+          "decide_us": 279.85745182291663,
+          "end_bytes": 18530,
+          "paid": 1,
+          "reads": 1003,
+          "receive_us": 46.4306875,
+          "tokens": 11109,
+          "us": 326.28813932291666
+        },
+        "unprotected220": {
+          "commands": "a0c3ae591cc7eae631aa9beefa97cbc4b74f7949b47807bf199f407b4d8a0f1f",
+          "decide_us": 189.40379166666665,
+          "end_bytes": 32711,
+          "paid": 0,
+          "reads": 1,
+          "receive_us": 76.64152864583333,
+          "tokens": 5814,
+          "us": 266.0453203125
+        }
+      },
+      "order": [
+        "adaptive220",
+        "unprotected220",
+        "rival220",
+        "repair220",
+        "shadow",
+        "oldreturn220",
+        "passive220",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2204701
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "18b78d8fc86271f0bea2a83d78a10b01f1548070a8fd5efc05b44a169d96c0f9",
+          "decide_us": 115.95827994791667,
+          "end_bytes": 28635,
+          "paid": 1,
+          "reads": 2,
+          "receive_us": 66.32905989583334,
+          "tokens": 3708,
+          "us": 182.28733984375
+        },
+        "adaptive220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 142.02006770833333,
+          "end_bytes": 29700,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 73.67515234375,
+          "tokens": 3062,
+          "us": 215.69522005208333
+        },
+        "oldreturn220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 145.4860234375,
+          "end_bytes": 29694,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 73.58447916666667,
+          "tokens": 3062,
+          "us": 219.07050260416668
+        },
+        "passive220": {
+          "commands": "66ab184bc3295c96d7ed95d794d236cd85aaf943b574701d5ebeabcaa80b0cf0",
+          "decide_us": 147.96857291666666,
+          "end_bytes": 29699,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 78.76303125,
+          "tokens": 3062,
+          "us": 226.73160416666667
+        },
+        "repair220": {
+          "commands": "b328070818040a7b523f6a259cbba2bee74811ea7923dd46ac2287d38d87605f",
+          "decide_us": 113.41789973958333,
+          "end_bytes": 28098,
+          "paid": 1,
+          "reads": 2,
+          "receive_us": 72.30382421875,
+          "tokens": 2747,
+          "us": 185.72172395833334
+        },
+        "rival220": {
+          "commands": "cea7c8b6840067d7ce69a90a579e4520219dc886559e4f3ed943309a6d9471de",
+          "decide_us": 81.91340625,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 45.6347265625,
+          "tokens": 1058,
+          "us": 127.5481328125
+        },
+        "shadow": {
+          "commands": "9ce8fbd18a52834f98fe5a00bea01358b151be11750a53c74fea17f3a670ebff",
+          "decide_us": 391.59018619791664,
+          "end_bytes": 18872,
+          "paid": 0,
+          "reads": 1419,
+          "receive_us": 51.81981770833334,
+          "tokens": 8574,
+          "us": 443.41000390625
+        },
+        "unprotected220": {
+          "commands": "cc25e27b8f8d2063c65842e2f5f8459b5b4e6d72995828eaed515850f8a43bbf",
+          "decide_us": 165.275625,
+          "end_bytes": 29407,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 77.77152734375001,
+          "tokens": 2537,
+          "us": 243.04715234374999
+        }
+      },
+      "order": [
+        "unprotected220",
+        "repair220",
+        "rival220",
+        "passive220",
+        "adaptive220",
+        "shadow",
+        "oldreturn220",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "cdb80630f745f6db4455024c0bb2610e7ac40afa464f59359d1b21572795dc1e",
+          "decide_us": 207.83478255208334,
+          "end_bytes": 30804,
+          "paid": 4,
+          "reads": 13,
+          "receive_us": 77.15920572916666,
+          "tokens": 4077,
+          "us": 284.99398828125
+        },
+        "adaptive220": {
+          "commands": "13547cc3c9bd2837ac6cc0833e37c965863caf85fa68691f84e283dfb93adbfd",
+          "decide_us": 230.96483984375,
+          "end_bytes": 32609,
+          "paid": 3,
+          "reads": 15,
+          "receive_us": 83.16990494791666,
+          "tokens": 5335,
+          "us": 314.13474479166666
+        },
+        "oldreturn220": {
+          "commands": "bbe6ff7dd30b67fbd0bef25e2c6b992eb4e5b3fe6d8604c8021dbfac82a5539e",
+          "decide_us": 195.70885286458335,
+          "end_bytes": 33012,
+          "paid": 5,
+          "reads": 23,
+          "receive_us": 71.03000651041667,
+          "tokens": 6067,
+          "us": 266.738859375
+        },
+        "passive220": {
+          "commands": "5a232b38457009112941cf815fc6ae5a18b01c8dda819fa363a88666cd8b7b8b",
+          "decide_us": 151.7555546875,
+          "end_bytes": 31150,
+          "paid": 3,
+          "reads": 20,
+          "receive_us": 61.24165234375,
+          "tokens": 5334,
+          "us": 212.99720703125
+        },
+        "repair220": {
+          "commands": "dfb252577add255141ffc76586e6aa244eb7c5fda4c169951bef7233381668c7",
+          "decide_us": 164.85511067708333,
+          "end_bytes": 31589,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 73.6770546875,
+          "tokens": 3769,
+          "us": 238.53216536458334
+        },
+        "rival220": {
+          "commands": "1d3a063304387dfe78cd9cea2fae566e8e4d7d26f1bf0a2e82e877bcaa7d6f8e",
+          "decide_us": 109.78165364583333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.05350000000001,
+          "tokens": 1882,
+          "us": 159.83515364583334
+        },
+        "shadow": {
+          "commands": "994ea847e88d6f36a66cfee81ccbbcc1b4af3794c83219e7aca8f570a3b68e69",
+          "decide_us": 256.5030325520833,
+          "end_bytes": 19659,
+          "paid": 4,
+          "reads": 921,
+          "receive_us": 46.90808203125,
+          "tokens": 11398,
+          "us": 303.41111458333336
+        },
+        "unprotected220": {
+          "commands": "6ed50563f0004468bebfd05796eaa51039a5031f019095ccdd01610f79e8ad25",
+          "decide_us": 219.0381640625,
+          "end_bytes": 32904,
+          "paid": 2,
+          "reads": 10,
+          "receive_us": 80.43653645833334,
+          "tokens": 5123,
+          "us": 299.4747005208333
+        }
+      },
+      "order": [
+        "adaptive220",
+        "rival220",
+        "repair220",
+        "adaptive219",
+        "unprotected220",
+        "passive220",
+        "oldreturn220",
+        "shadow"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "2220c4eaf9eec4b672f15247bb434cc480f1e5eef5ff826cdf3fd6d1b1c874ed",
+          "decide_us": 157.3479296875,
+          "end_bytes": 31538,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 72.65373697916667,
+          "tokens": 6267,
+          "us": 230.00166666666667
+        },
+        "adaptive220": {
+          "commands": "1cf62bf75eff53c68f6f788dc630ca595799beb50977e397cd085de12d480b15",
+          "decide_us": 179.97531901041668,
+          "end_bytes": 32259,
+          "paid": 2,
+          "reads": 3,
+          "receive_us": 80.93649088541666,
+          "tokens": 3556,
+          "us": 260.9118098958333
+        },
+        "oldreturn220": {
+          "commands": "28bf22b7035b6e639d78d16865d4c129752a557d9fcc84f21819af9aad33f54b",
+          "decide_us": 171.5873658854167,
+          "end_bytes": 32926,
+          "paid": 4,
+          "reads": 1,
+          "receive_us": 77.48621223958334,
+          "tokens": 4705,
+          "us": 249.073578125
+        },
+        "passive220": {
+          "commands": "b1cfd5c0ee91b6d6c1d2fb313db2bae1009d39bb3ee048981dffe302cd017d72",
+          "decide_us": 166.1048828125,
+          "end_bytes": 30676,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 78.99018619791667,
+          "tokens": 5443,
+          "us": 245.09506901041667
+        },
+        "repair220": {
+          "commands": "fd8f5883d7c956524da1fe14892acf207e9d4c5ab8d076076894762f4f09f937",
+          "decide_us": 156.6365703125,
+          "end_bytes": 32612,
+          "paid": 4,
+          "reads": 10,
+          "receive_us": 73.6615078125,
+          "tokens": 6372,
+          "us": 230.298078125
+        },
+        "rival220": {
+          "commands": "95856776ed2283a29ef1d4ad034ca2b12f8dd686ed682fc2fa5fd1a781ea6ec7",
+          "decide_us": 86.02833072916667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 48.588854166666664,
+          "tokens": 1148,
+          "us": 134.61718489583333
+        },
+        "shadow": {
+          "commands": "89c2fc1768e582ab726da07f18c8461af310ecf406e27fa86353a28ef35006be",
+          "decide_us": 330.1228216145833,
+          "end_bytes": 18885,
+          "paid": 1,
+          "reads": 1156,
+          "receive_us": 50.5224296875,
+          "tokens": 8573,
+          "us": 380.64525130208335
+        },
+        "unprotected220": {
+          "commands": "96397d8858568ec930def5aba8265748dedea13e6e85a3bd0a926a0007cb5888",
+          "decide_us": 183.39564583333333,
+          "end_bytes": 31967,
+          "paid": 2,
+          "reads": 2,
+          "receive_us": 67.04126822916668,
+          "tokens": 3344,
+          "us": 250.4369140625
+        }
+      },
+      "order": [
+        "oldreturn220",
+        "shadow",
+        "passive220",
+        "rival220",
+        "repair220",
+        "unprotected220",
+        "adaptive220",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "540effe7621e32cfc3bdb29980501ec9ad89716bc9f18d3f747f6025c25f3607",
+          "decide_us": 175.51936067708334,
+          "end_bytes": 31618,
+          "paid": 0,
+          "reads": 7,
+          "receive_us": 82.72341927083333,
+          "tokens": 4971,
+          "us": 258.24277994791663
+        },
+        "adaptive220": {
+          "commands": "8a7df3fea10eb7656008a63ddd71488925c876b0b920d8c226d00216d356a320",
+          "decide_us": 165.50179036458334,
+          "end_bytes": 32416,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 71.33210026041667,
+          "tokens": 4758,
+          "us": 236.833890625
+        },
+        "oldreturn220": {
+          "commands": "d5a951bb0703adcf35a5ca286e18909f5d015d5b890d99589d3fbe6b3235c38b",
+          "decide_us": 152.52075390625,
+          "end_bytes": 33220,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 62.372290364583336,
+          "tokens": 4963,
+          "us": 214.89304427083334
+        },
+        "passive220": {
+          "commands": "405bdac91a23156acf2215968c7fcadbc84cd3dacb2c84282b5b4cc642e369af",
+          "decide_us": 149.37752994791666,
+          "end_bytes": 29760,
+          "paid": 3,
+          "reads": 5,
+          "receive_us": 69.590328125,
+          "tokens": 3699,
+          "us": 218.96785807291667
+        },
+        "repair220": {
+          "commands": "8c4bbc24a756d9c5aaaaab0af2e50246aa835375e7a12683a413bad6a896d549",
+          "decide_us": 132.65114322916665,
+          "end_bytes": 31555,
+          "paid": 1,
+          "reads": 11,
+          "receive_us": 64.73941927083334,
+          "tokens": 4437,
+          "us": 197.3905625
+        },
+        "rival220": {
+          "commands": "9b469bc0215fa7dd335fe3c8f636cffa764d804ddd4a5f7bc8014212512a1b27",
+          "decide_us": 106.60972395833333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 58.86235807291666,
+          "tokens": 635,
+          "us": 165.47208203124998
+        },
+        "shadow": {
+          "commands": "6ab38e6c48da4ff39cf404364af93de19aa3da5f4ac15c244d59d1f6bc5bc646",
+          "decide_us": 394.8434765625,
+          "end_bytes": 19168,
+          "paid": 4,
+          "reads": 1144,
+          "receive_us": 60.88391536458334,
+          "tokens": 8881,
+          "us": 455.7273919270833
+        },
+        "unprotected220": {
+          "commands": "4ec132ba2cd477493bc63a016fe2cc87e4b778e97561c66e40a615b18dfbc4c8",
+          "decide_us": 167.55904817708333,
+          "end_bytes": 32757,
+          "paid": 2,
+          "reads": 1,
+          "receive_us": 76.20063802083332,
+          "tokens": 4329,
+          "us": 243.7596861979167
+        }
+      },
+      "order": [
+        "repair220",
+        "adaptive219",
+        "shadow",
+        "rival220",
+        "adaptive220",
+        "unprotected220",
+        "passive220",
+        "oldreturn220"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "4c560e1a17860a0144b98c855d143267ae5d9611e59f22276a68d8d85d5cf111",
+          "decide_us": 169.91293229166666,
+          "end_bytes": 32136,
+          "paid": 2,
+          "reads": 33,
+          "receive_us": 70.38730859375,
+          "tokens": 6980,
+          "us": 240.30024088541666
+        },
+        "adaptive220": {
+          "commands": "01ceb4bb2564386f1db09c8a2b536e2cdb47d007233c72d920e69d645d625ebc",
+          "decide_us": 171.40822916666664,
+          "end_bytes": 33244,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 67.441109375,
+          "tokens": 8335,
+          "us": 238.84933854166664
+        },
+        "oldreturn220": {
+          "commands": "cdd70fbc263f4729c7f3ebe01c4682f8de2dc9d4dea2b8a2a72c3947619d5b3c",
+          "decide_us": 156.72142447916667,
+          "end_bytes": 33619,
+          "paid": 1,
+          "reads": 5,
+          "receive_us": 65.46030989583333,
+          "tokens": 7408,
+          "us": 222.181734375
+        },
+        "passive220": {
+          "commands": "00047759efe5721c343a3e99b075a4a5b39e82ae3bce173c2613ef6a7b8f001b",
+          "decide_us": 158.14433984375,
+          "end_bytes": 31418,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 65.980125,
+          "tokens": 8024,
+          "us": 224.12446484375002
+        },
+        "repair220": {
+          "commands": "87133583f86a2ce8e02ebef0195179ccdea01b7221197c0bfca027d94cde863e",
+          "decide_us": 181.83453385416666,
+          "end_bytes": 33423,
+          "paid": 1,
+          "reads": 29,
+          "receive_us": 79.56627864583334,
+          "tokens": 7593,
+          "us": 261.4008125
+        },
+        "rival220": {
+          "commands": "db79b49f9a49fc2c4b3e00cc2e3c0a7ad167eb81996183cd05cc976b678d9c28",
+          "decide_us": 106.69671093749999,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 56.10108072916666,
+          "tokens": 2112,
+          "us": 162.79779166666665
+        },
+        "shadow": {
+          "commands": "016bff24a5a5eef8c74af722ec6d772322d2da834b28f350f5647a06e47292e9",
+          "decide_us": 247.64495833333334,
+          "end_bytes": 18577,
+          "paid": 0,
+          "reads": 820,
+          "receive_us": 50.06527473958334,
+          "tokens": 11322,
+          "us": 297.71023307291665
+        },
+        "unprotected220": {
+          "commands": "bbddc88d0e4a9bd0eed2a46c91a13676a96185c683d7b2c4dcaf46a39f237b91",
+          "decide_us": 210.18127734375,
+          "end_bytes": 33610,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 82.31594140624999,
+          "tokens": 6755,
+          "us": 292.49721875
+        }
+      },
+      "order": [
+        "unprotected220",
+        "shadow",
+        "adaptive219",
+        "passive220",
+        "rival220",
+        "adaptive220",
+        "repair220",
+        "oldreturn220"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2204702
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "a0341889b35b334d39d29c1e07c27a0443aec1717c95cd9241daf0366f760a75",
+          "decide_us": 103.17316927083334,
+          "end_bytes": 29135,
+          "paid": 1,
+          "reads": 8,
+          "receive_us": 54.75655598958334,
+          "tokens": 4438,
+          "us": 157.92972526041666
+        },
+        "adaptive220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 128.57802734375,
+          "end_bytes": 30402,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 62.29223828125,
+          "tokens": 4015,
+          "us": 190.870265625
+        },
+        "oldreturn220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 139.3641171875,
+          "end_bytes": 30398,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 68.2180625,
+          "tokens": 4015,
+          "us": 207.5821796875
+        },
+        "passive220": {
+          "commands": "a097abb10e646093beb03672fcd34537b2c9e40f0c64e105f0226f0dbe9e070e",
+          "decide_us": 144.65270572916668,
+          "end_bytes": 30403,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 69.71885807291666,
+          "tokens": 4015,
+          "us": 214.37156380208333
+        },
+        "repair220": {
+          "commands": "c35d84bf0224b7c6ec2c9f537e65992b1a36bee2d560f95af7aceb97a44bba72",
+          "decide_us": 130.31664192708334,
+          "end_bytes": 29139,
+          "paid": 1,
+          "reads": 6,
+          "receive_us": 70.27918359375,
+          "tokens": 3800,
+          "us": 200.59582552083336
+        },
+        "rival220": {
+          "commands": "3cdfe315938065daa1a77f0be9d42df80f1929d66d45e8f91875cdfbfeec6232",
+          "decide_us": 77.62320833333334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 40.5006640625,
+          "tokens": 849,
+          "us": 118.12387239583335
+        },
+        "shadow": {
+          "commands": "0664d8f37dd1bca707d6b49cd46304efbab8c8f53aec20ef595223d8b581cbd2",
+          "decide_us": 432.24078125,
+          "end_bytes": 18687,
+          "paid": 0,
+          "reads": 1589,
+          "receive_us": 51.238964843750004,
+          "tokens": 8986,
+          "us": 483.47974609375
+        },
+        "unprotected220": {
+          "commands": "ac036e048ca415d45ad21e10eea4678480642aa274fa65583df16ecc2d5dac6c",
+          "decide_us": 121.82204166666666,
+          "end_bytes": 30309,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 63.51279947916667,
+          "tokens": 3270,
+          "us": 185.33484114583334
+        }
+      },
+      "order": [
+        "unprotected220",
+        "oldreturn220",
+        "rival220",
+        "shadow",
+        "repair220",
+        "adaptive219",
+        "passive220",
+        "adaptive220"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "4656b77fc099a698a9d749a92c9fed65c491c4c59b2336cef80d49a8aca7c936",
+          "decide_us": 160.17082161458333,
+          "end_bytes": 30586,
+          "paid": 2,
+          "reads": 21,
+          "receive_us": 64.43458333333334,
+          "tokens": 6263,
+          "us": 224.60540494791667
+        },
+        "adaptive220": {
+          "commands": "83ce50dae46604aa96aeafddb0e44d56465d73a2439a1283f8c07624ba4449d3",
+          "decide_us": 203.51927864583334,
+          "end_bytes": 32710,
+          "paid": 5,
+          "reads": 17,
+          "receive_us": 70.45550651041667,
+          "tokens": 5856,
+          "us": 273.97478515625
+        },
+        "oldreturn220": {
+          "commands": "9e8d13588477088a299e0af2d860ae87c1e0a5374fc56351e7cfbf45f4601703",
+          "decide_us": 204.74574869791664,
+          "end_bytes": 33653,
+          "paid": 5,
+          "reads": 21,
+          "receive_us": 76.35855729166667,
+          "tokens": 7002,
+          "us": 281.10430598958334
+        },
+        "passive220": {
+          "commands": "25f6817c3b36d7b7ffd2e136333f0db24ad5f670ca8788caa962c615179caefb",
+          "decide_us": 139.66425390625,
+          "end_bytes": 31413,
+          "paid": 4,
+          "reads": 10,
+          "receive_us": 59.382593750000005,
+          "tokens": 5228,
+          "us": 199.04684765624998
+        },
+        "repair220": {
+          "commands": "7a652b58bf44ba356d0087f1edd7978f5541fd4e72081eb5eb767cedd204212c",
+          "decide_us": 156.50516927083333,
+          "end_bytes": 32058,
+          "paid": 2,
+          "reads": 30,
+          "receive_us": 60.834807291666664,
+          "tokens": 6473,
+          "us": 217.33997656250003
+        },
+        "rival220": {
+          "commands": "7e74f2ea07f5c7ca2de5310576ad513d1ff45ae653cc6418450369d68308af06",
+          "decide_us": 127.70747395833332,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 57.5257109375,
+          "tokens": 2716,
+          "us": 185.23318489583335
+        },
+        "shadow": {
+          "commands": "37da1aa9c108702d677c60efd3bc1f22408782a416ddf379370bfa387c08c6cb",
+          "decide_us": 238.278328125,
+          "end_bytes": 18653,
+          "paid": 2,
+          "reads": 796,
+          "receive_us": 48.209699218749996,
+          "tokens": 9400,
+          "us": 286.48802734375
+        },
+        "unprotected220": {
+          "commands": "3e8df12432ca79af75f34b1d878eaba4d561745b9f46acf81074770511331a39",
+          "decide_us": 185.9213919270833,
+          "end_bytes": 33688,
+          "paid": 4,
+          "reads": 12,
+          "receive_us": 66.35551302083333,
+          "tokens": 6686,
+          "us": 252.27690494791668
+        }
+      },
+      "order": [
+        "adaptive220",
+        "oldreturn220",
+        "repair220",
+        "unprotected220",
+        "rival220",
+        "passive220",
+        "adaptive219",
+        "shadow"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "a5dd4b3d6ae1c0a8f323cbe57cf6875850d746c44bd8e7e3fdfcb8f08e945182",
+          "decide_us": 171.12982552083335,
+          "end_bytes": 32118,
+          "paid": 2,
+          "reads": 22,
+          "receive_us": 79.32237500000001,
+          "tokens": 4810,
+          "us": 250.45220052083334
+        },
+        "adaptive220": {
+          "commands": "e993c4f201b8afac6429a8e81d6c7d95b18a31a2bdbd8de4b40e139fbb459153",
+          "decide_us": 189.95837109375,
+          "end_bytes": 33455,
+          "paid": 0,
+          "reads": 9,
+          "receive_us": 89.725703125,
+          "tokens": 5116,
+          "us": 279.68407421875
+        },
+        "oldreturn220": {
+          "commands": "5e3818c5a655119e708f427fc3a41909f5ea72a721aa641e2954defc58180cfb",
+          "decide_us": 168.62029947916668,
+          "end_bytes": 32978,
+          "paid": 5,
+          "reads": 6,
+          "receive_us": 76.67514713541667,
+          "tokens": 5433,
+          "us": 245.2954466145833
+        },
+        "passive220": {
+          "commands": "a3e9bc201ab1db2c5621919cfca8d9a6a16a50e51a4512ea8d93b282d707f6b1",
+          "decide_us": 169.34907552083334,
+          "end_bytes": 31428,
+          "paid": 2,
+          "reads": 3,
+          "receive_us": 91.37734895833334,
+          "tokens": 5639,
+          "us": 260.72642447916667
+        },
+        "repair220": {
+          "commands": "173a96ee6bf8cdce31d6ba0061134740a79d8d5d727986a6a543bfe5419bf400",
+          "decide_us": 163.82529427083333,
+          "end_bytes": 34034,
+          "paid": 1,
+          "reads": 26,
+          "receive_us": 72.79165234375,
+          "tokens": 5335,
+          "us": 236.61694661458333
+        },
+        "rival220": {
+          "commands": "fc145cf1fca1c95089a5af47c2eba399db89622e4a2ea2beea0843f1e3c77d2b",
+          "decide_us": 73.93016666666666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.194815104166665,
+          "tokens": 1148,
+          "us": 116.12498177083334
+        },
+        "shadow": {
+          "commands": "fcc5b0fea0cc31f230199a2b2c2652865b0b5d5636f66061eda148696c6e41d9",
+          "decide_us": 323.2611901041667,
+          "end_bytes": 19626,
+          "paid": 1,
+          "reads": 1218,
+          "receive_us": 48.62419270833333,
+          "tokens": 10238,
+          "us": 371.8853828125
+        },
+        "unprotected220": {
+          "commands": "63493f7897109914730909178e21d9f741ff4535658b47d628147b27bbc7837e",
+          "decide_us": 215.13131640625,
+          "end_bytes": 33639,
+          "paid": 0,
+          "reads": 3,
+          "receive_us": 90.87487499999999,
+          "tokens": 4806,
+          "us": 306.00619140625
+        }
+      },
+      "order": [
+        "repair220",
+        "adaptive219",
+        "adaptive220",
+        "rival220",
+        "shadow",
+        "oldreturn220",
+        "passive220",
+        "unprotected220"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "597466c2b4e6118dea8753269b8e77d313adc440e7f6bd71d6020a9967685e6e",
+          "decide_us": 158.24530078125,
+          "end_bytes": 30961,
+          "paid": 0,
+          "reads": 14,
+          "receive_us": 77.83554296875,
+          "tokens": 5274,
+          "us": 236.08084374999999
+        },
+        "adaptive220": {
+          "commands": "3b12542b91b244e87242544d502db772b689f006539f82e9661a5440e579b04c",
+          "decide_us": 205.19238151041668,
+          "end_bytes": 32727,
+          "paid": 2,
+          "reads": 2,
+          "receive_us": 93.78193098958333,
+          "tokens": 6559,
+          "us": 298.9743125
+        },
+        "oldreturn220": {
+          "commands": "367e7936dc238356f8c5c083c3e85e9bee784b09b1f988f513794caed1619ecc",
+          "decide_us": 166.78955729166668,
+          "end_bytes": 32806,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 75.15022395833334,
+          "tokens": 5171,
+          "us": 241.93978125
+        },
+        "passive220": {
+          "commands": "5d8e83928050b89ad5a39e17011d37198c8ed6c98138d001b5319f1c22acc84c",
+          "decide_us": 180.29130729166664,
+          "end_bytes": 30697,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 93.22486197916668,
+          "tokens": 4965,
+          "us": 273.51616927083336
+        },
+        "repair220": {
+          "commands": "6cbcb7db3ddfdf9f0fbf227db8d17eb1624180114ffd091193b66ccf1f1c85fd",
+          "decide_us": 179.37239192708333,
+          "end_bytes": 31973,
+          "paid": 2,
+          "reads": 14,
+          "receive_us": 94.47134765624999,
+          "tokens": 6131,
+          "us": 273.84373958333333
+        },
+        "rival220": {
+          "commands": "0cfde9d9e79f7346cd660376987d4514f04ce4844c489b843d4e14bd01b7e60c",
+          "decide_us": 106.30784244791666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 58.856208333333335,
+          "tokens": 1269,
+          "us": 165.16405078124998
+        },
+        "shadow": {
+          "commands": "57e602a18543fb82e4bb7d8c1fac75aa73f544c74e22741c65a55f208261fc71",
+          "decide_us": 408.45662500000003,
+          "end_bytes": 19326,
+          "paid": 0,
+          "reads": 1315,
+          "receive_us": 58.06493229166667,
+          "tokens": 11099,
+          "us": 466.5215572916666
+        },
+        "unprotected220": {
+          "commands": "1ae5dc1c1c20cee219a0c58db666c4c49be88452fcbd0e52be40f66a0211fbce",
+          "decide_us": 188.61677604166667,
+          "end_bytes": 33607,
+          "paid": 1,
+          "reads": 1,
+          "receive_us": 88.14799869791666,
+          "tokens": 4649,
+          "us": 276.76477473958334
+        }
+      },
+      "order": [
+        "adaptive220",
+        "rival220",
+        "unprotected220",
+        "repair220",
+        "shadow",
+        "passive220",
+        "oldreturn220",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2204703
+    },
+    {
+      "arms": {
+        "adaptive219": {
+          "commands": "0c7465579f0d85b5f76bc46e7a53c4c4b40b76a6fa5100b8084917d2c7c0c6a7",
+          "decide_us": 192.18918880208332,
+          "end_bytes": 31731,
+          "paid": 2,
+          "reads": 12,
+          "receive_us": 83.5786328125,
+          "tokens": 6140,
+          "us": 275.76782161458334
+        },
+        "adaptive220": {
+          "commands": "86a84a0c20e87f51ce6f68caf0f455f31c04338b912efe9328ae4394052eef33",
+          "decide_us": 248.41018359375002,
+          "end_bytes": 34480,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 95.47862109375001,
+          "tokens": 5283,
+          "us": 343.8888046875
+        },
+        "oldreturn220": {
+          "commands": "edb3cf2ce7af91e1cf6a6f74526bc8b608f241163a1c29903761fd5cfbdfdfd1",
+          "decide_us": 220.22739713541668,
+          "end_bytes": 34152,
+          "paid": 1,
+          "reads": 5,
+          "receive_us": 88.17700130208334,
+          "tokens": 5713,
+          "us": 308.4043984375
+        },
+        "passive220": {
+          "commands": "983bba92fa9658b3376af1fae14ccbef7ef9d8c5d947659820168844605c18a0",
+          "decide_us": 164.33210156250001,
+          "end_bytes": 31264,
+          "paid": 0,
+          "reads": 7,
+          "receive_us": 93.38804427083333,
+          "tokens": 5176,
+          "us": 257.72014583333333
+        },
+        "repair220": {
+          "commands": "48ea774956db5a33132c6dcf128cb2dcd8a61b052b00e5e74b58cb448574e9ee",
+          "decide_us": 188.64205989583334,
+          "end_bytes": 33752,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 83.73823697916667,
+          "tokens": 6024,
+          "us": 272.380296875
+        },
+        "rival220": {
+          "commands": "02aadc82fc9175ea37e400153ba43a093d69fbef70b5b93ccfcc983e90b109d5",
+          "decide_us": 109.8893828125,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 56.9698203125,
+          "tokens": 1585,
+          "us": 166.859203125
+        },
+        "shadow": {
+          "commands": "ed3a9f53afdc68127222bf1cfa2347e2aa5b64631022ed6755cd5c20566b1d4a",
+          "decide_us": 275.267390625,
+          "end_bytes": 18290,
+          "paid": 2,
+          "reads": 789,
+          "receive_us": 53.72302864583333,
+          "tokens": 10572,
+          "us": 328.99041927083334
+        },
+        "unprotected220": {
+          "commands": "d7e877303b8df7c676f55e0c0e79ca8ff912658767b7dbb2da3bf7138443e15e",
+          "decide_us": 213.30571093749998,
+          "end_bytes": 33469,
+          "paid": 1,
+          "reads": 3,
+          "receive_us": 85.76083723958334,
+          "tokens": 6244,
+          "us": 299.06654817708335
+        }
+      },
+      "order": [
+        "passive220",
+        "adaptive219",
+        "adaptive220",
+        "unprotected220",
+        "repair220",
+        "rival220",
+        "oldreturn220",
+        "shadow"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2204703
+    }
+  ],
+  "steps": 184320,
+  "summary": {
+    "adaptive219": {
+      "decide_us": 155.006,
+      "end_bytes": 30739.0,
+      "paid": 1.6666666666666667,
+      "reads": 13.2,
+      "receive_us": 71.24922330729166,
+      "tokens": 5104.866666666667,
+      "us": 224.540515625
+    },
+    "adaptive220": {
+      "decide_us": 176.65422916666665,
+      "end_bytes": 32609.0,
+      "paid": 1.9333333333333333,
+      "reads": 6.333333333333333,
+      "receive_us": 74.52007161458334,
+      "tokens": 5145.2,
+      "us": 250.02071223958333
+    },
+    "oldreturn220": {
+      "decide_us": 162.89253645833332,
+      "end_bytes": 32926.0,
+      "paid": 2.466666666666667,
+      "reads": 7.066666666666666,
+      "receive_us": 71.01720247395833,
+      "tokens": 5398.666666666667,
+      "us": 233.014787109375
+    },
+    "passive220": {
+      "decide_us": 145.17315299479168,
+      "end_bytes": 30676.0,
+      "paid": 2.0,
+      "reads": 6.066666666666666,
+      "receive_us": 65.964240234375,
+      "tokens": 5012.866666666667,
+      "us": 212.51726302083335
+    },
+    "repair220": {
+      "decide_us": 156.29390429687498,
+      "end_bytes": 31589.0,
+      "paid": 1.6,
+      "reads": 13.866666666666667,
+      "receive_us": 73.02907291666668,
+      "tokens": 5103.066666666667,
+      "us": 228.08679557291666
+    },
+    "rival220": {
+      "decide_us": 89.91134374999999,
+      "paid": 0.0,
+      "reads": 0.0,
+      "receive_us": 46.95975846354166,
+      "tokens": 1463.8,
+      "us": 136.210841796875
+    },
+    "shadow": {
+      "decide_us": 302.70544531250005,
+      "end_bytes": 18663.0,
+      "paid": 1.4666666666666666,
+      "reads": 1142.1333333333334,
+      "receive_us": 48.717089192708336,
+      "tokens": 9847.533333333333,
+      "us": 353.60940559895835
+    },
+    "unprotected220": {
+      "decide_us": 179.95245638020833,
+      "end_bytes": 32711.0,
+      "paid": 1.4666666666666666,
+      "reads": 3.2666666666666666,
+      "receive_us": 76.32872981770834,
+      "tokens": 4913.733333333334,
+      "us": 251.35690950520834
+    }
+  }
+}

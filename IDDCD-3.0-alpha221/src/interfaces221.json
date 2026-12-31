@@ -1,0 +1,57 @@
+{
+  "study": "a0c3992ae8b255e2d0c5e9e161a39ef6bf56634116b9a16069dbf3642a8cdbb8",
+  "scene": "wide48",
+  "seed": 32100068,
+  "stream": 88244,
+  "real_inference": false,
+  "results": [
+    {
+      "option": "1.5b",
+      "precomputed_texts": 31,
+      "steps": 376,
+      "table_reads": 17,
+      "recorded_tokens": 1791,
+      "visited_with_intake": 18,
+      "objects": [
+        "EvidencePort213",
+        "World213",
+        "Competition214"
+      ],
+      "restored_at": 376,
+      "matched_additional": 32,
+      "recreated_world_and_pool": true
+    },
+    {
+      "option": "0.5b",
+      "precomputed_texts": 31,
+      "steps": 376,
+      "table_reads": 12,
+      "recorded_tokens": 1277,
+      "visited_with_intake": 16,
+      "objects": [
+        "EvidencePort213",
+        "World213",
+        "Competition214"
+      ],
+      "restored_at": 376,
+      "matched_additional": 32,
+      "recreated_world_and_pool": true
+    },
+    {
+      "option": "rules",
+      "precomputed_texts": 0,
+      "steps": 376,
+      "table_reads": 0,
+      "recorded_tokens": 0,
+      "visited_with_intake": 16,
+      "objects": [
+        "EvidencePort213",
+        "World213",
+        "Competition214"
+      ],
+      "restored_at": 376,
+      "matched_additional": 32,
+      "recreated_world_and_pool": true
+    }
+  ]
+}

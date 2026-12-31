@@ -1,0 +1,136 @@
+{
+  "frozen": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+  "plan": "21ab1d29f9f29cebe40356a492d0bf489fbff65787b9e084cf1da8f2226cc773",
+  "resamples": 100000,
+  "stages": {
+    "matrix": {
+      "all_gates_met": false,
+      "families": {
+        "contrasts": {
+          "eligible": null,
+          "passed": 0,
+          "size": 24,
+          "tested": 0
+        },
+        "inside": {
+          "eligible": false,
+          "passed": 49,
+          "size": 55,
+          "tested": 55
+        },
+        "outside": {
+          "eligible": true,
+          "passed": 40,
+          "size": 40,
+          "tested": 40
+        },
+        "scene_D": {
+          "eligible": true,
+          "passed": 44,
+          "size": 44,
+          "tested": 44
+        },
+        "scene_S": {
+          "eligible": true,
+          "passed": 44,
+          "size": 44,
+          "tested": 44
+        },
+        "scene_Y": {
+          "eligible": true,
+          "passed": 44,
+          "size": 44,
+          "tested": 44
+        }
+      },
+      "intervals": 251,
+      "nominal_rational_boundary_differences": [],
+      "seed_sha256": "18a598b728c5d01b6ef54611b32ae27664d8f690375876d2ed93a6910cdcab97",
+      "seeds": 128,
+      "subject_actions": 281600000,
+      "subjects": 28160,
+      "summary_sha256": "958775df7cb74a9afcc500f0bd91145790f3dbf6857163c65788ff2ef97e1107",
+      "verified": true
+    },
+    "retention": {
+      "all_gates_met": true,
+      "families": {
+        "retention": {
+          "eligible": true,
+          "passed": 60,
+          "size": 60,
+          "tested": 60
+        }
+      },
+      "intervals": 60,
+      "nominal_rational_boundary_differences": [],
+      "seed_sha256": "e1ddfd85a81d5a067ecad514c8e0a83cb0e1046ab5e5c513d572267ada0000f5",
+      "seeds": 128,
+      "subject_actions": 83200000,
+      "subjects": 8320,
+      "summary_sha256": "65efdf31e57ebc3722a60fccb0a2a43252fa0382c565aa9c5b31c9d7b39b1dcc",
+      "verified": true
+    },
+    "sustained": {
+      "all_gates_met": true,
+      "families": {
+        "long_C": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_D": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_D9": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_L": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_S": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_S9": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_Y": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        },
+        "long_trend": {
+          "eligible": true,
+          "passed": 18,
+          "size": 18,
+          "tested": 18
+        }
+      },
+      "intervals": 144,
+      "nominal_rational_boundary_differences": [],
+      "seed_sha256": "8df98c5886989caca3cb24aeb9df9ab751b9f27989cf5c9192f1eb925ae90ac9",
+      "seeds": 32,
+      "subject_actions": 67200000,
+      "subjects": 672,
+      "summary_sha256": "a04612e8e6fa97cba49905a76454ac768daf92febd63e06c2821c71adf5985e5",
+      "verified": true
+    }
+  }
+}

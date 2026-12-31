@@ -1,0 +1,35 @@
+{
+  "benchmark": "cd68f00f9f7c3c76901b69207e0e64ab21fb866b99abb9fb5576c9adcb07a310",
+  "evidence": "3b39a766e1facde8ee9c55c030ff6e2a7640e8f9582f1a8295bb088d52f4c697",
+  "groups": {
+    "matrix": {
+      "actions": {
+        "cache": 44200000,
+        "original": 237400000
+      },
+      "shards": {
+        "cache": 221,
+        "original": 1187
+      }
+    },
+    "retention": {
+      "actions": {
+        "cache": 83200000
+      },
+      "shards": {
+        "cache": 640
+      }
+    },
+    "sustained": {
+      "actions": {
+        "cache": 67200000
+      },
+      "shards": {
+        "cache": 96
+      }
+    }
+  },
+  "official": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+  "schedule": "6a165898cd112b09a09d12ac5a87ff16944a841a6c133541af41ab4891f6a70d",
+  "total": 432000000
+}

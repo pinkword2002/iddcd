@@ -1,0 +1,82 @@
+{
+  "groups": {
+    "extended": {
+      "adjustments": {},
+      "checked": 24,
+      "raw": "ef3ae6ff72ec5a8a48b4ec079b9e0b34e2a4613c4198db02dad6b9891a3049e0"
+    },
+    "longrun": {
+      "adjustments": {
+        "main/noforecast220/cap": {
+          "as_saved": [
+            57,
+            0,
+            71
+          ],
+          "exact": [
+            57,
+            1,
+            70
+          ]
+        },
+        "need/unprotected220/j4": {
+          "as_saved": [
+            81,
+            0,
+            47
+          ],
+          "exact": [
+            80,
+            1,
+            47
+          ]
+        }
+      },
+      "checked": 103,
+      "raw": "637f23c5de0caf5d9f59b83ec90da36fa3c948214afa2e90d11f90ac91626de2"
+    },
+    "main": {
+      "adjustments": {
+        "factor/map/severe": {
+          "as_saved": [
+            120,
+            0,
+            8
+          ],
+          "exact": [
+            119,
+            1,
+            8
+          ]
+        }
+      },
+      "checked": 103,
+      "raw": "384a7b6299b349cd8bd0f4850d0d3e9803ea8ddcbfdeaca0248da66e551c945c"
+    }
+  },
+  "maps": {
+    "counts": {
+      "builtin_equals_fsum": 1024,
+      "different_order": 979,
+      "exact_sequential": 1024,
+      "past_old_tolerance": 18
+    },
+    "raw": "590f16357b234d9b8dbe6bfd580939ea9470ba1386c199517a7f6d3e84b4edb6",
+    "worst": {
+      "builtin": 949.7154516899938,
+      "error": 3.637978807091713e-12,
+      "fsum": 949.7154516899938,
+      "map": "swap_shared",
+      "mode": "oldmap220",
+      "per_step": 1.7763568394002505e-15,
+      "recorded": 949.7154516899974,
+      "scene": "patch",
+      "seed": 2205036
+    }
+  },
+  "order": [
+    "lower",
+    "equal",
+    "higher"
+  ]
+}
