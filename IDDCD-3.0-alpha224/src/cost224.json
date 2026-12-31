@@ -1,0 +1,1034 @@
+{
+  "design": "d61237cb40584169e8df1cf0502eac884e45f3e4b013f9c95b99807d10729da4",
+  "machine": "x86_64",
+  "median": {
+    "adaptive222": {
+      "abstained": 0,
+      "full": 0,
+      "labels": 40529,
+      "offers": 0,
+      "post_calls": 308,
+      "post_fees": 32555,
+      "post_us": 682.4789642269736,
+      "pre_us": 449.602251953125,
+      "preview": 0,
+      "ratio_of_224_to_arm": 1.411327920809395,
+      "state_bytes": 49421.0,
+      "total_us": 574.2627939732142
+    },
+    "adaptive223": {
+      "abstained": 0,
+      "full": 0,
+      "labels": 40529,
+      "offers": 0,
+      "post_calls": 300,
+      "post_fees": 31669,
+      "post_us": 731.2670768914473,
+      "pre_us": 463.8603525390625,
+      "preview": 0,
+      "ratio_of_224_to_arm": 1.4462087517637756,
+      "state_bytes": 58099.0,
+      "total_us": 619.5284058035714
+    },
+    "adaptive224": {
+      "abstained": 349,
+      "full": 186,
+      "labels": 40529,
+      "offers": 514,
+      "post_calls": 319,
+      "post_fees": 33644,
+      "post_us": 1004.18690625,
+      "pre_us": 506.14351953125,
+      "preview": 4393,
+      "ratio_of_224_to_arm": 1.0,
+      "state_bytes": 65828.0,
+      "total_us": 780.8802627232143
+    },
+    "native222": {
+      "abstained": 0,
+      "full": 0,
+      "labels": 0,
+      "offers": 0,
+      "post_calls": 324,
+      "post_fees": 34220,
+      "post_us": 582.1563281250001,
+      "pre_us": 403.9130756835938,
+      "preview": 0,
+      "ratio_of_224_to_arm": 1.722665925328254,
+      "state_bytes": 46910.5,
+      "total_us": 499.2132647321429
+    },
+    "rival224": {
+      "abstained": 0,
+      "full": 0,
+      "labels": 40529,
+      "offers": 0,
+      "post_calls": 338,
+      "post_fees": 35688,
+      "post_us": 703.7491768092106,
+      "pre_us": 423.2690576171875,
+      "preview": 0,
+      "ratio_of_224_to_arm": 1.4076738509594882,
+      "state_bytes": null,
+      "total_us": 569.0094908482142
+    }
+  },
+  "python": "3.12.14",
+  "rows": [
+    {
+      "abstained": 24,
+      "arm": "adaptive224",
+      "encoded": 65923,
+      "end": "1a98259e8dafce0f62471e77f5abfd8525f333bbe77024cd18c1d0bb3752bbb1",
+      "full": 21,
+      "labels": 4080,
+      "ns": [
+        593471026,
+        1152739246
+      ],
+      "offers": 58,
+      "post_calls": 25,
+      "post_fees": 2635,
+      "prefix": "3893e6870beb0f4040ae8e7c891c4ab809761780ffeefd22b0b7169529ee375d",
+      "preview": 460,
+      "scene": "pair",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 58404,
+      "end": "52cbf4850eb1e4aa1b5116bbd837b5284a04a0bd48d51805058e7340f2c5a66b",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        458071667,
+        685099364
+      ],
+      "offers": 0,
+      "post_calls": 36,
+      "post_fees": 3793,
+      "prefix": "3893e6870beb0f4040ae8e7c891c4ab809761780ffeefd22b0b7169529ee375d",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 49605,
+      "end": "5632854673bd37653273db00273a4ca1d328b72f364e3bd8c26f53f1082266bb",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        371574871,
+        815860366
+      ],
+      "offers": 0,
+      "post_calls": 32,
+      "post_fees": 3379,
+      "prefix": "3893e6870beb0f4040ae8e7c891c4ab809761780ffeefd22b0b7169529ee375d",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 47331,
+      "end": "caa8d740cdd54d4c09f0abb45e94a2e720a17ca449fcb7c913834f526c5213c8",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        398442034,
+        696221141
+      ],
+      "offers": 0,
+      "post_calls": 29,
+      "post_fees": 3053,
+      "prefix": "3893e6870beb0f4040ae8e7c891c4ab809761780ffeefd22b0b7169529ee375d",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "87b45f3e5930e6546a5fd28b5d3bf58c53b7400af574356394ad7c99d9a01646",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        366476409,
+        703047092
+      ],
+      "offers": 0,
+      "post_calls": 32,
+      "post_fees": 3386,
+      "prefix": "3893e6870beb0f4040ae8e7c891c4ab809761780ffeefd22b0b7169529ee375d",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400020
+    },
+    {
+      "abstained": 24,
+      "arm": "adaptive224",
+      "encoded": 66210,
+      "end": "9cbc297c692e833b9726ea4957dcd86de6d24f5e48b5f62ec50b57132f2e5770",
+      "full": 23,
+      "labels": 4080,
+      "ns": [
+        516146306,
+        1113076290
+      ],
+      "offers": 51,
+      "post_calls": 27,
+      "post_fees": 2847,
+      "prefix": "01be394dff780bfd12fe0cf2356ef18708c985cfc4a900221c3065660e07566a",
+      "preview": 406,
+      "scene": "relay",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 57205,
+      "end": "ff76b77d80b88ae5423c70b8e5a0ddaeaa7adda798b833caaa10330893b15727",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        461373991,
+        778060670
+      ],
+      "offers": 0,
+      "post_calls": 33,
+      "post_fees": 3476,
+      "prefix": "01be394dff780bfd12fe0cf2356ef18708c985cfc4a900221c3065660e07566a",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 50144,
+      "end": "305b68f3be944a0380d8004a6dde05d2b1d41187c546d62f4740f782297c3aaf",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        458328969,
+        719002317
+      ],
+      "offers": 0,
+      "post_calls": 25,
+      "post_fees": 2637,
+      "prefix": "01be394dff780bfd12fe0cf2356ef18708c985cfc4a900221c3065660e07566a",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46634,
+      "end": "5d418f7d94992fc0d3d79c355197abfae8baf27370904562e6b19ca2e2ac476b",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        370802140,
+        660321791
+      ],
+      "offers": 0,
+      "post_calls": 35,
+      "post_fees": 3699,
+      "prefix": "01be394dff780bfd12fe0cf2356ef18708c985cfc4a900221c3065660e07566a",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "4caf3aa54fd34e12a5572b422df412111f30f65ab928cb58fd7f7b5fab54b25d",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        427597481,
+        673676258
+      ],
+      "offers": 0,
+      "post_calls": 27,
+      "post_fees": 2848,
+      "prefix": "01be394dff780bfd12fe0cf2356ef18708c985cfc4a900221c3065660e07566a",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400020
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 57794,
+      "end": "1ec16c4aed2220c1e4976d67aad3dde11dd323d5918f7a3bd0382f51e6c3a9ba",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        439744607,
+        569549082
+      ],
+      "offers": 0,
+      "post_calls": 29,
+      "post_fees": 3060,
+      "prefix": "9fae7c7d6998f8f41c21ccca62e730c5f8ae4e6e5d30889fa80422332983707f",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 49846,
+      "end": "2fb8fd09028e3dcada0baf7aacb582cd510e6243ab3f44be287342823ddc7264",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        284526154,
+        780661106
+      ],
+      "offers": 0,
+      "post_calls": 25,
+      "post_fees": 2631,
+      "prefix": "9fae7c7d6998f8f41c21ccca62e730c5f8ae4e6e5d30889fa80422332983707f",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46900,
+      "end": "46a0bdb95b335da8ab2ca3f39398d5870775cc08250cf439b30d5b010079e960",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        359031468,
+        518672497
+      ],
+      "offers": 0,
+      "post_calls": 31,
+      "post_fees": 3260,
+      "prefix": "9fae7c7d6998f8f41c21ccca62e730c5f8ae4e6e5d30889fa80422332983707f",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "49c00e98d52166cba13d709c371e1e08070366e35aeb9c84a3c27099a6b6c761",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        388711475,
+        866790511
+      ],
+      "offers": 0,
+      "post_calls": 32,
+      "post_fees": 3382,
+      "prefix": "9fae7c7d6998f8f41c21ccca62e730c5f8ae4e6e5d30889fa80422332983707f",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400021
+    },
+    {
+      "abstained": 21,
+      "arm": "adaptive224",
+      "encoded": 66134,
+      "end": "d31471e23745e9c0bc51fc7f407aa5c24d31791767379e38c50a1814da6a04cc",
+      "full": 25,
+      "labels": 4047,
+      "ns": [
+        439971821,
+        1082553917
+      ],
+      "offers": 49,
+      "post_calls": 27,
+      "post_fees": 2842,
+      "prefix": "9fae7c7d6998f8f41c21ccca62e730c5f8ae4e6e5d30889fa80422332983707f",
+      "preview": 381,
+      "scene": "pair",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 58654,
+      "end": "b4dda06c7e4d83f842d294802cf7a285805da0505cbee8386f69980a8b56de20",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        476732095,
+        963668198
+      ],
+      "offers": 0,
+      "post_calls": 32,
+      "post_fees": 3382,
+      "prefix": "9386a40b54add8306681f17037bf0b1d0e1024d0ffd96a8c3d0442fa4c7cb44e",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 49150,
+      "end": "7c02886c2ca7ac253541b6a5f02f6330c82d6af725e90eaa56490d5e2cb22315",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        462456443,
+        823800216
+      ],
+      "offers": 0,
+      "post_calls": 39,
+      "post_fees": 4134,
+      "prefix": "9386a40b54add8306681f17037bf0b1d0e1024d0ffd96a8c3d0442fa4c7cb44e",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 47048,
+      "end": "4c01dc4af34be9ba9210b2abdd72150b229b62296f0f91cf6ae675d5f4a92c14",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        424557516,
+        709807455
+      ],
+      "offers": 0,
+      "post_calls": 31,
+      "post_fees": 3272,
+      "prefix": "9386a40b54add8306681f17037bf0b1d0e1024d0ffd96a8c3d0442fa4c7cb44e",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "1c1c868009e7007a13898fcd612bdebea6aae48e6a4a98f0a7323669cd48f850",
+      "full": 0,
+      "labels": 4047,
+      "ns": [
+        400149207,
+        817162821
+      ],
+      "offers": 0,
+      "post_calls": 33,
+      "post_fees": 3486,
+      "prefix": "9386a40b54add8306681f17037bf0b1d0e1024d0ffd96a8c3d0442fa4c7cb44e",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400021
+    },
+    {
+      "abstained": 53,
+      "arm": "adaptive224",
+      "encoded": 65866,
+      "end": "6d411e7966f343fe95d1d9816e9ee67f68d6f413e7de1a5422ea1fc1f5e8e110",
+      "full": 24,
+      "labels": 4047,
+      "ns": [
+        553745141,
+        1411594424
+      ],
+      "offers": 74,
+      "post_calls": 38,
+      "post_fees": 4015,
+      "prefix": "9386a40b54add8306681f17037bf0b1d0e1024d0ffd96a8c3d0442fa4c7cb44e",
+      "preview": 835,
+      "scene": "relay",
+      "world": 32400021
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 49033,
+      "end": "0632651c45ebf8ade8fc56f8f7652d154d0107957f0ed8567a3cd1e9c0a02227",
+      "full": 0,
+      "labels": 3973,
+      "ns": [
+        501811330,
+        914665245
+      ],
+      "offers": 0,
+      "post_calls": 26,
+      "post_fees": 2739,
+      "prefix": "ccd8c38a95a47e29a51c725f917be44cc14eb1bea6a407ebbc3ea0710d46ef32",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46809,
+      "end": "25214e1f6916e672af1b9567374549e37c1b532f56fb05a0482962e33b868dc5",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        397804965,
+        711176426
+      ],
+      "offers": 0,
+      "post_calls": 34,
+      "post_fees": 3597,
+      "prefix": "ccd8c38a95a47e29a51c725f917be44cc14eb1bea6a407ebbc3ea0710d46ef32",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "2e4821ae502dc6ca79e5a3bfd20660b7654fad4c68ec2597ee22bc28d9fc02c1",
+      "full": 0,
+      "labels": 3973,
+      "ns": [
+        419443919,
+        927497603
+      ],
+      "offers": 0,
+      "post_calls": 28,
+      "post_fees": 2956,
+      "prefix": "ccd8c38a95a47e29a51c725f917be44cc14eb1bea6a407ebbc3ea0710d46ef32",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400022
+    },
+    {
+      "abstained": 50,
+      "arm": "adaptive224",
+      "encoded": 64161,
+      "end": "c3d7af7e1eeae591542c06d344836f5e816eab11283b215ca296993cebd8634e",
+      "full": 24,
+      "labels": 3973,
+      "ns": [
+        462689995,
+        1289443310
+      ],
+      "offers": 70,
+      "post_calls": 31,
+      "post_fees": 3278,
+      "prefix": "ccd8c38a95a47e29a51c725f917be44cc14eb1bea6a407ebbc3ea0710d46ef32",
+      "preview": 649,
+      "scene": "pair",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 57641,
+      "end": "40fce4be758580cffdf81388a94441f3ff89e3558d9535fdebddace0def1d612",
+      "full": 0,
+      "labels": 3973,
+      "ns": [
+        473253907,
+        816042516
+      ],
+      "offers": 0,
+      "post_calls": 27,
+      "post_fees": 2853,
+      "prefix": "ccd8c38a95a47e29a51c725f917be44cc14eb1bea6a407ebbc3ea0710d46ef32",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 49237,
+      "end": "a4de25b1bae7ecc7da806730d3100dce34ed8e89ced2a36cc191a53af90a61c8",
+      "full": 0,
+      "labels": 3996,
+      "ns": [
+        375771259,
+        766210751
+      ],
+      "offers": 0,
+      "post_calls": 24,
+      "post_fees": 2544,
+      "prefix": "751d34ee94e7a941ca3f0dba1b778bf483a27622ad5c5b1c6ed977ed8702aca6",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46619,
+      "end": "b7b90aeb338f1405c874f132e6ae91f9a2c002a0f8aee9b667854d54b3db1c68",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        434322816,
+        693171219
+      ],
+      "offers": 0,
+      "post_calls": 34,
+      "post_fees": 3597,
+      "prefix": "751d34ee94e7a941ca3f0dba1b778bf483a27622ad5c5b1c6ed977ed8702aca6",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "473d3c64d3c191651336f60bc19bcdd1642ab3506d19b3d787257c615c06180c",
+      "full": 0,
+      "labels": 3996,
+      "ns": [
+        448933046,
+        844727487
+      ],
+      "offers": 0,
+      "post_calls": 36,
+      "post_fees": 3803,
+      "prefix": "751d34ee94e7a941ca3f0dba1b778bf483a27622ad5c5b1c6ed977ed8702aca6",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400022
+    },
+    {
+      "abstained": 15,
+      "arm": "adaptive224",
+      "encoded": 65790,
+      "end": "392f428e1c3efe2dc896cf0c0c3b6cb08f9209cc44109f7685509bd48e91a0bd",
+      "full": 10,
+      "labels": 3996,
+      "ns": [
+        449472234,
+        1010624376
+      ],
+      "offers": 26,
+      "post_calls": 32,
+      "post_fees": 3377,
+      "prefix": "751d34ee94e7a941ca3f0dba1b778bf483a27622ad5c5b1c6ed977ed8702aca6",
+      "preview": 225,
+      "scene": "relay",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 58926,
+      "end": "fc9f8ad67f7dadd2a6c226ae7f6a0684c49cc30084858d78f667d2a6222b120e",
+      "full": 0,
+      "labels": 3996,
+      "ns": [
+        513367493,
+        926458755
+      ],
+      "offers": 0,
+      "post_calls": 33,
+      "post_fees": 3483,
+      "prefix": "751d34ee94e7a941ca3f0dba1b778bf483a27622ad5c5b1c6ed977ed8702aca6",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400022
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46342,
+      "end": "0f32cc55958b67712de462c3a8dee818e0c9028a44a3a6eadb642e7ab795aa57",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        472908907,
+        733025140
+      ],
+      "offers": 0,
+      "post_calls": 31,
+      "post_fees": 3281,
+      "prefix": "4bf446fab06ab08fe12b146d01f14beea7b6b9971db7d16e21b8da11a8c8a233",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "430e56efcc7d8bd268a0e4714c284eb8edfb29e0888486aecac761aa497a87c1",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        439257549,
+        946753386
+      ],
+      "offers": 0,
+      "post_calls": 34,
+      "post_fees": 3598,
+      "prefix": "4bf446fab06ab08fe12b146d01f14beea7b6b9971db7d16e21b8da11a8c8a233",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400023
+    },
+    {
+      "abstained": 40,
+      "arm": "adaptive224",
+      "encoded": 65070,
+      "end": "cec20a11e18dd4e6e58372ff4e4d9591d8aa16f214a0f9be61e88cb59470faf4",
+      "full": 17,
+      "labels": 4080,
+      "ns": [
+        529893119,
+        1321345526
+      ],
+      "offers": 58,
+      "post_calls": 29,
+      "post_fees": 3066,
+      "prefix": "4bf446fab06ab08fe12b146d01f14beea7b6b9971db7d16e21b8da11a8c8a233",
+      "preview": 450,
+      "scene": "pair",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 55575,
+      "end": "66a6abaa7898575dac9b85cd9affc5f536ee5045a37b43bddfd4486235b15374",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        570683819,
+        972378714
+      ],
+      "offers": 0,
+      "post_calls": 27,
+      "post_fees": 2848,
+      "prefix": "4bf446fab06ab08fe12b146d01f14beea7b6b9971db7d16e21b8da11a8c8a233",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 50296,
+      "end": "25b215ae1404593a6e55bab19f58705f9ea69822b291be7d4811f36489a6ecdd",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        498203842,
+        865737452
+      ],
+      "offers": 0,
+      "post_calls": 37,
+      "post_fees": 3922,
+      "prefix": "4bf446fab06ab08fe12b146d01f14beea7b6b9971db7d16e21b8da11a8c8a233",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 46921,
+      "end": "6422d56fa6b2d43095474d288b0486930b6c81c20508f7b0f32f4ab03b617398",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        447254786,
+        740830955
+      ],
+      "offers": 0,
+      "post_calls": 34,
+      "post_fees": 3605,
+      "prefix": "811360828c9fddb3a8ca4bcd1166e9db51d01e4a92a8fbd7885276e7bbf3bb65",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "fea46f18743c047dca7101b20788a1c04d893bd44e5318136ef0a2063992a3a8",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        459741352,
+        918244930
+      ],
+      "offers": 0,
+      "post_calls": 47,
+      "post_fees": 4960,
+      "prefix": "811360828c9fddb3a8ca4bcd1166e9db51d01e4a92a8fbd7885276e7bbf3bb65",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400023
+    },
+    {
+      "abstained": 43,
+      "arm": "adaptive224",
+      "encoded": 66094,
+      "end": "fc179897cc2e3f3eeb14fcda73abdc786ee6ec8449f22c641d80219b4a92bae9",
+      "full": 15,
+      "labels": 4080,
+      "ns": [
+        520435622,
+        1303621330
+      ],
+      "offers": 47,
+      "post_calls": 43,
+      "post_fees": 4533,
+      "prefix": "811360828c9fddb3a8ca4bcd1166e9db51d01e4a92a8fbd7885276e7bbf3bb65",
+      "preview": 279,
+      "scene": "relay",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 58414,
+      "end": "22fa6514bb83bdec339bb0dfc684a39ee38aaa8e9ddb5a4593824b3f502a142e",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        510024365,
+        997945874
+      ],
+      "offers": 0,
+      "post_calls": 31,
+      "post_fees": 3278,
+      "prefix": "811360828c9fddb3a8ca4bcd1166e9db51d01e4a92a8fbd7885276e7bbf3bb65",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 50113,
+      "end": "56821f42ff05cd11616e7d83974a2e8e7b521b935ddee9b682fc35e98ff14f75",
+      "full": 0,
+      "labels": 4080,
+      "ns": [
+        440331030,
+        846109628
+      ],
+      "offers": 0,
+      "post_calls": 36,
+      "post_fees": 3819,
+      "prefix": "811360828c9fddb3a8ca4bcd1166e9db51d01e4a92a8fbd7885276e7bbf3bb65",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400023
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "d6c65486a41885f69817215cfe7e6491c51d0c6d818e39c7089f4ee7d523b5ac",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        470320899,
+        753026308
+      ],
+      "offers": 0,
+      "post_calls": 42,
+      "post_fees": 4426,
+      "prefix": "b85bf1d729778e4c599792f23a5374e22104484b00383661c7bc1c40c0bc6121",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400024
+    },
+    {
+      "abstained": 26,
+      "arm": "adaptive224",
+      "encoded": 65506,
+      "end": "d5a6593dce7b325b3a986048ac5bca7ec95f2ed5c7e30862d1db473f3e5984d5",
+      "full": 10,
+      "labels": 4073,
+      "ns": [
+        480024591,
+        1092811100
+      ],
+      "offers": 27,
+      "post_calls": 35,
+      "post_fees": 3684,
+      "prefix": "b85bf1d729778e4c599792f23a5374e22104484b00383661c7bc1c40c0bc6121",
+      "preview": 138,
+      "scene": "pair",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 60271,
+      "end": "db60502d2a289550f846e1acaa8ff6894039c1944976c609f4b8691d6c8492a1",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        471666464,
+        867996130
+      ],
+      "offers": 0,
+      "post_calls": 29,
+      "post_fees": 3069,
+      "prefix": "b85bf1d729778e4c599792f23a5374e22104484b00383661c7bc1c40c0bc6121",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 48867,
+      "end": "54b875c7f8db3420f0de46a8445291a2c2937d2cf3b6b78d2bdf1bf9745777b2",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        479173820,
+        835988625
+      ],
+      "offers": 0,
+      "post_calls": 35,
+      "post_fees": 3690,
+      "prefix": "b85bf1d729778e4c599792f23a5374e22104484b00383661c7bc1c40c0bc6121",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 48037,
+      "end": "a0df4e69713bacd059697ba91444d72ec257989b5ed76872c2949f6f6ea35e7d",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        402656463,
+        705996735
+      ],
+      "offers": 0,
+      "post_calls": 32,
+      "post_fees": 3372,
+      "prefix": "b85bf1d729778e4c599792f23a5374e22104484b00383661c7bc1c40c0bc6121",
+      "preview": 0,
+      "scene": "pair",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "rival224",
+      "encoded": null,
+      "end": "eddf6dc9dac765a0bdb9295081f9caf8d778e89e230849d18dc55679719577d4",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        476986404,
+        999844623
+      ],
+      "offers": 0,
+      "post_calls": 27,
+      "post_fees": 2843,
+      "prefix": "a877a54235a5f22cbbf38e06b80df2034641fc14a2e2003434cbbce49c92ce34",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400024
+    },
+    {
+      "abstained": 53,
+      "arm": "adaptive224",
+      "encoded": 63842,
+      "end": "5f4a28c686614e488c9239cbcf53f220eed94cb951a3e21ac8eae793be83bbcd",
+      "full": 17,
+      "labels": 4073,
+      "ns": [
+        561425390,
+        1330925272
+      ],
+      "offers": 54,
+      "post_calls": 32,
+      "post_fees": 3367,
+      "prefix": "a877a54235a5f22cbbf38e06b80df2034641fc14a2e2003434cbbce49c92ce34",
+      "preview": 570,
+      "scene": "relay",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive223",
+      "encoded": 55866,
+      "end": "685ff8897d8753113af66af68d62cceacf38a236154516cb29ca3fd7d327a115",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        525379263,
+        910445401
+      ],
+      "offers": 0,
+      "post_calls": 23,
+      "post_fees": 2427,
+      "prefix": "a877a54235a5f22cbbf38e06b80df2034641fc14a2e2003434cbbce49c92ce34",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "adaptive222",
+      "encoded": 48861,
+      "end": "be347b7856140fa400bc23200f62da8ef45ed2989da59901f5bfe23d2e9c7163",
+      "full": 0,
+      "labels": 4073,
+      "ns": [
+        462611823,
+        944266705
+      ],
+      "offers": 0,
+      "post_calls": 29,
+      "post_fees": 3060,
+      "prefix": "a877a54235a5f22cbbf38e06b80df2034641fc14a2e2003434cbbce49c92ce34",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400024
+    },
+    {
+      "abstained": 0,
+      "arm": "native222",
+      "encoded": 48646,
+      "end": "5caf6b4f64659e17a6328b3eacbac1cc9263b60015c3dd2c79ca7a2e88bff30b",
+      "full": 0,
+      "labels": 0,
+      "ns": [
+        452725202,
+        796313102
+      ],
+      "offers": 0,
+      "post_calls": 33,
+      "post_fees": 3484,
+      "prefix": "a877a54235a5f22cbbf38e06b80df2034641fc14a2e2003434cbbce49c92ce34",
+      "preview": 0,
+      "scene": "relay",
+      "world": 32400024
+    }
+  ],
+  "source": "02fd399b43b4f908a592f7594fd8171a0060adbf86c00db49981cf9d22872f98",
+  "steps": 2240,
+  "study": "6a2b2ac383a8f00ad9c3dc03459f2ad479b9d0f45fde6f88b9247da2b5366348",
+  "system": "Linux",
+  "timer": "process_time_ns"
+}

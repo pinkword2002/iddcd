@@ -1,0 +1,46 @@
+%%{init: {"htmlLabels":false,"theme":"base","themeVariables":{"lineColor":"#a1b2c4","primaryTextColor":"#edf6ff","edgeLabelBackground":"#111922","fontSize":"17px","fontFamily":"Noto Sans CJK SC, sans-serif"},"themeCSS":".cluster-label text, .cluster-label span {fill:#eff6ff !important;color:#eff6ff !important;font-weight:700;font-family:Noto Sans CJK SC,sans-serif !important;} .cluster-label tspan {font-weight:700 !important;}","flowchart":{"nodeSpacing":32,"rankSpacing":68,"wrappingWidth":650,"htmlLabels":false,"useMaxWidth":false}}}%%
+flowchart TB
+    subgraph MAIN["IDDCD 3.0 Alpha 221　·　主试验"]
+        direction TB
+        O("模拟环境　·　公开线索与五类需要缺口")
+        subgraph M["广义意识容器"]
+            direction TB
+            subgraph U["潜意识"]
+                direction LR
+                U1("需要与心理动力") <--> U2("经验、学习与隐式世界模型") <--> U3("信任、记忆与经验修正")
+            end
+            subgraph P["前意识"]
+                direction LR
+                P1("双向编译与注意分配") <--> P2("离线语言线索与来源核对") <--> P3("记忆检索与 Mem0 排序")
+            end
+            subgraph C["可察觉意识"]
+                direction LR
+                C1("六元交互与情境判断") <--> C2("显式世界模型与后果预测") <--> C3("质疑、核验与决策")
+            end
+            U <--> P
+            P <--> C
+            U <--> |直达| C
+        end
+        X("行动执行　·　费用与补入结算")
+        O --> M --> X
+        X --> |下一步反馈| O
+    end
+    subgraph TEST["独立工程联调　·　主试验未启用"]
+        direction LR
+        G("LangGraph 与 SQLite<br/>调度和恢复") ~~~ L("Letta Code<br/>本地上下文编译") ~~~ S("Mem0 SDK 与 Qdrant<br/>本地向量检索")
+    end
+    N("本次未接入　·　实时大模型推理、外部预训练世界模型、完整 RAG 生成")
+    MAIN ~~~ TEST ~~~ N
+    classDef default fill:#191e26,stroke:#45505e,color:#f1f5f9,stroke-width:1px
+    classDef memory fill:#0c2436,stroke:#65b5e7,color:#edfbff
+    classDef off fill:#131a23,stroke:#6b7d94,stroke-dasharray:4 4,color:#ccd7e5
+    classDef sdk fill:#1c2533,stroke:#60758d,color:#d9e9fd
+    class U2,C2,P2,P3 memory
+    class G,L,S sdk
+    class N off
+    style MAIN fill:#0b1017,stroke:#3a4555,color:#f9fbff
+    style M fill:#101720,stroke:#77869a,color:#edf4fb
+    style U fill:#102a21,stroke:#3fbc8b,color:#a1f1d1
+    style P fill:#2e2516,stroke:#d7a649,color:#ffe0a1
+    style C fill:#261e39,stroke:#ad86ea,color:#e3d1ff
+    style TEST fill:#111c29,stroke:#617f9f,color:#c5ddff,stroke-dasharray:5 5

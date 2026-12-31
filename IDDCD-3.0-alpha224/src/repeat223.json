@@ -1,0 +1,201 @@
+{
+  "archive": "3fc2c7a92a57efca4f8372d6a3ee2125320f54a90ad9fd065ee2cf5ad761ffb4",
+  "initial": {
+    "both": false,
+    "denominator": 68096,
+    "n": 56,
+    "primary": {
+      "222": {
+        "delta_steps": -158,
+        "influence": {
+          "influential": [
+            32390053
+          ],
+          "largest": [
+            {
+              "seed": 32390053,
+              "steps": -110
+            }
+          ],
+          "leave_one_out": [
+            -0.00236244019138756,
+            -0.0007177033492822966
+          ],
+          "max_change": 0.0016025504101161996,
+          "peak_steps": 110
+        },
+        "sign": {
+          "corrected": 0.125,
+          "denominator": 32,
+          "non_ties": 5,
+          "numerator": 2,
+          "p": 0.0625
+        },
+        "summary": {
+          "equal": 51,
+          "higher": 0,
+          "improved": true,
+          "interval": [
+            -0.0069901315789473685,
+            -0.0001468515037593985
+          ],
+          "lower": 5,
+          "margin": 0.0,
+          "mean": -0.0023202537593984963,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "tie_rate": 0.9107142857142857
+      },
+      "native": {
+        "delta_steps": 139,
+        "influence": {
+          "influential": [
+            32390043
+          ],
+          "largest": [
+            {
+              "seed": 32390043,
+              "steps": 157
+            }
+          ],
+          "leave_one_out": [
+            -0.00026913875598086123,
+            0.002347488038277512
+          ],
+          "max_change": 0.0023103746582365005,
+          "peak_steps": 157
+        },
+        "sign": {
+          "corrected": 1.0,
+          "denominator": 32,
+          "non_ties": 5,
+          "numerator": 32,
+          "p": 1.0
+        },
+        "summary": {
+          "equal": 51,
+          "higher": 2,
+          "improved": false,
+          "interval": [
+            -0.0011160714285714287,
+            0.008899201127819549
+          ],
+          "lower": 3,
+          "margin": 0.0,
+          "mean": 0.0020412359022556393,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "tie_rate": 0.9107142857142857
+      }
+    },
+    "total_severe": {
+      "11": 6765,
+      "222": 6923,
+      "native": 6626
+    }
+  },
+  "lock": "b543921b9af69b7676258d93b7531b16caa359ed6f75f7eb0fa68e281aa8e8d9",
+  "new_actions": 860160,
+  "replication": {
+    "both": false,
+    "denominator": 155648,
+    "n": 128,
+    "primary": {
+      "222": {
+        "delta_steps": 97,
+        "influence": {
+          "influential": [
+            32360123
+          ],
+          "largest": [
+            {
+              "seed": 32360123,
+              "steps": 120
+            }
+          ],
+          "leave_one_out": [
+            -0.000148932863655201,
+            0.0011137588064649814
+          ],
+          "max_change": 0.0007721339327341483,
+          "peak_steps": 120
+        },
+        "sign": {
+          "corrected": 1.0,
+          "denominator": 65536,
+          "non_ties": 16,
+          "numerator": 65536,
+          "p": 1.0
+        },
+        "summary": {
+          "equal": 112,
+          "higher": 8,
+          "improved": false,
+          "interval": [
+            -0.001529091282894737,
+            0.0031866776315789473
+          ],
+          "lower": 8,
+          "margin": 0.0,
+          "mean": 0.0006232010690789474,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "tie_rate": 0.875
+      },
+      "native": {
+        "delta_steps": 93,
+        "influence": {
+          "influential": [
+            32360123
+          ],
+          "largest": [
+            {
+              "seed": 32360123,
+              "steps": 79
+            }
+          ],
+          "leave_one_out": [
+            9.065478657273104e-05,
+            0.0009000725238292582
+          ],
+          "max_change": 0.0005068472693483216,
+          "peak_steps": 79
+        },
+        "sign": {
+          "corrected": 1.0,
+          "denominator": 256,
+          "non_ties": 8,
+          "numerator": 256,
+          "p": 1.0
+        },
+        "summary": {
+          "equal": 120,
+          "higher": 4,
+          "improved": false,
+          "interval": [
+            -0.0009123149671052632,
+            0.002402857730263158
+          ],
+          "lower": 4,
+          "margin": 0.0,
+          "mean": 0.0005975020559210526,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "tie_rate": 0.9375
+      }
+    },
+    "total_severe": {
+      "11": 14414,
+      "222": 14317,
+      "native": 14321
+    }
+  }
+}

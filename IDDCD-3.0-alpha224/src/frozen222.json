@@ -1,0 +1,105 @@
+{
+  "bootstrap": [
+    32219607,
+    50000
+  ],
+  "files": {
+    "alerts221.py": "b9b3102e7a34aa013707bee64f54ec14b71b0f3d21f62fcd9629db391edae089",
+    "audit221.py": "f67321b986efba320024d169673b9533c46b1b8db4de9a03622f780b66c123d7",
+    "audit_check221.py": "72f665b27b024afd8cb68d526775b440e025bf908627273e9898533528ce1af9",
+    "bench221.py": "9f930e084c23db56ef469d010a24da86fd87d6435cade128a90968faa007958b",
+    "bench222.py": "a7e53adf126c735d26284cffcf94f748aebe0105197f16618c5b078a688c1ef5",
+    "calibrate221.py": "da72a8ff6d004d96ae3e1c54d1a82a8af0c6d6ace1eb4f0950029718a1813909",
+    "check222.py": "9cb5ee242f2cd319eca111af57f7ff83203d11d165ee5bc2cc693438a1c94ae5",
+    "definitions/IDDCD-core-designs.md": "69e5eeade12b96c3bb8119a891deea935f598765df7ba571f7cc6c1c07722c10",
+    "definitions/IDDCD-six-way-interaction.md": "c5c32946e7012f62a068ed666c04111d187ab935bbe447b092cc9f85960b8a5d",
+    "kernel222.py": "707cdce616cdc928491eff0e7f329d9cedd36708142af9e1b1a31b08ad7826dc",
+    "mind222.py": "ec2c520b5a899b1b1fa84656fdecc8cff656a8180a83e56a5de62a28d5ae8c05",
+    "network222.py": "2763112efa82eae4d836afe7e30694c6ea010b4a689e134da0ab46877026ae21",
+    "physical221.py": "09440f5be9fad7b75c09e3d5a3ca680369c56897d29bebf8ba3fb17a386b29e2",
+    "plan222.md": "5e74773803583837587903e3bb3a74f66d60719b32f65a6eca4a4de00d762609",
+    "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e",
+    "run222.py": "afd0fd0fb4f4e26caa1359f67fb09f9238763e8d35213cc4a5a8806405ccda2b",
+    "signals221.py": "fee5c411e6ada1a62afb4662609baa1b2650571f8919cd6d63d00b7b4c48a71c",
+    "stats220.py": "4c5c0477c200dca8f167cd868227d5dcec341d225777c62b055114a03357a59d",
+    "stats222.py": "9c910b78550c8550022fdfc38256b4401a0866723c21960f293a19ab5caabda5"
+  },
+  "prior": "b8b2a7613980846b846f80db12c01510efb03c51f4e2c67004ae6f6a0c5b9835",
+  "protocol": {
+    "duration": [
+      32225000,
+      12,
+      10000,
+      [
+        "renewal"
+      ],
+      [
+        "adaptive222",
+        "native222",
+        "adaptive221",
+        "rival222"
+      ]
+    ],
+    "guard": [
+      32220000,
+      32,
+      3600,
+      [
+        "wide48",
+        "single12",
+        "stable"
+      ],
+      [
+        "adaptive222",
+        "native222",
+        "sham222",
+        "adaptive221",
+        "local",
+        "concurrent",
+        "rival222"
+      ]
+    ],
+    "relation": [
+      32210000,
+      32,
+      2240,
+      [
+        "pair",
+        "cycle",
+        "split",
+        "relay"
+      ],
+      [
+        "adaptive222",
+        "native222",
+        "sham222",
+        "adaptive221",
+        "local",
+        "concurrent",
+        "rival222",
+        "reverse222",
+        "sticky222",
+        "nosplit222",
+        "nofusion222",
+        "solo222",
+        "unchecked222"
+      ]
+    ],
+    "transfer": [
+      32230000,
+      32,
+      2240,
+      [
+        "cycle",
+        "relay"
+      ],
+      [
+        "graft",
+        "placebo",
+        "blank"
+      ]
+    ]
+  },
+  "study": "73f205137881d9c0044f54b4aab16de33185a29d8f669036d99f01dba5ac9fc7",
+  "warm": 1024
+}

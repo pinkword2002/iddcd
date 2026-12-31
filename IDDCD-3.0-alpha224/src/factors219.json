@@ -1,0 +1,1338 @@
+{
+  "10000": {
+    "digest": "c61b3a8821bf3992de159e7099b94ec9fa5815e70a7dca7dc99dd66a30e2bd96",
+    "means": {
+      "gap": {
+        "interaction": 0.0017327049532392892,
+        "route": -0.01060347838974942,
+        "route_first": -0.011469830866369064,
+        "route_last": -0.009737125913129776,
+        "total": -0.010583123891249987,
+        "verification": 2.0354498499432355e-05,
+        "verification_first": -0.0008459979781202121,
+        "verification_last": 0.000886706975119077
+      },
+      "longest": {
+        "interaction": 4.578125,
+        "route": 5.8046875,
+        "route_first": 3.515625000000001,
+        "route_last": 8.09375,
+        "total": 0.40624999999999956,
+        "verification": -5.3984375,
+        "verification_first": -7.687500000000001,
+        "verification_last": -3.109375
+      },
+      "need0": {
+        "interaction": 0.0037434993265664644,
+        "route": -0.007192088068603362,
+        "route_first": -0.009063837731886595,
+        "route_last": -0.00532033840532013,
+        "total": -0.006354946130697751,
+        "verification": 0.000837141937905612,
+        "verification_first": -0.00103460772537762,
+        "verification_last": 0.002708891601188844
+      },
+      "need1": {
+        "interaction": 0.0022080896373695143,
+        "route": -0.009864143952969846,
+        "route_first": -0.010968188771654603,
+        "route_last": -0.008760099134285089,
+        "total": -0.01071147598920894,
+        "verification": -0.000847332036239096,
+        "verification_first": -0.0019513768549238532,
+        "verification_last": 0.0002567127824456613
+      },
+      "need2": {
+        "interaction": 0.0009595895332970295,
+        "route": -0.010157415676842807,
+        "route_first": -0.010637210443491323,
+        "route_last": -0.009677620910194293,
+        "total": -0.010574931863141599,
+        "verification": -0.000417516186298791,
+        "verification_first": -0.0008973109529473057,
+        "verification_last": 6.227858034972372e-05
+      },
+      "need3": {
+        "interaction": -0.0006065650942346196,
+        "route": -0.011146931521884102,
+        "route_first": -0.010843648974766792,
+        "route_last": -0.011450214069001412,
+        "total": -0.010133693114475418,
+        "verification": 0.0010132384074086837,
+        "verification_first": 0.0013165209545259932,
+        "verification_last": 0.000709955860291374
+      },
+      "need4": {
+        "interaction": 0.0023589113631984704,
+        "route": -0.014656812728446487,
+        "route_first": -0.015836268410045724,
+        "route_last": -0.013477357046847252,
+        "total": -0.01514057235872524,
+        "verification": -0.00048375963027875334,
+        "verification_first": -0.0016632153118779885,
+        "verification_last": 0.0006956960513204819
+      },
+      "per1000": {
+        "interaction": -0.6046874999999999,
+        "route": -0.54953125,
+        "route_first": -0.24718750000000003,
+        "route_last": -0.8518749999999999,
+        "total": -4.1871875,
+        "verification": -3.63765625,
+        "verification_first": -3.3353125,
+        "verification_last": -3.94
+      },
+      "severe": {
+        "interaction": 0.004665312500000004,
+        "route": 5.859375000000129e-05,
+        "route_first": -0.0022740625000000005,
+        "route_last": 0.002391250000000003,
+        "total": 0.0007640625000000013,
+        "verification": 0.00070546875,
+        "verification_first": -0.0016271875000000023,
+        "verification_last": 0.003038125000000002
+      }
+    },
+    "scenes": {
+      "burst": {
+        "gap": {
+          "interaction": 0.0014849840646292073,
+          "route": 0.01155570184301736,
+          "route_first": 0.010813209810702756,
+          "route_last": 0.012298193875331964,
+          "total": 0.012388426801263216,
+          "verification": 0.0008327249582458572,
+          "verification_first": 9.023292593125353e-05,
+          "verification_last": 0.0015752169905604609
+        },
+        "longest": {
+          "interaction": 21.484375,
+          "route": 41.7109375,
+          "route_first": 30.96875,
+          "route_last": 52.453125,
+          "total": 45.328125,
+          "verification": 3.6171875,
+          "verification_first": -7.125,
+          "verification_last": 14.359375
+        },
+        "need0": {
+          "interaction": 0.00140745239179175,
+          "route": 0.01614029727116026,
+          "route_first": 0.015436571075264385,
+          "route_last": 0.016844023467056136,
+          "total": 0.014584171503028601,
+          "verification": -0.0015561257681316575,
+          "verification_first": -0.0022598519640275325,
+          "verification_last": -0.0008523995722357824
+        },
+        "need1": {
+          "interaction": -0.0014018389713804425,
+          "route": 0.008464592962299474,
+          "route_first": 0.009165512447989696,
+          "route_last": 0.007763673476609253,
+          "total": 0.007814418245075548,
+          "verification": -0.0006501747172239266,
+          "verification_first": 5.074476846629464e-05,
+          "verification_last": -0.0013510942029141479
+        },
+        "need2": {
+          "interaction": 0.007085977858821365,
+          "route": 0.013174268984357796,
+          "route_first": 0.009631280054947115,
+          "route_last": 0.01671725791376848,
+          "total": 0.013362405505630792,
+          "verification": 0.00018813652127299568,
+          "verification_first": -0.0033548524081376866,
+          "verification_last": 0.003731125450683678
+        },
+        "need3": {
+          "interaction": 0.0018474295850665814,
+          "route": 0.009280664625349867,
+          "route_first": 0.008356949832816575,
+          "route_last": 0.010204379417883156,
+          "total": 0.012387054372661889,
+          "verification": 0.0031063897473120232,
+          "verification_first": 0.0021826749547787325,
+          "verification_last": 0.004030104539845314
+        },
+        "need4": {
+          "interaction": -0.0015141005411524917,
+          "route": 0.010718685371920413,
+          "route_first": 0.011475735642496659,
+          "route_last": 0.009961635101344167,
+          "total": 0.013794084379921578,
+          "verification": 0.0030753990080011656,
+          "verification_first": 0.0038324492785774115,
+          "verification_last": 0.0023183487374249198
+        },
+        "per1000": {
+          "interaction": -1.0546874999999998,
+          "route": 0.26171875,
+          "route_first": 0.7890624999999999,
+          "route_last": -0.2656249999999999,
+          "total": -4.4281250000000005,
+          "verification": -4.6898437500000005,
+          "verification_first": -4.1625000000000005,
+          "verification_last": -5.2171875
+        },
+        "severe": {
+          "interaction": 0.006132812499999998,
+          "route": 0.02434140625,
+          "route_first": 0.021275,
+          "route_last": 0.027407812499999996,
+          "total": 0.023774999999999998,
+          "verification": -0.0005664062500000016,
+          "verification_first": -0.0036328125000000006,
+          "verification_last": 0.0024999999999999974
+        }
+      },
+      "clean": {
+        "gap": {
+          "interaction": 0.0,
+          "route": 0.00035730921172840986,
+          "route_first": 0.00035730921172840986,
+          "route_last": 0.00035730921172840986,
+          "total": 0.00035730921172840986,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "longest": {
+          "interaction": 0.0,
+          "route": 5.53125,
+          "route_first": 5.53125,
+          "route_last": 5.53125,
+          "total": 5.53125,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need0": {
+          "interaction": 0.0,
+          "route": 0.0013870026542813158,
+          "route_first": 0.0013870026542813158,
+          "route_last": 0.0013870026542813158,
+          "total": 0.0013870026542813158,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need1": {
+          "interaction": 0.0,
+          "route": -0.001281033985640875,
+          "route_first": -0.001281033985640875,
+          "route_last": -0.001281033985640875,
+          "total": -0.001281033985640875,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need2": {
+          "interaction": 0.0,
+          "route": 0.0007937097993189267,
+          "route_first": 0.0007937097993189267,
+          "route_last": 0.0007937097993189267,
+          "total": 0.0007937097993189267,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need3": {
+          "interaction": 0.0,
+          "route": 0.0017515917826128945,
+          "route_first": 0.0017515917826128945,
+          "route_last": 0.0017515917826128945,
+          "total": 0.0017515917826128945,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need4": {
+          "interaction": 0.0,
+          "route": -0.0008647241919303664,
+          "route_first": -0.0008647241919303664,
+          "route_last": -0.0008647241919303664,
+          "total": -0.0008647241919303664,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "per1000": {
+          "interaction": -0.0015625,
+          "route": -0.0023437500000000003,
+          "route_first": -0.0015625,
+          "route_last": -0.003125,
+          "total": -0.0125,
+          "verification": -0.01015625,
+          "verification_first": -0.009375000000000001,
+          "verification_last": -0.010937500000000001
+        },
+        "severe": {
+          "interaction": 0.0,
+          "route": 0.0008796875000000005,
+          "route_first": 0.0008796875000000005,
+          "route_last": 0.0008796875000000005,
+          "total": 0.0008796875000000005,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        }
+      },
+      "outage": {
+        "gap": {
+          "interaction": 0.00045399535118922744,
+          "route": -0.02041745204248409,
+          "route_first": -0.020644449718078703,
+          "route_last": -0.020190454366889474,
+          "total": -0.018677099204935772,
+          "verification": 0.0017403528375483164,
+          "verification_first": 0.0015133551619537027,
+          "verification_last": 0.00196735051314293
+        },
+        "longest": {
+          "interaction": 7.765625,
+          "route": 0.1015625,
+          "route_first": -3.78125,
+          "route_last": 3.984375,
+          "total": -10.546875,
+          "verification": -10.6484375,
+          "verification_first": -14.53125,
+          "verification_last": -6.765625
+        },
+        "need0": {
+          "interaction": 0.007386076154707599,
+          "route": -0.015327415982650867,
+          "route_first": -0.019020454060004667,
+          "route_last": -0.011634377905297068,
+          "total": -0.01269459723302681,
+          "verification": 0.0026328187496240585,
+          "verification_first": -0.0010602193277297412,
+          "verification_last": 0.006325856826977858
+        },
+        "need1": {
+          "interaction": -0.0006573098114844066,
+          "route": -0.0168054417150446,
+          "route_first": -0.0164767868093024,
+          "route_last": -0.017134096620786805,
+          "total": -0.01737346119660423,
+          "verification": -0.0005680194815596271,
+          "verification_first": -0.00023936457581742385,
+          "verification_last": -0.0008966743873018304
+        },
+        "need2": {
+          "interaction": -0.0006947393410363417,
+          "route": -0.02178147129557365,
+          "route_first": -0.021434101625055477,
+          "route_last": -0.022128840966091818,
+          "total": -0.019800157824186773,
+          "verification": 0.001981313471386876,
+          "verification_first": 0.0023286831419050465,
+          "verification_last": 0.0016339438008687048
+        },
+        "need3": {
+          "interaction": -0.00613426879307826,
+          "route": -0.021187332425501804,
+          "route_first": -0.018120198028962673,
+          "route_last": -0.024254466822040934,
+          "total": -0.01961874933807349,
+          "verification": 0.0015685830874283104,
+          "verification_first": 0.00463571748396744,
+          "verification_last": -0.0014985513091108197
+        },
+        "need4": {
+          "interaction": 0.0023702185468397943,
+          "route": -0.0269855987936503,
+          "route_first": -0.028170708067070196,
+          "route_last": -0.025800489520230403,
+          "total": -0.02389853043278813,
+          "verification": 0.003087068360862172,
+          "verification_first": 0.0019019590874422747,
+          "verification_last": 0.004272177634282069
+        },
+        "per1000": {
+          "interaction": -0.9265625,
+          "route": -0.63203125,
+          "route_first": -0.16875,
+          "route_last": -1.0953125,
+          "total": -3.0234375,
+          "verification": -2.39140625,
+          "verification_first": -1.928125,
+          "verification_last": -2.8546875
+        },
+        "severe": {
+          "interaction": 0.004932812500000008,
+          "route": -0.01304921875,
+          "route_first": -0.015515625000000003,
+          "route_last": -0.010582812499999995,
+          "total": -0.0074828125,
+          "verification": 0.005566406249999999,
+          "verification_first": 0.003099999999999995,
+          "verification_last": 0.008032812500000003
+        }
+      },
+      "patch": {
+        "gap": {
+          "interaction": 0.003710985390716191,
+          "route": -0.03265078890955639,
+          "route_first": -0.034506281604914486,
+          "route_last": -0.030795296214198294,
+          "total": -0.03523482750025894,
+          "verification": -0.002584038590702556,
+          "verification_first": -0.004439531286060652,
+          "verification_last": -0.0007285458953444606
+        },
+        "longest": {
+          "interaction": 0.578125,
+          "route": -1.4765625,
+          "route_first": -1.765625,
+          "route_last": -1.1875,
+          "total": -4.1875,
+          "verification": -2.7109375,
+          "verification_first": -3.0,
+          "verification_last": -2.421875
+        },
+        "need0": {
+          "interaction": 0.0008286485793375757,
+          "route": -0.029755238571876317,
+          "route_first": -0.030169562861545103,
+          "route_last": -0.02934091428220753,
+          "total": -0.03184777959595958,
+          "verification": -0.0020925410240832613,
+          "verification_first": -0.002506865313752049,
+          "verification_last": -0.0016782167344144734
+        },
+        "need1": {
+          "interaction": 0.005888653170162333,
+          "route": -0.028872716765441543,
+          "route_first": -0.03181704335052271,
+          "route_last": -0.02592839018036038,
+          "total": -0.029719803703158888,
+          "verification": -0.0008470869377173442,
+          "verification_first": -0.0037914135227985106,
+          "verification_last": 0.002097239647363822
+        },
+        "need2": {
+          "interaction": 0.0030147408169172857,
+          "route": -0.031004284893672955,
+          "route_first": -0.0325116553021316,
+          "route_last": -0.029496914485214312,
+          "total": -0.034971929593632385,
+          "verification": -0.00396764469995943,
+          "verification_first": -0.005475015108418073,
+          "verification_last": -0.002460274291500787
+        },
+        "need3": {
+          "interaction": 0.005636106012765822,
+          "route": -0.032720419359289765,
+          "route_first": -0.035538472365672674,
+          "route_last": -0.029902366352906853,
+          "total": -0.033914362120602566,
+          "verification": -0.0011939427613128005,
+          "verification_first": -0.004011995767695712,
+          "verification_last": 0.0016241102450701107
+        },
+        "need4": {
+          "interaction": 0.003186778374399059,
+          "route": -0.04090128495750007,
+          "route_first": -0.042494674144699596,
+          "route_last": -0.03930789577030054,
+          "total": -0.04572026248793968,
+          "verification": -0.004818977530439609,
+          "verification_first": -0.006412366717639138,
+          "verification_last": -0.0032255883432400793
+        },
+        "per1000": {
+          "interaction": -1.0921875,
+          "route": -1.5664062500000002,
+          "route_first": -1.0203125000000002,
+          "route_last": -2.1125000000000003,
+          "total": -6.453125,
+          "verification": -4.88671875,
+          "verification_first": -4.340625,
+          "verification_last": -5.4328125
+        },
+        "severe": {
+          "interaction": 0.00445156250000001,
+          "route": -0.021475781249999996,
+          "route_first": -0.0237015625,
+          "route_last": -0.01924999999999999,
+          "total": -0.02358124999999999,
+          "verification": -0.0021054687499999984,
+          "verification_first": -0.0043312500000000035,
+          "verification_last": 0.0001203125000000067
+        }
+      },
+      "switch": {
+        "gap": {
+          "interaction": 0.0030135599596618204,
+          "route": -0.011862162051452392,
+          "route_first": -0.013368942031283302,
+          "route_last": -0.010355382071621483,
+          "total": -0.011749428764046848,
+          "verification": 0.00011273328740554452,
+          "verification_first": -0.0013940466924253657,
+          "verification_last": 0.0016195132672364547
+        },
+        "longest": {
+          "interaction": -6.9375,
+          "route": -16.84375,
+          "route_first": -13.375,
+          "route_last": -20.3125,
+          "total": -34.09375,
+          "verification": -17.25,
+          "verification_first": -13.78125,
+          "verification_last": -20.71875
+        },
+        "need0": {
+          "interaction": 0.009095319506995396,
+          "route": -0.0084050857139312,
+          "route_first": -0.0129527454674289,
+          "route_last": -0.003857425960433502,
+          "total": -0.00320352798181228,
+          "verification": 0.00520155773211892,
+          "verification_first": 0.0006538979786212219,
+          "verification_last": 0.009749217485616617
+        },
+        "need1": {
+          "interaction": 0.0072109437995500885,
+          "route": -0.010826120261021678,
+          "route_first": -0.014431592160796723,
+          "route_last": -0.007220648361246634,
+          "total": -0.01299749930571626,
+          "verification": -0.0021713790446945824,
+          "verification_first": -0.005776850944469627,
+          "verification_last": 0.0014340928550804623
+        },
+        "need2": {
+          "interaction": -0.004608031668217161,
+          "route": -0.01196930097864416,
+          "route_first": -0.00966528514453558,
+          "route_last": -0.01427331681275274,
+          "total": -0.012258687202838556,
+          "verification": -0.0002893862241943963,
+          "verification_first": 0.002014629609914184,
+          "verification_last": -0.0025934020583029765
+        },
+        "need3": {
+          "interaction": -0.004382092275927241,
+          "route": -0.012859162232591703,
+          "route_first": -0.010668116094628083,
+          "route_last": -0.015050208370555325,
+          "total": -0.011274000268975818,
+          "verification": 0.0015851619636158853,
+          "verification_first": 0.0037762081015795057,
+          "verification_last": -0.0006058841743477351
+        },
+        "need4": {
+          "interaction": 0.007751660435905991,
+          "route": -0.015251141071072118,
+          "route_first": -0.019126971289025112,
+          "route_last": -0.011375310853119124,
+          "total": -0.019013429060889615,
+          "verification": -0.0037622879898174958,
+          "verification_first": -0.007638118207770491,
+          "verification_last": 0.00011354222813549997
+        },
+        "per1000": {
+          "interaction": 0.05156249999999994,
+          "route": -0.80859375,
+          "route_first": -0.8343749999999999,
+          "route_last": -0.7828125,
+          "total": -7.01875,
+          "verification": -6.21015625,
+          "verification_first": -6.2359375,
+          "verification_last": -6.184375
+        },
+        "severe": {
+          "interaction": 0.007809375000000003,
+          "route": 0.009596875000000001,
+          "route_first": 0.005692187499999999,
+          "route_last": 0.013501562500000001,
+          "total": 0.010229687500000001,
+          "verification": 0.0006328125000000001,
+          "verification_first": -0.0032718750000000013,
+          "verification_last": 0.004537500000000002
+        }
+      }
+    },
+    "seeds": 64,
+    "tests": {
+      "gap": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -0.003181973807194476,
+            0.006581800696044568
+          ],
+          "mean": 0.0017327049532392892
+        },
+        "route": {
+          "direction": "lower",
+          "interval": [
+            -0.01315643927604716,
+            -0.008219183933047637
+          ],
+          "mean": -0.01060347838974942
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -0.002870162893994419,
+            0.0029922264607520743
+          ],
+          "mean": 2.0354498499432355e-05
+        }
+      },
+      "longest": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -52.240345052083335,
+            64.2943033854167
+          ],
+          "mean": 4.578125
+        },
+        "route": {
+          "direction": "unresolved",
+          "interval": [
+            -29.0941552734375,
+            38.016879882812574
+          ],
+          "mean": 5.8046875
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -34.059055989583335,
+            23.282683919270838
+          ],
+          "mean": -5.3984375
+        }
+      },
+      "per1000": {
+        "interaction": {
+          "direction": "lower",
+          "interval": [
+            -0.9765624999999999,
+            -0.19940071614583302
+          ],
+          "mean": -0.6046874999999999
+        },
+        "route": {
+          "direction": "lower",
+          "interval": [
+            -0.745625,
+            -0.3564705403645826
+          ],
+          "mean": -0.54953125
+        },
+        "verification": {
+          "direction": "lower",
+          "interval": [
+            -3.8398308919270834,
+            -3.4275128580729164
+          ],
+          "mean": -3.63765625
+        }
+      },
+      "severe": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -0.006136342773437499,
+            0.01594299641927084
+          ],
+          "mean": 0.004665312500000004
+        },
+        "route": {
+          "direction": "unresolved",
+          "interval": [
+            -0.005911341959635414,
+            0.005728564615885451
+          ],
+          "mean": 5.859375000000129e-05
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -0.005312709635416668,
+            0.006614266764322951
+          ],
+          "mean": 0.00070546875
+        }
+      }
+    }
+  },
+  "1024": {
+    "digest": "c732835c4467e2a980bb393874875a6bb19a13e3f6ce8724c373f5579fab3f6a",
+    "means": {
+      "gap": {
+        "interaction": -0.0019244177970178975,
+        "route": -0.010039652077947811,
+        "route_first": -0.009077443179438862,
+        "route_last": -0.01100186097645676,
+        "total": -0.009216273990612506,
+        "verification": 0.0008233780873353045,
+        "verification_first": 0.001785586985844253,
+        "verification_last": -0.0001388308111736444
+      },
+      "longest": {
+        "interaction": 0.6906249999999998,
+        "route": -1.8203125,
+        "route_first": -2.165625,
+        "route_last": -1.475,
+        "total": -2.740625,
+        "verification": -0.9203125,
+        "verification_first": -1.265625,
+        "verification_last": -0.575
+      },
+      "need0": {
+        "interaction": 0.0015444260523970997,
+        "route": -0.006182075901948172,
+        "route_first": -0.006954288928146722,
+        "route_last": -0.005409862875749623,
+        "total": -0.005667480790292809,
+        "verification": 0.0005145951116553633,
+        "verification_first": -0.00025761791454318654,
+        "verification_last": 0.0012868081378539131
+      },
+      "need1": {
+        "interaction": -0.0003019959016100222,
+        "route": -0.008380223503132039,
+        "route_first": -0.008229225552327028,
+        "route_last": -0.00853122145393705,
+        "total": -0.006234395548989422,
+        "verification": 0.002145827954142617,
+        "verification_first": 0.002296825904947628,
+        "verification_last": 0.0019948300033376058
+      },
+      "need2": {
+        "interaction": -0.0018934684485274412,
+        "route": -0.005970684085131421,
+        "route_first": -0.005023949860867701,
+        "route_last": -0.006917418309395142,
+        "total": -0.005611743363946541,
+        "verification": 0.0003589407211848803,
+        "verification_first": 0.0013056749454486013,
+        "verification_last": -0.0005877935030788402
+      },
+      "need3": {
+        "interaction": -0.003246706378416691,
+        "route": -0.013356106478219028,
+        "route_first": -0.011732753289010682,
+        "route_last": -0.014979459667427373,
+        "total": -0.012534476639933914,
+        "verification": 0.0008216298382851142,
+        "verification_first": 0.0024449830274934597,
+        "verification_last": -0.0008017233509232315
+      },
+      "need4": {
+        "interaction": -0.0057243443089321855,
+        "route": -0.016309170421308403,
+        "route_first": -0.013446998266842312,
+        "route_last": -0.0191713425757745,
+        "total": -0.016033273609899888,
+        "verification": 0.0002758968114085172,
+        "verification_first": 0.00313806896587461,
+        "verification_last": -0.0025862753430575757
+      },
+      "per1000": {
+        "interaction": -0.8941650390625,
+        "route": -0.31890869140625,
+        "route_first": 0.128173828125,
+        "route_last": -0.7659912109375,
+        "total": -3.179931640625,
+        "verification": -2.86102294921875,
+        "verification_first": -2.4139404296875,
+        "verification_last": -3.30810546875
+      },
+      "severe": {
+        "interaction": -0.00572509765625,
+        "route": -0.0051788330078125005,
+        "route_first": -0.0023162841796874997,
+        "route_last": -0.0080413818359375,
+        "total": -0.0037445068359375,
+        "verification": 0.0014343261718750002,
+        "verification_first": 0.004296875,
+        "verification_last": -0.00142822265625
+      }
+    },
+    "scenes": {
+      "burst": {
+        "gap": {
+          "interaction": -0.00646205921675367,
+          "route": 0.009893111500123548,
+          "route_first": 0.013124141108500383,
+          "route_last": 0.006662081891746712,
+          "total": 0.01186779633297794,
+          "verification": 0.001974684832854393,
+          "verification_first": 0.005205714441231228,
+          "verification_last": -0.0012563447755224422
+        },
+        "longest": {
+          "interaction": 4.25,
+          "route": 4.78125,
+          "route_first": 2.65625,
+          "route_last": 6.90625,
+          "total": 9.0,
+          "verification": 4.21875,
+          "verification_first": 2.09375,
+          "verification_last": 6.34375
+        },
+        "need0": {
+          "interaction": -0.0007445400668436276,
+          "route": 0.01344107848299118,
+          "route_first": 0.013813348516412994,
+          "route_last": 0.013068808449569366,
+          "total": 0.019078101098466086,
+          "verification": 0.005637022615474905,
+          "verification_first": 0.006009292648896719,
+          "verification_last": 0.005264752582053091
+        },
+        "need1": {
+          "interaction": -0.01479910055333185,
+          "route": 0.009978017534818457,
+          "route_first": 0.017377567811484383,
+          "route_last": 0.002578467258152532,
+          "total": 0.015600580253687244,
+          "verification": 0.005622562718868787,
+          "verification_first": 0.013022112995534713,
+          "verification_last": -0.0017769875577971386
+        },
+        "need2": {
+          "interaction": -0.012599255549911927,
+          "route": 0.020293503483549673,
+          "route_first": 0.026593131258505636,
+          "route_last": 0.013993875708593709,
+          "total": 0.019158304217380843,
+          "verification": -0.001135199266168831,
+          "verification_first": 0.005164428508787133,
+          "verification_last": -0.007434827041124794
+        },
+        "need3": {
+          "interaction": -0.0006833538637261221,
+          "route": 0.0023694175373152387,
+          "route_first": 0.0027110944691782998,
+          "route_last": 0.0020277406054521776,
+          "total": -0.00020917453771747158,
+          "verification": -0.0025785920750327103,
+          "verification_first": -0.0022369151431696492,
+          "verification_last": -0.0029202690068957714
+        },
+        "need4": {
+          "interaction": -0.0034840460499541656,
+          "route": 0.0033835404619433265,
+          "route_first": 0.005125563486920409,
+          "route_last": 0.0016415174369662435,
+          "total": 0.005711170633073108,
+          "verification": 0.002327630171129781,
+          "verification_first": 0.004069653196106864,
+          "verification_last": 0.0005856071461526982
+        },
+        "per1000": {
+          "interaction": -1.556396484375,
+          "route": 0.946044921875,
+          "route_first": 1.7242431640625,
+          "route_last": 0.1678466796875,
+          "total": -2.6397705078125,
+          "verification": -3.5858154296875,
+          "verification_first": -2.8076171875,
+          "verification_last": -4.364013671875
+        },
+        "severe": {
+          "interaction": -0.0055999755859375,
+          "route": 0.02713775634765625,
+          "route_first": 0.029937744140625,
+          "route_last": 0.0243377685546875,
+          "total": 0.032012939453125,
+          "verification": 0.00487518310546875,
+          "verification_first": 0.0076751708984375,
+          "verification_last": 0.0020751953125
+        }
+      },
+      "clean": {
+        "gap": {
+          "interaction": 0.0,
+          "route": 5.701368141737312e-05,
+          "route_first": 5.701368141737312e-05,
+          "route_last": 5.701368141737312e-05,
+          "total": 9.599559949144713e-05,
+          "verification": 3.898191807407401e-05,
+          "verification_first": 3.898191807407401e-05,
+          "verification_last": 3.898191807407401e-05
+        },
+        "longest": {
+          "interaction": 0.0,
+          "route": -0.03125,
+          "route_first": -0.03125,
+          "route_last": -0.03125,
+          "total": -0.03125,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "need0": {
+          "interaction": 0.0,
+          "route": -2.6244555274511187e-05,
+          "route_first": -2.6244555274511187e-05,
+          "route_last": -2.6244555274511187e-05,
+          "total": 9.478040828566877e-05,
+          "verification": 0.00012102496356017995,
+          "verification_first": 0.00012102496356017995,
+          "verification_last": 0.00012102496356017995
+        },
+        "need1": {
+          "interaction": 0.0,
+          "route": 7.364655185682469e-05,
+          "route_first": 7.364655185682469e-05,
+          "route_last": 7.364655185682469e-05,
+          "total": -6.0778542818170234e-05,
+          "verification": -0.00013442509467499492,
+          "verification_first": -0.00013442509467499492,
+          "verification_last": -0.00013442509467499492
+        },
+        "need2": {
+          "interaction": 0.0,
+          "route": 1.0404436337436767e-05,
+          "route_first": 1.0404436337436767e-05,
+          "route_last": 1.0404436337436767e-05,
+          "total": 4.328051288794818e-05,
+          "verification": 3.2876076550511415e-05,
+          "verification_first": 3.2876076550511415e-05,
+          "verification_last": 3.2876076550511415e-05
+        },
+        "need3": {
+          "interaction": 0.0,
+          "route": 0.0001448883838833211,
+          "route_first": 0.0001448883838833211,
+          "route_last": 0.0001448883838833211,
+          "total": 0.0004099726743977052,
+          "verification": 0.0002650842905143841,
+          "verification_first": 0.0002650842905143841,
+          "verification_last": 0.0002650842905143841
+        },
+        "need4": {
+          "interaction": 0.0,
+          "route": 8.23735902837873e-05,
+          "route_first": 8.23735902837873e-05,
+          "route_last": 8.23735902837873e-05,
+          "total": -7.277055295931874e-06,
+          "verification": -8.965064557971917e-05,
+          "verification_first": -8.965064557971917e-05,
+          "verification_last": -8.965064557971917e-05
+        },
+        "per1000": {
+          "interaction": 0.0,
+          "route": 0.0,
+          "route_first": 0.0,
+          "route_last": 0.0,
+          "total": 0.0,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        },
+        "severe": {
+          "interaction": 0.0,
+          "route": -6.103515625e-05,
+          "route_first": -6.103515625e-05,
+          "route_last": -6.103515625e-05,
+          "total": -6.103515625e-05,
+          "verification": 0.0,
+          "verification_first": 0.0,
+          "verification_last": 0.0
+        }
+      },
+      "outage": {
+        "gap": {
+          "interaction": 0.006647167144460195,
+          "route": -0.018055394817894078,
+          "route_first": -0.021378978390124176,
+          "route_last": -0.01473181124566398,
+          "total": -0.021667734675065022,
+          "verification": -0.0036123398571709458,
+          "verification_first": -0.0069359234294010435,
+          "verification_last": -0.0002887562849408481
+        },
+        "longest": {
+          "interaction": 5.578125,
+          "route": -4.6484375,
+          "route_first": -7.4375,
+          "route_last": -1.859375,
+          "total": -6.078125,
+          "verification": -1.4296875,
+          "verification_first": -4.21875,
+          "verification_last": 1.359375
+        },
+        "need0": {
+          "interaction": 0.01340782613332153,
+          "route": -0.01575951349448954,
+          "route_first": -0.022463426561150305,
+          "route_last": -0.009055600427828775,
+          "total": -0.021592416269986068,
+          "verification": -0.005832902775496527,
+          "verification_first": -0.012536815842157292,
+          "verification_last": 0.0008710102911642383
+        },
+        "need1": {
+          "interaction": 0.004287823109961598,
+          "route": -0.017935719363992585,
+          "route_first": -0.020079630918973385,
+          "route_last": -0.015791807809011786,
+          "total": -0.01898535985914133,
+          "verification": -0.001049640495148746,
+          "verification_first": -0.0031935520501295447,
+          "verification_last": 0.001094271059832053
+        },
+        "need2": {
+          "interaction": 0.010350530051308138,
+          "route": -0.01694473935782137,
+          "route_first": -0.02212000438347544,
+          "route_last": -0.011769474332167303,
+          "total": -0.01772123252596071,
+          "verification": -0.0007764931681393358,
+          "verification_first": -0.005951758193793405,
+          "verification_last": 0.004398771857514733
+        },
+        "need3": {
+          "interaction": -0.003916265889545488,
+          "route": -0.021343359812110912,
+          "route_first": -0.01938522686733817,
+          "route_last": -0.023301492756883656,
+          "total": -0.021115421040224867,
+          "verification": 0.0002279387718860476,
+          "verification_first": 0.0021860717166587917,
+          "verification_last": -0.0017301941728866965
+        },
+        "need4": {
+          "interaction": 0.00910592231725537,
+          "route": -0.018293642061056235,
+          "route_first": -0.02284660321968392,
+          "route_last": -0.01374068090242855,
+          "total": -0.02892424368001251,
+          "verification": -0.010630601618956275,
+          "verification_first": -0.01518356277758396,
+          "verification_last": -0.006077640460328589
+        },
+        "per1000": {
+          "interaction": -0.18310546875,
+          "route": -0.1068115234375,
+          "route_first": -0.0152587890625,
+          "route_last": -0.1983642578125,
+          "total": -2.3651123046875,
+          "verification": -2.25830078125,
+          "verification_first": -2.166748046875,
+          "verification_last": -2.349853515625
+        },
+        "severe": {
+          "interaction": 0.0138397216796875,
+          "route": -0.01213836669921875,
+          "route_first": -0.0190582275390625,
+          "route_last": -0.005218505859375,
+          "total": -0.0185089111328125,
+          "verification": -0.00637054443359375,
+          "verification_first": -0.0132904052734375,
+          "verification_last": 0.00054931640625
+        }
+      },
+      "patch": {
+        "gap": {
+          "interaction": 0.002900304354363897,
+          "route": -0.032424511157800893,
+          "route_first": -0.03387466333498284,
+          "route_last": -0.030974358980618944,
+          "total": -0.02870353118695264,
+          "verification": 0.003720979970848255,
+          "verification_first": 0.0022708277936663067,
+          "verification_last": 0.005171132148030204
+        },
+        "longest": {
+          "interaction": 13.703125,
+          "route": -11.5078125,
+          "route_first": -18.359375,
+          "route_last": -4.65625,
+          "total": -12.421875,
+          "verification": -0.9140625,
+          "verification_first": -7.765625,
+          "verification_last": 5.9375
+        },
+        "need0": {
+          "interaction": 0.008957769164013843,
+          "route": -0.028043155408779837,
+          "route_first": -0.032522039990786754,
+          "route_last": -0.023564270826772912,
+          "total": -0.02566955739987275,
+          "verification": 0.002373598008907089,
+          "verification_first": -0.002105286573099833,
+          "verification_last": 0.0068524825909140104
+        },
+        "need1": {
+          "interaction": 0.009528673022185775,
+          "route": -0.025042103363235566,
+          "route_first": -0.029806439874328454,
+          "route_last": -0.02027776685214268,
+          "total": -0.02437442165210628,
+          "verification": 0.0006676817111292872,
+          "verification_first": -0.0040966547999636005,
+          "verification_last": 0.005432018222222175
+        },
+        "need2": {
+          "interaction": 0.00746035551029953,
+          "route": -0.03181017404128056,
+          "route_first": -0.03554035179643033,
+          "route_last": -0.028079996286130796,
+          "total": -0.03244654299178272,
+          "verification": -0.0006363689505021601,
+          "verification_first": -0.004366546705651925,
+          "verification_last": 0.003093808804647605
+        },
+        "need3": {
+          "interaction": -0.0036202131828395666,
+          "route": -0.033168879083897616,
+          "route_first": -0.03135877249247783,
+          "route_last": -0.034978985675317396,
+          "total": -0.02514051758507958,
+          "verification": 0.008028361498818037,
+          "verification_first": 0.00983846809023782,
+          "verification_last": 0.006218254907398253
+        },
+        "need4": {
+          "interaction": -0.007825062741840201,
+          "route": -0.0440582438918111,
+          "route_first": -0.040145712520891,
+          "route_last": -0.0479707752627312,
+          "total": -0.03588661630592196,
+          "verification": 0.008171627585889142,
+          "verification_first": 0.012084158956809242,
+          "verification_last": 0.004259096214969042
+        },
+        "per1000": {
+          "interaction": -1.3885498046875,
+          "route": -1.13677978515625,
+          "route_first": -0.4425048828125,
+          "route_last": -1.8310546875,
+          "total": -4.913330078125,
+          "verification": -3.77655029296875,
+          "verification_first": -3.082275390625,
+          "verification_last": -4.4708251953125
+        },
+        "severe": {
+          "interaction": 0.003875732421875,
+          "route": -0.0327606201171875,
+          "route_first": -0.034698486328125,
+          "route_last": -0.03082275390625,
+          "total": -0.027801513671875,
+          "verification": 0.0049591064453125,
+          "verification_first": 0.003021240234375,
+          "verification_last": 0.00689697265625
+        }
+      },
+      "switch": {
+        "gap": {
+          "interaction": -0.01270750126715991,
+          "route": -0.009668479595585002,
+          "route_first": -0.0033147289620050475,
+          "route_last": -0.016022230229164956,
+          "total": -0.007673896023514257,
+          "verification": 0.0019945835720707457,
+          "verification_first": 0.0083483342056507,
+          "verification_last": -0.00435916706150921
+        },
+        "longest": {
+          "interaction": -20.078125,
+          "route": 2.3046875,
+          "route_first": 12.34375,
+          "route_last": -7.734375,
+          "total": -4.171875,
+          "verification": -6.4765625,
+          "verification_first": 3.5625,
+          "verification_last": -16.515625
+        },
+        "need0": {
+          "interaction": -0.01389892496850625,
+          "route": -0.0005225445341881553,
+          "route_first": 0.006426917950064968,
+          "route_last": -0.00747200701844128,
+          "total": -0.00024831178835698535,
+          "verification": 0.00027423274583117017,
+          "verification_first": 0.007223695230084294,
+          "verification_last": -0.006675229738421954
+        },
+        "need1": {
+          "interaction": -0.0005273750868656337,
+          "route": -0.008974958875107322,
+          "route_first": -0.008711271331674505,
+          "route_last": -0.00923864641854014,
+          "total": -0.003351997944568571,
+          "verification": 0.005622960930538751,
+          "verification_first": 0.005886648473971568,
+          "verification_last": 0.005359273387105934
+        },
+        "need2": {
+          "interaction": -0.014678972254332946,
+          "route": -0.0014024149464422848,
+          "route_first": 0.005937071180724188,
+          "route_last": -0.008741901073608758,
+          "total": 0.0029074739677419324,
+          "verification": 0.0043098889141842175,
+          "verification_first": 0.01164937504135069,
+          "verification_last": -0.0030295972129822553
+        },
+        "need3": {
+          "interaction": -0.008013698955972278,
+          "route": -0.014782599416285166,
+          "route_first": -0.010775749938299026,
+          "route_last": -0.018789448894271307,
+          "total": -0.016617242711045352,
+          "verification": -0.0018346432947601871,
+          "verification_first": 0.002172206183225952,
+          "verification_last": -0.005841492772746326
+        },
+        "need4": {
+          "interaction": -0.026418535070121933,
+          "route": -0.0226598802059018,
+          "route_first": -0.009450612670840833,
+          "route_last": -0.03586914774096277,
+          "total": -0.021059401641342144,
+          "verification": 0.0016004785645596564,
+          "verification_first": 0.014809746099620623,
+          "verification_last": -0.01160878897050131
+        },
+        "per1000": {
+          "interaction": -1.3427734375,
+          "route": -1.2969970703125,
+          "route_first": -0.6256103515625,
+          "route_last": -1.9683837890625,
+          "total": -5.9814453125,
+          "verification": -4.6844482421875,
+          "verification_first": -4.0130615234375,
+          "verification_last": -5.3558349609375
+        },
+        "severe": {
+          "interaction": -0.040740966796875,
+          "route": -0.0080718994140625,
+          "route_first": 0.012298583984375,
+          "route_last": -0.0284423828125,
+          "total": -0.004364013671875,
+          "verification": 0.0037078857421875,
+          "verification_first": 0.024078369140625,
+          "verification_last": -0.01666259765625
+        }
+      }
+    },
+    "seeds": 64,
+    "tests": {
+      "gap": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -0.006745088935228364,
+            0.002726075717081443
+          ],
+          "mean": -0.0019244177970178975
+        },
+        "route": {
+          "direction": "lower",
+          "interval": [
+            -0.013269738546602884,
+            -0.0069051437979386465
+          ],
+          "mean": -0.010039652077947811
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -0.0021769584587676156,
+            0.0038584651732303807
+          ],
+          "mean": 0.0008233780873353045
+        }
+      },
+      "longest": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -10.535699869791667,
+            11.81224283854167
+          ],
+          "mean": 0.6906249999999998
+        },
+        "route": {
+          "direction": "unresolved",
+          "interval": [
+            -8.223180338541667,
+            5.01198567708334
+          ],
+          "mean": -1.8203125
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -4.643621419270834,
+            2.792058919270835
+          ],
+          "mean": -0.9203125
+        }
+      },
+      "per1000": {
+        "interaction": {
+          "direction": "lower",
+          "interval": [
+            -1.4951101938883464,
+            -0.2993233998616507
+          ],
+          "mean": -0.8941650390625
+        },
+        "route": {
+          "direction": "unresolved",
+          "interval": [
+            -0.7171630859375,
+            0.09905656178792466
+          ],
+          "mean": -0.31890869140625
+        },
+        "verification": {
+          "direction": "lower",
+          "interval": [
+            -3.2501220703125,
+            -2.4688720703125
+          ],
+          "mean": -2.86102294921875
+        }
+      },
+      "severe": {
+        "interaction": {
+          "direction": "unresolved",
+          "interval": [
+            -0.01991756757100423,
+            0.008825683593750001
+          ],
+          "mean": -0.00572509765625
+        },
+        "route": {
+          "direction": "unresolved",
+          "interval": [
+            -0.01610057195027669,
+            0.0056093708674114
+          ],
+          "mean": -0.0051788330078125005
+        },
+        "verification": {
+          "direction": "unresolved",
+          "interval": [
+            -0.006681195894877116,
+            0.009664665857950849
+          ],
+          "mean": 0.0014343261718750002
+        }
+      }
+    }
+  },
+  "bootstrap": 50000,
+  "cells": [
+    "adaptive218",
+    "legacy219",
+    "routeoff219",
+    "adaptive219"
+  ],
+  "family": 24
+}

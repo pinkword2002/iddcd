@@ -1,0 +1,40 @@
+{
+  "arms": [
+    "adaptive223",
+    "adaptive222",
+    "native223"
+  ],
+  "cases": [
+    "pair",
+    "cycle",
+    "split",
+    "relay"
+  ],
+  "coin": 32389001,
+  "files": {
+    "audit221.py": "f67321b986efba320024d169673b9533c46b1b8db4de9a03622f780b66c123d7",
+    "audit_check221.py": "72f665b27b024afd8cb68d526775b440e025bf908627273e9898533528ce1af9",
+    "audit_rights223.py": "579d8b8f0edb25a9f943790fa6d6bf0c58a2b59ac09825f09d791f8dcc5a3160",
+    "check223.py": "ef83002c43f54eca7ac900098da041a402ccb48ccdc9dc570cadc9a248d594aa",
+    "duration223.py": "6bfaf1a5748bec38fdf5df8552e98a51bdbdda849a3bb6177cf012bd025d7200",
+    "duration_plan223.md": "4fd0891c997d396a8545fd8edb9fa0c978db2d0658e6ef2c17658411aeb3299d",
+    "scenarios221.py": "7fa7edf53437fd65ebcced2b023c0c502a818f9d17a4bc1328d95b0ce1a5abda"
+  },
+  "main": "6ada6d38897fba62904cc0e68bc26d908acb80c3b28432c08830dcb46fba63df",
+  "seeds": [
+    32380000,
+    32380001,
+    32380002,
+    32380003,
+    32380004,
+    32380005,
+    32380006,
+    32380007,
+    32380008,
+    32380009,
+    32380010,
+    32380011
+  ],
+  "segment": 2240,
+  "steps": 11200
+}

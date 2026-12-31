@@ -1,0 +1,11 @@
+{
+  "archive": "51cde89e8c436c49779e9fe38fb1464bf8bfbf3512e514fb3f4e59a90ee394d7",
+  "lock": "4357015094159a43daa89bf3b5d8e0c3f845203ff90fe1b6ad107d2662529e06",
+  "masks": 12990438,
+  "mode": "sample",
+  "physical_steps": 7056640,
+  "policy_rows": 10,
+  "policy_steps": 245520,
+  "rows": 300,
+  "trajectories": 2576
+}

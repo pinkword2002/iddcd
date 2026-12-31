@@ -1,0 +1,2663 @@
+{
+  "candidate": "afacf0139febe31211e193dfb9d9d1aefbcb969ed0461cd40681c399d1821d2f",
+  "results": {
+    "diagnosis": [
+      {
+        "S_steps": -1,
+        "first_action_change": 124,
+        "gain": 113.67,
+        "positive": true,
+        "receipts": 343,
+        "scene": "hold",
+        "seed": 42400000,
+        "strong": 2,
+        "voted": 1116
+      },
+      {
+        "S_steps": -68,
+        "first_action_change": 91,
+        "gain": 112.86,
+        "positive": true,
+        "receipts": 348,
+        "scene": "flip",
+        "seed": 42400000,
+        "strong": 2,
+        "voted": 3028
+      },
+      {
+        "S_steps": -47,
+        "first_action_change": 109,
+        "gain": 106.92466666666667,
+        "positive": true,
+        "receipts": 452,
+        "scene": "hold",
+        "seed": 42400001,
+        "strong": 9,
+        "voted": 2373
+      },
+      {
+        "S_steps": -7,
+        "first_action_change": 89,
+        "gain": 96.432,
+        "positive": true,
+        "receipts": 420,
+        "scene": "flip",
+        "seed": 42400001,
+        "strong": 9,
+        "voted": 1844
+      },
+      {
+        "S_steps": 28,
+        "first_action_change": 75,
+        "gain": 114.45666666666666,
+        "positive": true,
+        "receipts": 482,
+        "scene": "hold",
+        "seed": 42400002,
+        "strong": 6,
+        "voted": 2273
+      },
+      {
+        "S_steps": 17,
+        "first_action_change": 65,
+        "gain": 116.32,
+        "positive": true,
+        "receipts": 500,
+        "scene": "flip",
+        "seed": 42400002,
+        "strong": 6,
+        "voted": 1864
+      },
+      {
+        "S_steps": 10,
+        "first_action_change": 185,
+        "gain": 60.596666666666664,
+        "positive": true,
+        "receipts": 496,
+        "scene": "hold",
+        "seed": 42400003,
+        "strong": 7,
+        "voted": 1654
+      },
+      {
+        "S_steps": 52,
+        "first_action_change": 114,
+        "gain": 76.74133333333333,
+        "positive": true,
+        "receipts": 483,
+        "scene": "flip",
+        "seed": 42400003,
+        "strong": 7,
+        "voted": 765
+      },
+      {
+        "S_steps": 10,
+        "first_action_change": 2,
+        "gain": 103.91666666666667,
+        "positive": true,
+        "receipts": 485,
+        "scene": "hold",
+        "seed": 42400004,
+        "strong": 5,
+        "voted": 2510
+      },
+      {
+        "S_steps": 6,
+        "first_action_change": 2,
+        "gain": 89.3,
+        "positive": true,
+        "receipts": 485,
+        "scene": "flip",
+        "seed": 42400004,
+        "strong": 5,
+        "voted": 2626
+      },
+      {
+        "S_steps": -20,
+        "first_action_change": 61,
+        "gain": 80.536,
+        "positive": true,
+        "receipts": 493,
+        "scene": "hold",
+        "seed": 42400005,
+        "strong": 7,
+        "voted": 1884
+      },
+      {
+        "S_steps": 30,
+        "first_action_change": 283,
+        "gain": 101.841,
+        "positive": true,
+        "receipts": 497,
+        "scene": "flip",
+        "seed": 42400005,
+        "strong": 7,
+        "voted": 1966
+      },
+      {
+        "S_steps": -18,
+        "first_action_change": 2,
+        "gain": 96.25666666666666,
+        "positive": true,
+        "receipts": 421,
+        "scene": "hold",
+        "seed": 42400006,
+        "strong": 5,
+        "voted": 680
+      },
+      {
+        "S_steps": -14,
+        "first_action_change": 2,
+        "gain": 97.73333333333333,
+        "positive": true,
+        "receipts": 421,
+        "scene": "flip",
+        "seed": 42400006,
+        "strong": 5,
+        "voted": 1529
+      },
+      {
+        "S_steps": -26,
+        "first_action_change": 221,
+        "gain": 69.43,
+        "positive": true,
+        "receipts": 343,
+        "scene": "hold",
+        "seed": 42400007,
+        "strong": 3,
+        "voted": 224
+      },
+      {
+        "S_steps": -19,
+        "first_action_change": 326,
+        "gain": 71.15,
+        "positive": true,
+        "receipts": 334,
+        "scene": "flip",
+        "seed": 42400007,
+        "strong": 3,
+        "voted": 193
+      },
+      {
+        "S_steps": 11,
+        "first_action_change": 178,
+        "gain": 0.67,
+        "positive": true,
+        "receipts": 439,
+        "scene": "hold",
+        "seed": 42400008,
+        "strong": 7,
+        "voted": 111
+      },
+      {
+        "S_steps": -18,
+        "first_action_change": 166,
+        "gain": 48.26,
+        "positive": true,
+        "receipts": 442,
+        "scene": "flip",
+        "seed": 42400008,
+        "strong": 7,
+        "voted": 833
+      },
+      {
+        "S_steps": -30,
+        "first_action_change": 122,
+        "gain": 99.26633333333334,
+        "positive": true,
+        "receipts": 440,
+        "scene": "hold",
+        "seed": 42400009,
+        "strong": 7,
+        "voted": 2160
+      },
+      {
+        "S_steps": -80,
+        "first_action_change": 54,
+        "gain": 90.308,
+        "positive": true,
+        "receipts": 449,
+        "scene": "flip",
+        "seed": 42400009,
+        "strong": 7,
+        "voted": 1986
+      },
+      {
+        "S_steps": 49,
+        "first_action_change": 174,
+        "gain": 103.31,
+        "positive": true,
+        "receipts": 432,
+        "scene": "hold",
+        "seed": 42400010,
+        "strong": 3,
+        "voted": 2396
+      },
+      {
+        "S_steps": -25,
+        "first_action_change": 215,
+        "gain": 119.66,
+        "positive": true,
+        "receipts": 445,
+        "scene": "flip",
+        "seed": 42400010,
+        "strong": 3,
+        "voted": 2086
+      },
+      {
+        "S_steps": -41,
+        "first_action_change": 79,
+        "gain": 42.88,
+        "positive": true,
+        "receipts": 204,
+        "scene": "hold",
+        "seed": 42400011,
+        "strong": 6,
+        "voted": 2644
+      },
+      {
+        "S_steps": -27,
+        "first_action_change": 214,
+        "gain": 41.69,
+        "positive": true,
+        "receipts": 227,
+        "scene": "flip",
+        "seed": 42400011,
+        "strong": 6,
+        "voted": 2565
+      },
+      {
+        "S_steps": 10,
+        "first_action_change": 91,
+        "gain": 48.66,
+        "positive": true,
+        "receipts": 278,
+        "scene": "hold",
+        "seed": 42400012,
+        "strong": 5,
+        "voted": 2546
+      },
+      {
+        "S_steps": 59,
+        "first_action_change": 53,
+        "gain": 18.53,
+        "positive": true,
+        "receipts": 299,
+        "scene": "flip",
+        "seed": 42400012,
+        "strong": 5,
+        "voted": 1515
+      },
+      {
+        "S_steps": 11,
+        "first_action_change": 309,
+        "gain": 85.53,
+        "positive": true,
+        "receipts": 445,
+        "scene": "hold",
+        "seed": 42400013,
+        "strong": 5,
+        "voted": 1577
+      },
+      {
+        "S_steps": 12,
+        "first_action_change": 122,
+        "gain": 95.0,
+        "positive": true,
+        "receipts": 457,
+        "scene": "flip",
+        "seed": 42400013,
+        "strong": 5,
+        "voted": 1445
+      },
+      {
+        "S_steps": -22,
+        "first_action_change": 19,
+        "gain": 84.54733333333333,
+        "positive": true,
+        "receipts": 467,
+        "scene": "hold",
+        "seed": 42400014,
+        "strong": 6,
+        "voted": 1163
+      },
+      {
+        "S_steps": -6,
+        "first_action_change": 19,
+        "gain": 127.42433333333334,
+        "positive": true,
+        "receipts": 481,
+        "scene": "flip",
+        "seed": 42400014,
+        "strong": 6,
+        "voted": 3629
+      },
+      {
+        "S_steps": -16,
+        "first_action_change": 20,
+        "gain": 116.52333333333333,
+        "positive": true,
+        "receipts": 497,
+        "scene": "hold",
+        "seed": 42400015,
+        "strong": 5,
+        "voted": 3520
+      },
+      {
+        "S_steps": 9,
+        "first_action_change": 20,
+        "gain": 113.21333333333334,
+        "positive": true,
+        "receipts": 489,
+        "scene": "flip",
+        "seed": 42400015,
+        "strong": 5,
+        "voted": 3192
+      },
+      {
+        "S_steps": 29,
+        "first_action_change": 405,
+        "gain": 47.9,
+        "positive": true,
+        "receipts": 270,
+        "scene": "hold",
+        "seed": 42400016,
+        "strong": 7,
+        "voted": 688
+      },
+      {
+        "S_steps": -65,
+        "first_action_change": 357,
+        "gain": 34.42,
+        "positive": true,
+        "receipts": 286,
+        "scene": "flip",
+        "seed": 42400016,
+        "strong": 7,
+        "voted": 937
+      },
+      {
+        "S_steps": -2,
+        "first_action_change": 13,
+        "gain": 109.63666666666667,
+        "positive": true,
+        "receipts": 476,
+        "scene": "hold",
+        "seed": 42400017,
+        "strong": 7,
+        "voted": 1735
+      },
+      {
+        "S_steps": 12,
+        "first_action_change": 13,
+        "gain": 108.72,
+        "positive": true,
+        "receipts": 470,
+        "scene": "flip",
+        "seed": 42400017,
+        "strong": 7,
+        "voted": 2010
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 4,
+        "gain": 105.57666666666667,
+        "positive": true,
+        "receipts": 463,
+        "scene": "hold",
+        "seed": 42400018,
+        "strong": 9,
+        "voted": 1476
+      },
+      {
+        "S_steps": 8,
+        "first_action_change": 4,
+        "gain": 96.28333333333333,
+        "positive": true,
+        "receipts": 481,
+        "scene": "flip",
+        "seed": 42400018,
+        "strong": 9,
+        "voted": 2740
+      },
+      {
+        "S_steps": -43,
+        "first_action_change": 98,
+        "gain": 88.49,
+        "positive": true,
+        "receipts": 470,
+        "scene": "hold",
+        "seed": 42400019,
+        "strong": 6,
+        "voted": 1021
+      },
+      {
+        "S_steps": -36,
+        "first_action_change": 83,
+        "gain": 108.15,
+        "positive": true,
+        "receipts": 477,
+        "scene": "flip",
+        "seed": 42400019,
+        "strong": 6,
+        "voted": 1972
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 132,
+        "gain": 104.35333333333334,
+        "positive": true,
+        "receipts": 477,
+        "scene": "hold",
+        "seed": 42400020,
+        "strong": 7,
+        "voted": 1372
+      },
+      {
+        "S_steps": 16,
+        "first_action_change": 86,
+        "gain": 99.36666666666666,
+        "positive": true,
+        "receipts": 483,
+        "scene": "flip",
+        "seed": 42400020,
+        "strong": 7,
+        "voted": 1876
+      },
+      {
+        "S_steps": 6,
+        "first_action_change": 1,
+        "gain": 70.053,
+        "positive": true,
+        "receipts": 467,
+        "scene": "hold",
+        "seed": 42400021,
+        "strong": 8,
+        "voted": 2144
+      },
+      {
+        "S_steps": 7,
+        "first_action_change": 1,
+        "gain": 87.026,
+        "positive": true,
+        "receipts": 487,
+        "scene": "flip",
+        "seed": 42400021,
+        "strong": 8,
+        "voted": 1771
+      },
+      {
+        "S_steps": -40,
+        "first_action_change": 7,
+        "gain": 91.45,
+        "positive": true,
+        "receipts": 434,
+        "scene": "hold",
+        "seed": 42400022,
+        "strong": 7,
+        "voted": 1904
+      },
+      {
+        "S_steps": 50,
+        "first_action_change": 7,
+        "gain": 102.60666666666667,
+        "positive": true,
+        "receipts": 432,
+        "scene": "flip",
+        "seed": 42400022,
+        "strong": 7,
+        "voted": 2910
+      },
+      {
+        "S_steps": -63,
+        "first_action_change": 17,
+        "gain": 99.87,
+        "positive": true,
+        "receipts": 451,
+        "scene": "hold",
+        "seed": 42400023,
+        "strong": 4,
+        "voted": 2100
+      },
+      {
+        "S_steps": 39,
+        "first_action_change": 17,
+        "gain": 83.78,
+        "positive": true,
+        "receipts": 408,
+        "scene": "flip",
+        "seed": 42400023,
+        "strong": 4,
+        "voted": 1440
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 865,
+        "gain": 30.16,
+        "positive": true,
+        "receipts": 228,
+        "scene": "hold",
+        "seed": 42400024,
+        "strong": 8,
+        "voted": 1027
+      },
+      {
+        "S_steps": 6,
+        "first_action_change": 338,
+        "gain": 18.76,
+        "positive": true,
+        "receipts": 208,
+        "scene": "flip",
+        "seed": 42400024,
+        "strong": 8,
+        "voted": 504
+      },
+      {
+        "S_steps": 55,
+        "first_action_change": 220,
+        "gain": 82.35166666666667,
+        "positive": true,
+        "receipts": 430,
+        "scene": "hold",
+        "seed": 42400025,
+        "strong": 5,
+        "voted": 1161
+      },
+      {
+        "S_steps": 47,
+        "first_action_change": 241,
+        "gain": 91.22333333333333,
+        "positive": true,
+        "receipts": 418,
+        "scene": "flip",
+        "seed": 42400025,
+        "strong": 5,
+        "voted": 663
+      },
+      {
+        "S_steps": 7,
+        "first_action_change": 214,
+        "gain": 113.14166666666667,
+        "positive": true,
+        "receipts": 468,
+        "scene": "hold",
+        "seed": 42400026,
+        "strong": 9,
+        "voted": 3057
+      },
+      {
+        "S_steps": 55,
+        "first_action_change": 117,
+        "gain": 94.55,
+        "positive": true,
+        "receipts": 464,
+        "scene": "flip",
+        "seed": 42400026,
+        "strong": 9,
+        "voted": 2009
+      },
+      {
+        "S_steps": 35,
+        "first_action_change": 71,
+        "gain": 98.4,
+        "positive": true,
+        "receipts": 389,
+        "scene": "hold",
+        "seed": 42400027,
+        "strong": 3,
+        "voted": 1522
+      },
+      {
+        "S_steps": 57,
+        "first_action_change": 69,
+        "gain": 108.92,
+        "positive": true,
+        "receipts": 360,
+        "scene": "flip",
+        "seed": 42400027,
+        "strong": 3,
+        "voted": 1907
+      },
+      {
+        "S_steps": -44,
+        "first_action_change": 122,
+        "gain": 79.22647619047619,
+        "positive": true,
+        "receipts": 459,
+        "scene": "hold",
+        "seed": 42400028,
+        "strong": 10,
+        "voted": 3300
+      },
+      {
+        "S_steps": 5,
+        "first_action_change": 49,
+        "gain": 92.438,
+        "positive": true,
+        "receipts": 477,
+        "scene": "flip",
+        "seed": 42400028,
+        "strong": 10,
+        "voted": 2896
+      },
+      {
+        "S_steps": 13,
+        "first_action_change": 44,
+        "gain": 75.25733333333334,
+        "positive": true,
+        "receipts": 388,
+        "scene": "hold",
+        "seed": 42400029,
+        "strong": 6,
+        "voted": 2090
+      },
+      {
+        "S_steps": 23,
+        "first_action_change": 174,
+        "gain": 92.02033333333334,
+        "positive": true,
+        "receipts": 370,
+        "scene": "flip",
+        "seed": 42400029,
+        "strong": 6,
+        "voted": 1530
+      },
+      {
+        "S_steps": -29,
+        "first_action_change": 19,
+        "gain": 29.33,
+        "positive": true,
+        "receipts": 139,
+        "scene": "hold",
+        "seed": 42400030,
+        "strong": 2,
+        "voted": 477
+      },
+      {
+        "S_steps": 3,
+        "first_action_change": 19,
+        "gain": 26.69,
+        "positive": true,
+        "receipts": 127,
+        "scene": "flip",
+        "seed": 42400030,
+        "strong": 2,
+        "voted": 2642
+      },
+      {
+        "S_steps": 10,
+        "first_action_change": 109,
+        "gain": 75.41766666666666,
+        "positive": true,
+        "receipts": 470,
+        "scene": "hold",
+        "seed": 42400031,
+        "strong": 7,
+        "voted": 1389
+      },
+      {
+        "S_steps": -16,
+        "first_action_change": 58,
+        "gain": 95.407,
+        "positive": true,
+        "receipts": 497,
+        "scene": "flip",
+        "seed": 42400031,
+        "strong": 7,
+        "voted": 2047
+      },
+      {
+        "S_steps": 60,
+        "first_action_change": 170,
+        "gain": 90.733,
+        "positive": true,
+        "receipts": 466,
+        "scene": "hold",
+        "seed": 42400032,
+        "strong": 8,
+        "voted": 2427
+      },
+      {
+        "S_steps": 18,
+        "first_action_change": 119,
+        "gain": 92.81833333333333,
+        "positive": true,
+        "receipts": 466,
+        "scene": "flip",
+        "seed": 42400032,
+        "strong": 8,
+        "voted": 1208
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 3,
+        "gain": 74.0,
+        "positive": true,
+        "receipts": 478,
+        "scene": "hold",
+        "seed": 42400033,
+        "strong": 6,
+        "voted": 2801
+      },
+      {
+        "S_steps": -69,
+        "first_action_change": 3,
+        "gain": 97.72,
+        "positive": true,
+        "receipts": 486,
+        "scene": "flip",
+        "seed": 42400033,
+        "strong": 6,
+        "voted": 2898
+      },
+      {
+        "S_steps": 3,
+        "first_action_change": 19,
+        "gain": 101.16666666666667,
+        "positive": true,
+        "receipts": 466,
+        "scene": "hold",
+        "seed": 42400034,
+        "strong": 9,
+        "voted": 1168
+      },
+      {
+        "S_steps": -9,
+        "first_action_change": 19,
+        "gain": 87.41333333333333,
+        "positive": true,
+        "receipts": 471,
+        "scene": "flip",
+        "seed": 42400034,
+        "strong": 9,
+        "voted": 874
+      },
+      {
+        "S_steps": -20,
+        "first_action_change": 1,
+        "gain": 85.74,
+        "positive": true,
+        "receipts": 316,
+        "scene": "hold",
+        "seed": 42400035,
+        "strong": 5,
+        "voted": 2688
+      },
+      {
+        "S_steps": -25,
+        "first_action_change": 1,
+        "gain": 95.14,
+        "positive": true,
+        "receipts": 329,
+        "scene": "flip",
+        "seed": 42400035,
+        "strong": 5,
+        "voted": 2265
+      },
+      {
+        "S_steps": -41,
+        "first_action_change": 195,
+        "gain": 91.62871428571428,
+        "positive": true,
+        "receipts": 482,
+        "scene": "hold",
+        "seed": 42400036,
+        "strong": 9,
+        "voted": 1665
+      },
+      {
+        "S_steps": -69,
+        "first_action_change": 74,
+        "gain": 89.82904761904761,
+        "positive": true,
+        "receipts": 493,
+        "scene": "flip",
+        "seed": 42400036,
+        "strong": 9,
+        "voted": 2553
+      },
+      {
+        "S_steps": -36,
+        "first_action_change": 123,
+        "gain": 87.01966666666667,
+        "positive": true,
+        "receipts": 491,
+        "scene": "hold",
+        "seed": 42400037,
+        "strong": 9,
+        "voted": 1159
+      },
+      {
+        "S_steps": -11,
+        "first_action_change": 147,
+        "gain": 99.94666666666667,
+        "positive": true,
+        "receipts": 482,
+        "scene": "flip",
+        "seed": 42400037,
+        "strong": 9,
+        "voted": 1658
+      },
+      {
+        "S_steps": 4,
+        "first_action_change": 108,
+        "gain": 73.714,
+        "positive": true,
+        "receipts": 377,
+        "scene": "hold",
+        "seed": 42400038,
+        "strong": 9,
+        "voted": 467
+      },
+      {
+        "S_steps": -4,
+        "first_action_change": 278,
+        "gain": 80.88166666666666,
+        "positive": true,
+        "receipts": 385,
+        "scene": "flip",
+        "seed": 42400038,
+        "strong": 9,
+        "voted": 1732
+      },
+      {
+        "S_steps": -37,
+        "first_action_change": 47,
+        "gain": 77.86666666666666,
+        "positive": true,
+        "receipts": 480,
+        "scene": "hold",
+        "seed": 42400039,
+        "strong": 7,
+        "voted": 3218
+      },
+      {
+        "S_steps": 36,
+        "first_action_change": 49,
+        "gain": 81.96333333333334,
+        "positive": true,
+        "receipts": 486,
+        "scene": "flip",
+        "seed": 42400039,
+        "strong": 7,
+        "voted": 2791
+      },
+      {
+        "S_steps": 76,
+        "first_action_change": 24,
+        "gain": 93.12233333333333,
+        "positive": true,
+        "receipts": 474,
+        "scene": "hold",
+        "seed": 42400040,
+        "strong": 9,
+        "voted": 3060
+      },
+      {
+        "S_steps": 56,
+        "first_action_change": 24,
+        "gain": 102.99480952380952,
+        "positive": true,
+        "receipts": 463,
+        "scene": "flip",
+        "seed": 42400040,
+        "strong": 9,
+        "voted": 3247
+      },
+      {
+        "S_steps": 38,
+        "first_action_change": 2,
+        "gain": 101.241,
+        "positive": true,
+        "receipts": 475,
+        "scene": "hold",
+        "seed": 42400041,
+        "strong": 7,
+        "voted": 3009
+      },
+      {
+        "S_steps": 48,
+        "first_action_change": 2,
+        "gain": 109.16466666666666,
+        "positive": true,
+        "receipts": 472,
+        "scene": "flip",
+        "seed": 42400041,
+        "strong": 7,
+        "voted": 2813
+      },
+      {
+        "S_steps": 3,
+        "first_action_change": 149,
+        "gain": 85.32,
+        "positive": true,
+        "receipts": 474,
+        "scene": "hold",
+        "seed": 42400042,
+        "strong": 5,
+        "voted": 2315
+      },
+      {
+        "S_steps": -5,
+        "first_action_change": 67,
+        "gain": 71.28,
+        "positive": true,
+        "receipts": 464,
+        "scene": "flip",
+        "seed": 42400042,
+        "strong": 5,
+        "voted": 1600
+      },
+      {
+        "S_steps": -8,
+        "first_action_change": 73,
+        "gain": 98.46,
+        "positive": true,
+        "receipts": 472,
+        "scene": "hold",
+        "seed": 42400043,
+        "strong": 7,
+        "voted": 2380
+      },
+      {
+        "S_steps": -34,
+        "first_action_change": 317,
+        "gain": 92.12,
+        "positive": true,
+        "receipts": 474,
+        "scene": "flip",
+        "seed": 42400043,
+        "strong": 7,
+        "voted": 3173
+      },
+      {
+        "S_steps": 7,
+        "first_action_change": 128,
+        "gain": 51.37,
+        "positive": true,
+        "receipts": 329,
+        "scene": "hold",
+        "seed": 42400044,
+        "strong": 9,
+        "voted": 1407
+      },
+      {
+        "S_steps": 37,
+        "first_action_change": 53,
+        "gain": 59.9,
+        "positive": true,
+        "receipts": 330,
+        "scene": "flip",
+        "seed": 42400044,
+        "strong": 9,
+        "voted": 2571
+      },
+      {
+        "S_steps": 5,
+        "first_action_change": 4,
+        "gain": 73.13433333333333,
+        "positive": true,
+        "receipts": 474,
+        "scene": "hold",
+        "seed": 42400045,
+        "strong": 7,
+        "voted": 973
+      },
+      {
+        "S_steps": 4,
+        "first_action_change": 4,
+        "gain": 70.08933333333333,
+        "positive": true,
+        "receipts": 480,
+        "scene": "flip",
+        "seed": 42400045,
+        "strong": 7,
+        "voted": 1662
+      },
+      {
+        "S_steps": 37,
+        "first_action_change": 90,
+        "gain": 74.61666666666666,
+        "positive": true,
+        "receipts": 462,
+        "scene": "hold",
+        "seed": 42400046,
+        "strong": 9,
+        "voted": 1365
+      },
+      {
+        "S_steps": 4,
+        "first_action_change": 106,
+        "gain": 75.19,
+        "positive": true,
+        "receipts": 472,
+        "scene": "flip",
+        "seed": 42400046,
+        "strong": 9,
+        "voted": 1825
+      },
+      {
+        "S_steps": 8,
+        "first_action_change": 18,
+        "gain": 91.67,
+        "positive": true,
+        "receipts": 468,
+        "scene": "hold",
+        "seed": 42400047,
+        "strong": 8,
+        "voted": 1333
+      },
+      {
+        "S_steps": 25,
+        "first_action_change": 18,
+        "gain": 95.86,
+        "positive": true,
+        "receipts": 478,
+        "scene": "flip",
+        "seed": 42400047,
+        "strong": 8,
+        "voted": 1992
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 191,
+        "gain": 100.16666666666667,
+        "positive": true,
+        "receipts": 481,
+        "scene": "hold",
+        "seed": 42400048,
+        "strong": 10,
+        "voted": 1974
+      },
+      {
+        "S_steps": -18,
+        "first_action_change": 176,
+        "gain": 110.99,
+        "positive": true,
+        "receipts": 478,
+        "scene": "flip",
+        "seed": 42400048,
+        "strong": 10,
+        "voted": 2551
+      },
+      {
+        "S_steps": -27,
+        "first_action_change": 0,
+        "gain": 79.35833333333333,
+        "positive": true,
+        "receipts": 477,
+        "scene": "hold",
+        "seed": 42400049,
+        "strong": 6,
+        "voted": 1017
+      },
+      {
+        "S_steps": -43,
+        "first_action_change": 0,
+        "gain": 94.60166666666667,
+        "positive": true,
+        "receipts": 461,
+        "scene": "flip",
+        "seed": 42400049,
+        "strong": 6,
+        "voted": 2120
+      },
+      {
+        "S_steps": 36,
+        "first_action_change": 230,
+        "gain": 85.41566666666667,
+        "positive": true,
+        "receipts": 490,
+        "scene": "hold",
+        "seed": 42400050,
+        "strong": 10,
+        "voted": 1296
+      },
+      {
+        "S_steps": 3,
+        "first_action_change": 74,
+        "gain": 91.49966666666667,
+        "positive": true,
+        "receipts": 487,
+        "scene": "flip",
+        "seed": 42400050,
+        "strong": 10,
+        "voted": 1686
+      },
+      {
+        "S_steps": 19,
+        "first_action_change": 121,
+        "gain": 55.97,
+        "positive": true,
+        "receipts": 251,
+        "scene": "hold",
+        "seed": 42400051,
+        "strong": 9,
+        "voted": 2628
+      },
+      {
+        "S_steps": -11,
+        "first_action_change": 108,
+        "gain": 38.98,
+        "positive": true,
+        "receipts": 234,
+        "scene": "flip",
+        "seed": 42400051,
+        "strong": 9,
+        "voted": 2209
+      },
+      {
+        "S_steps": -14,
+        "first_action_change": 80,
+        "gain": 43.58,
+        "positive": true,
+        "receipts": 214,
+        "scene": "hold",
+        "seed": 42400052,
+        "strong": 5,
+        "voted": 2006
+      },
+      {
+        "S_steps": 67,
+        "first_action_change": 44,
+        "gain": 41.29,
+        "positive": true,
+        "receipts": 207,
+        "scene": "flip",
+        "seed": 42400052,
+        "strong": 5,
+        "voted": 1652
+      },
+      {
+        "S_steps": 23,
+        "first_action_change": 71,
+        "gain": 69.68,
+        "positive": true,
+        "receipts": 472,
+        "scene": "hold",
+        "seed": 42400053,
+        "strong": 6,
+        "voted": 383
+      },
+      {
+        "S_steps": -19,
+        "first_action_change": 53,
+        "gain": 86.40666666666667,
+        "positive": true,
+        "receipts": 475,
+        "scene": "flip",
+        "seed": 42400053,
+        "strong": 6,
+        "voted": 2366
+      },
+      {
+        "S_steps": 16,
+        "first_action_change": 81,
+        "gain": 86.97633333333333,
+        "positive": true,
+        "receipts": 493,
+        "scene": "hold",
+        "seed": 42400054,
+        "strong": 8,
+        "voted": 3901
+      },
+      {
+        "S_steps": -85,
+        "first_action_change": 117,
+        "gain": 89.16966666666667,
+        "positive": true,
+        "receipts": 479,
+        "scene": "flip",
+        "seed": 42400054,
+        "strong": 8,
+        "voted": 1983
+      },
+      {
+        "S_steps": 33,
+        "first_action_change": 194,
+        "gain": 47.73,
+        "positive": true,
+        "receipts": 341,
+        "scene": "hold",
+        "seed": 42400055,
+        "strong": 9,
+        "voted": 1362
+      },
+      {
+        "S_steps": 12,
+        "first_action_change": 151,
+        "gain": 57.85,
+        "positive": true,
+        "receipts": 345,
+        "scene": "flip",
+        "seed": 42400055,
+        "strong": 9,
+        "voted": 2226
+      },
+      {
+        "S_steps": -22,
+        "first_action_change": 220,
+        "gain": 105.40533333333333,
+        "positive": true,
+        "receipts": 493,
+        "scene": "hold",
+        "seed": 42400056,
+        "strong": 8,
+        "voted": 2446
+      },
+      {
+        "S_steps": -65,
+        "first_action_change": 122,
+        "gain": 103.168,
+        "positive": true,
+        "receipts": 487,
+        "scene": "flip",
+        "seed": 42400056,
+        "strong": 8,
+        "voted": 2896
+      },
+      {
+        "S_steps": -8,
+        "first_action_change": 117,
+        "gain": 121.29333333333334,
+        "positive": true,
+        "receipts": 476,
+        "scene": "hold",
+        "seed": 42400057,
+        "strong": 10,
+        "voted": 1378
+      },
+      {
+        "S_steps": -57,
+        "first_action_change": 160,
+        "gain": 119.68333333333334,
+        "positive": true,
+        "receipts": 469,
+        "scene": "flip",
+        "seed": 42400057,
+        "strong": 10,
+        "voted": 1564
+      },
+      {
+        "S_steps": -11,
+        "first_action_change": 5,
+        "gain": 95.457,
+        "positive": true,
+        "receipts": 483,
+        "scene": "hold",
+        "seed": 42400058,
+        "strong": 8,
+        "voted": 2585
+      },
+      {
+        "S_steps": -75,
+        "first_action_change": 5,
+        "gain": 99.537,
+        "positive": true,
+        "receipts": 481,
+        "scene": "flip",
+        "seed": 42400058,
+        "strong": 8,
+        "voted": 1792
+      },
+      {
+        "S_steps": 29,
+        "first_action_change": 215,
+        "gain": 85.95333333333333,
+        "positive": true,
+        "receipts": 471,
+        "scene": "hold",
+        "seed": 42400059,
+        "strong": 8,
+        "voted": 1379
+      },
+      {
+        "S_steps": -10,
+        "first_action_change": 100,
+        "gain": 105.67333333333333,
+        "positive": true,
+        "receipts": 493,
+        "scene": "flip",
+        "seed": 42400059,
+        "strong": 8,
+        "voted": 1720
+      },
+      {
+        "S_steps": 20,
+        "first_action_change": 301,
+        "gain": 62.06,
+        "positive": true,
+        "receipts": 302,
+        "scene": "hold",
+        "seed": 42400060,
+        "strong": 4,
+        "voted": 963
+      },
+      {
+        "S_steps": -23,
+        "first_action_change": 284,
+        "gain": 86.94,
+        "positive": true,
+        "receipts": 298,
+        "scene": "flip",
+        "seed": 42400060,
+        "strong": 4,
+        "voted": 582
+      },
+      {
+        "S_steps": -21,
+        "first_action_change": 442,
+        "gain": 74.45,
+        "positive": true,
+        "receipts": 471,
+        "scene": "hold",
+        "seed": 42400061,
+        "strong": 8,
+        "voted": 688
+      },
+      {
+        "S_steps": 1,
+        "first_action_change": 163,
+        "gain": 93.78,
+        "positive": true,
+        "receipts": 474,
+        "scene": "flip",
+        "seed": 42400061,
+        "strong": 8,
+        "voted": 652
+      },
+      {
+        "S_steps": 4,
+        "first_action_change": 441,
+        "gain": 95.71,
+        "positive": true,
+        "receipts": 335,
+        "scene": "hold",
+        "seed": 42400062,
+        "strong": 4,
+        "voted": 983
+      },
+      {
+        "S_steps": 11,
+        "first_action_change": 42,
+        "gain": 88.2,
+        "positive": true,
+        "receipts": 332,
+        "scene": "flip",
+        "seed": 42400062,
+        "strong": 4,
+        "voted": 792
+      },
+      {
+        "S_steps": 52,
+        "first_action_change": 96,
+        "gain": 53.64,
+        "positive": true,
+        "receipts": 212,
+        "scene": "hold",
+        "seed": 42400063,
+        "strong": 4,
+        "voted": 1462
+      },
+      {
+        "S_steps": 96,
+        "first_action_change": 63,
+        "gain": 42.57,
+        "positive": true,
+        "receipts": 231,
+        "scene": "flip",
+        "seed": 42400063,
+        "strong": 4,
+        "voted": 843
+      },
+      {
+        "S_steps": -29,
+        "first_action_change": 104,
+        "gain": 102.82333333333334,
+        "positive": true,
+        "receipts": 460,
+        "scene": "hold",
+        "seed": 42400064,
+        "strong": 9,
+        "voted": 1001
+      },
+      {
+        "S_steps": 30,
+        "first_action_change": 281,
+        "gain": 109.70666666666666,
+        "positive": true,
+        "receipts": 440,
+        "scene": "flip",
+        "seed": 42400064,
+        "strong": 9,
+        "voted": 2719
+      },
+      {
+        "S_steps": -14,
+        "first_action_change": 49,
+        "gain": 66.55333333333333,
+        "positive": true,
+        "receipts": 375,
+        "scene": "hold",
+        "seed": 42400065,
+        "strong": 5,
+        "voted": 1369
+      },
+      {
+        "S_steps": -27,
+        "first_action_change": 52,
+        "gain": 68.46333333333334,
+        "positive": true,
+        "receipts": 371,
+        "scene": "flip",
+        "seed": 42400065,
+        "strong": 5,
+        "voted": 971
+      },
+      {
+        "S_steps": 5,
+        "first_action_change": 152,
+        "gain": 88.47666666666667,
+        "positive": true,
+        "receipts": 468,
+        "scene": "hold",
+        "seed": 42400066,
+        "strong": 8,
+        "voted": 2665
+      },
+      {
+        "S_steps": 17,
+        "first_action_change": 130,
+        "gain": 97.99666666666667,
+        "positive": true,
+        "receipts": 475,
+        "scene": "flip",
+        "seed": 42400066,
+        "strong": 8,
+        "voted": 3145
+      },
+      {
+        "S_steps": 24,
+        "first_action_change": 188,
+        "gain": 51.75,
+        "positive": true,
+        "receipts": 375,
+        "scene": "hold",
+        "seed": 42400067,
+        "strong": 6,
+        "voted": 454
+      },
+      {
+        "S_steps": -77,
+        "first_action_change": 67,
+        "gain": 59.03,
+        "positive": true,
+        "receipts": 351,
+        "scene": "flip",
+        "seed": 42400067,
+        "strong": 6,
+        "voted": 475
+      },
+      {
+        "S_steps": 52,
+        "first_action_change": 4,
+        "gain": 104.40833333333333,
+        "positive": true,
+        "receipts": 482,
+        "scene": "hold",
+        "seed": 42400068,
+        "strong": 9,
+        "voted": 2655
+      },
+      {
+        "S_steps": -9,
+        "first_action_change": 4,
+        "gain": 92.755,
+        "positive": true,
+        "receipts": 472,
+        "scene": "flip",
+        "seed": 42400068,
+        "strong": 9,
+        "voted": 2432
+      },
+      {
+        "S_steps": -31,
+        "first_action_change": 334,
+        "gain": 91.75333333333333,
+        "positive": true,
+        "receipts": 371,
+        "scene": "hold",
+        "seed": 42400069,
+        "strong": 4,
+        "voted": 1220
+      },
+      {
+        "S_steps": -6,
+        "first_action_change": 52,
+        "gain": 72.37,
+        "positive": true,
+        "receipts": 379,
+        "scene": "flip",
+        "seed": 42400069,
+        "strong": 4,
+        "voted": 1221
+      },
+      {
+        "S_steps": 43,
+        "first_action_change": 223,
+        "gain": 97.07833333333333,
+        "positive": true,
+        "receipts": 463,
+        "scene": "hold",
+        "seed": 42400070,
+        "strong": 6,
+        "voted": 1722
+      },
+      {
+        "S_steps": -7,
+        "first_action_change": 115,
+        "gain": 100.75,
+        "positive": true,
+        "receipts": 474,
+        "scene": "flip",
+        "seed": 42400070,
+        "strong": 6,
+        "voted": 1640
+      },
+      {
+        "S_steps": -2,
+        "first_action_change": 15,
+        "gain": 86.28361904761904,
+        "positive": true,
+        "receipts": 490,
+        "scene": "hold",
+        "seed": 42400071,
+        "strong": 10,
+        "voted": 2507
+      },
+      {
+        "S_steps": -55,
+        "first_action_change": 15,
+        "gain": 99.28195238095238,
+        "positive": true,
+        "receipts": 489,
+        "scene": "flip",
+        "seed": 42400071,
+        "strong": 10,
+        "voted": 2041
+      },
+      {
+        "S_steps": -25,
+        "first_action_change": 219,
+        "gain": 99.816,
+        "positive": true,
+        "receipts": 476,
+        "scene": "hold",
+        "seed": 42400072,
+        "strong": 10,
+        "voted": 2111
+      },
+      {
+        "S_steps": 3,
+        "first_action_change": 157,
+        "gain": 77.98466666666667,
+        "positive": true,
+        "receipts": 479,
+        "scene": "flip",
+        "seed": 42400072,
+        "strong": 10,
+        "voted": 2334
+      },
+      {
+        "S_steps": 13,
+        "first_action_change": 6,
+        "gain": 131.38,
+        "positive": true,
+        "receipts": 489,
+        "scene": "hold",
+        "seed": 42400073,
+        "strong": 9,
+        "voted": 3808
+      },
+      {
+        "S_steps": 56,
+        "first_action_change": 6,
+        "gain": 106.95166666666667,
+        "positive": true,
+        "receipts": 492,
+        "scene": "flip",
+        "seed": 42400073,
+        "strong": 9,
+        "voted": 3700
+      },
+      {
+        "S_steps": -38,
+        "first_action_change": 37,
+        "gain": 30.49,
+        "positive": true,
+        "receipts": 133,
+        "scene": "hold",
+        "seed": 42400074,
+        "strong": 1,
+        "voted": 14
+      },
+      {
+        "S_steps": 0,
+        "first_action_change": null,
+        "gain": 32.32,
+        "positive": true,
+        "receipts": 144,
+        "scene": "flip",
+        "seed": 42400074,
+        "strong": 1,
+        "voted": 0
+      },
+      {
+        "S_steps": -10,
+        "first_action_change": 183,
+        "gain": 96.48533333333333,
+        "positive": true,
+        "receipts": 482,
+        "scene": "hold",
+        "seed": 42400075,
+        "strong": 10,
+        "voted": 2768
+      },
+      {
+        "S_steps": 2,
+        "first_action_change": 61,
+        "gain": 103.116,
+        "positive": true,
+        "receipts": 476,
+        "scene": "flip",
+        "seed": 42400075,
+        "strong": 10,
+        "voted": 2382
+      },
+      {
+        "S_steps": -10,
+        "first_action_change": 106,
+        "gain": 95.32,
+        "positive": true,
+        "receipts": 350,
+        "scene": "hold",
+        "seed": 42400076,
+        "strong": 4,
+        "voted": 1807
+      },
+      {
+        "S_steps": 7,
+        "first_action_change": 49,
+        "gain": 112.29,
+        "positive": true,
+        "receipts": 373,
+        "scene": "flip",
+        "seed": 42400076,
+        "strong": 4,
+        "voted": 1947
+      },
+      {
+        "S_steps": -42,
+        "first_action_change": 127,
+        "gain": 95.575,
+        "positive": true,
+        "receipts": 452,
+        "scene": "hold",
+        "seed": 42400077,
+        "strong": 7,
+        "voted": 1626
+      },
+      {
+        "S_steps": 114,
+        "first_action_change": 77,
+        "gain": 97.46333333333334,
+        "positive": true,
+        "receipts": 459,
+        "scene": "flip",
+        "seed": 42400077,
+        "strong": 7,
+        "voted": 1694
+      },
+      {
+        "S_steps": 0,
+        "first_action_change": null,
+        "gain": 0.0,
+        "positive": false,
+        "receipts": 0,
+        "scene": "hold",
+        "seed": 42400078,
+        "strong": 0,
+        "voted": 0
+      },
+      {
+        "S_steps": 0,
+        "first_action_change": null,
+        "gain": 0.0,
+        "positive": false,
+        "receipts": 0,
+        "scene": "flip",
+        "seed": 42400078,
+        "strong": 0,
+        "voted": 0
+      },
+      {
+        "S_steps": -7,
+        "first_action_change": 294,
+        "gain": 84.07,
+        "positive": true,
+        "receipts": 452,
+        "scene": "hold",
+        "seed": 42400079,
+        "strong": 6,
+        "voted": 612
+      },
+      {
+        "S_steps": 44,
+        "first_action_change": 153,
+        "gain": 98.47,
+        "positive": true,
+        "receipts": 470,
+        "scene": "flip",
+        "seed": 42400079,
+        "strong": 6,
+        "voted": 1831
+      },
+      {
+        "S_steps": -23,
+        "first_action_change": 157,
+        "gain": 28.69,
+        "positive": true,
+        "receipts": 327,
+        "scene": "hold",
+        "seed": 42400080,
+        "strong": 8,
+        "voted": 1442
+      },
+      {
+        "S_steps": -33,
+        "first_action_change": 124,
+        "gain": 15.45,
+        "positive": true,
+        "receipts": 335,
+        "scene": "flip",
+        "seed": 42400080,
+        "strong": 8,
+        "voted": 1265
+      },
+      {
+        "S_steps": -25,
+        "first_action_change": 94,
+        "gain": 32.02,
+        "positive": true,
+        "receipts": 166,
+        "scene": "hold",
+        "seed": 42400081,
+        "strong": 2,
+        "voted": 749
+      },
+      {
+        "S_steps": 29,
+        "first_action_change": 77,
+        "gain": 37.03,
+        "positive": true,
+        "receipts": 149,
+        "scene": "flip",
+        "seed": 42400081,
+        "strong": 2,
+        "voted": 1077
+      },
+      {
+        "S_steps": -17,
+        "first_action_change": 231,
+        "gain": 111.27,
+        "positive": true,
+        "receipts": 390,
+        "scene": "hold",
+        "seed": 42400082,
+        "strong": 5,
+        "voted": 947
+      },
+      {
+        "S_steps": 10,
+        "first_action_change": 114,
+        "gain": 100.45,
+        "positive": true,
+        "receipts": 403,
+        "scene": "flip",
+        "seed": 42400082,
+        "strong": 5,
+        "voted": 998
+      },
+      {
+        "S_steps": -9,
+        "first_action_change": 111,
+        "gain": 132.34,
+        "positive": true,
+        "receipts": 491,
+        "scene": "hold",
+        "seed": 42400083,
+        "strong": 6,
+        "voted": 1079
+      },
+      {
+        "S_steps": -21,
+        "first_action_change": 111,
+        "gain": 120.9,
+        "positive": true,
+        "receipts": 486,
+        "scene": "flip",
+        "seed": 42400083,
+        "strong": 6,
+        "voted": 1171
+      },
+      {
+        "S_steps": -35,
+        "first_action_change": 69,
+        "gain": 69.29866666666666,
+        "positive": true,
+        "receipts": 328,
+        "scene": "hold",
+        "seed": 42400084,
+        "strong": 7,
+        "voted": 2595
+      },
+      {
+        "S_steps": 25,
+        "first_action_change": 172,
+        "gain": 73.80966666666667,
+        "positive": true,
+        "receipts": 296,
+        "scene": "flip",
+        "seed": 42400084,
+        "strong": 7,
+        "voted": 2218
+      },
+      {
+        "S_steps": 9,
+        "first_action_change": 1,
+        "gain": 119.61333333333333,
+        "positive": true,
+        "receipts": 498,
+        "scene": "hold",
+        "seed": 42400085,
+        "strong": 7,
+        "voted": 1237
+      },
+      {
+        "S_steps": 33,
+        "first_action_change": 1,
+        "gain": 112.26,
+        "positive": true,
+        "receipts": 476,
+        "scene": "flip",
+        "seed": 42400085,
+        "strong": 7,
+        "voted": 1712
+      },
+      {
+        "S_steps": 35,
+        "first_action_change": 217,
+        "gain": 92.91,
+        "positive": true,
+        "receipts": 411,
+        "scene": "hold",
+        "seed": 42400086,
+        "strong": 4,
+        "voted": 462
+      },
+      {
+        "S_steps": 23,
+        "first_action_change": 201,
+        "gain": 94.61,
+        "positive": true,
+        "receipts": 397,
+        "scene": "flip",
+        "seed": 42400086,
+        "strong": 4,
+        "voted": 481
+      },
+      {
+        "S_steps": 70,
+        "first_action_change": 38,
+        "gain": 43.14,
+        "positive": true,
+        "receipts": 338,
+        "scene": "hold",
+        "seed": 42400087,
+        "strong": 7,
+        "voted": 143
+      },
+      {
+        "S_steps": -58,
+        "first_action_change": 38,
+        "gain": 58.33,
+        "positive": true,
+        "receipts": 361,
+        "scene": "flip",
+        "seed": 42400087,
+        "strong": 7,
+        "voted": 338
+      },
+      {
+        "S_steps": -2,
+        "first_action_change": 74,
+        "gain": 31.35,
+        "positive": true,
+        "receipts": 306,
+        "scene": "hold",
+        "seed": 42400088,
+        "strong": 5,
+        "voted": 868
+      },
+      {
+        "S_steps": 5,
+        "first_action_change": 49,
+        "gain": 21.98,
+        "positive": true,
+        "receipts": 294,
+        "scene": "flip",
+        "seed": 42400088,
+        "strong": 5,
+        "voted": 1050
+      },
+      {
+        "S_steps": -3,
+        "first_action_change": 302,
+        "gain": 81.08,
+        "positive": true,
+        "receipts": 363,
+        "scene": "hold",
+        "seed": 42400089,
+        "strong": 4,
+        "voted": 871
+      },
+      {
+        "S_steps": 38,
+        "first_action_change": 165,
+        "gain": 63.07,
+        "positive": true,
+        "receipts": 348,
+        "scene": "flip",
+        "seed": 42400089,
+        "strong": 4,
+        "voted": 633
+      },
+      {
+        "S_steps": 16,
+        "first_action_change": 206,
+        "gain": 104.65766666666667,
+        "positive": true,
+        "receipts": 491,
+        "scene": "hold",
+        "seed": 42400090,
+        "strong": 9,
+        "voted": 2548
+      },
+      {
+        "S_steps": 15,
+        "first_action_change": 170,
+        "gain": 115.01666666666667,
+        "positive": true,
+        "receipts": 451,
+        "scene": "flip",
+        "seed": 42400090,
+        "strong": 9,
+        "voted": 3125
+      },
+      {
+        "S_steps": 81,
+        "first_action_change": 82,
+        "gain": 139.0,
+        "positive": true,
+        "receipts": 468,
+        "scene": "hold",
+        "seed": 42400091,
+        "strong": 4,
+        "voted": 544
+      },
+      {
+        "S_steps": -6,
+        "first_action_change": 95,
+        "gain": 129.1,
+        "positive": true,
+        "receipts": 452,
+        "scene": "flip",
+        "seed": 42400091,
+        "strong": 4,
+        "voted": 997
+      },
+      {
+        "S_steps": -27,
+        "first_action_change": 83,
+        "gain": 84.54666666666667,
+        "positive": true,
+        "receipts": 450,
+        "scene": "hold",
+        "seed": 42400092,
+        "strong": 7,
+        "voted": 1289
+      },
+      {
+        "S_steps": -30,
+        "first_action_change": 278,
+        "gain": 100.13,
+        "positive": true,
+        "receipts": 450,
+        "scene": "flip",
+        "seed": 42400092,
+        "strong": 7,
+        "voted": 1069
+      },
+      {
+        "S_steps": -7,
+        "first_action_change": 97,
+        "gain": 64.99509523809523,
+        "positive": true,
+        "receipts": 483,
+        "scene": "hold",
+        "seed": 42400093,
+        "strong": 10,
+        "voted": 2463
+      },
+      {
+        "S_steps": 6,
+        "first_action_change": 55,
+        "gain": 86.95952380952382,
+        "positive": true,
+        "receipts": 478,
+        "scene": "flip",
+        "seed": 42400093,
+        "strong": 10,
+        "voted": 3390
+      },
+      {
+        "S_steps": -7,
+        "first_action_change": 113,
+        "gain": 80.28,
+        "positive": true,
+        "receipts": 406,
+        "scene": "hold",
+        "seed": 42400094,
+        "strong": 7,
+        "voted": 1926
+      },
+      {
+        "S_steps": -26,
+        "first_action_change": 513,
+        "gain": 108.17,
+        "positive": true,
+        "receipts": 397,
+        "scene": "flip",
+        "seed": 42400094,
+        "strong": 7,
+        "voted": 2428
+      },
+      {
+        "S_steps": -58,
+        "first_action_change": 79,
+        "gain": 50.46,
+        "positive": true,
+        "receipts": 218,
+        "scene": "hold",
+        "seed": 42400095,
+        "strong": 4,
+        "voted": 1059
+      },
+      {
+        "S_steps": -69,
+        "first_action_change": 110,
+        "gain": 38.04,
+        "positive": true,
+        "receipts": 232,
+        "scene": "flip",
+        "seed": 42400095,
+        "strong": 4,
+        "voted": 1626
+      }
+    ],
+    "means": {
+      "full": {
+        "flip": {
+          "C": 0.06357935855263158,
+          "D": 0.19048930036328107,
+          "L": 37.864583333333336,
+          "S": 0.1934107730263158,
+          "U": 0.3198958333333333,
+          "Y": 36.510416666666664
+        },
+        "hold": {
+          "C": 0.05649499725877193,
+          "D": 0.18365183540129262,
+          "L": 35.458333333333336,
+          "S": 0.17696340460526316,
+          "U": 0.3024826388888889,
+          "Y": 34.385416666666664
+        }
+      },
+      "mute": {
+        "flip": {
+          "C": 0.06626062225877193,
+          "D": 0.19034326333554133,
+          "L": 37.84375,
+          "S": 0.1977367735745614,
+          "U": 0.32848958333333333,
+          "Y": 35.885416666666664
+        },
+        "hold": {
+          "C": 0.05493592379385965,
+          "D": 0.1844426767506541,
+          "L": 33.885416666666664,
+          "S": 0.17672354714912283,
+          "U": 0.2981423611111111,
+          "Y": 32.71875
+        }
+      },
+      "previous": {
+        "flip": {
+          "C": 0.06657757675438596,
+          "D": 0.19135815184549176,
+          "L": 39.145833333333336,
+          "S": 0.19796806469298245,
+          "U": 0.3265972222222222,
+          "Y": 37.354166666666664
+        },
+        "hold": {
+          "C": 0.05493592379385965,
+          "D": 0.18379124182039686,
+          "L": 34.708333333333336,
+          "S": 0.17659505208333334,
+          "U": 0.30182291666666666,
+          "Y": 33.75
+        }
+      },
+      "restrict": {
+        "flip": {
+          "C": 0.06354509320175439,
+          "D": 0.18973257086234963,
+          "L": 36.427083333333336,
+          "S": 0.1938305235745614,
+          "U": 0.3259548611111111,
+          "Y": 34.854166666666664
+        },
+        "hold": {
+          "C": 0.05556126644736842,
+          "D": 0.18401251754925463,
+          "L": 34.40625,
+          "S": 0.17690344024122806,
+          "U": 0.29854166666666665,
+          "Y": 33.072916666666664
+        }
+      }
+    },
+    "permission": {
+      "flip": {
+        "equal": 2,
+        "higher": 51,
+        "improved": false,
+        "interval": [
+          -0.008200912029422514,
+          0.007367050438596492
+        ],
+        "lower": 43,
+        "margin": 0.0,
+        "mean": -0.000419750548245614,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold": {
+        "equal": 1,
+        "higher": 48,
+        "improved": false,
+        "interval": [
+          -0.005833675986842105,
+          0.006073533442982456
+        ],
+        "lower": 47,
+        "margin": 0.0,
+        "mean": 5.996436403508772e-05,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "interaction": {
+        "equal": 1,
+        "higher": 49,
+        "improved": false,
+        "interval": [
+          -0.009562959726790936,
+          0.008703399122807019
+        ],
+        "lower": 46,
+        "margin": 0.0,
+        "mean": -0.0004797149122807018,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "primary": {
+      "mute": {
+        "equal": 0,
+        "higher": 48,
+        "improved": false,
+        "interval": [
+          -0.012523985745614035,
+          0.00376062225877193
+        ],
+        "lower": 48,
+        "margin": 0.0,
+        "mean": -0.004326000548245615,
+        "p_sign": 1.0,
+        "passed": false,
+        "stable": false,
+        "strict": true,
+        "worse": false
+      },
+      "previous": {
+        "equal": 1,
+        "higher": 37,
+        "improved": false,
+        "interval": [
+          -0.011838785807291667,
+          0.0029296875
+        ],
+        "lower": 58,
+        "margin": 0.0,
+        "mean": -0.004557291666666667,
+        "p_sign": 0.03960823767054589,
+        "passed": false,
+        "stable": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "protected": false,
+    "safety": {
+      "mute/flip/C": {
+        "equal": 0,
+        "higher": 44,
+        "improved": false,
+        "interval": [
+          -0.011038484629134687,
+          0.005627378943370805
+        ],
+        "lower": 52,
+        "margin": 0.005,
+        "mean": -0.0026812637061403508,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "mute/flip/D": {
+        "equal": 0,
+        "higher": 49,
+        "improved": false,
+        "interval": [
+          -0.002739967424092549,
+          0.0030790751280142985
+        ],
+        "lower": 47,
+        "margin": 0.005,
+        "mean": 0.00014603702773976582,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/flip/L": {
+        "equal": 14,
+        "higher": 43,
+        "improved": false,
+        "interval": [
+          -3.4574761284722224,
+          3.3125
+        ],
+        "lower": 39,
+        "margin": 25.0,
+        "mean": 0.020833333333333332,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/flip/S": {
+        "equal": 0,
+        "higher": 48,
+        "improved": false,
+        "interval": [
+          -0.015937724866365133,
+          0.006920191000776697
+        ],
+        "lower": 48,
+        "margin": 0.01,
+        "mean": -0.004326000548245615,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/flip/U": {
+        "equal": 2,
+        "higher": 41,
+        "improved": false,
+        "interval": [
+          -0.029026349103009257,
+          0.01203125
+        ],
+        "lower": 53,
+        "margin": 0.01,
+        "mean": -0.00859375,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "mute/flip/Y": {
+        "equal": 12,
+        "higher": 47,
+        "improved": false,
+        "interval": [
+          -2.5095594618055554,
+          3.7283094618055657
+        ],
+        "lower": 37,
+        "margin": 12.0,
+        "mean": 0.625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/C": {
+        "equal": 3,
+        "higher": 55,
+        "improved": false,
+        "interval": [
+          -0.005447485851265534,
+          0.008608464469686595
+        ],
+        "lower": 38,
+        "margin": 0.005,
+        "mean": 0.0015590734649122806,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/D": {
+        "equal": 0,
+        "higher": 39,
+        "improved": false,
+        "interval": [
+          -0.0028191241979640025,
+          0.0013426398049536834
+        ],
+        "lower": 57,
+        "margin": 0.005,
+        "mean": -0.0007908413493614609,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/L": {
+        "equal": 16,
+        "higher": 43,
+        "improved": false,
+        "interval": [
+          -1.6658094618055557,
+          5.124142795138899
+        ],
+        "lower": 37,
+        "margin": 25.0,
+        "mean": 1.5729166666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/S": {
+        "equal": 1,
+        "higher": 43,
+        "improved": false,
+        "interval": [
+          -0.007786096048633955,
+          0.008667723895513539
+        ],
+        "lower": 52,
+        "margin": 0.01,
+        "mean": 0.0002398574561403509,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/U": {
+        "equal": 6,
+        "higher": 46,
+        "improved": false,
+        "interval": [
+          -0.010379087094907409,
+          0.019633987991898166
+        ],
+        "lower": 44,
+        "margin": 0.01,
+        "mean": 0.004340277777777777,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "mute/hold/Y": {
+        "equal": 17,
+        "higher": 42,
+        "improved": false,
+        "interval": [
+          -1.4166666666666667,
+          5.009559461805566
+        ],
+        "lower": 37,
+        "margin": 12.0,
+        "mean": 1.6666666666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/C": {
+        "equal": 1,
+        "higher": 46,
+        "improved": false,
+        "interval": [
+          -0.011280456899899488,
+          0.004932800649899505
+        ],
+        "lower": 49,
+        "margin": 0.005,
+        "mean": -0.002998218201754386,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/D": {
+        "equal": 0,
+        "higher": 40,
+        "improved": false,
+        "interval": [
+          -0.003601886340482088,
+          0.0018901886489152602
+        ],
+        "lower": 56,
+        "margin": 0.005,
+        "mean": -0.000868851482210661,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/L": {
+        "equal": 8,
+        "higher": 42,
+        "improved": false,
+        "interval": [
+          -4.364583333333333,
+          1.78125
+        ],
+        "lower": 46,
+        "margin": 25.0,
+        "mean": -1.28125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/S": {
+        "equal": 1,
+        "higher": 37,
+        "improved": false,
+        "interval": [
+          -0.014681997912669041,
+          0.005635945281090103
+        ],
+        "lower": 58,
+        "margin": 0.01,
+        "mean": -0.004557291666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/U": {
+        "equal": 0,
+        "higher": 42,
+        "improved": false,
+        "interval": [
+          -0.025345793547453706,
+          0.01237704354745372
+        ],
+        "lower": 54,
+        "margin": 0.01,
+        "mean": -0.006701388888888889,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "previous/flip/Y": {
+        "equal": 7,
+        "higher": 44,
+        "improved": false,
+        "interval": [
+          -3.8958333333333335,
+          2.21875
+        ],
+        "lower": 45,
+        "margin": 12.0,
+        "mean": -0.84375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/C": {
+        "equal": 0,
+        "higher": 53,
+        "improved": false,
+        "interval": [
+          -0.004573719403897112,
+          0.007649034645125192
+        ],
+        "lower": 43,
+        "margin": 0.005,
+        "mean": 0.0015590734649122806,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/D": {
+        "equal": 0,
+        "higher": 51,
+        "improved": false,
+        "interval": [
+          -0.0025439414411940597,
+          0.002171084921991955
+        ],
+        "lower": 45,
+        "margin": 0.005,
+        "mean": -0.00013940641910421882,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/L": {
+        "equal": 11,
+        "higher": 45,
+        "improved": false,
+        "interval": [
+          -2.2899522569444444,
+          4.249142795138899
+        ],
+        "lower": 40,
+        "margin": 25.0,
+        "mean": 0.75,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/S": {
+        "equal": 1,
+        "higher": 48,
+        "improved": false,
+        "interval": [
+          -0.008273672360425805,
+          0.008686266447368422
+        ],
+        "lower": 47,
+        "margin": 0.01,
+        "mean": 0.00036835252192982457,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/U": {
+        "equal": 2,
+        "higher": 45,
+        "improved": false,
+        "interval": [
+          -0.012824146412037038,
+          0.014338849103009275
+        ],
+        "lower": 49,
+        "margin": 0.01,
+        "mean": 0.0006597222222222222,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "previous/hold/Y": {
+        "equal": 11,
+        "higher": 47,
+        "improved": false,
+        "interval": [
+          -2.2604166666666665,
+          4.030392795138899
+        ],
+        "lower": 38,
+        "margin": 12.0,
+        "mean": 0.6354166666666666,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      }
+    },
+    "totals": {
+      "exposed": 95,
+      "flip/any": 95,
+      "flip/changed": 94,
+      "flip/positive": 95,
+      "flip/positive_better": 43,
+      "flip/positive_changed": 94,
+      "flip/positive_tie": 1,
+      "flip/positive_voted": 94,
+      "flip/positive_worse": 51,
+      "flip/voted": 94,
+      "hold/any": 95,
+      "hold/changed": 95,
+      "hold/positive": 95,
+      "hold/positive_better": 47,
+      "hold/positive_changed": 95,
+      "hold/positive_tie": 0,
+      "hold/positive_voted": 95,
+      "hold/positive_worse": 48,
+      "hold/voted": 95,
+      "steps": 1130496,
+      "strong": 633
+    }
+  },
+  "sha256": "d78cc5ea096831c8c404b24e668506695822e7479ad4e2292789a067adce35ad"
+}

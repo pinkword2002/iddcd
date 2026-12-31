@@ -1,0 +1,198 @@
+{
+  "archive": "eaa90b5b228b9de72a96ab4a313a0dd5d4bd1a50497b912137c727e4ad25d71a",
+  "count": 67,
+  "script": "acce9a04dabae08a177a6e82dbff8a5a9bc957c1da3cba14a857850c4c67666e",
+  "sensitivity": {
+    "controls/child223": {
+      "largest_abs": 0.039473684210526314,
+      "largest_abs_worlds": [
+        32310017
+      ],
+      "omit_one_mean_range": [
+        -0.0023300438596491227,
+        -0.00045862854251012145
+      ]
+    },
+    "controls/duplicates223": {
+      "largest_abs": 0.027549342105263157,
+      "largest_abs_worlds": [
+        32310026
+      ],
+      "omit_one_mean_range": [
+        -0.0026041666666666665,
+        -0.0012388242240215924
+      ]
+    },
+    "controls/flat223": {
+      "largest_abs": 0.027138157894736843,
+      "largest_abs_worlds": [
+        32310005
+      ],
+      "omit_one_mean_range": [
+        0.0005113444669365721,
+        0.001845057354925776
+      ]
+    },
+    "controls/native223": {
+      "largest_abs": 0.04625822368421053,
+      "largest_abs_worlds": [
+        32310029
+      ],
+      "omit_one_mean_range": [
+        -0.0034739794197031037,
+        -0.0014022435897435897
+      ]
+    },
+    "controls/nodevvalue223": {
+      "largest_abs": 0.03227796052631579,
+      "largest_abs_worlds": [
+        32310005
+      ],
+      "omit_one_mean_range": [
+        -0.006584218960863698,
+        -0.005171432186234818
+      ]
+    },
+    "controls/noeffect223": {
+      "largest_abs": 0.023231907894736843,
+      "largest_abs_worlds": [
+        32310009
+      ],
+      "omit_one_mean_range": [
+        -0.000927800269905533,
+        0.00017396255060728744
+      ]
+    },
+    "controls/nogrowth223": {
+      "largest_abs": 0.03803453947368421,
+      "largest_abs_worlds": [
+        32310029
+      ],
+      "omit_one_mean_range": [
+        0.002909919028340081,
+        0.0045704706477732795
+      ]
+    },
+    "controls/nointeraction223": {
+      "largest_abs": 0.009046052631578948,
+      "largest_abs_worlds": [
+        32310033
+      ],
+      "omit_one_mean_range": [
+        -0.00043754217273954117,
+        -4.744433198380567e-05
+      ]
+    },
+    "controls/open223": {
+      "largest_abs": 0.03453947368421053,
+      "largest_abs_worlds": [
+        32310035
+      ],
+      "omit_one_mean_range": [
+        -0.0003742830634278003,
+        0.0013231697031039135
+      ]
+    },
+    "controls/sham223": {
+      "largest_abs": 0.06949013157894737,
+      "largest_abs_worlds": [
+        32310029
+      ],
+      "omit_one_mean_range": [
+        -0.006173034750337382,
+        -0.0036479419703103915
+      ]
+    },
+    "controls/unshielded223": {
+      "largest_abs": 0.045435855263157895,
+      "largest_abs_worlds": [
+        32310029
+      ],
+      "omit_one_mean_range": [
+        -0.0006853070175438596,
+        0.0013178981106612686
+      ]
+    },
+    "primary/adaptive222": {
+      "largest_abs": 0.038240131578947366,
+      "largest_abs_worlds": [
+        32310029
+      ],
+      "omit_one_mean_range": [
+        5.7987516869095815e-05,
+        0.001913588056680162
+      ]
+    },
+    "primary/native222": {
+      "largest_abs": 0.0625,
+      "largest_abs_worlds": [
+        32310005
+      ],
+      "omit_one_mean_range": [
+        -0.0032420293522267205,
+        -0.0006220479082321188
+      ]
+    },
+    "primary/rival222": {
+      "largest_abs": 0.054276315789473686,
+      "largest_abs_worlds": [
+        32310023
+      ],
+      "omit_one_mean_range": [
+        0.011270664642375168,
+        0.013189524291497976
+      ]
+    },
+    "primary/rival223": {
+      "largest_abs": 0.03145559210526316,
+      "largest_abs_worlds": [
+        32310006
+      ],
+      "omit_one_mean_range": [
+        0.0006220479082321188,
+        0.002124451754385965
+      ]
+    },
+    "transfer/blank": {
+      "largest_abs": 0.055357142857142855,
+      "largest_abs_worlds": [
+        32330032
+      ],
+      "omit_one_mean_range": [
+        3.434065934065934e-05,
+        0.002466804029304029
+      ]
+    },
+    "transfer/legacy": {
+      "largest_abs": 0.0421875,
+      "largest_abs_worlds": [
+        32330032
+      ],
+      "omit_one_mean_range": [
+        0.0012362637362637362,
+        0.003199404761904762
+      ]
+    },
+    "transfer/placebo": {
+      "largest_abs": 0.06383928571428571,
+      "largest_abs_worlds": [
+        32330032
+      ],
+      "omit_one_mean_range": [
+        -0.000898580586080586,
+        0.0020318223443223445
+      ]
+    },
+    "transfer/sample": {
+      "largest_abs": 0.04352678571428571,
+      "largest_abs_worlds": [
+        32330029
+      ],
+      "omit_one_mean_range": [
+        -0.0014995421245421246,
+        0.000641025641025641
+      ]
+    }
+  },
+  "stats": "1705d78bb5b4fd1775a0b15085b127efa9712c958e0a93d17ffca0e531e17a23"
+}

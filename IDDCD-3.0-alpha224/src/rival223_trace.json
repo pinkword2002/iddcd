@@ -1,0 +1,915 @@
+{
+  "archive": "5e9f04b53983c23f8a7fcfdb8344263e957cc1f759a346891111813d3e999fff",
+  "integer": {
+    "adaptive222": {
+      "improved": false,
+      "interval": [
+        -0.00792998120300752,
+        0.010485197368421052
+      ],
+      "lower": 6,
+      "mean": 0.0011894971804511279,
+      "steps": [
+        -37,
+        -75,
+        142,
+        44,
+        -23,
+        19,
+        25,
+        -141,
+        144,
+        -50,
+        42,
+        29,
+        -48,
+        10
+      ]
+    },
+    "native222": {
+      "improved": false,
+      "interval": [
+        -0.0135984492481203,
+        0.005360079887218045
+      ],
+      "lower": 9,
+      "mean": -0.004038416353383458,
+      "steps": [
+        -78,
+        -158,
+        113,
+        45,
+        -9,
+        -36,
+        -16,
+        -41,
+        60,
+        85,
+        -147,
+        -46,
+        -75,
+        28
+      ]
+    }
+  },
+  "loss": {
+    "aug": 0.4323526343244653,
+    "chosen": 0.4450599895670318,
+    "local": 0.45809598330725093
+  },
+  "rows": [
+    {
+      "case": "pair",
+      "seed": 32381000,
+      "tallies": {
+        "accepted": 1502,
+        "actual_accepted": 23,
+        "contests": 1883,
+        "graded_disagreement": 32,
+        "loss_aug": 1411,
+        "loss_chosen": 1646,
+        "loss_local": 1493,
+        "opportunities": 71,
+        "wins": 45
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381000,
+      "tallies": {
+        "accepted": 1868,
+        "actual_accepted": 31,
+        "contests": 2433,
+        "graded_disagreement": 43,
+        "loss_aug": 1294,
+        "loss_chosen": 1558,
+        "loss_local": 2127,
+        "opportunities": 63,
+        "wins": 42
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381000,
+      "tallies": {
+        "accepted": 1716,
+        "actual_accepted": 30,
+        "contests": 2290,
+        "graded_disagreement": 48,
+        "loss_aug": 2088,
+        "loss_chosen": 2058,
+        "loss_local": 2068,
+        "opportunities": 79,
+        "wins": 37
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381000,
+      "tallies": {
+        "accepted": 3206,
+        "actual_accepted": 48,
+        "contests": 3861,
+        "graded_disagreement": 63,
+        "loss_aug": 2445,
+        "loss_chosen": 2568,
+        "loss_local": 3316,
+        "opportunities": 113,
+        "wins": 70
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381001,
+      "tallies": {
+        "accepted": 2305,
+        "actual_accepted": 38,
+        "contests": 3247,
+        "graded_disagreement": 49,
+        "loss_aug": 1511,
+        "loss_chosen": 1564,
+        "loss_local": 2392,
+        "opportunities": 105,
+        "wins": 60
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381001,
+      "tallies": {
+        "accepted": 2286,
+        "actual_accepted": 36,
+        "contests": 2976,
+        "graded_disagreement": 49,
+        "loss_aug": 1946,
+        "loss_chosen": 1893,
+        "loss_local": 2557,
+        "opportunities": 86,
+        "wins": 51
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381001,
+      "tallies": {
+        "accepted": 2037,
+        "actual_accepted": 28,
+        "contests": 3046,
+        "graded_disagreement": 44,
+        "loss_aug": 1317,
+        "loss_chosen": 1435,
+        "loss_local": 2051,
+        "opportunities": 75,
+        "wins": 40
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381001,
+      "tallies": {
+        "accepted": 3367,
+        "actual_accepted": 33,
+        "contests": 4561,
+        "graded_disagreement": 54,
+        "loss_aug": 2611,
+        "loss_chosen": 2352,
+        "loss_local": 2127,
+        "opportunities": 104,
+        "wins": 50
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381002,
+      "tallies": {
+        "accepted": 225,
+        "actual_accepted": 7,
+        "contests": 1230,
+        "graded_disagreement": 20,
+        "loss_aug": 1011,
+        "loss_chosen": 864,
+        "loss_local": 729,
+        "opportunities": 55,
+        "wins": 22
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381002,
+      "tallies": {
+        "accepted": 1157,
+        "actual_accepted": 32,
+        "contests": 1872,
+        "graded_disagreement": 44,
+        "loss_aug": 2245,
+        "loss_chosen": 2139,
+        "loss_local": 2423,
+        "opportunities": 74,
+        "wins": 38
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381002,
+      "tallies": {
+        "accepted": 280,
+        "actual_accepted": 8,
+        "contests": 1340,
+        "graded_disagreement": 28,
+        "loss_aug": 1505,
+        "loss_chosen": 1387,
+        "loss_local": 1411,
+        "opportunities": 58,
+        "wins": 27
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381002,
+      "tallies": {
+        "accepted": 1021,
+        "actual_accepted": 15,
+        "contests": 1428,
+        "graded_disagreement": 27,
+        "loss_aug": 1311,
+        "loss_chosen": 1381,
+        "loss_local": 1458,
+        "opportunities": 73,
+        "wins": 40
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381003,
+      "tallies": {
+        "accepted": 202,
+        "actual_accepted": 2,
+        "contests": 947,
+        "graded_disagreement": 24,
+        "loss_aug": 1140,
+        "loss_chosen": 882,
+        "loss_local": 888,
+        "opportunities": 52,
+        "wins": 24
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381003,
+      "tallies": {
+        "accepted": 1342,
+        "actual_accepted": 33,
+        "contests": 2469,
+        "graded_disagreement": 54,
+        "loss_aug": 2656,
+        "loss_chosen": 2569,
+        "loss_local": 1982,
+        "opportunities": 100,
+        "wins": 50
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381003,
+      "tallies": {
+        "accepted": 449,
+        "actual_accepted": 13,
+        "contests": 826,
+        "graded_disagreement": 22,
+        "loss_aug": 1017,
+        "loss_chosen": 1258,
+        "loss_local": 917,
+        "opportunities": 42,
+        "wins": 22
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381003,
+      "tallies": {
+        "accepted": 504,
+        "actual_accepted": 12,
+        "contests": 1416,
+        "graded_disagreement": 36,
+        "loss_aug": 1905,
+        "loss_chosen": 1851,
+        "loss_local": 1787,
+        "opportunities": 68,
+        "wins": 31
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381004,
+      "tallies": {
+        "accepted": 2153,
+        "actual_accepted": 38,
+        "contests": 2348,
+        "graded_disagreement": 46,
+        "loss_aug": 1834,
+        "loss_chosen": 1922,
+        "loss_local": 2528,
+        "opportunities": 83,
+        "wins": 49
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381004,
+      "tallies": {
+        "accepted": 1233,
+        "actual_accepted": 25,
+        "contests": 1611,
+        "graded_disagreement": 33,
+        "loss_aug": 1264,
+        "loss_chosen": 1340,
+        "loss_local": 1487,
+        "opportunities": 64,
+        "wins": 40
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381004,
+      "tallies": {
+        "accepted": 2472,
+        "actual_accepted": 33,
+        "contests": 3390,
+        "graded_disagreement": 57,
+        "loss_aug": 2241,
+        "loss_chosen": 2375,
+        "loss_local": 2638,
+        "opportunities": 91,
+        "wins": 52
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381004,
+      "tallies": {
+        "accepted": 3208,
+        "actual_accepted": 45,
+        "contests": 3556,
+        "graded_disagreement": 53,
+        "loss_aug": 2487,
+        "loss_chosen": 2475,
+        "loss_local": 2204,
+        "opportunities": 93,
+        "wins": 52
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381005,
+      "tallies": {
+        "accepted": 2643,
+        "actual_accepted": 41,
+        "contests": 3528,
+        "graded_disagreement": 55,
+        "loss_aug": 2470,
+        "loss_chosen": 2664,
+        "loss_local": 2415,
+        "opportunities": 124,
+        "wins": 66
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381005,
+      "tallies": {
+        "accepted": 2003,
+        "actual_accepted": 31,
+        "contests": 3003,
+        "graded_disagreement": 54,
+        "loss_aug": 2276,
+        "loss_chosen": 2293,
+        "loss_local": 2562,
+        "opportunities": 97,
+        "wins": 51
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381005,
+      "tallies": {
+        "accepted": 133,
+        "actual_accepted": 1,
+        "contests": 380,
+        "graded_disagreement": 3,
+        "loss_aug": 147,
+        "loss_chosen": 47,
+        "loss_local": 94,
+        "opportunities": 8,
+        "wins": 3
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381005,
+      "tallies": {
+        "accepted": 988,
+        "actual_accepted": 27,
+        "contests": 1981,
+        "graded_disagreement": 40,
+        "loss_aug": 1816,
+        "loss_chosen": 2051,
+        "loss_local": 1964,
+        "opportunities": 81,
+        "wins": 40
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381006,
+      "tallies": {
+        "accepted": 2341,
+        "actual_accepted": 31,
+        "contests": 3151,
+        "graded_disagreement": 50,
+        "loss_aug": 2370,
+        "loss_chosen": 2487,
+        "loss_local": 2280,
+        "opportunities": 95,
+        "wins": 50
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381006,
+      "tallies": {
+        "accepted": 1982,
+        "actual_accepted": 35,
+        "contests": 2674,
+        "graded_disagreement": 45,
+        "loss_aug": 1987,
+        "loss_chosen": 2199,
+        "loss_local": 1928,
+        "opportunities": 94,
+        "wins": 50
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381006,
+      "tallies": {
+        "accepted": 653,
+        "actual_accepted": 7,
+        "contests": 2253,
+        "graded_disagreement": 28,
+        "loss_aug": 1458,
+        "loss_chosen": 1623,
+        "loss_local": 1358,
+        "opportunities": 76,
+        "wins": 32
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381006,
+      "tallies": {
+        "accepted": 3408,
+        "actual_accepted": 34,
+        "contests": 4807,
+        "graded_disagreement": 57,
+        "loss_aug": 2417,
+        "loss_chosen": 2398,
+        "loss_local": 2862,
+        "opportunities": 98,
+        "wins": 53
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381007,
+      "tallies": {
+        "accepted": 985,
+        "actual_accepted": 25,
+        "contests": 1669,
+        "graded_disagreement": 34,
+        "loss_aug": 1422,
+        "loss_chosen": 1281,
+        "loss_local": 1276,
+        "opportunities": 68,
+        "wins": 34
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381007,
+      "tallies": {
+        "accepted": 985,
+        "actual_accepted": 17,
+        "contests": 1905,
+        "graded_disagreement": 37,
+        "loss_aug": 1670,
+        "loss_chosen": 1840,
+        "loss_local": 1669,
+        "opportunities": 63,
+        "wins": 32
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381007,
+      "tallies": {
+        "accepted": 666,
+        "actual_accepted": 12,
+        "contests": 1573,
+        "graded_disagreement": 40,
+        "loss_aug": 1923,
+        "loss_chosen": 1945,
+        "loss_local": 1857,
+        "opportunities": 69,
+        "wins": 35
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381007,
+      "tallies": {
+        "accepted": 1594,
+        "actual_accepted": 11,
+        "contests": 1924,
+        "graded_disagreement": 13,
+        "loss_aug": 588,
+        "loss_chosen": 682,
+        "loss_local": 623,
+        "opportunities": 40,
+        "wins": 26
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381008,
+      "tallies": {
+        "accepted": 1230,
+        "actual_accepted": 13,
+        "contests": 1530,
+        "graded_disagreement": 13,
+        "loss_aug": 535,
+        "loss_chosen": 535,
+        "loss_local": 476,
+        "opportunities": 53,
+        "wins": 29
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381008,
+      "tallies": {
+        "accepted": 2338,
+        "actual_accepted": 44,
+        "contests": 2817,
+        "graded_disagreement": 54,
+        "loss_aug": 2392,
+        "loss_chosen": 2786,
+        "loss_local": 2846,
+        "opportunities": 113,
+        "wins": 66
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381008,
+      "tallies": {
+        "accepted": 591,
+        "actual_accepted": 7,
+        "contests": 1558,
+        "graded_disagreement": 26,
+        "loss_aug": 964,
+        "loss_chosen": 1287,
+        "loss_local": 1158,
+        "opportunities": 88,
+        "wins": 45
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381008,
+      "tallies": {
+        "accepted": 1312,
+        "actual_accepted": 18,
+        "contests": 1828,
+        "graded_disagreement": 24,
+        "loss_aug": 1111,
+        "loss_chosen": 1005,
+        "loss_local": 1117,
+        "opportunities": 53,
+        "wins": 29
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381009,
+      "tallies": {
+        "accepted": 869,
+        "actual_accepted": 14,
+        "contests": 1715,
+        "graded_disagreement": 32,
+        "loss_aug": 1517,
+        "loss_chosen": 1569,
+        "loss_local": 1287,
+        "opportunities": 60,
+        "wins": 30
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381009,
+      "tallies": {
+        "accepted": 196,
+        "actual_accepted": 10,
+        "contests": 1035,
+        "graded_disagreement": 16,
+        "loss_aug": 858,
+        "loss_chosen": 664,
+        "loss_local": 694,
+        "opportunities": 45,
+        "wins": 19
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381009,
+      "tallies": {
+        "accepted": 1593,
+        "actual_accepted": 18,
+        "contests": 2742,
+        "graded_disagreement": 28,
+        "loss_aug": 870,
+        "loss_chosen": 1076,
+        "loss_local": 1346,
+        "opportunities": 72,
+        "wins": 44
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381009,
+      "tallies": {
+        "accepted": 2620,
+        "actual_accepted": 37,
+        "contests": 2988,
+        "graded_disagreement": 44,
+        "loss_aug": 1728,
+        "loss_chosen": 1693,
+        "loss_local": 1740,
+        "opportunities": 86,
+        "wins": 52
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381010,
+      "tallies": {
+        "accepted": 3143,
+        "actual_accepted": 30,
+        "contests": 3888,
+        "graded_disagreement": 46,
+        "loss_aug": 1694,
+        "loss_chosen": 1658,
+        "loss_local": 2068,
+        "opportunities": 76,
+        "wins": 42
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381010,
+      "tallies": {
+        "accepted": 833,
+        "actual_accepted": 13,
+        "contests": 1851,
+        "graded_disagreement": 26,
+        "loss_aug": 1299,
+        "loss_chosen": 1270,
+        "loss_local": 1123,
+        "opportunities": 75,
+        "wins": 35
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381010,
+      "tallies": {
+        "accepted": 351,
+        "actual_accepted": 7,
+        "contests": 593,
+        "graded_disagreement": 11,
+        "loss_aug": 441,
+        "loss_chosen": 635,
+        "loss_local": 676,
+        "opportunities": 33,
+        "wins": 18
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381010,
+      "tallies": {
+        "accepted": 963,
+        "actual_accepted": 16,
+        "contests": 1695,
+        "graded_disagreement": 31,
+        "loss_aug": 1264,
+        "loss_chosen": 1693,
+        "loss_local": 1293,
+        "opportunities": 60,
+        "wins": 30
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381011,
+      "tallies": {
+        "accepted": 858,
+        "actual_accepted": 19,
+        "contests": 1627,
+        "graded_disagreement": 31,
+        "loss_aug": 1287,
+        "loss_chosen": 1311,
+        "loss_local": 1170,
+        "opportunities": 70,
+        "wins": 38
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381011,
+      "tallies": {
+        "accepted": 131,
+        "actual_accepted": 1,
+        "contests": 1034,
+        "graded_disagreement": 9,
+        "loss_aug": 382,
+        "loss_chosen": 294,
+        "loss_local": 241,
+        "opportunities": 37,
+        "wins": 19
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381011,
+      "tallies": {
+        "accepted": 629,
+        "actual_accepted": 15,
+        "contests": 1269,
+        "graded_disagreement": 27,
+        "loss_aug": 870,
+        "loss_chosen": 870,
+        "loss_local": 1099,
+        "opportunities": 46,
+        "wins": 26
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381011,
+      "tallies": {
+        "accepted": 842,
+        "actual_accepted": 13,
+        "contests": 1480,
+        "graded_disagreement": 20,
+        "loss_aug": 629,
+        "loss_chosen": 576,
+        "loss_local": 811,
+        "opportunities": 60,
+        "wins": 33
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381012,
+      "tallies": {
+        "accepted": 512,
+        "actual_accepted": 10,
+        "contests": 749,
+        "graded_disagreement": 12,
+        "loss_aug": 423,
+        "loss_chosen": 517,
+        "loss_local": 641,
+        "opportunities": 53,
+        "wins": 30
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381012,
+      "tallies": {
+        "accepted": 1450,
+        "actual_accepted": 11,
+        "contests": 2596,
+        "graded_disagreement": 35,
+        "loss_aug": 1405,
+        "loss_chosen": 1599,
+        "loss_local": 1440,
+        "opportunities": 66,
+        "wins": 32
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381012,
+      "tallies": {
+        "accepted": 415,
+        "actual_accepted": 21,
+        "contests": 1411,
+        "graded_disagreement": 32,
+        "loss_aug": 1663,
+        "loss_chosen": 1528,
+        "loss_local": 1241,
+        "opportunities": 63,
+        "wins": 29
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381012,
+      "tallies": {
+        "accepted": 977,
+        "actual_accepted": 24,
+        "contests": 1055,
+        "graded_disagreement": 26,
+        "loss_aug": 1175,
+        "loss_chosen": 1275,
+        "loss_local": 1447,
+        "opportunities": 55,
+        "wins": 33
+      }
+    },
+    {
+      "case": "pair",
+      "seed": 32381013,
+      "tallies": {
+        "accepted": 1703,
+        "actual_accepted": 35,
+        "contests": 1947,
+        "graded_disagreement": 41,
+        "loss_aug": 1970,
+        "loss_chosen": 1952,
+        "loss_local": 2057,
+        "opportunities": 82,
+        "wins": 51
+      }
+    },
+    {
+      "case": "cycle",
+      "seed": 32381013,
+      "tallies": {
+        "accepted": 554,
+        "actual_accepted": 7,
+        "contests": 1307,
+        "graded_disagreement": 15,
+        "loss_aug": 935,
+        "loss_chosen": 629,
+        "loss_local": 470,
+        "opportunities": 61,
+        "wins": 31
+      }
+    },
+    {
+      "case": "split",
+      "seed": 32381013,
+      "tallies": {
+        "accepted": 308,
+        "actual_accepted": 5,
+        "contests": 463,
+        "graded_disagreement": 6,
+        "loss_aug": 282,
+        "loss_chosen": 235,
+        "loss_local": 300,
+        "opportunities": 37,
+        "wins": 20
+      }
+    },
+    {
+      "case": "relay",
+      "seed": 32381013,
+      "tallies": {
+        "accepted": 1163,
+        "actual_accepted": 19,
+        "contests": 1735,
+        "graded_disagreement": 30,
+        "loss_aug": 1405,
+        "loss_chosen": 1634,
+        "loss_local": 1605,
+        "opportunities": 72,
+        "wins": 43
+      }
+    }
+  ],
+  "source": "4be17177868f844676c4e2d7754e5e373a2c2198ff9aca1db374f74360d2f422",
+  "steps": 125440,
+  "totals": {
+    "accepted": 76495,
+    "actual_accepted": 1209,
+    "contests": 116491,
+    "graded_disagreement": 1917,
+    "loss_aug": 82882,
+    "loss_chosen": 85318,
+    "loss_local": 87817,
+    "opportunities": 3978,
+    "wins": 2138
+  }
+}

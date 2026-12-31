@@ -1,0 +1,45 @@
+{
+  "archives": {
+    "main219.jsonl.gz": "c732835c4467e2a980bb393874875a6bb19a13e3f6ce8724c373f5579fab3f6a",
+    "paired219.jsonl.gz": "252e6aeccc9d57a33aaf3184ccb0add5d2d3d53360ae5785ec7d3c4bf9e3e094"
+  },
+  "comparison": {
+    "scene": "patch",
+    "seed": 2191000,
+    "sha256": "ac5ecc9666c4d72d9c903076da618d7fb32090728d91f4afd85ae78ac196c65d"
+  },
+  "examples": {
+    "harm": {
+      "focal_gain": -0.029323679058192997,
+      "gain": -0.01708798610462786,
+      "scene": "switch",
+      "seed": 2192000,
+      "sha256": "aabefa9b8934c6f0505f08fd7b6c976b22194eb4f6183972966675daf7417010",
+      "start": 402
+    },
+    "help": {
+      "focal_gain": 0.29951725421312203,
+      "gain": 0.10119641965673254,
+      "scene": "switch",
+      "seed": 2192000,
+      "sha256": "aabefa9b8934c6f0505f08fd7b6c976b22194eb4f6183972966675daf7417010",
+      "start": 21
+    },
+    "tradeoff": {
+      "focal_gain": -0.0854755781333556,
+      "gain": 0.025774193678282264,
+      "scene": "switch",
+      "seed": 2192000,
+      "sha256": "aabefa9b8934c6f0505f08fd7b6c976b22194eb4f6183972966675daf7417010",
+      "start": 1452
+    },
+    "unchanged": {
+      "focal_gain": 0.0,
+      "gain": 0.0,
+      "scene": "switch",
+      "seed": 2192000,
+      "sha256": "aabefa9b8934c6f0505f08fd7b6c976b22194eb4f6183972966675daf7417010",
+      "start": 77
+    }
+  }
+}

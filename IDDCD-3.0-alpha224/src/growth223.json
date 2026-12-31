@@ -1,0 +1,75 @@
+{
+  "actions": 2580480,
+  "archive": "8cc2b5a74ba70cd32d2f063b23cc2afee3da9e8263e60a91be0e6df0edcf8267",
+  "beats_no_external_growth": false,
+  "comparisons": {
+    "nodevvalue223": {
+      "delta_steps": -314,
+      "influential": [
+        32370061
+      ],
+      "interval": [
+        -0.004139682702850878,
+        0.002726263748972049
+      ],
+      "largest": [
+        {
+          "seed": 32370061,
+          "steps": -215
+        }
+      ],
+      "losses": 45,
+      "max_change": 0.0004582088960064635,
+      "mean": -0.0006724575109649123,
+      "omitted": [
+        -0.0010063192520775623,
+        -0.00021424861495844875
+      ],
+      "passed": false,
+      "peak_steps": 215,
+      "ties": 1,
+      "wins": 50
+    },
+    "nogrowth223": {
+      "delta_steps": 398,
+      "influential": [
+        32370024
+      ],
+      "interval": [
+        -0.0031246252227247803,
+        0.004852857087787838
+      ],
+      "largest": [
+        {
+          "seed": 32370024,
+          "steps": -234
+        },
+        {
+          "seed": 32370092,
+          "steps": 234
+        }
+      ],
+      "losses": 49,
+      "max_change": 0.0005153779287857802,
+      "mean": 0.0008523506030701754,
+      "omitted": [
+        0.0003549168975069252,
+        0.0013677285318559557
+      ],
+      "passed": false,
+      "peak_steps": 234,
+      "ties": 0,
+      "wins": 47
+    }
+  },
+  "denominator": 466944,
+  "lock": "766821828f065443600c7660a775bbfc5d5af72caec8a31ddbc15d50001fb366",
+  "n": 96,
+  "paths": 1152,
+  "replicated": false,
+  "totals": {
+    "adaptive223": 81152,
+    "nodevvalue223": 81466,
+    "nogrowth223": 80754
+  }
+}

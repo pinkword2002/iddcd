@@ -1,0 +1,528 @@
+{
+  "archive": "707df6d4810c28e86047607429d3544650dcf6cef29652f53ec9e2ff0dc797c8",
+  "ballot_slots": 6320,
+  "branch_steps": 197760,
+  "contrasts": {
+    "arm_pairs": 1235,
+    "different_mask": 430,
+    "grouped": 565,
+    "later_diverge": 33,
+    "same_short": 771,
+    "veto": 45,
+    "veto_harm": 3,
+    "veto_help": 9,
+    "veto_tie": 33
+  },
+  "factual_steps": 215040,
+  "first": 192,
+  "first_action_changes": {
+    "12": 90,
+    "192": 96,
+    "48": 91
+  },
+  "first_marginal": {
+    "12-192": [
+      {
+        "counts": {
+          "delayed": 12,
+          "null": 121,
+          "reversed": 43,
+          "same": 53,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.017044327127861025,
+            "origin": [
+              62400003,
+              "relay",
+              1541,
+              6
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.006073135798927487,
+            "origin": [
+              62400000,
+              "relay",
+              1042,
+              42
+            ],
+            "short": 0.006477208632925335
+          }
+        },
+        "left": 12,
+        "n": 229,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 57,
+          "null": 124,
+          "reversed": 19,
+          "same": 28,
+          "vanished": 1
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.057841699480363884,
+            "origin": [
+              62400000,
+              "relay",
+              1547,
+              42
+            ],
+            "short": -0.0012636587357488516
+          },
+          "reversed": {
+            "long": -0.006073135798927487,
+            "origin": [
+              62400000,
+              "relay",
+              1042,
+              42
+            ],
+            "short": 0.006477208632925335
+          }
+        },
+        "left": 12,
+        "n": 229,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ],
+    "12-48": [
+      {
+        "counts": {
+          "delayed": 7,
+          "null": 126,
+          "reversed": 43,
+          "same": 53,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.004269808218493043,
+            "origin": [
+              62400003,
+              "relay",
+              1541,
+              6
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.03097169304918479,
+            "origin": [
+              62400002,
+              "pair",
+              1538,
+              14
+            ],
+            "short": 0.010416100783473825
+          }
+        },
+        "left": 12,
+        "n": 229,
+        "right": 48,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 52,
+          "null": 129,
+          "reversed": 16,
+          "same": 26,
+          "vanished": 6
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.08764256542472582,
+            "origin": [
+              62400000,
+              "relay",
+              1547,
+              42
+            ],
+            "short": -0.0012636587357488516
+          },
+          "reversed": {
+            "long": -0.03097169304918479,
+            "origin": [
+              62400002,
+              "pair",
+              1538,
+              14
+            ],
+            "short": 0.010416100783473825
+          }
+        },
+        "left": 12,
+        "n": 229,
+        "right": 48,
+        "tolerance": 0.005
+      }
+    ],
+    "48-192": [
+      {
+        "counts": {
+          "delayed": 5,
+          "null": 121,
+          "reversed": 26,
+          "same": 77,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.04123333415637548,
+            "origin": [
+              62400004,
+              "pair",
+              1025,
+              1
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.006073135798927487,
+            "origin": [
+              62400000,
+              "relay",
+              1042,
+              42
+            ],
+            "short": 0.0001821186156145682
+          }
+        },
+        "left": 48,
+        "n": 229,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 13,
+          "null": 122,
+          "reversed": 24,
+          "same": 67,
+          "vanished": 3
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.006073135798927487,
+            "origin": [
+              62400000,
+              "relay",
+              1042,
+              42
+            ],
+            "short": 0.0001821186156145682
+          },
+          "reversed": {
+            "long": -0.006867337399780001,
+            "origin": [
+              62400003,
+              "pair",
+              1539,
+              6
+            ],
+            "short": 0.03195019169737521
+          }
+        },
+        "left": 48,
+        "n": 229,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ]
+  },
+  "lock": "4363e125ff98e84e53efba2b607677e385af79a4895c072aab9373d3884bdbbb",
+  "openings": 335,
+  "pair": 180,
+  "pair_interaction": {
+    "12-192": [
+      {
+        "counts": {
+          "delayed": 10,
+          "null": 127,
+          "reversed": 21,
+          "same": 22,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.11086502151158734,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.008735137422509032,
+            "origin": [
+              62400002,
+              "pair",
+              1678,
+              14,
+              8
+            ],
+            "short": -0.14097022884163563
+          }
+        },
+        "left": 12,
+        "n": 180,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 25,
+          "null": 132,
+          "reversed": 10,
+          "same": 10,
+          "vanished": 3
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.11086502151158734,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.008735137422509032,
+            "origin": [
+              62400002,
+              "pair",
+              1678,
+              14,
+              8
+            ],
+            "short": -0.14097022884163563
+          }
+        },
+        "left": 12,
+        "n": 180,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ],
+    "12-48": [
+      {
+        "counts": {
+          "delayed": 4,
+          "null": 133,
+          "reversed": 18,
+          "same": 25,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.006999285074460848,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.20273226662174848,
+            "origin": [
+              62400002,
+              "pair",
+              1060,
+              8,
+              14
+            ],
+            "short": -0.002160258801795517
+          }
+        },
+        "left": 12,
+        "n": 180,
+        "right": 48,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 23,
+          "null": 134,
+          "reversed": 5,
+          "same": 15,
+          "vanished": 3
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.006999285074460848,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.1278686092027258,
+            "origin": [
+              62400008,
+              "pair",
+              1818,
+              50,
+              58
+            ],
+            "short": 0.023236728122266362
+          }
+        },
+        "left": 12,
+        "n": 180,
+        "right": 48,
+        "tolerance": 0.005
+      }
+    ],
+    "48-192": [
+      {
+        "counts": {
+          "delayed": 6,
+          "null": 127,
+          "reversed": 17,
+          "same": 30,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.0017971087044457712,
+            "origin": [
+              62400014,
+              "relay",
+              1153,
+              39,
+              41
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.11086502151158734,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": -0.006999285074460848
+          }
+        },
+        "left": 48,
+        "n": 180,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 6,
+          "null": 131,
+          "reversed": 13,
+          "same": 26,
+          "vanished": 4
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.03717613321984259,
+            "origin": [
+              62400006,
+              "relay",
+              1039,
+              25,
+              4
+            ],
+            "short": -0.0002060093998089152
+          },
+          "reversed": {
+            "long": 0.11086502151158734,
+            "origin": [
+              62400000,
+              "relay",
+              1104,
+              22,
+              42
+            ],
+            "short": -0.006999285074460848
+          }
+        },
+        "left": 48,
+        "n": 180,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ]
+  },
+  "paths": 1030,
+  "precision": {
+    "12": {
+      "above_tolerance": 0,
+      "class_rmse": 0.1731160251255913,
+      "forecast_rmse": 0.21498236180683086,
+      "ht_rmse": 0.24227901769265608,
+      "max_abs_conditional_error": 1.6653345369377348e-16,
+      "mse_delta": {
+        "equal": 0,
+        "higher": 12,
+        "improved": true,
+        "interval": [
+          -0.046510483285828706,
+          -0.015635953170433696
+        ],
+        "lower": 36,
+        "margin": 0.0,
+        "mean": -0.030368116033890488,
+        "passed": true,
+        "strict": true,
+        "worse": false
+      },
+      "n": 48,
+      "policy_rmse": 0.1683181700834104
+    },
+    "48": {
+      "above_tolerance": 0,
+      "class_rmse": 0.32626373224368493,
+      "forecast_rmse": 0.2833715621328485,
+      "ht_rmse": 0.38725432044053903,
+      "max_abs_conditional_error": 4.163336342344337e-16,
+      "mse_delta": {
+        "equal": 0,
+        "higher": 4,
+        "improved": true,
+        "interval": [
+          -0.11983636613133067,
+          -0.07226764602018293
+        ],
+        "lower": 44,
+        "margin": 0.0,
+        "mean": -0.09509798507589934,
+        "passed": true,
+        "strict": true,
+        "worse": false
+      },
+      "n": 48,
+      "policy_rmse": 0.23423903095761897
+    }
+  },
+  "scenes": 2,
+  "seeds": 48,
+  "version": 224
+}

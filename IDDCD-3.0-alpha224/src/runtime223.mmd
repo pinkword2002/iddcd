@@ -1,0 +1,54 @@
+flowchart TB
+    world["外部环境、身体变化与他者反馈"]
+    donor["外部竞争模型的有限示范"]
+    subgraph container["IDDCD 3.0 Alpha 223 · 广义意识容器"]
+        direction TB
+        subgraph U["潜意识"]
+            need["需要层次与心理动力<br/>生理、安全、认可、尊重、满足他人"]
+            book["已核实的个人记录<br/>长期经验与隐式世界模型"]
+            roots["动态心理结构网络<br/>存在权 E · 亲验 / 外源谱系"]
+            growth["发展权 G<br/>分化、融合、重验、撤权与淘汰"]
+            need <--> book
+            book --> roots <--> growth
+        end
+        subgraph P["前意识"]
+            compiler["双向编译<br/>按时间、关系与来源组织信息"]
+            active["激活权 A<br/>注意、资源与休眠"]
+            propose["提案权 P<br/>覆盖、预测成绩与暂时冗余"]
+            compiler <--> active <--> propose
+        end
+        subgraph C["可察觉意识"]
+            six["六元情境与显式世界模型<br/>自我、环境与他者"]
+            assess["确信、怀疑与核验<br/>预测价值、行动贡献、交互价值"]
+            vote["决策权 D<br/>危急保护与有限期投票"]
+            plan["自主目标、计划与行动选择"]
+            long["自我实现与自我超越<br/>独立发展判据"]
+            six <--> assess --> vote
+            vote -->|"仅改变临时规划视图"| plan
+            assess -.-> long
+        end
+        shared["跨层共享计算<br/>内部世界模型、记忆与可替换语言接口"]
+        roots <--> compiler
+        propose --> vote
+        assess -->|"复核后代收益"| growth
+        assess -->|"更新置信与行动信用"| active
+        need --> plan
+        compiler <--> six
+        book <--> shared
+        compiler <--> shared
+        six <--> shared
+    end
+    world --> compiler
+    world --> six
+    donor -.->|"前 1024 步学习候选，随后断开"| roots
+    plan --> act["行为执行"]
+    act --> world
+    world -->|"可观察回执"| book
+    style container fill:#101316,stroke:#94a3b8,color:#f8fafc
+    style U fill:#11291e,stroke:#34d399,color:#f8fafc
+    style P fill:#302511,stroke:#fbbf24,color:#f8fafc
+    style C fill:#251835,stroke:#c084fc,color:#f8fafc
+    classDef item fill:#171a1d,stroke:#475569,color:#f8fafc
+    classDef right fill:#102e44,stroke:#38bdf8,color:#f0f9ff
+    class world,donor,need,book,compiler,six,assess,plan,long,shared,act item
+    class roots,growth,active,propose,vote right

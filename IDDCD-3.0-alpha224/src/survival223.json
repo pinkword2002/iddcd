@@ -1,0 +1,522 @@
+{
+  "archive": "ea35463c120322850e412bbab740c5a45312c49bf81609737889261aea21d24d",
+  "rows": [
+    {
+      "extinct_at": null,
+      "last_window": 11062,
+      "seed": 32380000,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 5,
+          "live": 5,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 6,
+          "live": 6,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 6,
+          "live": 6,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 6,
+          "live": 6,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 6,
+          "live": 6,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11016,
+      "seed": 32380001,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 5,
+          "live": 4,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11113,
+      "seed": 32380002,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 10,
+          "live": 7,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11105,
+      "seed": 32380003,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 8,
+          "personal": 9,
+          "t": 1024
+        },
+        {
+          "external": 2,
+          "live": 2,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 2,
+          "live": 1,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 1,
+          "live": 1,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 1,
+          "live": 1,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 1,
+          "live": 1,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11060,
+      "seed": 32380004,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 10,
+          "live": 8,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11092,
+      "seed": 32380005,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 2,
+          "live": 2,
+          "personal": 9,
+          "t": 2240
+        },
+        {
+          "external": 3,
+          "live": 3,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 3,
+          "live": 3,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 3,
+          "live": 3,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 2,
+          "live": 2,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11077,
+      "seed": 32380006,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 7,
+          "live": 5,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 8,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11091,
+      "seed": 32380007,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 4,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11099,
+      "seed": 32380008,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 8,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 9,
+          "live": 8,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 7,
+          "live": 7,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 8,
+          "live": 8,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 5,
+          "live": 5,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": null,
+      "last_window": 11101,
+      "seed": 32380009,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 10,
+          "live": 7,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": 11184,
+      "last_window": 11065,
+      "seed": 32380010,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 9,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 2240
+        },
+        {
+          "external": 8,
+          "live": 5,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 2,
+          "live": 2,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 2,
+          "live": 2,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    },
+    {
+      "extinct_at": 2208,
+      "last_window": 2130,
+      "seed": 32380011,
+      "snapshots": [
+        {
+          "external": 10,
+          "live": 10,
+          "personal": 10,
+          "t": 1024
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 6,
+          "t": 2240
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 10,
+          "t": 4480
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 10,
+          "t": 6720
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 10,
+          "t": 8960
+        },
+        {
+          "external": 0,
+          "live": 0,
+          "personal": 10,
+          "t": 11200
+        }
+      ]
+    }
+  ],
+  "source": "429354c8bbb648a927b444146178f5a1205f7aafbfe3acf7d2d13754834c0b69"
+}

@@ -1,0 +1,104 @@
+{
+  "archive": "707df6d4810c28e86047607429d3544650dcf6cef29652f53ec9e2ff0dc797c8",
+  "contrasts": {
+    "credit12-zero": {
+      "higher": 48,
+      "lower": 0,
+      "ties": 0
+    },
+    "credit48-credit12": {
+      "higher": 41,
+      "lower": 7,
+      "ties": 0
+    },
+    "credit48-zero": {
+      "higher": 48,
+      "lower": 0,
+      "ties": 0
+    },
+    "direct12-zero": {
+      "higher": 22,
+      "lower": 22,
+      "ties": 4
+    },
+    "direct48-direct12": {
+      "higher": 29,
+      "lower": 16,
+      "ties": 3
+    },
+    "direct48-zero": {
+      "higher": 29,
+      "lower": 16,
+      "ties": 3
+    }
+  },
+  "flags": {
+    "changed": {
+      "changed_by_12": 53,
+      "changed_by_192": 53,
+      "n": 53,
+      "nonzero_marginal_12": 52
+    },
+    "same": {
+      "changed_by_12": 0,
+      "changed_by_192": 0,
+      "n": 85,
+      "nonzero_marginal_12": 4
+    },
+    "unknown": {
+      "changed_by_12": 45,
+      "changed_by_192": 51,
+      "n": 91,
+      "nonzero_marginal_12": 40
+    }
+  },
+  "lock": "3dc3984937203fd0706ace431ec2875bf6fe6e0f25198e8cd147ed719815de90",
+  "mse": {
+    "credit12": 0.032200551395706815,
+    "credit48": 0.059910131859721764,
+    "direct12": 0.0038695450154789435,
+    "direct48": 0.005042208235757385,
+    "noise12": 0.028331006380227872,
+    "noise48": 0.05486792362396437,
+    "zero": 0.002938186189131702
+  },
+  "openings": 192,
+  "rmse": {
+    "credit12": 0.17944512084675587,
+    "credit48": 0.24476546296346993,
+    "direct12": 0.06220566706883661,
+    "direct48": 0.07100850819273269,
+    "noise12": 0.1683181700834104,
+    "noise48": 0.23423903095761897,
+    "zero": 0.05420503841094204
+  },
+  "signs": {
+    "12@0.005": {
+      "both_null": 127,
+      "disappeared": 2,
+      "emerged": 54,
+      "kept": 28,
+      "reversed": 18
+    },
+    "12@1e-10": {
+      "both_null": 121,
+      "emerged": 12,
+      "kept": 50,
+      "reversed": 46
+    },
+    "48@0.005": {
+      "both_null": 122,
+      "disappeared": 7,
+      "emerged": 13,
+      "kept": 56,
+      "reversed": 31
+    },
+    "48@1e-10": {
+      "both_null": 121,
+      "emerged": 5,
+      "kept": 68,
+      "reversed": 35
+    }
+  },
+  "worlds": 48
+}

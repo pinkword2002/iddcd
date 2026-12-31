@@ -1,0 +1,15 @@
+{
+  "files": {
+    "fork223.py": "4eb4ed32ac476c851d435fbfa3661575976f1ed80225fe638a596ee1f234fce7",
+    "fork_plan223.md": "f668d196f4b56226b4fa8daf8acf46a8ad5f4832f38e8ed107eae7940db337ee"
+  },
+  "first": 32340000,
+  "length": 2240,
+  "n": 32,
+  "primary": "6ada6d38897fba62904cc0e68bc26d908acb80c3b28432c08830dcb46fba63df",
+  "scenes": [
+    "pair",
+    "relay"
+  ],
+  "window": 12
+}

@@ -1,0 +1,1836 @@
+{
+  "script": "4ff25b67379e12960f182b3e3700bcb52640073777f02c497763eea5ba3d3e21",
+  "total": {
+    "added": 0,
+    "alone": 94,
+    "both_eligible": 8,
+    "compatible": 1,
+    "donors": 96,
+    "has_witness": 5,
+    "identical": 96,
+    "interaction_positive": 10,
+    "mature": 132,
+    "mature_windows": 190,
+    "offered_donors": 59,
+    "positive_joint": 0,
+    "retained": 42,
+    "steps": 215040,
+    "team_positive": 8,
+    "unique": 132,
+    "veto_donors": 26,
+    "windows": 190,
+    "witness_windows": 18
+  },
+  "worlds": [
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410000
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 1,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410001
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 3,
+        "both_eligible": 2,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 3,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 3,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 3,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410002
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410003
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410004
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410005
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410006
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 4,
+        "mature_windows": 7,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 4,
+        "veto_donors": 1,
+        "windows": 7,
+        "witness_windows": 0
+      },
+      "seed": 32410007
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 1,
+        "mature": 2,
+        "mature_windows": 4,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 4,
+        "witness_windows": 0
+      },
+      "seed": 32410008
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410009
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 1,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 1,
+        "mature": 5,
+        "mature_windows": 5,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 5,
+        "veto_donors": 1,
+        "windows": 5,
+        "witness_windows": 0
+      },
+      "seed": 32410010
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410011
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410012
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410013
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410014
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 3,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410015
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410016
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410017
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410018
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 1
+      },
+      "seed": 32410019
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410020
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "both_eligible": 3,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 3,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 3,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 3,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410021
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410022
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410023
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410024
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410025
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 2,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410026
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410027
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 3,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410028
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410029
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410030
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410031
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 1,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 2,
+        "witness_windows": 1
+      },
+      "seed": 32410032
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410033
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410034
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410035
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410036
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410037
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 5,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 5,
+        "witness_windows": 0
+      },
+      "seed": 32410038
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410039
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410040
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410041
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 1,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 2,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 1
+      },
+      "seed": 32410042
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 5,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 1,
+        "identical": 1,
+        "interaction_positive": 2,
+        "mature": 9,
+        "mature_windows": 14,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 5,
+        "steps": 2240,
+        "team_positive": 1,
+        "unique": 9,
+        "veto_donors": 1,
+        "windows": 14,
+        "witness_windows": 1
+      },
+      "seed": 32410043
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410044
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410045
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410046
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410047
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410048
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410049
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410050
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410051
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410052
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 4,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410053
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 3,
+        "mature_windows": 8,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 3,
+        "veto_donors": 1,
+        "windows": 8,
+        "witness_windows": 0
+      },
+      "seed": 32410054
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 1
+      },
+      "seed": 32410055
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410056
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410057
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 4,
+        "mature_windows": 4,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 4,
+        "veto_donors": 0,
+        "windows": 4,
+        "witness_windows": 0
+      },
+      "seed": 32410058
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410059
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 1,
+        "compatible": 1,
+        "donors": 1,
+        "has_witness": 1,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 1
+      },
+      "seed": 32410060
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410061
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410062
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 3,
+        "mature_windows": 4,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 3,
+        "veto_donors": 0,
+        "windows": 4,
+        "witness_windows": 0
+      },
+      "seed": 32410063
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 3,
+        "mature_windows": 6,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 3,
+        "veto_donors": 1,
+        "windows": 6,
+        "witness_windows": 2
+      },
+      "seed": 32410064
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 4,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410065
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410066
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410067
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410068
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410069
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 1,
+        "identical": 1,
+        "interaction_positive": 4,
+        "mature": 8,
+        "mature_windows": 12,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 6,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 8,
+        "veto_donors": 1,
+        "windows": 12,
+        "witness_windows": 3
+      },
+      "seed": 32410070
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410071
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 4,
+        "mature_windows": 5,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 4,
+        "veto_donors": 0,
+        "windows": 5,
+        "witness_windows": 0
+      },
+      "seed": 32410072
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410073
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 6,
+        "mature_windows": 9,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 6,
+        "veto_donors": 1,
+        "windows": 9,
+        "witness_windows": 1
+      },
+      "seed": 32410074
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410075
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 3,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 1
+      },
+      "seed": 32410076
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410077
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410078
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 3,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410079
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410080
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410081
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410082
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410083
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 1,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 1,
+        "witness_windows": 0
+      },
+      "seed": 32410084
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410085
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 3,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 3,
+        "veto_donors": 0,
+        "windows": 3,
+        "witness_windows": 1
+      },
+      "seed": 32410086
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "donors": 1,
+        "identical": 1,
+        "mature": 3,
+        "mature_windows": 6,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 3,
+        "veto_donors": 0,
+        "windows": 6,
+        "witness_windows": 2
+      },
+      "seed": 32410087
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 7,
+        "mature_windows": 13,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 7,
+        "veto_donors": 1,
+        "windows": 13,
+        "witness_windows": 2
+      },
+      "seed": 32410088
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 0,
+        "mature": 2,
+        "mature_windows": 3,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 2,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 2,
+        "veto_donors": 1,
+        "windows": 3,
+        "witness_windows": 0
+      },
+      "seed": 32410089
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410090
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410091
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 1,
+        "both_eligible": 0,
+        "compatible": 0,
+        "donors": 1,
+        "has_witness": 0,
+        "identical": 1,
+        "interaction_positive": 1,
+        "mature": 1,
+        "mature_windows": 4,
+        "offered_donors": 1,
+        "positive_joint": 0,
+        "retained": 1,
+        "steps": 2240,
+        "team_positive": 0,
+        "unique": 1,
+        "veto_donors": 1,
+        "windows": 4,
+        "witness_windows": 0
+      },
+      "seed": 32410092
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 1,
+        "mature_windows": 2,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 1,
+        "veto_donors": 0,
+        "windows": 2,
+        "witness_windows": 0
+      },
+      "seed": 32410093
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 0,
+        "donors": 1,
+        "identical": 1,
+        "mature": 0,
+        "offered_donors": 0,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 0,
+        "veto_donors": 0,
+        "windows": 0
+      },
+      "seed": 32410094
+    },
+    {
+      "counts": {
+        "added": 0,
+        "alone": 2,
+        "donors": 1,
+        "identical": 1,
+        "mature": 2,
+        "mature_windows": 4,
+        "offered_donors": 1,
+        "retained": 0,
+        "steps": 2240,
+        "unique": 2,
+        "veto_donors": 0,
+        "windows": 4,
+        "witness_windows": 0
+      },
+      "seed": 32410095
+    }
+  ]
+}

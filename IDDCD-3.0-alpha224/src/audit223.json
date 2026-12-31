@@ -1,0 +1,804 @@
+{
+  "meta": {
+    "coin": 32399800,
+    "controls": [
+      "222",
+      "native"
+    ],
+    "draw": 32399802,
+    "files": {
+      "mind222.py": "ec2c520b5a899b1b1fa84656fdecc8cff656a8180a83e56a5de62a28d5ae8c05",
+      "mind223.py": "d9311f646601ea2b73af646073d9ecfe26af704e66ca3f2cdd02173c67e95715",
+      "network222.py": "2763112efa82eae4d836afe7e30694c6ea010b4a689e134da0ab46877026ae21",
+      "rights223.py": "f64f761312b3fc2c305b61a85f70afab96c623464e0234c4067353858144e2b1",
+      "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e"
+    },
+    "protocol": "bd91b026db7d25fd77cbfb61b25a25562a391110f9e583e49584954c0e05af83",
+    "reps": 50000,
+    "scenes": [
+      "hold",
+      "flip"
+    ],
+    "seeds": [
+      32390000,
+      32390001,
+      32390002,
+      32390003,
+      32390004,
+      32390005,
+      32390006,
+      32390007,
+      32390008,
+      32390009,
+      32390010,
+      32390011,
+      32390012,
+      32390013,
+      32390014,
+      32390015,
+      32390016,
+      32390017,
+      32390018,
+      32390019,
+      32390020,
+      32390021,
+      32390022,
+      32390023,
+      32390024,
+      32390025,
+      32390026,
+      32390027,
+      32390028,
+      32390029,
+      32390030,
+      32390031,
+      32390032,
+      32390033,
+      32390034,
+      32390035,
+      32390036,
+      32390037,
+      32390038,
+      32390039,
+      32390040,
+      32390041,
+      32390042,
+      32390043,
+      32390044,
+      32390045,
+      32390046,
+      32390047,
+      32390048,
+      32390049,
+      32390050,
+      32390051,
+      32390052,
+      32390053,
+      32390054,
+      32390055
+    ],
+    "treatments": [
+      "11",
+      "01",
+      "10",
+      "00"
+    ]
+  },
+  "results": {
+    "effects": {
+      "flip/01-00": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "flip/10-00": {
+        "equal": 53,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.0010573308270676693,
+          0.001174812030075188
+        ],
+        "lower": 2,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "flip/11-01": {
+        "equal": 53,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.0010573308270676693,
+          0.001174812030075188
+        ],
+        "lower": 2,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "flip/11-10": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "flip/interaction": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold/01-00": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold/10-00": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold/11-01": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold/11-10": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "hold/interaction": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.0,
+        "mean": 0.0,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "means": {
+      "00": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.028078007518796994,
+          "D": 0.1658881698803568,
+          "L": 32.19642857142857,
+          "S": 0.09934504229323307,
+          "U": 0.13779761904761906,
+          "Y": 30.839285714285715
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      },
+      "01": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.028078007518796994,
+          "D": 0.1658881698803568,
+          "L": 32.19642857142857,
+          "S": 0.09934504229323307,
+          "U": 0.13779761904761906,
+          "Y": 30.839285714285715
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      },
+      "10": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.027857730263157892,
+          "D": 0.16600003846818331,
+          "L": 32.267857142857146,
+          "S": 0.09934504229323307,
+          "U": 0.13830357142857144,
+          "Y": 30.892857142857142
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      },
+      "11": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.027857730263157892,
+          "D": 0.16600003846818331,
+          "L": 32.267857142857146,
+          "S": 0.09934504229323307,
+          "U": 0.13830357142857144,
+          "Y": 30.892857142857142
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      },
+      "222": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.029370300751879696,
+          "D": 0.16683244864162766,
+          "L": 33.017857142857146,
+          "S": 0.10166529605263157,
+          "U": 0.14032738095238095,
+          "Y": 31.732142857142858
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      },
+      "native": {
+        "censored": 0,
+        "first": 37.410714285714285,
+        "flip": {
+          "C": 0.027843045112781954,
+          "D": 0.16538321780663626,
+          "L": 31.875,
+          "S": 0.09730380639097745,
+          "U": 0.135625,
+          "Y": 30.642857142857142
+        },
+        "hold": {
+          "C": 0.011234140037593985,
+          "D": 0.15569757027266826,
+          "L": 21.803571428571427,
+          "S": 0.06693491541353383,
+          "U": 0.10476190476190475,
+          "Y": 20.767857142857142
+        }
+      }
+    },
+    "primary": {
+      "222": {
+        "equal": 51,
+        "higher": 0,
+        "improved": true,
+        "interval": [
+          -0.0069901315789473685,
+          -0.0001468515037593985
+        ],
+        "lower": 5,
+        "margin": 0.0,
+        "mean": -0.0023202537593984963,
+        "passed": true,
+        "strict": true,
+        "worse": false
+      },
+      "native": {
+        "equal": 51,
+        "higher": 2,
+        "improved": false,
+        "interval": [
+          -0.0011160714285714287,
+          0.008899201127819549
+        ],
+        "lower": 3,
+        "margin": 0.0,
+        "mean": 0.0020412359022556393,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "protected": false,
+    "risks": {
+      "222/flip/C": {
+        "equal": 51,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.0058153195488721806,
+          0.00022027725563909773
+        ],
+        "lower": 4,
+        "margin": 0.005,
+        "mean": -0.0015125704887218045,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/flip/D": {
+        "equal": 51,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          -0.0026645331974150797,
+          0.0
+        ],
+        "lower": 5,
+        "margin": 0.005,
+        "mean": -0.0008324101734443236,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/flip/L": {
+        "equal": 52,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -3.3392857142857144,
+          0.6428571428571429
+        ],
+        "lower": 3,
+        "margin": 25.0,
+        "mean": -0.75,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/flip/S": {
+        "equal": 51,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          -0.008809881760064222,
+          0.0
+        ],
+        "lower": 5,
+        "margin": 0.01,
+        "mean": -0.0023202537593984963,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/flip/U": {
+        "equal": 51,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.011517857142857142,
+          0.0028546937003968544
+        ],
+        "lower": 4,
+        "margin": 0.01,
+        "mean": -0.0020238095238095236,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/flip/Y": {
+        "equal": 52,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -3.391387648809524,
+          0.32142857142857145
+        ],
+        "lower": 3,
+        "margin": 12.0,
+        "mean": -0.8392857142857143,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/C": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/D": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/L": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 25.0,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/S": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/U": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "222/hold/Y": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 12.0,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/C": {
+        "equal": 52,
+        "higher": 2,
+        "improved": false,
+        "interval": [
+          -0.0015125704887218045,
+          0.001351033834586466
+        ],
+        "lower": 2,
+        "margin": 0.005,
+        "mean": 1.4685150375939849e-05,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/D": {
+        "equal": 51,
+        "higher": 3,
+        "improved": false,
+        "interval": [
+          -0.0007332553578181881,
+          0.003378450197493297
+        ],
+        "lower": 2,
+        "margin": 0.005,
+        "mean": 0.0006168206615470806,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/L": {
+        "equal": 51,
+        "higher": 4,
+        "improved": false,
+        "interval": [
+          -0.4642857142857143,
+          1.5
+        ],
+        "lower": 1,
+        "margin": 25.0,
+        "mean": 0.39285714285714285,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/S": {
+        "equal": 51,
+        "higher": 2,
+        "improved": false,
+        "interval": [
+          -0.0016741071428571428,
+          0.01175797158912913
+        ],
+        "lower": 3,
+        "margin": 0.01,
+        "mean": 0.0020412359022556393,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/U": {
+        "equal": 51,
+        "higher": 4,
+        "improved": false,
+        "interval": [
+          -0.0008035714285714286,
+          0.010443979414682569
+        ],
+        "lower": 1,
+        "margin": 0.01,
+        "mean": 0.0026785714285714286,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "native/flip/Y": {
+        "equal": 52,
+        "higher": 3,
+        "improved": false,
+        "interval": [
+          -0.5,
+          1.1592447916666841
+        ],
+        "lower": 1,
+        "margin": 12.0,
+        "mean": 0.25,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/C": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/D": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/L": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 25.0,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/S": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/U": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native/hold/Y": {
+        "equal": 56,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 12.0,
+        "mean": 0.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      }
+    },
+    "totals": {
+      "flip/00/external_births": 0,
+      "flip/00/external_births/worlds": 0,
+      "flip/00/external_votes": 0,
+      "flip/00/external_votes/worlds": 0,
+      "flip/01-00/changed": 0,
+      "flip/01/external_births": 77,
+      "flip/01/external_births/worlds": 25,
+      "flip/01/external_votes": 0,
+      "flip/01/external_votes/worlds": 0,
+      "flip/10-00/changed": 3,
+      "flip/10/external_births": 0,
+      "flip/10/external_births/worlds": 0,
+      "flip/10/external_votes": 1815,
+      "flip/10/external_votes/worlds": 8,
+      "flip/11-01/changed": 3,
+      "flip/11-10/changed": 0,
+      "flip/11/external_births": 73,
+      "flip/11/external_births/worlds": 24,
+      "flip/11/external_votes": 1815,
+      "flip/11/external_votes/worlds": 8,
+      "hold/00/external_births": 0,
+      "hold/00/external_births/worlds": 0,
+      "hold/00/external_votes": 0,
+      "hold/00/external_votes/worlds": 0,
+      "hold/01-00/changed": 0,
+      "hold/01/external_births": 5,
+      "hold/01/external_births/worlds": 4,
+      "hold/01/external_votes": 0,
+      "hold/01/external_votes/worlds": 0,
+      "hold/10-00/changed": 0,
+      "hold/10/external_births": 0,
+      "hold/10/external_births/worlds": 0,
+      "hold/10/external_votes": 0,
+      "hold/10/external_votes/worlds": 0,
+      "hold/11-01/changed": 0,
+      "hold/11-10/changed": 0,
+      "hold/11/external_births": 5,
+      "hold/11/external_births/worlds": 4,
+      "hold/11/external_votes": 0,
+      "hold/11/external_votes/worlds": 0,
+      "labels": 236135,
+      "steps": 989184,
+      "teachers": 56
+    }
+  },
+  "sha256": "bce9894f73cb36f3dfaace694b9616a689fccb4a425265bcb861134c9199e2b0"
+}

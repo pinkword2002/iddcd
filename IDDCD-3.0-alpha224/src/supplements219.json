@@ -1,0 +1,40 @@
+{
+  "files": {
+    "factors219.py": {
+      "commit": "c3fda16c3ed410e7f0bf90ee5654492571060467",
+      "sha256": "73048abdcb75da250a677a4215b7074eade306f4f4fbbc89565a5087f11ea2d4"
+    },
+    "factors_plan219.md": {
+      "commit": "7d288635ddd4a4ce89677a795a1314e795b7c712",
+      "sha256": "16b50c4e15da99aa2f17b2093703651c58edb8075d5c61aab8cdd15a85b1be77"
+    },
+    "factual219.py": {
+      "commit": "0488ff74d0ff37401771f796f1a8793bd929c092",
+      "sha256": "d28e59b6b9ab3524e190094d16946edc7b4ebd062220f4863df0a60698181177"
+    },
+    "factual_plan219.md": {
+      "commit": "bd2d18b4cdac4fbfceed149f23899f6d09f16301",
+      "sha256": "e3c32630ae4322f206f8db6b2d9fcba5fafca7a1f6c6a1d17e48a73aa2b46334"
+    },
+    "targets219.py": {
+      "commit": "26beaeef2b4ebfc5cb403682cb341ac479d4fd96",
+      "sha256": "326216d07e640524334c44c5770f5d7cc5aec0c15d379fb8bf53f99fa0ebfcd2"
+    },
+    "targets_plan219.md": {
+      "commit": "50a7801a855ebb2158a44a584694b437562595bd",
+      "sha256": "d40c9759050c68e12d60b0405e5cb2fe7abf444f0c3caf73db2d077bc363260b"
+    },
+    "test_factors219.py": {
+      "commit": "c3fda16c3ed410e7f0bf90ee5654492571060467",
+      "sha256": "09f558216609deff9257ed86b07072ca54c7f94bc2d632a9ba58a2267fda3b05"
+    },
+    "test_factual219.py": {
+      "commit": "0488ff74d0ff37401771f796f1a8793bd929c092",
+      "sha256": "f79ca5b66a0d6ea7d8b89e348d0cad1d85b0add5e2edc776e6e2576d0a04bfd2"
+    },
+    "test_targets219.py": {
+      "commit": "26beaeef2b4ebfc5cb403682cb341ac479d4fd96",
+      "sha256": "1c1ec0df0efeaadaeaad76e571c4d4d24eec73eb0dd3a2858a6ac9e06cc34679"
+    }
+  }
+}

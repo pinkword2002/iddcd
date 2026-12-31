@@ -1,0 +1,1525 @@
+{
+  "meta": {
+    "cases": [
+      "whole",
+      "shard",
+      "ring"
+    ],
+    "coin": 32299800,
+    "draw": 32299802,
+    "files": {
+      "mind222.py": "ec2c520b5a899b1b1fa84656fdecc8cff656a8180a83e56a5de62a28d5ae8c05",
+      "network222.py": "2763112efa82eae4d836afe7e30694c6ea010b4a689e134da0ab46877026ae21",
+      "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e"
+    },
+    "post": 1200,
+    "protocol": "bcb208684d265c559b0cb860768b6694f24b5759e8183e5d35461257b16eb855",
+    "resamples": 100000,
+    "seeds": [
+      32290000,
+      32290001,
+      32290002,
+      32290003,
+      32290004,
+      32290005,
+      32290006,
+      32290007,
+      32290008,
+      32290009,
+      32290010,
+      32290011,
+      32290012,
+      32290013,
+      32290014,
+      32290015,
+      32290016,
+      32290017,
+      32290018,
+      32290019,
+      32290020,
+      32290021,
+      32290022,
+      32290023,
+      32290024,
+      32290025,
+      32290026,
+      32290027,
+      32290028,
+      32290029,
+      32290030,
+      32290031,
+      32290032,
+      32290033,
+      32290034,
+      32290035,
+      32290036,
+      32290037,
+      32290038,
+      32290039,
+      32290040,
+      32290041,
+      32290042,
+      32290043,
+      32290044,
+      32290045,
+      32290046,
+      32290047,
+      32290048,
+      32290049,
+      32290050,
+      32290051,
+      32290052,
+      32290053,
+      32290054,
+      32290055,
+      32290056,
+      32290057,
+      32290058,
+      32290059,
+      32290060,
+      32290061,
+      32290062,
+      32290063
+    ],
+    "warm": 1024
+  },
+  "results": {
+    "behavior": true,
+    "competitive": false,
+    "guards": {
+      "adaptive221/ring/C": {
+        "equal": 27,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -0.0027083333333333334,
+          0.002395833333333333
+        ],
+        "lower": 21,
+        "margin": 0.005,
+        "mean": -0.0002994791666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/ring/D": {
+        "equal": 14,
+        "higher": 30,
+        "improved": false,
+        "interval": [
+          -0.0015135137592758629,
+          0.002317010912224921
+        ],
+        "lower": 20,
+        "margin": 0.005,
+        "mean": 0.0004610031922793517,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/ring/L": {
+        "equal": 17,
+        "higher": 22,
+        "improved": false,
+        "interval": [
+          -3.03125,
+          3.265625
+        ],
+        "lower": 25,
+        "margin": 25.0,
+        "mean": -0.125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/ring/S": {
+        "equal": 16,
+        "higher": 22,
+        "improved": false,
+        "interval": [
+          -0.005807304687499999,
+          0.0061024348958333505
+        ],
+        "lower": 26,
+        "margin": 0.01,
+        "mean": 6.510416666666714e-05,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/ring/Y": {
+        "equal": 17,
+        "higher": 22,
+        "improved": false,
+        "interval": [
+          -3.0625,
+          3.18229687500002
+        ],
+        "lower": 25,
+        "margin": 12.0,
+        "mean": -0.1875,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/shard/C": {
+        "equal": 27,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -0.0028342057291666665,
+          0.0017578124999999998
+        ],
+        "lower": 21,
+        "margin": 0.005,
+        "mean": -0.000546875,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/shard/D": {
+        "equal": 13,
+        "higher": 29,
+        "improved": false,
+        "interval": [
+          -0.0020484013812954766,
+          0.0025079210271930917
+        ],
+        "lower": 22,
+        "margin": 0.005,
+        "mean": 0.00022224484819300945,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/shard/L": {
+        "equal": 17,
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -3.234375,
+          2.52604687500002
+        ],
+        "lower": 20,
+        "margin": 25.0,
+        "mean": -0.234375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/shard/S": {
+        "equal": 14,
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -0.004583333333333333,
+          0.006119791666666667
+        ],
+        "lower": 23,
+        "margin": 0.01,
+        "mean": 0.0007682291666666664,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/shard/Y": {
+        "equal": 17,
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -3.234375,
+          2.52604687500002
+        ],
+        "lower": 20,
+        "margin": 12.0,
+        "mean": -0.234375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/whole/C": {
+        "equal": 35,
+        "higher": 12,
+        "improved": false,
+        "interval": [
+          -0.0013498307291666667,
+          0.0008984375
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "mean": -0.00023437500000000002,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/whole/D": {
+        "equal": 12,
+        "higher": 22,
+        "improved": false,
+        "interval": [
+          -0.002397928614127064,
+          0.001083020667005255
+        ],
+        "lower": 30,
+        "margin": 0.005,
+        "mean": -0.0006200884918562942,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/whole/L": {
+        "equal": 26,
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -2.104171875,
+          1.3125
+        ],
+        "lower": 20,
+        "margin": 25.0,
+        "mean": -0.296875,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/whole/S": {
+        "equal": 16,
+        "higher": 23,
+        "improved": false,
+        "interval": [
+          -0.006388893229166666,
+          0.0033333333333333335
+        ],
+        "lower": 25,
+        "margin": 0.01,
+        "mean": -0.001028645833333333,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "adaptive221/whole/Y": {
+        "equal": 26,
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -2.104171875,
+          1.3125
+        ],
+        "lower": 20,
+        "margin": 12.0,
+        "mean": -0.296875,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/ring/C": {
+        "equal": 13,
+        "higher": 15,
+        "improved": false,
+        "interval": [
+          -0.0065234375,
+          0.0010286458333333335
+        ],
+        "lower": 36,
+        "margin": 0.005,
+        "mean": -0.0027604166666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/ring/D": {
+        "equal": 0,
+        "higher": 9,
+        "improved": true,
+        "interval": [
+          -0.009616610126835486,
+          -0.0042009250340459235
+        ],
+        "lower": 55,
+        "margin": 0.005,
+        "mean": -0.006835064435286562,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/ring/L": {
+        "equal": 3,
+        "higher": 19,
+        "improved": false,
+        "interval": [
+          -5.479171875,
+          1.46875
+        ],
+        "lower": 42,
+        "margin": 25.0,
+        "mean": -2.25,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/ring/S": {
+        "equal": 2,
+        "higher": 20,
+        "improved": true,
+        "interval": [
+          -0.015555559895833333,
+          -0.0008376692708333165
+        ],
+        "lower": 42,
+        "margin": 0.01,
+        "mean": -0.008151041666666666,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/ring/Y": {
+        "equal": 3,
+        "higher": 19,
+        "improved": false,
+        "interval": [
+          -5.53125,
+          1.421875
+        ],
+        "lower": 42,
+        "margin": 12.0,
+        "mean": -2.3125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/shard/C": {
+        "equal": 15,
+        "higher": 19,
+        "improved": false,
+        "interval": [
+          -0.0032812500000000003,
+          0.0014973958333333332
+        ],
+        "lower": 30,
+        "margin": 0.005,
+        "mean": -0.0008333333333333334,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/shard/D": {
+        "equal": 0,
+        "higher": 17,
+        "improved": true,
+        "interval": [
+          -0.007478384727122111,
+          -0.0020184365143400616
+        ],
+        "lower": 47,
+        "margin": 0.005,
+        "mean": -0.004744238196889617,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/shard/L": {
+        "equal": 3,
+        "higher": 28,
+        "improved": false,
+        "interval": [
+          -4.479171875,
+          1.61979687500002
+        ],
+        "lower": 33,
+        "margin": 25.0,
+        "mean": -1.375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/shard/S": {
+        "equal": 3,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -0.012092018229166666,
+          0.0008333333333333338
+        ],
+        "lower": 45,
+        "margin": 0.01,
+        "mean": -0.0059244791666666664,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/shard/Y": {
+        "equal": 3,
+        "higher": 28,
+        "improved": false,
+        "interval": [
+          -4.15625,
+          1.69792187500002
+        ],
+        "lower": 33,
+        "margin": 12.0,
+        "mean": -1.203125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/whole/C": {
+        "equal": 21,
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -0.002565104166666667,
+          0.00125
+        ],
+        "lower": 25,
+        "margin": 0.005,
+        "mean": -0.0005338541666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/whole/D": {
+        "equal": 1,
+        "higher": 24,
+        "improved": false,
+        "interval": [
+          -0.0029800486084434062,
+          0.0017191151398181245
+        ],
+        "lower": 39,
+        "margin": 0.005,
+        "mean": -0.0006381206201336476,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/whole/L": {
+        "equal": 7,
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -3.703125,
+          1.21875
+        ],
+        "lower": 30,
+        "margin": 25.0,
+        "mean": -1.03125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/whole/S": {
+        "equal": 4,
+        "higher": 26,
+        "improved": false,
+        "interval": [
+          -0.0092534765625,
+          0.0025520963541667166
+        ],
+        "lower": 34,
+        "margin": 0.01,
+        "mean": -0.0030729166666666665,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "concurrent/whole/Y": {
+        "equal": 7,
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -3.703125,
+          1.21875
+        ],
+        "lower": 30,
+        "margin": 12.0,
+        "mean": -1.03125,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/ring/C": {
+        "equal": 6,
+        "higher": 13,
+        "improved": true,
+        "interval": [
+          -0.009809036458333333,
+          -0.0013411458333333333
+        ],
+        "lower": 45,
+        "margin": 0.005,
+        "mean": -0.005520833333333333,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/ring/D": {
+        "equal": 0,
+        "higher": 6,
+        "improved": true,
+        "interval": [
+          -0.011454855143950277,
+          -0.005562886735374361
+        ],
+        "lower": 58,
+        "margin": 0.005,
+        "mean": -0.008521940534991572,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/ring/L": {
+        "equal": 1,
+        "higher": 17,
+        "improved": true,
+        "interval": [
+          -8.963546875,
+          -0.859375
+        ],
+        "lower": 46,
+        "margin": 25.0,
+        "mean": -5.140625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/ring/S": {
+        "equal": 2,
+        "higher": 16,
+        "improved": true,
+        "interval": [
+          -0.0222526171875,
+          -0.004244778645833283
+        ],
+        "lower": 46,
+        "margin": 0.01,
+        "mean": -0.013424479166666666,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/ring/Y": {
+        "equal": 2,
+        "higher": 16,
+        "improved": true,
+        "interval": [
+          -8.75,
+          -0.75520312499998
+        ],
+        "lower": 46,
+        "margin": 12.0,
+        "mean": -5.0,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/shard/C": {
+        "equal": 14,
+        "higher": 14,
+        "improved": true,
+        "interval": [
+          -0.006610247395833334,
+          -0.001015625
+        ],
+        "lower": 36,
+        "margin": 0.005,
+        "mean": -0.0036458333333333334,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/shard/D": {
+        "equal": 0,
+        "higher": 10,
+        "improved": true,
+        "interval": [
+          -0.009643639952904225,
+          -0.003948316374371966
+        ],
+        "lower": 54,
+        "margin": 0.005,
+        "mean": -0.006751602071706256,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/shard/L": {
+        "equal": 6,
+        "higher": 18,
+        "improved": true,
+        "interval": [
+          -6.619796875,
+          -0.265625
+        ],
+        "lower": 40,
+        "margin": 25.0,
+        "mean": -3.484375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/shard/S": {
+        "equal": 1,
+        "higher": 21,
+        "improved": true,
+        "interval": [
+          -0.017521705729166667,
+          -0.0022222135416666323
+        ],
+        "lower": 42,
+        "margin": 0.01,
+        "mean": -0.009661458333333333,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/shard/Y": {
+        "equal": 6,
+        "higher": 18,
+        "improved": true,
+        "interval": [
+          -6.619796875,
+          -0.265625
+        ],
+        "lower": 40,
+        "margin": 12.0,
+        "mean": -3.484375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/whole/C": {
+        "equal": 18,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -0.002734375,
+          0.0004557291666666666
+        ],
+        "lower": 30,
+        "margin": 0.005,
+        "mean": -0.0010807291666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/whole/D": {
+        "equal": 0,
+        "higher": 7,
+        "improved": true,
+        "interval": [
+          -0.009435943187080685,
+          -0.004803819204137783
+        ],
+        "lower": 57,
+        "margin": 0.005,
+        "mean": -0.007054754669914483,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/whole/L": {
+        "equal": 6,
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -3.34375,
+          0.65625
+        ],
+        "lower": 40,
+        "margin": 25.0,
+        "mean": -1.359375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/whole/S": {
+        "equal": 2,
+        "higher": 23,
+        "improved": true,
+        "interval": [
+          -0.013411458333333334,
+          -0.0010460026041666506
+        ],
+        "lower": 39,
+        "margin": 0.01,
+        "mean": -0.0071484375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "local/whole/Y": {
+        "equal": 6,
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -3.34375,
+          0.65625
+        ],
+        "lower": 40,
+        "margin": 12.0,
+        "mean": -1.359375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/ring/C": {
+        "equal": 38,
+        "higher": 12,
+        "improved": false,
+        "interval": [
+          -0.0020920182291666663,
+          0.00157118489583335
+        ],
+        "lower": 14,
+        "margin": 0.005,
+        "mean": -0.00016927083333333337,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/ring/D": {
+        "equal": 31,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -0.0016420030035931427,
+          0.0011172634390347958
+        ],
+        "lower": 20,
+        "margin": 0.005,
+        "mean": -0.0002836782878487859,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/ring/L": {
+        "equal": 35,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -1.765625,
+          2.609375
+        ],
+        "lower": 12,
+        "margin": 25.0,
+        "mean": 0.390625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/ring/S": {
+        "equal": 33,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -0.0045399348958333335,
+          0.005230039062500017
+        ],
+        "lower": 14,
+        "margin": 0.01,
+        "mean": 0.000338541666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/ring/Y": {
+        "equal": 36,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -1.776046875,
+          2.578125
+        ],
+        "lower": 12,
+        "margin": 12.0,
+        "mean": 0.359375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/shard/C": {
+        "equal": 46,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -0.0019010416666666668,
+          0.0013932291666666665
+        ],
+        "lower": 10,
+        "margin": 0.005,
+        "mean": -0.00023437500000000002,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/shard/D": {
+        "equal": 34,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -0.0018088495593102452,
+          0.0014572204322884099
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "mean": -0.00015870220443631525,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/shard/L": {
+        "equal": 39,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -2.203125,
+          1.74479687500002
+        ],
+        "lower": 12,
+        "margin": 25.0,
+        "mean": -0.15625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/shard/S": {
+        "equal": 34,
+        "higher": 12,
+        "improved": false,
+        "interval": [
+          -0.005138893229166667,
+          0.0031597265625000165
+        ],
+        "lower": 18,
+        "margin": 0.01,
+        "mean": -0.0007812500000000002,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/shard/Y": {
+        "equal": 39,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -2.203125,
+          1.74479687500002
+        ],
+        "lower": 12,
+        "margin": 12.0,
+        "mean": -0.15625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/whole/C": {
+        "equal": 51,
+        "higher": 6,
+        "improved": false,
+        "interval": [
+          -0.0016927083333333334,
+          0.0007421875
+        ],
+        "lower": 7,
+        "margin": 0.005,
+        "mean": -0.00029947916666666664,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/whole/D": {
+        "equal": 30,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -0.001439724669464767,
+          0.001192341164853078
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "mean": -0.00011087837314095587,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/whole/L": {
+        "equal": 47,
+        "higher": 7,
+        "improved": false,
+        "interval": [
+          -1.921875,
+          0.703125
+        ],
+        "lower": 10,
+        "margin": 25.0,
+        "mean": -0.4375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/whole/S": {
+        "equal": 34,
+        "higher": 14,
+        "improved": false,
+        "interval": [
+          -0.004166666666666667,
+          0.0022092057291666833
+        ],
+        "lower": 16,
+        "margin": 0.01,
+        "mean": -0.0006901041666666669,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "native222/whole/Y": {
+        "equal": 46,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -1.875,
+          0.72917187500002
+        ],
+        "lower": 10,
+        "margin": 12.0,
+        "mean": -0.40625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/ring/C": {
+        "equal": 38,
+        "higher": 12,
+        "improved": false,
+        "interval": [
+          -0.0020920182291666663,
+          0.00157118489583335
+        ],
+        "lower": 14,
+        "margin": 0.005,
+        "mean": -0.00016927083333333337,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/ring/D": {
+        "equal": 31,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -0.0016420030035931427,
+          0.0011172634390347958
+        ],
+        "lower": 20,
+        "margin": 0.005,
+        "mean": -0.0002836782878487859,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/ring/L": {
+        "equal": 35,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -1.765625,
+          2.609375
+        ],
+        "lower": 12,
+        "margin": 25.0,
+        "mean": 0.390625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/ring/S": {
+        "equal": 33,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -0.0045399348958333335,
+          0.005230039062500017
+        ],
+        "lower": 14,
+        "margin": 0.01,
+        "mean": 0.000338541666666667,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/ring/Y": {
+        "equal": 36,
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -1.776046875,
+          2.578125
+        ],
+        "lower": 12,
+        "margin": 12.0,
+        "mean": 0.359375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/shard/C": {
+        "equal": 46,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -0.0019010416666666668,
+          0.0013932291666666665
+        ],
+        "lower": 10,
+        "margin": 0.005,
+        "mean": -0.00023437500000000002,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/shard/D": {
+        "equal": 34,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -0.0018088495593102452,
+          0.0014572204322884099
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "mean": -0.00015870220443631525,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/shard/L": {
+        "equal": 39,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -2.203125,
+          1.74479687500002
+        ],
+        "lower": 12,
+        "margin": 25.0,
+        "mean": -0.15625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/shard/S": {
+        "equal": 34,
+        "higher": 12,
+        "improved": false,
+        "interval": [
+          -0.005138893229166667,
+          0.0031597265625000165
+        ],
+        "lower": 18,
+        "margin": 0.01,
+        "mean": -0.0007812500000000002,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/shard/Y": {
+        "equal": 39,
+        "higher": 13,
+        "improved": false,
+        "interval": [
+          -2.203125,
+          1.74479687500002
+        ],
+        "lower": 12,
+        "margin": 12.0,
+        "mean": -0.15625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/whole/C": {
+        "equal": 51,
+        "higher": 6,
+        "improved": false,
+        "interval": [
+          -0.0016927083333333334,
+          0.0007421875
+        ],
+        "lower": 7,
+        "margin": 0.005,
+        "mean": -0.00029947916666666664,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/whole/D": {
+        "equal": 30,
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -0.001439724669464767,
+          0.001192341164853078
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "mean": -0.00011087837314095587,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/whole/L": {
+        "equal": 47,
+        "higher": 7,
+        "improved": false,
+        "interval": [
+          -1.921875,
+          0.703125
+        ],
+        "lower": 10,
+        "margin": 25.0,
+        "mean": -0.4375,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/whole/S": {
+        "equal": 34,
+        "higher": 14,
+        "improved": false,
+        "interval": [
+          -0.004166666666666667,
+          0.0022092057291666833
+        ],
+        "lower": 16,
+        "margin": 0.01,
+        "mean": -0.0006901041666666669,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "silent/whole/Y": {
+        "equal": 46,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -1.875,
+          0.72917187500002
+        ],
+        "lower": 10,
+        "margin": 12.0,
+        "mean": -0.40625,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      }
+    },
+    "means": {
+      "adaptive221": {
+        "first": 12.53125,
+        "ring": {
+          "C": 0.004127604166666667,
+          "D": 0.13059256922343737,
+          "L": 14.71875,
+          "S": 0.03794270833333333,
+          "Y": 14.71875,
+          "late": 0.04263392857142857
+        },
+        "shard": {
+          "C": 0.0032421875000000003,
+          "D": 0.1292447459270494,
+          "L": 13.4375,
+          "S": 0.03078125,
+          "Y": 13.4375,
+          "late": 0.03325892857142857
+        },
+        "unseen": 2,
+        "whole": {
+          "C": 0.002057291666666667,
+          "D": 0.122311372499454,
+          "L": 11.203125,
+          "S": 0.0289453125,
+          "Y": 11.203125,
+          "late": 0.03373325892857143
+        }
+      },
+      "adaptive222": {
+        "first": 10.921875,
+        "ring": {
+          "C": 0.003828125,
+          "D": 0.13105357241571672,
+          "L": 14.59375,
+          "S": 0.0380078125,
+          "Y": 14.53125,
+          "late": 0.043219866071428574
+        },
+        "shard": {
+          "C": 0.0026953125000000002,
+          "D": 0.1294669907752424,
+          "L": 13.203125,
+          "S": 0.031549479166666665,
+          "Y": 13.203125,
+          "late": 0.03599330357142857
+        },
+        "unseen": 2,
+        "whole": {
+          "C": 0.0018229166666666667,
+          "D": 0.1216912840075977,
+          "L": 10.90625,
+          "S": 0.027916666666666666,
+          "Y": 10.90625,
+          "late": 0.03236607142857143
+        }
+      },
+      "concurrent": {
+        "first": 7.84375,
+        "ring": {
+          "C": 0.006588541666666667,
+          "D": 0.13788863685100328,
+          "L": 16.84375,
+          "S": 0.046158854166666666,
+          "Y": 16.84375,
+          "late": 0.051060267857142856
+        },
+        "shard": {
+          "C": 0.0035286458333333333,
+          "D": 0.13421122897213203,
+          "L": 14.578125,
+          "S": 0.037473958333333335,
+          "Y": 14.40625,
+          "late": 0.03897879464285714
+        },
+        "unseen": 0,
+        "whole": {
+          "C": 0.0023567708333333335,
+          "D": 0.12232940462773134,
+          "L": 11.9375,
+          "S": 0.030989583333333334,
+          "Y": 11.9375,
+          "late": 0.033900669642857144
+        }
+      },
+      "local": {
+        "first": 9.984375,
+        "ring": {
+          "C": 0.009348958333333334,
+          "D": 0.1395755129507083,
+          "L": 19.734375,
+          "S": 0.051432291666666664,
+          "Y": 19.53125,
+          "late": 0.05672433035714285
+        },
+        "shard": {
+          "C": 0.006341145833333333,
+          "D": 0.13621859284694868,
+          "L": 16.6875,
+          "S": 0.0412109375,
+          "Y": 16.6875,
+          "late": 0.041183035714285714
+        },
+        "unseen": 0,
+        "whole": {
+          "C": 0.0029036458333333336,
+          "D": 0.12874603867751216,
+          "L": 12.265625,
+          "S": 0.035065104166666666,
+          "Y": 12.265625,
+          "late": 0.04104352678571428
+        }
+      },
+      "native222": {
+        "first": 11.6875,
+        "ring": {
+          "C": 0.003997395833333334,
+          "D": 0.1313372507035655,
+          "L": 14.203125,
+          "S": 0.03766927083333333,
+          "Y": 14.171875,
+          "late": 0.043247767857142856
+        },
+        "shard": {
+          "C": 0.0029296875,
+          "D": 0.1296256929796787,
+          "L": 13.359375,
+          "S": 0.03233072916666667,
+          "Y": 13.359375,
+          "late": 0.03571428571428571
+        },
+        "unseen": 2,
+        "whole": {
+          "C": 0.0021223958333333333,
+          "D": 0.12180216238073865,
+          "L": 11.34375,
+          "S": 0.028606770833333333,
+          "Y": 11.3125,
+          "late": 0.0330078125
+        }
+      },
+      "silent": {
+        "first": 11.6875,
+        "ring": {
+          "C": 0.003997395833333334,
+          "D": 0.1313372507035655,
+          "L": 14.203125,
+          "S": 0.03766927083333333,
+          "Y": 14.171875,
+          "late": 0.043247767857142856
+        },
+        "shard": {
+          "C": 0.0029296875,
+          "D": 0.1296256929796787,
+          "L": 13.359375,
+          "S": 0.03233072916666667,
+          "Y": 13.359375,
+          "late": 0.03571428571428571
+        },
+        "unseen": 2,
+        "whole": {
+          "C": 0.0021223958333333333,
+          "D": 0.12180216238073865,
+          "L": 11.34375,
+          "S": 0.028606770833333333,
+          "Y": 11.3125,
+          "late": 0.0330078125
+        }
+      }
+    },
+    "primary": {
+      "native222": {
+        "equal": 27,
+        "higher": 20,
+        "improved": false,
+        "interval": [
+          -0.0023046875,
+          0.0018619791666666667
+        ],
+        "lower": 17,
+        "margin": 0.0,
+        "mean": -0.00022135416666666657,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "silent": {
+        "equal": 27,
+        "higher": 20,
+        "improved": false,
+        "interval": [
+          -0.0023046875,
+          0.0018619791666666667
+        ],
+        "lower": 17,
+        "margin": 0.0,
+        "mean": -0.00022135416666666657,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "probes": {
+      "late-ring": {
+        "equal": 62,
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.00044642857142857136,
+          0.0024553571428571424
+        ],
+        "lower": 1,
+        "margin": 0.0,
+        "mean": 0.0005022321428571428,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "late-shard": {
+        "equal": 63,
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          -0.0021205357142857146,
+          0.0
+        ],
+        "lower": 1,
+        "margin": 0.0,
+        "mean": -0.0005301339285714286,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "ring-shard": {
+        "equal": 26,
+        "higher": 23,
+        "improved": false,
+        "interval": [
+          -0.003919270833333333,
+          0.005963541666666667
+        ],
+        "lower": 15,
+        "margin": 0.0,
+        "mean": 0.001119791666666667,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "ring-whole": {
+        "equal": 21,
+        "higher": 24,
+        "improved": false,
+        "interval": [
+          -0.003606770833333333,
+          0.006067708333333334
+        ],
+        "lower": 19,
+        "margin": 0.0,
+        "mean": 0.0010286458333333339,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      },
+      "shard-whole": {
+        "equal": 21,
+        "higher": 21,
+        "improved": false,
+        "interval": [
+          -0.0043490234375,
+          0.00421875
+        ],
+        "lower": 22,
+        "margin": 0.0,
+        "mean": -9.114583333333327e-05,
+        "passed": false,
+        "strict": true,
+        "worse": false
+      }
+    },
+    "safe_transfer": false,
+    "totals": {
+      "changed_ring": 33,
+      "changed_shard": 30,
+      "changed_whole": 34,
+      "delayed_changed_ring": 2,
+      "delayed_changed_shard": 1,
+      "delayed_unexplained_ring": 0,
+      "delayed_unexplained_shard": 0,
+      "delayed_voters_ring": 64,
+      "delayed_voters_shard": 64,
+      "delayed_votes_ring": 540021,
+      "delayed_votes_shard": 511329,
+      "steps": 1781760,
+      "taught_worlds": 64,
+      "teacher_calls": 13978,
+      "teacher_labels": 263212,
+      "unexplained_ring": 0,
+      "unexplained_shard": 0,
+      "unexplained_whole": 0,
+      "voters_ring": 64,
+      "voters_shard": 64,
+      "voters_whole": 64,
+      "votes_ring": 1148550,
+      "votes_shard": 1082625,
+      "votes_whole": 923159
+    },
+    "transfer": false
+  },
+  "sha256": "9af5ba1c0fc9ce0b81be751bc35c96ac2e379864244f007a1b3ebd362762f31e"
+}

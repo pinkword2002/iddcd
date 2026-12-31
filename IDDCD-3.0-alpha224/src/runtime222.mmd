@@ -1,0 +1,53 @@
+flowchart TB
+    env["环境、身体读数、他者报告与行动回执"]
+    donor["外部竞争模型<br/>只示范对已知记录的判断"]
+    subgraph M["IDDCD 3.0 Alpha 222 · 广义意识容器"]
+        direction TB
+        subgraph U["潜意识"]
+            direction LR
+            need["需要层次与心理动力<br/>生理、安全、认可、尊重、满足他人"]
+            book["已证实经验与隐式世界模型<br/>实际补入才更新用途"]
+            Ugraph["动态心理结构网络<br/>自生候选与外源衍生候选"]
+            growth["保留、分化、融合与淘汰<br/>亲验信用与来源谱系"]
+            need <--> book
+            book --> Ugraph <--> growth
+        end
+        subgraph P["前意识"]
+            direction LR
+            compile["双向编译与来源核对<br/>回执转换为相对时间和关系"]
+            gate["注意与资源分配<br/>授权、撤权与恢复"]
+            vote["候选竞争与协同<br/>沿用旧记录或暂缓引用"]
+            compile <--> gate <--> vote
+        end
+        subgraph C["可察觉意识"]
+            direction LR
+            six["六元情境与显式世界模型<br/>自己、环境、他者"]
+            meta["确信、怀疑与主动核验<br/>比较可行行动的后果"]
+            decision["自主目标与行为决策<br/>协调紧迫需要和整体缺口"]
+            reflection["自我实现与自我超越<br/>保留原定义，另行判定"]
+            six <--> meta <--> decision
+            meta -.-> reflection
+        end
+        resources["共享计算与记忆<br/>规则、文本线索回放、内部世界模型"]
+        Ugraph <--> compile
+        gate --> growth
+        vote -->|"临时规划视图"| six
+        need --> decision
+        meta -->|"核验请求"| compile
+        book <--> resources
+        resources <--> compile
+        resources <--> six
+    end
+    env --> compile
+    env --> six
+    donor -.->|"前 1024 步示范，之后移除"| compile
+    decision --> act["行为执行"]
+    act --> env
+    style M fill:#101316,stroke:#94a3b8,color:#f8fafc
+    style U fill:#11291e,stroke:#34d399,color:#f8fafc
+    style P fill:#302511,stroke:#fbbf24,color:#f8fafc
+    style C fill:#251835,stroke:#c084fc,color:#f8fafc
+    classDef item fill:#171a1d,stroke:#475569,color:#f8fafc
+    classDef highlight fill:#102e44,stroke:#38bdf8,color:#f0f9ff
+    class env,donor,need,book,growth,compile,gate,six,meta,decision,reflection,act item
+    class Ugraph,vote,resources highlight

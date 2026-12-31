@@ -1,0 +1,20 @@
+{
+  "cohort": [
+    32441000,
+    32442000,
+    96,
+    2240,
+    768,
+    384,
+    50000,
+    32449123
+  ],
+  "files": {
+    "audit_rights223.py": "579d8b8f0edb25a9f943790fa6d6bf0c58a2b59ac09825f09d791f8dcc5a3160",
+    "check223.py": "ef83002c43f54eca7ac900098da041a402ccb48ccdc9dc570cadc9a248d594aa",
+    "prospect224.py": "340b1257bc9ff25f2a3d945c9a728cb86172f13a4d445c3c79ad5c859f609efe",
+    "prospect224_plan.md": "78c8e0508b932fb48b341d8e04e28cafafe2141861cbf29a4cbe3fede4112646",
+    "stats223.py": "53d89247c1475640b3b9eaf365b286eff4be8a8c8c6bc15d6343209c348169b6"
+  },
+  "primary": "d61237cb40584169e8df1cf0502eac884e45f3e4b013f9c95b99807d10729da4"
+}

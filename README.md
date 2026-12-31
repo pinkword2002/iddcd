@@ -4,6 +4,22 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 224 · 更准确地估计贡献，能否改善行动？
+
+**[新窗口交接包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha224/downloads/IDDCD-3.0-Alpha-225-handoff.zip?download=1)** · [启动词](IDDCD-3.0-alpha224/handoff/START-HERE.md) · [交接书与 Alpha 225 建议](IDDCD-3.0-alpha224/handoff/IDDCD-3.0-Handoff-Alpha-225.md) · [研究目录与数据还原](IDDCD-3.0-alpha224/README.md)
+
+[模型源码 ZIP](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha224/downloads/IDDCD-3.0-Alpha-224-model.zip?download=1) · [单文件程序](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha224/downloads/IDDCD-3.0-Alpha-224.pyz?download=1) · [离线回放](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha224/downloads/IDDCD-3.0-Alpha-224-replay.html?download=1) · [结构图](IDDCD-3.0-alpha224/src/model224.md) · [研究记录](IDDCD-3.0-alpha224/src/Alpha-224-notes.md) · [对照表](IDDCD-3.0-alpha224/src/comparison224.md)
+
+Alpha 222 将外部竞争方法转化为内部规则。223 把存在、激活、提案、决策、发展五项权限分开。224 跟踪一次授权能否改变行动、减轻需要负担，以及两条规则联用和产生后代后的效果。保留[六项核心设计](IDDCD-3.0-alpha224/src/definitions/IDDCD-core-designs.md)和[六元交互理论](IDDCD-3.0-alpha224/src/definitions/IDDCD-six-way-interaction.md)。
+
+在 96 个配对模拟世界中，撤去示范后出现严重需要缺口的时间占比为 224 的 17.336% 和 223 的 17.408%。差值的校正区间跨零。信用估计误差下降，整机优势尚未证实。日常策略保持 `shadow`。下一阶段拟分开检验紧迫时暂停外源投票和恢复旧记录的影响。
+
+~~~sh
+python3 -BES IDDCD-3.0-alpha224/src/iddcd224.py example
+python3 -BES IDDCD-3.0-alpha224/restore224.py
+python3 -BES IDDCD-3.0-alpha224/src/verify224.py --quick
+~~~
+
 ## IDDCD 3.0 Alpha 221 · 旧经验何时应当暂停使用？
 
 **[下载模型源码（ZIP，约 1.6 MB）](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha221/downloads/IDDCD-3.0-Alpha-221-model.zip?download=1)** · [单文件运行包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha221/downloads/IDDCD-3.0-Alpha-221.pyz?download=1) · [完整研究工程与数据还原](IDDCD-3.0-alpha221/README.md) · [下载本分支全部文件](https://github.com/pinkword2002/iddcd/archive/refs/heads/research/iddcd-3.0-alpha221.zip)

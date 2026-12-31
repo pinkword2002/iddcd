@@ -1,0 +1,1045 @@
+{
+  "first_seed_joint": {
+    "A": {
+      "format": "predicate-222.1",
+      "rules": [
+        [
+          0,
+          [
+            [
+              [
+                4,
+                40,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              [
+                4,
+                40,
+                0
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "AB": {
+      "format": "predicate-222.1",
+      "rules": [
+        [
+          0,
+          [
+            [
+              [
+                4,
+                40,
+                1
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              [
+                4,
+                40,
+                1
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              [
+                4,
+                40,
+                0
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              [
+                4,
+                40,
+                0
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "ABC": {
+      "format": "predicate-222.1",
+      "rules": []
+    },
+    "BC": {
+      "format": "predicate-222.1",
+      "rules": [
+        [
+          1,
+          [
+            [
+              [
+                0,
+                10,
+                1
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              [
+                0,
+                10,
+                1
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              [
+                0,
+                10,
+                0
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              [
+                0,
+                10,
+                0
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "noisy_BC": {
+      "format": "predicate-222.1",
+      "rules": [
+        [
+          1,
+          [
+            [
+              [
+                0,
+                10,
+                1
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              [
+                0,
+                10,
+                1
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            [
+              [
+                0,
+                10,
+                0
+              ],
+              [
+                10,
+                0,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            [
+              [
+                0,
+                10,
+                0
+              ],
+              [
+                10,
+                0,
+                0
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "seeds": [
+    32271000,
+    32271011
+  ],
+  "totals": {
+    "A/both/flip": {
+      "beats_frozen32": 0,
+      "early": 24,
+      "early_cost100": 12984,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 24
+    },
+    "A/both/stay": {
+      "beats_frozen32": 0,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "A/empty/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "A/empty/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "A/frozen/flip": {
+      "beats_frozen32": 0,
+      "early": 24,
+      "early_cost100": 12984,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 24
+    },
+    "A/frozen/stay": {
+      "beats_frozen32": 0,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "A/joint/flip": {
+      "beats_frozen32": 0,
+      "early": 24,
+      "early_cost100": 12984,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 24
+    },
+    "A/joint/stay": {
+      "beats_frozen32": 0,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 24,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 24,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "A/self/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "A/self/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "A/sham/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 1,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "A/sham/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 1,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "AB/both/flip": {
+      "beats_frozen32": 12,
+      "early": 0,
+      "early_cost100": 14112,
+      "imported": 48,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 48
+    },
+    "AB/both/stay": {
+      "beats_frozen32": 12,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 48,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "AB/empty/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/empty/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/frozen/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/frozen/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/joint/flip": {
+      "beats_frozen32": 12,
+      "early": 0,
+      "early_cost100": 14112,
+      "imported": 48,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 96,
+      "probe32": 192,
+      "revoked80": 48
+    },
+    "AB/joint/stay": {
+      "beats_frozen32": 12,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 48,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "AB/self/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/self/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "AB/sham/flip": {
+      "beats_frozen32": 0,
+      "early": 95,
+      "early_cost100": 9635,
+      "imported": 1,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "AB/sham/stay": {
+      "beats_frozen32": 0,
+      "early": 97,
+      "early_cost100": 9547,
+      "imported": 1,
+      "late": 93,
+      "late_cost100": 9735,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "ABC/both/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/both/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/empty/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/empty/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/frozen/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/frozen/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/joint/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/joint/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/self/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/self/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/sham/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "ABC/sham/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/both/flip": {
+      "beats_frozen32": 12,
+      "early": 0,
+      "early_cost100": 14112,
+      "imported": 48,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 48
+    },
+    "BC/both/stay": {
+      "beats_frozen32": 12,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 48,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "BC/empty/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/empty/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/frozen/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/frozen/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/joint/flip": {
+      "beats_frozen32": 12,
+      "early": 0,
+      "early_cost100": 14112,
+      "imported": 48,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 96,
+      "probe32": 192,
+      "revoked80": 48
+    },
+    "BC/joint/stay": {
+      "beats_frozen32": 12,
+      "early": 192,
+      "early_cost100": 4512,
+      "imported": 48,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 48,
+      "perfect32": 12,
+      "probe160": 192,
+      "probe32": 192,
+      "revoked80": 0
+    },
+    "BC/self/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/self/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "BC/sham/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 2,
+      "late": 95,
+      "late_cost100": 9647,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "BC/sham/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9588,
+      "imported": 2,
+      "late": 95,
+      "late_cost100": 9647,
+      "live32": 1,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 1
+    },
+    "noisy_BC/both/flip": {
+      "beats_frozen32": 9,
+      "early": 24,
+      "early_cost100": 12984,
+      "imported": 36,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 36,
+      "perfect32": 9,
+      "probe160": 192,
+      "probe32": 168,
+      "revoked80": 36
+    },
+    "noisy_BC/both/stay": {
+      "beats_frozen32": 9,
+      "early": 168,
+      "early_cost100": 5784,
+      "imported": 36,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 36,
+      "perfect32": 9,
+      "probe160": 192,
+      "probe32": 168,
+      "revoked80": 0
+    },
+    "noisy_BC/empty/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/empty/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/frozen/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/frozen/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/joint/flip": {
+      "beats_frozen32": 9,
+      "early": 24,
+      "early_cost100": 12984,
+      "imported": 36,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 36,
+      "perfect32": 9,
+      "probe160": 96,
+      "probe32": 168,
+      "revoked80": 36
+    },
+    "noisy_BC/joint/stay": {
+      "beats_frozen32": 9,
+      "early": 168,
+      "early_cost100": 5784,
+      "imported": 36,
+      "late": 168,
+      "late_cost100": 5784,
+      "live32": 36,
+      "perfect32": 9,
+      "probe160": 168,
+      "probe32": 168,
+      "revoked80": 0
+    },
+    "noisy_BC/self/flip": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 96,
+      "late_cost100": 9600,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/self/stay": {
+      "beats_frozen32": 0,
+      "early": 96,
+      "early_cost100": 9600,
+      "imported": 0,
+      "late": 192,
+      "late_cost100": 4512,
+      "live32": 0,
+      "perfect32": 0,
+      "probe160": 192,
+      "probe32": 96,
+      "revoked80": 0
+    },
+    "noisy_BC/sham/flip": {
+      "beats_frozen32": 0,
+      "early": 92,
+      "early_cost100": 9776,
+      "imported": 2,
+      "late": 94,
+      "late_cost100": 9676,
+      "live32": 2,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 2
+    },
+    "noisy_BC/sham/stay": {
+      "beats_frozen32": 0,
+      "early": 90,
+      "early_cost100": 9864,
+      "imported": 2,
+      "late": 92,
+      "late_cost100": 9764,
+      "live32": 2,
+      "perfect32": 0,
+      "probe160": 96,
+      "probe32": 96,
+      "revoked80": 1
+    }
+  },
+  "trajectories": 720,
+  "units": 12,
+  "window": 16
+}

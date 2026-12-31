@@ -1,0 +1,4 @@
+f74d0fed50751212da8e2dbf96829d79bac67d3c5785fa61749d33281cb96c1f  IDDCD-3.0-Alpha-224-model.zip
+bc8bde31fe639a6e1a4993b095b444ad8b3cc611347b065515eeb1720b7abf9c  IDDCD-3.0-Alpha-224.pyz
+c0c2a83dc87427fad35958d5e7316d06edb28524b794a473bb6c2b2da9cf569d  IDDCD-3.0-Alpha-224-research.zip
+c73fd11dc0ab1661cdad4759bf395199244b39caba521aaf72c2cfcfd513fc92  IDDCD-3.0-Alpha-224-replay.html

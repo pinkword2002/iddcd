@@ -1,0 +1,78 @@
+{
+  "data": "51cde89e8c436c49779e9fe38fb1464bf8bfbf3512e514fb3f4e59a90ee394d7",
+  "file": "4fce56c65d7661414d2cff111e244362182e8598a29a4b59dafbf7cdbedcd42e",
+  "groups": {
+    "duration": {
+      "any_pivot": 0,
+      "different_sites": 0,
+      "first_divergence": 0,
+      "immediate_action": 0,
+      "immediate_action_or_cost": 0,
+      "native_reproduced": 0,
+      "routes": {
+        "attributed": 2024,
+        "direct": 1178,
+        "disagreement": 378,
+        "familiar": 106666,
+        "normal": 12156,
+        "residual": 20673
+      },
+      "steps": 120000,
+      "trajectories": 12
+    },
+    "guard": {
+      "any_pivot": 26,
+      "different_sites": 20,
+      "first_divergence": 20,
+      "immediate_action": 20,
+      "immediate_action_or_cost": 20,
+      "native_reproduced": 20,
+      "routes": {
+        "attributed": 5725,
+        "direct": 2958,
+        "disagreement": 1116,
+        "familiar": 305977,
+        "normal": 36665,
+        "residual": 62985
+      },
+      "steps": 345600,
+      "trajectories": 96
+    },
+    "relation": {
+      "any_pivot": 128,
+      "different_sites": 128,
+      "first_divergence": 128,
+      "immediate_action": 128,
+      "immediate_action_or_cost": 128,
+      "native_reproduced": 128,
+      "routes": {
+        "attributed": 4768,
+        "direct": 5161,
+        "disagreement": 1045,
+        "familiar": 243036,
+        "normal": 38523,
+        "residual": 45795
+      },
+      "steps": 286720,
+      "trajectories": 128
+    },
+    "transfer": {
+      "any_pivot": 64,
+      "different_sites": 64,
+      "first_divergence": 64,
+      "immediate_action": 64,
+      "immediate_action_or_cost": 64,
+      "native_reproduced": 64,
+      "routes": {
+        "attributed": 2311,
+        "direct": 1822,
+        "disagreement": 531,
+        "familiar": 122040,
+        "normal": 19498,
+        "residual": 22353
+      },
+      "steps": 143360,
+      "trajectories": 64
+    }
+  }
+}

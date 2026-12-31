@@ -1,0 +1,19 @@
+{
+  "allowed": 55678,
+  "archive": "eaa90b5b228b9de72a96ab4a313a0dd5d4bd1a50497b912137c727e4ad25d71a",
+  "checker": "ef83002c43f54eca7ac900098da041a402ccb48ccdc9dc570cadc9a248d594aa",
+  "completed": 114359,
+  "draws": 142167,
+  "interactions": 27795,
+  "lock": "6ada6d38897fba62904cc0e68bc26d908acb80c3b28432c08830dcb46fba63df",
+  "masks": 28241133,
+  "mode": "sample",
+  "physical_steps": 8326400,
+  "policy_rows": 10,
+  "policy_steps": 253440,
+  "rows": 324,
+  "shock_windows": 8640,
+  "trajectories": 3376,
+  "unfinished": 11,
+  "windows": 114370
+}

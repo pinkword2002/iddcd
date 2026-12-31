@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>IDDCD 3.0 Alpha 224 · 一次授权的后果</title>
+<style>
+:root{color-scheme:light;--base:#f4f6f6;--surface:#fff;--ink:#182a36;--sub:#526470;--line:#d5dfe3;--faint:#edf2f3;--a:#006e65;--b:#9e481a;--on:#113f43;--oi:#fff;--control:#146187;--field:#fcfdfd;--mark:#5b569a;--shadow:0 6px 28px #20333d06}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--base:#0f181e;--surface:#18232b;--ink:#f0f5f6;--sub:#b6c6cd;--line:#364853;--faint:#263640;--a:#66e2cb;--b:#ffb581;--on:#80e7d0;--oi:#0b2d2c;--control:#8bceff;--field:#152027;--mark:#bfafff;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:15px/1.62 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:0 auto;padding:30px clamp(14px,4vw,45px) 40px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3.1vw,36px);line-height:1.3;letter-spacing:.025em}h2{font-size:17px;font-weight:650}small,.small{font-size:13px;color:var(--sub)}
+header,.line,.legend,.brand,.key,.timeline,.chip,.current{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.line{justify-content:space-between}.brand{font:600 13px/1.2 ui-monospace,monospace;letter-spacing:.08em;color:var(--a);margin-bottom:14px}.brand svg{width:24px;height:20px}
+header{align-items:flex-end;gap:14px}header p{color:var(--sub);margin-top:7px}#coverage{font-size:13px;color:var(--sub)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(13px,2.5vw,26px);margin-top:20px;box-shadow:var(--shadow)}
+.controls{display:grid;grid-template-columns:1fr 2.5fr;gap:20px;align-items:end}
+label,summary,button,select,input{font:inherit;color:inherit}label{display:block;min-width:0;font-size:13px;color:var(--sub)}input,button,select{accent-color:var(--on)}button,select{background:var(--field);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:14px;min-height:44px;max-width:100%;cursor:pointer}select{margin-top:6px;display:block;color:var(--ink);width:100%;min-width:0;text-overflow:ellipsis}button:disabled{opacity:.55;cursor:default}
+button:not(:disabled):hover,select:hover{border-color:var(--sub)}:focus-visible{outline:3px solid var(--control);outline-offset:2px}
+.chip{font-size:13px;color:var(--sub);margin-top:10px;gap:8px}.chip b{font-weight:600;color:var(--ink)}.chip span+span::before{content:"·";margin:0 9px 0 0}
+#periods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+#periods button{padding:12px 16px;display:flex;gap:4px;align-items:center;justify-content:space-between;flex-wrap:wrap;color:var(--ink);background:var(--faint);border:1px solid transparent;text-align:left}
+#periods button[aria-pressed=true]{background:var(--on);color:var(--oi)}
+#periods button[aria-pressed=false]:hover{border-color:var(--sub)}
+#periods b{font-size:clamp(17px,2.2vw,24px);font-weight:600;letter-spacing:-.025em}#periods em{font-size:13px;font-style:normal}
+.key{gap:6px}.key::before{content:"";width:23px;height:0;border-top:3px solid var(--a)}.key.off::before{border-top:3px dashed var(--b)}.yes{color:var(--a)}.no{color:var(--b)}
+.legend{font-size:13px;gap:16px}.figure{margin:25px 0 0}.fighead{align-items:baseline}#chart{width:100%;height:262px;display:block;overflow:visible;touch-action:pan-y;cursor:crosshair;margin-top:6px}
+svg text{font:12px system-ui,"Noto Sans CJK SC",sans-serif;fill:var(--sub)}.point{stroke:var(--surface);stroke-width:2px}
+.timeline{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;margin:0 0 14px}.timeline label{font-weight:600;color:var(--ink);font-size:14px;min-width:76px}input[type=range]{width:100%;min-width:0;margin:0;height:44px;cursor:ew-resize}
+#effect{font-size:15px;font-weight:520}#verdict{color:var(--sub);font-size:13px}
+.group{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:18px;border-top:1px solid var(--line)}
+figcaption{padding:3px 0 12px}.current{font-size:13px;color:var(--sub);gap:8px}strong{font-weight:620}.current strong{font-size:15px;color:var(--ink)}
+.gaps{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:5px 8px;font-size:13px;margin-top:10px}
+.bar{background:var(--faint);border-radius:3px;position:relative;overflow:hidden;height:9px}.bar::after{position:absolute;left:75%;content:"";top:0;bottom:0;width:1px;background:var(--sub)}.bar i{display:block;height:100%;background:var(--a)}.other .bar i{background:var(--b)}
+footer{color:var(--sub);font-size:13px;margin:20px 0 0}
+table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:right;font-size:14px;margin:10px 0 4px}
+td,th{padding:11px 6px;border-bottom:1px solid var(--line);font-weight:400}
+thead th{color:var(--sub);font-size:13px}td:first-child,th:first-child{text-align:left;width:33%;padding-left:0}tr:last-child td,tr:last-child th{border:0}table .em{color:var(--a);font-weight:600}
+details{font-size:14px;color:var(--sub);margin:13px 0 0}summary{cursor:pointer;color:var(--ink);padding:5px 0;font-weight:550}details p{margin-top:6px}
+[hidden]{display:none!important}.wheel{margin-top:24px}.wheel label{font-size:13px}.wheel span{font-weight:500;color:var(--ink)}
+@media(max-width:670px){
+main{padding-top:20px}.panel{margin-top:15px}.controls{grid-template-columns:minmax(0,1fr);gap:10px}.controls label{overflow:hidden}
+#periods{gap:6px;margin-top:10px}#periods button{padding:9px 7px;display:block}#periods em,#periods b{display:block}#periods b{font-size:clamp(15px,4vw,20px)}
+.chip span+span::before{display:none}.chip{gap:4px 12px}.group{gap:13px}.current{display:block}.current>span{display:block}
+.gaps{grid-template-columns:1fr auto;gap:3px 4px}.gaps .bar{grid-column:1/3;order:initial;grid-row:var(--r);margin:0 0 6px}.gaps span,.gaps b{grid-row:var(--q)}
+.gaps b{text-align:right}.timeline{gap:7px;grid-template-columns:auto 1fr}.timeline button{grid-column:1/3}.legend{gap:12px}table{font-size:12px}th,td{padding:9px 2px}
+#chart{height:250px}.brand{margin-bottom:10px}.wheel{margin-top:16px}#coverage{line-height:1.4}
+}
+@media(max-width:380px){main{padding-inline:10px}.panel{padding-inline:10px}.key{font-size:12px}.key::before{width:15px}button,select{padding-inline:7px}#periods b{font-size:14px}table{font-size:11px}#periods button{padding-inline:4px}#periods em{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 24 20"><path d="M2 10H7Q11 10 13 6T21 2M7 10Q11 10 13 14T21 18" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/><g fill="currentColor"><circle cx="3" cy="10" r="2"/><circle cx="21" cy="2" r="2"/><circle cx="21" cy="18" r="2"/></g></svg> IDDCD 3.0　/　ALPHA 224</div>
+<header>
+<div><h1>一次授权的后果</h1><p>从完全相同的经历出发，让一个心理结构参与或退出本轮决策。</p></div>
+<div id="coverage"></div>
+</header>
+<section class="panel" aria-label="授权实验">
+<div class="controls">
+<label>按 12 至 192 步的方向选例<select id="filter"></select></label>
+<label>世界 · 情境 · 开窗时间 · 目标节点<select id="pick"></select></label>
+</div>
+<div class="chip" id="context"></div>
+<div class="wheel">
+<div class="line"><h2>授权带来的平均减负</h2><small>正值表示减负，负值表示负担加重</small></div>
+<div id="periods" role="group" aria-label="选择随访长度"></div>
+</div>
+<figure class="figure">
+<div class="line fighead"><h2>累计平均需要负担</h2><div class="legend"><span class="key yes">允许投票</span><span class="key off no">禁止投票</span></div></div>
+<svg id="chart" role="img" aria-label="开窗后两条路径的累计平均负担，及每一步是否出现严重缺口或命令差异"></svg>
+<div class="timeline"><label for="pos" id="counter"></label><input id="pos" type="range" min="1" max="192" value="1" step="1"><button id="jump">首个不同动作</button></div>
+<figcaption class="line"><span id="effect"></span><span id="verdict"></span></figcaption>
+</figure>
+<div class="group" id="focus" aria-live="polite">
+<div><div class="current" id="oncmd"></div><div class="gaps" id="ongaps"></div></div>
+<div class="other"><div class="current" id="offcmd"></div><div class="gaps" id="offgaps"></div></div>
+</div>
+<p class="small" style="margin-top:10px">缺口越小越好。竖线标出 0.75，任何一类达到这个值，该步就计入严重缺口。</p>
+</section>
+<section class="panel">
+<div class="line"><h2>当前随访区间的结果</h2><span class="small" id="span"></span></div>
+<table><thead><tr><th>指标</th><th>允许</th><th>禁止</th><th>禁止−允许</th></tr></thead><tbody id="table"></tbody></table>
+<p class="small">行动费用已计入生理缺口。计算量是模拟器收取的单位数，额外的处理器耗时另测。</p>
+</section>
+<section class="panel">
+<h2>个体当时能知道多少</h2>
+<p class="small" id="observed" style="margin-top:5px"></p>
+<table><thead><tr><th>指标</th><th>12 步</th><th>48 步</th><th>192 步</th></tr></thead><tbody id="online"></tbody></table>
+<details><summary>估计分和实测减负为什么会不同</summary>
+<p>个体只收到原路径的真实反馈。在线估计分依据这条路径、事前预测与抽签概率计算，有时会偏离该次授权的真实影响。个体只在第 12 和 48 步结算，192 步只作事后追踪。</p>
+<p>独立评估器复制开窗前的个体与环境，逐一运行所有许可组合。图中减负等于禁止时的平均负担减去允许时的平均负担，若另有候选则固定它的权限。加权边际按照另一候选的开窗概率合并两种条件。未来抽签流与环境过程相同，后续行动和获得的信息可以不同。</p>
+<p>三段随访均从同一次授权开始，彼此重叠。平均负担综合五类缺口均值、最大缺口、是否严重和是否饱和。图中轨迹读数以 16 位精度保存，区间汇总来自完整精度的分叉记录。</p>
+</details>
+</section>
+<footer><span id="note"></span>选例仅用于理解机制。汇总检验按世界配对，不能把窗口、节点或 192 个时间点当成独立个体。</footer>
+</main>
+<script id="payload" type="application/json">[__DATA_224__]</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const payload=JSON.parse($("payload").textContent);
+const spans=[12,48,192], need=["生理","安全","认可","尊重","满足他人"], actions=["等待","移动 1","移动 2","移动 3","按键 1","按键 2","核验"];
+const menu={all:"全部条件",flip:"方向反转",late:"延迟出现",fade:"效应消失",keep:"方向一致",zero:"两端均为零"};
+const scene={pair:"配对",relay:"接力"};
+const rows=[];
+const cls=x=>x>1e-10?1:x< -1e-10?-1:0;
+const fmt=(x,n=4)=>Math.abs(x)<0.5*10**-n?"0":(x>0?"+":"−")+Math.abs(x).toFixed(n);
+function packed(source){
+  const raw=Uint8Array.from(atob(payload.paths[source]),c=>c.charCodeAt(0));
+  const data=new DataView(raw.buffer);
+  const out=[];
+  for(let i=0;i<192;i++){
+    const j=i*15,mark=data.getUint16(j,true),flags=data.getUint8(j+2);
+    const cmd=mark&7,fee=(mark>>3)&511;
+    const cost=(cmd>=1&&cmd<=3?.0013:cmd===4||cmd===5?.003:cmd===6?.009:0)+fee*.000012;
+    out.push({cmd,fee,cost,high:(flags>>4)&1,hit:(flags>>5)&1,mean:data.getUint16(j+13,true)/65535,
+      gaps:need.map((_,k)=>data.getUint16(j+3+2*k,true)/65535)});
+  }
+  return out;
+}
+for(const a of payload.forks){
+  a.ids.forEach((id,i)=>{
+    for(const off of Object.keys(a.b)){
+      if(off[i]!=="0")continue;
+      const on=off.slice(0,i)+"1"+off.slice(i+1),yes=a.b[on],no=a.b[off];
+      const delta=spans.map((h,k)=>no[1][k]-yes[1][k]);
+      const l=cls(delta[0]),r=cls(delta[2]);
+      const type=l*r<0?"flip":l*r>0?"keep":l?"fade":r?"late":"zero";
+      const actual=(a.z===on||a.z===off);
+      const other=1-i;
+      const partner=a.ids.length===2?"　搭档 "+a.ids[other]+(on[other]==="1"?" 开":" 关"):"";
+      const name=a.w+"　"+scene[a.s]+"　步 "+a.step+"　节点 "+id+partner;
+      rows.push({a,i,id,on,off,yes,no,type,delta,name,actual});
+    }
+  });
+}
+$("coverage").textContent=(payload.dev?"开发样本 · ":"")+payload.worlds+" 个世界 · "+payload.forks.length+" 个窗口 · "+payload.branches.toLocaleString("en-US")+" 条分支";
+const initial=rows.findIndex(x=>x.type==="flip" && x.actual && Math.min(Math.abs(x.delta[0]),Math.abs(x.delta[2]))>.005);
+$("note").textContent=(initial>=0?"初始案例取归档中首个搭档状态与原路径一致或无搭档、两端减负绝对值均大于 0.005 的反转例。":"初始案例取归档中第一个窗口。")+"方向分类按绝对值 10⁻¹⁰ 判零，显示数值四舍五入。";
+Object.keys(menu).forEach(k=>{
+  const count=k==="all"?rows.length:rows.filter(x=>x.type===k).length;
+  const o=new Option(menu[k]+" · "+count,k);
+  o.disabled=!count;
+  $("filter").add(o);
+});
+let current,yes,no,end=192,pos=1,first=0,left=0,width=0;
+function options(index){
+  const k=$("filter").value;
+  $("pick").replaceChildren();
+  const content=document.createDocumentFragment();
+  rows.forEach((row,n)=>{if(k==="all"||row.type===k)content.append(new Option(row.name,n));});
+  $("pick").append(content);
+  if(index>=0)$("pick").value=String(index);
+  choose();
+}
+function choose(){
+  current=rows[Number($("pick").value)];
+  yes=packed(current.yes[0]);no=packed(current.no[0]);
+  first=1+yes.findIndex((x,j)=>x.cmd!==no[j].cmd);
+  const {a,i,id,actual,type}=current;
+  const paired=a.ids.length===2;
+  $("context").innerHTML="<b>"+menu[type]+"</b><span>投票许可概率 "+(a.p[i]*100).toFixed(1)+"%</span><span>"+
+    (paired?"固定搭档 "+a.ids[1-i]+(current.on[1-i]==="1"?" 获准":" 禁票"):"本窗只有一个候选")+"</span><span>"+
+    (actual?"原路径为"+(a.z[i]==="1"?"允许":"禁止")+"投票":"两路均为反事实")+"</span>";
+  const flag=a.e[i]===1?"可确定改变行动":a.e[i]===0?"可确定行动不变":"证据不足，保留未知";
+  $("observed").textContent="原路径中，节点 "+id+(a.z[i]==="1"?" 获准":" 未获准")+"投票"+
+    (paired?"，搭档"+(a.z[1-i]==="1"?"获准":"被禁止"):"")+"。在线判定为“"+flag+"”。";
+  const info=[["在线估计分",[a.sc[0][i],a.sc[1][i],null]],["固定搭档减负",current.delta],["加权边际减负",a.marginal[i]]];
+  if(!paired)info.splice(1,1);
+  $("online").innerHTML=info.map(([k,list])=>"<tr><th scope='row'>"+k+"</th>"+list.map(v=>"<td>"+(v===null?"未结算":fmt(v))+"</td>").join("")+"</tr>").join("");
+  pos=first&&first<=end?first:Math.min(12,end);
+  setEnd(end);
+}
+function setEnd(h){
+  end=h;
+  $("pos").max=end;
+  pos=Math.min(pos,end);
+  $("periods").replaceChildren();
+  spans.forEach((stop,j)=>{
+    const b=document.createElement("button");
+    b.type="button";
+    b.setAttribute("aria-pressed",String(end===stop));
+    b.innerHTML="<em>"+stop+" 步</em> <b>"+fmt(current.delta[j])+"</b>";
+    b.onclick=()=>{setEnd(stop);$("periods").children[j].focus({preventScroll:true});};
+    $("periods").append(b);
+  });
+  $("jump").disabled=!first||first>end;
+  $("jump").textContent=first&&first<=end?"定位首次差异 · "+first:"本段命令相同";
+  $("span").textContent="开窗后第 1 至 "+end+" 步";
+  const agg=(path,key)=>path.slice(0,end).reduce((v,item)=>v+item[key],0);
+  const k=spans.indexOf(end);
+  const compare=[["平均负担",current.yes[1][k],current.no[1][k],4],
+    ["严重缺口步数",agg(yes,"high"),agg(no,"high"),0],
+    ["补入次数",agg(yes,"hit"),agg(no,"hit"),0],
+    ["计算单位",agg(yes,"fee"),agg(no,"fee"),0],
+    ["行动费用",agg(yes,"cost"),agg(no,"cost"),4]];
+  $("table").innerHTML=compare.map(([name,a,b,n])=>"<tr><th scope='row'>"+name+"</th><td>"+a.toFixed(n)+"</td><td>"+b.toFixed(n)+"</td><td>"+fmt(b-a,n)+"</td></tr>").join("");
+  show(pos);
+}
+function chart(){
+  const svg=$("chart"),w=svg.clientWidth,H=svg.clientHeight;
+  if(!w)return;
+  const y1=16,y2=H-91,bottom=y2+36;
+  left=68;width=Math.max(80,w-83);
+  const step=width/end,px=j=>left+(j+.5)*step;
+  const top=Math.max(.2,Math.ceil(5*Math.max(...yes.slice(0,end).map(x=>x.mean),...no.slice(0,end).map(x=>x.mean)))/5);
+  const py=v=>y2-(y2-y1)*v/top;
+  const text=(x,y,s,a="end")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'">'+s+'</text>';
+  const line=(x,y,x2,y3,c)=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y3+'" stroke="'+c+'"/>';
+  let out="";
+  for(let i=0;i<=4;i++){
+    const v=top*i/4;
+    out+=line(left,py(v),w-15,py(v),"var(--line)")+text(left-10,py(v)+4,v.toFixed(2));
+  }
+  const ticks=w<450?[1,end/2,end]:[1,end/4,end/2,3*end/4,end];
+  ticks.forEach(t=>{out+=text(px(t-1),y2+18,t,"middle");});
+  [[yes,"var(--a)",false],[no,"var(--b)",true]].forEach(([path,c,dash])=>{
+    const points=path.slice(0,end).map((u,j)=>px(j).toFixed(3)+","+py(u.mean).toFixed(3)).join(" ");
+    out+='<polyline points="'+points+'" stroke="'+c+'" stroke-width="2.4" stroke-linejoin="round" fill="none" '+(dash?'stroke-dasharray="5 4"':'')+'/>';
+  });
+  [["允许·严重","var(--a)",j=>yes[j].high],["禁止·严重","var(--b)",j=>no[j].high],["动作不同","var(--mark)",j=>yes[j].cmd!==no[j].cmd]].forEach(([s,c,f],i)=>{
+    const y=bottom+i*20;
+    out+=text(left-9,y+4,s)+'<rect fill="var(--faint)" x="'+left+'" y="'+(y-5)+'" width="'+width+'" height="10"/>';
+    for(let j=0;j<end;j++)if(f(j))out+='<rect x="'+(left+j*step)+'" y="'+(y-5)+'" width="'+(step+.13)+'" height="10" fill="'+c+'"/>';
+  });
+  const at=px(pos-1);
+  out+=line(at,y1,at,H-8,"var(--sub)");
+  for(const [path,c] of [[yes,"var(--a)"],[no,"var(--b)"]]){
+    out+='<circle class="point" cx="'+at+'" cy="'+py(path[pos-1].mean)+'" r="4.6" fill="'+c+'"/>';
+  }
+  svg.innerHTML=out;
+}
+function focus(id,path){
+  const v=path[pos-1],o=id==="on";
+  $(id+"cmd").innerHTML="<strong class='key "+(o?"yes":"off no")+"'>"+(o?"允许投票":"禁止投票")+"</strong><span>"+actions[v.cmd]+(v.hit?"，成功补入":"")+"</span><span>"+v.fee+" 计算单位</span>";
+  $(id+"gaps").innerHTML=need.map((label,j)=>{
+    const a=' style="--q:'+(2*j+1)+';--r:'+(2*j+2)+'"';
+    return "<span"+a+">"+label+"</span><div class='bar'"+a+"><i style='width:"+(v.gaps[j]*100)+"%'></i></div><b"+a+">"+v.gaps[j].toFixed(3)+"</b>";
+  }).join("");
+}
+function show(n){
+  pos=Math.min(end,Math.max(1,n));
+  $("pos").value=pos;
+  $("counter").textContent="第 "+pos+" 步";
+  $("effect").textContent="截至此步，允许 "+yes[pos-1].mean.toFixed(4)+"，禁止 "+no[pos-1].mean.toFixed(4);
+  $("verdict").textContent="世界时刻 "+(current.a.step+pos-1)+" · "+(yes[pos-1].cmd===no[pos-1].cmd?"两路同一命令":"两路命令不同");
+  chart();focus("on",yes);focus("off",no);
+}
+$("pos").oninput=e=>show(Number(e.target.value));
+$("jump").onclick=()=>show(first);
+$("filter").onchange=()=>options(-1);
+$("pick").onchange=choose;
+function inspect(e){
+  const x=e.clientX-$("chart").getBoundingClientRect().left;
+  show(1+Math.floor((x-left)*end/width));
+}
+$("chart").onpointerdown=e=>{inspect(e);$("chart").setPointerCapture(e.pointerId);};
+$("chart").onpointermove=e=>{if(e.buttons===1)inspect(e);};
+options(initial>=0?initial:0);
+new ResizeObserver(chart).observe($("chart"));
+</script>
+</body>
+</html>
