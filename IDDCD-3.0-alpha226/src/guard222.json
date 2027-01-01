@@ -1,0 +1,230 @@
+{
+  "file": "ac27c758186604a632f3421f8ff8513e5b41f698bd5ee4d28640b6fd2bf6bc87",
+  "groups": {
+    "relation": {
+      "S": {
+        "distinct": 0.1631373355263158,
+        "instrumented": 0.16853412828947367,
+        "joint_guard": 0.16622121710526316,
+        "regional": 0.16927939967105263
+      },
+      "counts": {
+        "distinct": {
+          "agreement_filtered": 442768,
+          "bonus_flip": 11811,
+          "considered": 593204,
+          "cooperative": 444635,
+          "excess_weight": 126486,
+          "idle_region_matches": 97,
+          "local_flip": 1561,
+          "masked": 285813,
+          "same_expression": 1627,
+          "shared_receipts": 442768,
+          "union_matches": 321590
+        },
+        "instrumented": {
+          "agreement_filtered": 452510,
+          "bonus_flip": 12832,
+          "considered": 593939,
+          "cooperative": 454336,
+          "excess_weight": 111823,
+          "idle_region_matches": 158,
+          "local_flip": 1284,
+          "masked": 285154,
+          "same_expression": 2022,
+          "shared_receipts": 452510,
+          "union_matches": 308995
+        },
+        "joint_guard": {
+          "agreement_filtered": 441972,
+          "bonus_flip": 12155,
+          "considered": 592894,
+          "cooperative": 444444,
+          "excess_weight": 121764,
+          "idle_region_matches": 0,
+          "local_expiry": 6,
+          "masked": 288504,
+          "same_expression": 1649,
+          "shared_receipts": 441972,
+          "union_matches": 326206
+        },
+        "regional": {
+          "agreement_filtered": 452464,
+          "bonus_flip": 11723,
+          "considered": 594882,
+          "cooperative": 454358,
+          "excess_weight": 137642,
+          "idle_region_matches": 0,
+          "local_expiry": 4,
+          "masked": 281706,
+          "same_expression": 1680,
+          "shared_receipts": 452464,
+          "union_matches": 341309
+        }
+      },
+      "outcomes": {
+        "distinct": {
+          "changed": 32,
+          "equal": 0,
+          "higher": 5,
+          "improved": false,
+          "interval": [
+            -0.017372532894736843,
+            0.010425340083607555
+          ],
+          "lower": 11,
+          "margin": 0.0,
+          "mean": -0.005396792763157895,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "joint_guard": {
+          "changed": 32,
+          "equal": 0,
+          "higher": 7,
+          "improved": false,
+          "interval": [
+            -0.018297697368421052,
+            0.014999764425712818
+          ],
+          "lower": 9,
+          "margin": 0.0,
+          "mean": -0.002312911184210527,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "regional": {
+          "changed": 12,
+          "equal": 8,
+          "higher": 5,
+          "improved": false,
+          "interval": [
+            -0.004291735197368422,
+            0.005602384868421052
+          ],
+          "lower": 3,
+          "margin": 0.0,
+          "mean": 0.0007452713815789473,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      }
+    },
+    "wide": {
+      "S": {
+        "distinct": 0.05769604037267081,
+        "instrumented": 0.05791440217391304,
+        "joint_guard": 0.05791440217391304,
+        "regional": 0.05844817546583851
+      },
+      "counts": {
+        "distinct": {
+          "agreement_filtered": 435708,
+          "bonus_flip": 130,
+          "considered": 438986,
+          "cooperative": 435809,
+          "excess_weight": 183252,
+          "idle_region_matches": 0,
+          "local_flip": 77,
+          "masked": 1117,
+          "same_expression": 9,
+          "shared_receipts": 435708,
+          "union_matches": 1369517
+        },
+        "instrumented": {
+          "agreement_filtered": 438362,
+          "bonus_flip": 132,
+          "considered": 441657,
+          "cooperative": 438463,
+          "excess_weight": 180755,
+          "idle_region_matches": 0,
+          "local_flip": 126,
+          "masked": 1302,
+          "same_expression": 9,
+          "shared_receipts": 438362,
+          "union_matches": 1377568
+        },
+        "joint_guard": {
+          "agreement_filtered": 434314,
+          "bonus_flip": 125,
+          "considered": 437613,
+          "cooperative": 434534,
+          "excess_weight": 180653,
+          "idle_region_matches": 0,
+          "masked": 1171,
+          "same_expression": 9,
+          "shared_receipts": 434314,
+          "union_matches": 1374618
+        },
+        "regional": {
+          "agreement_filtered": 434495,
+          "bonus_flip": 129,
+          "considered": 437855,
+          "cooperative": 434743,
+          "excess_weight": 182553,
+          "idle_region_matches": 0,
+          "masked": 1389,
+          "same_expression": 9,
+          "shared_receipts": 434495,
+          "union_matches": 1374527
+        }
+      },
+      "outcomes": {
+        "distinct": {
+          "changed": 2,
+          "equal": 14,
+          "higher": 0,
+          "improved": false,
+          "interval": [
+            -0.0008249223602484471,
+            0.0
+          ],
+          "lower": 2,
+          "margin": 0.0,
+          "mean": -0.000218361801242236,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "joint_guard": {
+          "changed": 4,
+          "equal": 13,
+          "higher": 2,
+          "improved": false,
+          "interval": [
+            -0.0007763975155279503,
+            0.000703610248447205
+          ],
+          "lower": 1,
+          "margin": 0.0,
+          "mean": 6.776263578034403e-21,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "regional": {
+          "changed": 5,
+          "equal": 12,
+          "higher": 4,
+          "improved": false,
+          "interval": [
+            0.0,
+            0.001455745341614907
+          ],
+          "lower": 0,
+          "margin": 0.0,
+          "mean": 0.0005337732919254659,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      }
+    }
+  },
+  "lock": "7425e87233ad9da6bae5c8880806012a36d8f7a5e8ca2128c63ef8e336617c75",
+  "steps": 517120,
+  "worlds": 16
+}

@@ -1,0 +1,251 @@
+{
+  "archive": "f5f2b3b3a3f0f2e9bb31c3f812ee7564a2dfa86aaecef0ea34e89685baa77fc6",
+  "cases": {
+    "both": {
+      "first": {
+        "adaptive226": {
+          "closer": 224,
+          "different": 224,
+          "eventual": 224,
+          "farther": 0,
+          "immediate": 36,
+          "matched_history": 224,
+          "paths": 224,
+          "tie": 0
+        },
+        "anchor": {
+          "closer": 0,
+          "different": 224,
+          "eventual": 224,
+          "farther": 224,
+          "immediate": 26,
+          "matched_history": 224,
+          "paths": 224,
+          "tie": 0
+        }
+      },
+      "shadow": {
+        "adaptive225": {
+          "available": 45020,
+          "different_steps": 203870,
+          "extra_hidden": 933573,
+          "extra_open": 47643,
+          "joint": 1599279,
+          "steps": 272384,
+          "union": 2580495,
+          "wrong": 25924
+        },
+        "adaptive226": {
+          "available": 17149,
+          "different_steps": 20580,
+          "extra_hidden": 40135,
+          "extra_open": 17410,
+          "joint": 1400822,
+          "steps": 272384,
+          "union": 1458367,
+          "wrong": 4704
+        },
+        "anchor": {
+          "available": 237206,
+          "different_steps": 64335,
+          "extra_hidden": 0,
+          "extra_open": 252846,
+          "joint": 1184702,
+          "steps": 272384,
+          "union": 1437548,
+          "wrong": 33681
+        },
+        "mute226": {
+          "available": 52049,
+          "different_steps": 204862,
+          "extra_hidden": 938153,
+          "extra_open": 54709,
+          "joint": 1597292,
+          "steps": 272384,
+          "union": 2590154,
+          "wrong": 27262
+        }
+      }
+    },
+    "remap": {
+      "first": {
+        "adaptive226": {
+          "closer": 112,
+          "different": 112,
+          "eventual": 112,
+          "farther": 0,
+          "immediate": 18,
+          "matched_history": 112,
+          "paths": 112,
+          "tie": 0
+        },
+        "anchor": {
+          "closer": 0,
+          "different": 112,
+          "eventual": 112,
+          "farther": 112,
+          "immediate": 13,
+          "matched_history": 112,
+          "paths": 112,
+          "tie": 0
+        }
+      },
+      "shadow": {
+        "adaptive225": {
+          "available": 16662,
+          "different_steps": 110305,
+          "extra_hidden": 527072,
+          "extra_open": 17712,
+          "joint": 860232,
+          "steps": 136192,
+          "union": 1405016,
+          "wrong": 10884
+        },
+        "adaptive226": {
+          "available": 2273,
+          "different_steps": 5933,
+          "extra_hidden": 17345,
+          "extra_open": 2367,
+          "joint": 745426,
+          "steps": 136192,
+          "union": 765138,
+          "wrong": 1302
+        },
+        "anchor": {
+          "available": 43179,
+          "different_steps": 17949,
+          "extra_hidden": 0,
+          "extra_open": 46336,
+          "joint": 706873,
+          "steps": 136192,
+          "union": 753209,
+          "wrong": 24324
+        },
+        "mute226": {
+          "available": 17210,
+          "different_steps": 110184,
+          "extra_hidden": 526916,
+          "extra_open": 18290,
+          "joint": 860862,
+          "steps": 136192,
+          "union": 1406068,
+          "wrong": 11078
+        }
+      }
+    },
+    "return": {
+      "first": {
+        "adaptive226": {
+          "closer": 112,
+          "different": 112,
+          "eventual": 112,
+          "farther": 0,
+          "immediate": 18,
+          "matched_history": 112,
+          "paths": 112,
+          "tie": 0
+        },
+        "anchor": {
+          "closer": 0,
+          "different": 112,
+          "eventual": 112,
+          "farther": 112,
+          "immediate": 13,
+          "matched_history": 112,
+          "paths": 112,
+          "tie": 0
+        }
+      },
+      "shadow": {
+        "adaptive225": {
+          "available": 28358,
+          "different_steps": 93565,
+          "extra_hidden": 406501,
+          "extra_open": 29931,
+          "joint": 739047,
+          "steps": 136192,
+          "union": 1175479,
+          "wrong": 15040
+        },
+        "adaptive226": {
+          "available": 14876,
+          "different_steps": 14647,
+          "extra_hidden": 22790,
+          "extra_open": 15043,
+          "joint": 655396,
+          "steps": 136192,
+          "union": 693229,
+          "wrong": 3402
+        },
+        "anchor": {
+          "available": 194027,
+          "different_steps": 46386,
+          "extra_hidden": 0,
+          "extra_open": 206510,
+          "joint": 477829,
+          "steps": 136192,
+          "union": 684339,
+          "wrong": 9357
+        },
+        "mute226": {
+          "available": 34839,
+          "different_steps": 94678,
+          "extra_hidden": 411237,
+          "extra_open": 36419,
+          "joint": 736430,
+          "steps": 136192,
+          "union": 1184086,
+          "wrong": 16184
+        }
+      }
+    }
+  },
+  "delay": {
+    "adaptive224": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 1
+    },
+    "adaptive225": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 1
+    },
+    "adaptive226": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 0
+    },
+    "anchor": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 1
+    },
+    "local": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 2
+    },
+    "mute226": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 1
+    },
+    "noopen226": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 0
+    },
+    "plain": {
+      "median": 2.0,
+      "seen": 112,
+      "unseen_in_12": 3
+    },
+    "timer": {
+      "median": 3.0,
+      "seen": 112,
+      "unseen_in_12": 0
+    }
+  },
+  "seal": "eb5352fc8f0f8ff6b58bf5f6651a18b8f524a09cd09f32dd9ff9ff90b28d0b72"
+}

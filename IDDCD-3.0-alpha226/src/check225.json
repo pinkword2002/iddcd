@@ -1,0 +1,796 @@
+{
+  "additional_version_steps": 1936080,
+  "archive": "a9e973e3a5ddfc509ad33ee8c2f6a0b4cf00170f2570761ebef76036f263db20",
+  "covered_steps": 19325440,
+  "groups": {
+    "long": {
+      "adaptive224": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 15.143332593743066,
+          "full48": 4507,
+          "length48": 68251,
+          "onsets": 4507,
+          "per_1000": 11.072621855345911,
+          "recovered12": 1934,
+          "recovered48": 4470,
+          "recovery12": 0.42911027290880854,
+          "recovery48": 0.9917905480363879,
+          "severe": 68841,
+          "steps": 407040
+        },
+        "versions": {
+          "end_hidden": 3,
+          "error": 0.3628460481249591,
+          "paths": 40,
+          "per_1000": 81.72415487421384,
+          "refreshed": 72850,
+          "restored": 91678,
+          "steps": 407040,
+          "taken_over": 92837,
+          "unchanged": 1946608,
+          "urgent": 14333,
+          "urgent_error": 0.5245935951998884,
+          "urgent_wrong": 7519,
+          "wrong": 33265
+        }
+      },
+      "adaptive225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.824507658643325,
+          "full48": 4570,
+          "length48": 67748,
+          "onsets": 4570,
+          "per_1000": 11.227397798742139,
+          "recovered12": 1990,
+          "recovered48": 4542,
+          "recovery12": 0.43544857768052514,
+          "recovery48": 0.9938730853391685,
+          "severe": 67936,
+          "steps": 407040
+        },
+        "versions": {
+          "added_hold": 1160350,
+          "coincide": 251586,
+          "collapsed": 5637,
+          "end_hidden": 22,
+          "error": 0.3540377700754754,
+          "guarded": 314695,
+          "held": 2733510,
+          "hidden_right": 759783,
+          "hidden_wrong": 400567,
+          "paths": 40,
+          "per_1000": 53.702338836477985,
+          "refreshed": 95129,
+          "restored": 61742,
+          "slots": 16355,
+          "steps": 407040,
+          "taken_over": 126201,
+          "unchanged": 2919897,
+          "urgent": 10505,
+          "urgent_error": 0.44407425035697284,
+          "urgent_held": 52835,
+          "urgent_wrong": 4665,
+          "windows": 13253,
+          "wrong": 21859
+        }
+      },
+      "local": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.834307553956835,
+          "full48": 4448,
+          "length48": 65983,
+          "onsets": 4448,
+          "per_1000": 10.927672955974844,
+          "recovered12": 1921,
+          "recovered48": 4421,
+          "recovery12": 0.4318794964028777,
+          "recovery48": 0.9939298561151079,
+          "severe": 66339,
+          "steps": 407040
+        }
+      },
+      "no192_225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.76328293736501,
+          "full48": 4630,
+          "length48": 68354,
+          "onsets": 4630,
+          "per_1000": 11.374803459119496,
+          "recovered12": 2027,
+          "recovered48": 4608,
+          "recovery12": 0.43779697624190067,
+          "recovery48": 0.9952483801295896,
+          "severe": 68538,
+          "steps": 407040
+        }
+      },
+      "nohold225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 15.176600930644804,
+          "full48": 4513,
+          "length48": 68492,
+          "onsets": 4513,
+          "per_1000": 11.087362421383649,
+          "recovered12": 1911,
+          "recovered48": 4477,
+          "recovery12": 0.4234433857744294,
+          "recovery48": 0.9920230445380013,
+          "severe": 68948,
+          "steps": 407040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": 0.3584700615424596,
+          "paths": 40,
+          "per_1000": 74.55532625786164,
+          "refreshed": 74899,
+          "restored": 84657,
+          "steps": 407040,
+          "taken_over": 95200,
+          "unchanged": 2009351,
+          "urgent": 13519,
+          "urgent_error": 0.5097270508173681,
+          "urgent_wrong": 6891,
+          "wrong": 30347
+        }
+      },
+      "timer": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.437669990933816,
+          "full48": 4412,
+          "length48": 63699,
+          "onsets": 4412,
+          "per_1000": 10.839229559748428,
+          "recovered12": 1962,
+          "recovered48": 4385,
+          "recovery12": 0.44469628286491386,
+          "recovery48": 0.9938803263825929,
+          "severe": 64251,
+          "steps": 407040
+        }
+      }
+    },
+    "main": {
+      "adaptive224": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.632419776890236,
+          "full48": 7261,
+          "length48": 106246,
+          "onsets": 7261,
+          "per_1000": 11.662533408717104,
+          "recovered12": 3275,
+          "recovered48": 7226,
+          "recovery12": 0.45103980168020935,
+          "recovery48": 0.9951797273102878,
+          "severe": 106654,
+          "steps": 622592
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": 0.3082263103089205,
+          "paths": 64,
+          "per_1000": 68.46217105263158,
+          "refreshed": 17841,
+          "restored": 17286,
+          "steps": 77824,
+          "taken_over": 20926,
+          "unchanged": 511767,
+          "urgent": 2645,
+          "urgent_error": 0.45406427221172024,
+          "urgent_wrong": 1201,
+          "wrong": 5328
+        }
+      },
+      "adaptive225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.759448765179425,
+          "full48": 7329,
+          "length48": 108172,
+          "onsets": 7329,
+          "per_1000": 11.771754214638158,
+          "recovered12": 3248,
+          "recovered48": 7289,
+          "recovery12": 0.44317096466093603,
+          "recovery48": 0.9945422294992495,
+          "severe": 108447,
+          "steps": 622592
+        },
+        "versions": {
+          "added_hold": 168882,
+          "coincide": 59731,
+          "collapsed": 1671,
+          "end_hidden": 1,
+          "error": 0.29859249329758714,
+          "guarded": 64129,
+          "held": 566221,
+          "hidden_right": 122366,
+          "hidden_wrong": 46516,
+          "paths": 64,
+          "per_1000": 45.79564144736842,
+          "refreshed": 21024,
+          "restored": 11936,
+          "slots": 4306,
+          "steps": 77824,
+          "taken_over": 26020,
+          "unchanged": 675822,
+          "urgent": 2265,
+          "urgent_error": 0.4119205298013245,
+          "urgent_held": 10753,
+          "urgent_wrong": 933,
+          "windows": 3474,
+          "wrong": 3564
+        }
+      },
+      "allhigh225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.663411988066178,
+          "full48": 7374,
+          "length48": 108128,
+          "onsets": 7374,
+          "per_1000": 11.844032689144736,
+          "recovered12": 3330,
+          "recovered48": 7329,
+          "recovery12": 0.451586655817738,
+          "recovery48": 0.9938974776240846,
+          "severe": 108503,
+          "steps": 622592
+        }
+      },
+      "local": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.905915492957746,
+          "full48": 7100,
+          "length48": 105832,
+          "onsets": 7100,
+          "per_1000": 11.40393708881579,
+          "recovered12": 3052,
+          "recovered48": 7044,
+          "recovery12": 0.4298591549295775,
+          "recovery48": 0.992112676056338,
+          "severe": 106634,
+          "steps": 622592
+        }
+      },
+      "native225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.805578231292516,
+          "full48": 7350,
+          "length48": 108821,
+          "onsets": 7350,
+          "per_1000": 11.805484169407896,
+          "recovered12": 3266,
+          "recovered48": 7301,
+          "recovery12": 0.4443537414965986,
+          "recovery48": 0.9933333333333333,
+          "severe": 109254,
+          "steps": 622592
+        }
+      },
+      "no192_225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.887118736383442,
+          "full48": 7344,
+          "length48": 109331,
+          "onsets": 7344,
+          "per_1000": 11.795847039473685,
+          "recovered12": 3207,
+          "recovered48": 7302,
+          "recovery12": 0.4366830065359477,
+          "recovery48": 0.994281045751634,
+          "severe": 109642,
+          "steps": 622592
+        }
+      },
+      "nohold225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.665347345434693,
+          "full48": 7327,
+          "length48": 107453,
+          "onsets": 7327,
+          "per_1000": 11.768541837993421,
+          "recovered12": 3257,
+          "recovered48": 7293,
+          "recovery12": 0.44452026750375323,
+          "recovery48": 0.9953596287703016,
+          "severe": 107842,
+          "steps": 622592
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": 0.322863273334128,
+          "paths": 64,
+          "per_1000": 69.60577713815789,
+          "refreshed": 17528,
+          "restored": 16778,
+          "steps": 77824,
+          "taken_over": 20048,
+          "unchanged": 500353,
+          "urgent": 2519,
+          "urgent_error": 0.462882096069869,
+          "urgent_wrong": 1166,
+          "wrong": 5417
+        }
+      },
+      "norisk225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.739515250544663,
+          "full48": 7344,
+          "length48": 108247,
+          "onsets": 7344,
+          "per_1000": 11.795847039473685,
+          "recovered12": 3292,
+          "recovered48": 7305,
+          "recovery12": 0.4482570806100218,
+          "recovery48": 0.9946895424836601,
+          "severe": 108597,
+          "steps": 622592
+        }
+      },
+      "plain": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 18.310534960112623,
+          "full48": 8524,
+          "length48": 156079,
+          "onsets": 8524,
+          "per_1000": 13.691149259868421,
+          "recovered12": 3345,
+          "recovered48": 8107,
+          "recovery12": 0.3924213984045049,
+          "recovery48": 0.9510793054903801,
+          "severe": 164753,
+          "steps": 622592
+        }
+      },
+      "quieted225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.79124167006664,
+          "full48": 7353,
+          "length48": 108760,
+          "onsets": 7353,
+          "per_1000": 11.810302734375,
+          "recovered12": 3233,
+          "recovered48": 7313,
+          "recovery12": 0.43968448252413983,
+          "recovery48": 0.9945600435196519,
+          "severe": 109074,
+          "steps": 622592
+        }
+      },
+      "release225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.80784789644013,
+          "full48": 7416,
+          "length48": 109815,
+          "onsets": 7416,
+          "per_1000": 11.91149259868421,
+          "recovered12": 3252,
+          "recovered48": 7375,
+          "recovery12": 0.43851132686084143,
+          "recovery48": 0.9944714131607335,
+          "severe": 110160,
+          "steps": 622592
+        }
+      },
+      "sham225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.801004479435319,
+          "full48": 7367,
+          "length48": 109039,
+          "onsets": 7367,
+          "per_1000": 11.832789370888158,
+          "recovered12": 3302,
+          "recovered48": 7334,
+          "recovery12": 0.4482150128953441,
+          "recovery48": 0.9955205646803312,
+          "severe": 109320,
+          "steps": 622592
+        }
+      },
+      "timer": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 14.526248399487836,
+          "full48": 7029,
+          "length48": 102105,
+          "onsets": 7029,
+          "per_1000": 11.289897717927632,
+          "recovered12": 3095,
+          "recovered48": 7001,
+          "recovery12": 0.4403186797552995,
+          "recovery48": 0.9960165030587566,
+          "severe": 102407,
+          "steps": 622592
+        }
+      }
+    },
+    "single12": {
+      "adaptive224": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.346905537459284,
+          "full48": 614,
+          "length48": 5125,
+          "onsets": 614,
+          "per_1000": 5.958850931677019,
+          "recovered12": 513,
+          "recovered48": 614,
+          "recovery12": 0.8355048859934854,
+          "recovery48": 1.0,
+          "severe": 5125,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": null,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 0,
+          "restored": 0,
+          "steps": 12880,
+          "taken_over": 0,
+          "unchanged": 0,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_wrong": 0,
+          "wrong": 0
+        }
+      },
+      "adaptive225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.123376623376624,
+          "full48": 616,
+          "length48": 5004,
+          "onsets": 616,
+          "per_1000": 5.978260869565218,
+          "recovered12": 519,
+          "recovered48": 616,
+          "recovery12": 0.8425324675324676,
+          "recovery48": 1.0,
+          "severe": 5004,
+          "steps": 103040
+        },
+        "versions": {
+          "added_hold": 305,
+          "coincide": 0,
+          "collapsed": 0,
+          "end_hidden": 0,
+          "error": 0.0,
+          "guarded": 76,
+          "held": 305,
+          "hidden_right": 305,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 10,
+          "restored": 18,
+          "slots": 0,
+          "steps": 12880,
+          "taken_over": 4,
+          "unchanged": 273,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_held": 7,
+          "urgent_wrong": 0,
+          "windows": 0,
+          "wrong": 0
+        }
+      },
+      "nohold225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.346905537459284,
+          "full48": 614,
+          "length48": 5125,
+          "onsets": 614,
+          "per_1000": 5.958850931677019,
+          "recovered12": 513,
+          "recovered48": 614,
+          "recovery12": 0.8355048859934854,
+          "recovery48": 1.0,
+          "severe": 5125,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": null,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 0,
+          "restored": 0,
+          "steps": 12880,
+          "taken_over": 0,
+          "unchanged": 0,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_wrong": 0,
+          "wrong": 0
+        }
+      },
+      "timer": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.097560975609756,
+          "full48": 615,
+          "length48": 4980,
+          "onsets": 615,
+          "per_1000": 5.968555900621118,
+          "recovered12": 522,
+          "recovered48": 615,
+          "recovery12": 0.848780487804878,
+          "recovery48": 1.0,
+          "severe": 4980,
+          "steps": 103040
+        }
+      }
+    },
+    "stable": {
+      "adaptive224": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 7.747457627118644,
+          "full48": 590,
+          "length48": 4571,
+          "onsets": 590,
+          "per_1000": 5.725931677018633,
+          "recovered12": 524,
+          "recovered48": 590,
+          "recovery12": 0.888135593220339,
+          "recovery48": 1.0,
+          "severe": 4571,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": null,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 0,
+          "restored": 0,
+          "steps": 12880,
+          "taken_over": 0,
+          "unchanged": 0,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_wrong": 0,
+          "wrong": 0
+        }
+      },
+      "adaptive225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 7.747457627118644,
+          "full48": 590,
+          "length48": 4571,
+          "onsets": 590,
+          "per_1000": 5.725931677018633,
+          "recovered12": 524,
+          "recovered48": 590,
+          "recovery12": 0.888135593220339,
+          "recovery48": 1.0,
+          "severe": 4571,
+          "steps": 103040
+        },
+        "versions": {
+          "added_hold": 0,
+          "coincide": 0,
+          "collapsed": 0,
+          "end_hidden": 0,
+          "error": null,
+          "guarded": 0,
+          "held": 0,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 0,
+          "restored": 0,
+          "slots": 0,
+          "steps": 12880,
+          "taken_over": 0,
+          "unchanged": 0,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_held": 0,
+          "urgent_wrong": 0,
+          "windows": 0,
+          "wrong": 0
+        }
+      },
+      "nohold225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 7.747457627118644,
+          "full48": 590,
+          "length48": 4571,
+          "onsets": 590,
+          "per_1000": 5.725931677018633,
+          "recovered12": 524,
+          "recovered48": 590,
+          "recovery12": 0.888135593220339,
+          "recovery48": 1.0,
+          "severe": 4571,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": null,
+          "paths": 5,
+          "per_1000": 0.0,
+          "refreshed": 0,
+          "restored": 0,
+          "steps": 12880,
+          "taken_over": 0,
+          "unchanged": 0,
+          "urgent": 0,
+          "urgent_error": null,
+          "urgent_wrong": 0,
+          "wrong": 0
+        }
+      },
+      "timer": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 7.747457627118644,
+          "full48": 590,
+          "length48": 4571,
+          "onsets": 590,
+          "per_1000": 5.725931677018633,
+          "recovered12": 524,
+          "recovered48": 590,
+          "recovery12": 0.888135593220339,
+          "recovery48": 1.0,
+          "severe": 4571,
+          "steps": 103040
+        }
+      }
+    },
+    "wide48": {
+      "adaptive224": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.81592039800995,
+          "full48": 603,
+          "length48": 5316,
+          "onsets": 603,
+          "per_1000": 5.8520962732919255,
+          "recovered12": 496,
+          "recovered48": 603,
+          "recovery12": 0.8225538971807629,
+          "recovery48": 1.0,
+          "severe": 5316,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": 0.4148936170212766,
+          "paths": 5,
+          "per_1000": 3.027950310559006,
+          "refreshed": 23,
+          "restored": 94,
+          "steps": 12880,
+          "taken_over": 37,
+          "unchanged": 468,
+          "urgent": 18,
+          "urgent_error": 0.6111111111111112,
+          "urgent_wrong": 11,
+          "wrong": 39
+        }
+      },
+      "adaptive225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.798013245033113,
+          "full48": 604,
+          "length48": 5314,
+          "onsets": 604,
+          "per_1000": 5.861801242236025,
+          "recovered12": 492,
+          "recovered48": 604,
+          "recovery12": 0.8145695364238411,
+          "recovery48": 1.0,
+          "severe": 5314,
+          "steps": 103040
+        },
+        "versions": {
+          "added_hold": 2925,
+          "coincide": 163,
+          "collapsed": 18,
+          "end_hidden": 0,
+          "error": 0.21678321678321677,
+          "guarded": 664,
+          "held": 3549,
+          "hidden_right": 2313,
+          "hidden_wrong": 612,
+          "paths": 5,
+          "per_1000": 2.406832298136646,
+          "refreshed": 136,
+          "restored": 143,
+          "slots": 19,
+          "steps": 12880,
+          "taken_over": 117,
+          "unchanged": 3163,
+          "urgent": 19,
+          "urgent_error": 0.3157894736842105,
+          "urgent_held": 71,
+          "urgent_wrong": 6,
+          "windows": 19,
+          "wrong": 31
+        }
+      },
+      "nohold225": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 8.749174917491748,
+          "full48": 606,
+          "length48": 5302,
+          "onsets": 606,
+          "per_1000": 5.8812111801242235,
+          "recovered12": 498,
+          "recovered48": 606,
+          "recovery12": 0.8217821782178217,
+          "recovery48": 1.0,
+          "severe": 5302,
+          "steps": 103040
+        },
+        "versions": {
+          "end_hidden": 0,
+          "error": 0.40625,
+          "paths": 5,
+          "per_1000": 3.027950310559006,
+          "refreshed": 23,
+          "restored": 96,
+          "steps": 12880,
+          "taken_over": 37,
+          "unchanged": 473,
+          "urgent": 20,
+          "urgent_error": 0.55,
+          "urgent_wrong": 11,
+          "wrong": 39
+        }
+      },
+      "timer": {
+        "episodes": {
+          "censored": 0,
+          "duration48": 9.031456953642385,
+          "full48": 604,
+          "length48": 5455,
+          "onsets": 604,
+          "per_1000": 5.861801242236025,
+          "recovered12": 483,
+          "recovered48": 604,
+          "recovery12": 0.7996688741721855,
+          "recovery48": 1.0,
+          "severe": 5455,
+          "steps": 103040
+        }
+      }
+    }
+  },
+  "lock": "7591223e8576e3fe78e7543bb9674dc1f373850f1d5cbee8d4ccca40c6850487",
+  "replayed_with_common_prefix": 12460544,
+  "routes": {
+    "attributed": 211120,
+    "direct": 201894,
+    "disagreement": 44247,
+    "familiar": 12433741,
+    "normal": 1561613,
+    "residual": 2237353
+  },
+  "trajectories": 7376
+}

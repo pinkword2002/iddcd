@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>IDDCD 3.0 Alpha 223 · 五项权限回放</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f5f7f8,#121719);--panel:light-dark(#fff,#1b2225);--ink:light-dark(#162a32,#eef5f6);--sub:light-dark(#465c68,#b4c6d0);--line:light-dark(#d5e0e2,#3c4a50);--a:light-dark(#05675c,#73e3c8);--b:light-dark(#6b4799,#d0b1ff);--flag:light-dark(#9f4211,#ffbe89);--pale:color-mix(in srgb,var(--a) 9%,var(--panel))}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 36px,1030px);margin:auto;padding:30px 0 40px}
+h1,h2,p{margin:0}h1{font-size:clamp(23px,4vw,34px);line-height:1.3;margin:6px 0 9px;letter-spacing:.015em}h2{font-size:17px;font-weight:650}
+header{margin-bottom:21px}.tag{letter-spacing:.13em;text-transform:uppercase;font-size:12px;color:var(--a);font-weight:750}
+section,article{background:var(--panel);padding:18px 20px;border:1px solid var(--line);border-radius:15px}
+small,.sub{font-size:13px;color:var(--sub)}.line{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.end{justify-content:space-between}
+.step{font-size:24px;color:var(--a);font-weight:680}
+button,select{font:inherit;font-size:14px;border-radius:8px;padding:7px 12px;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+button:hover,button[aria-pressed=true]{background:var(--pale);color:var(--a);border-color:var(--a)}
+button:disabled{opacity:.5;cursor:default}input{width:100%;accent-color:var(--a);margin:0;cursor:pointer;display:block}
+.space{margin-top:15px}.layout{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);align-items:start;gap:14px;margin:14px 0}.right{display:grid;gap:14px}
+.note{border-radius:8px;background:var(--pale);color:var(--ink);padding:11px 13px;margin-top:12px;font-size:14px}
+#screen{width:100%;height:60px;display:block;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:7px 2px;text-align:center}
+th{font-size:13px;color:var(--sub);font-weight:500}td:first-child,th:first-child{text-align:left}
+td{border-top:1px solid var(--line)}.yes{color:var(--a);font-weight:700}.no{color:var(--sub)}.lead{background:var(--pale)}.dir{color:var(--b)}.warn{color:var(--flag)}
+.foot{margin:8px 0 0}.foot:last-of-type{margin-bottom:0}.need{display:grid;grid-template-columns:65px 1fr 53px;align-items:center;gap:10px;margin:9px 0;font-size:14px}.num{text-align:right}.track{display:block;background:var(--paper);height:9px;border-radius:3px;position:relative}.track i{display:block;background:var(--a);height:100%;border-radius:3px}.track b{position:absolute;top:-3px;background:var(--ink);height:15px;width:2px}
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px;gap:12px;margin-top:10px}.roles span{color:var(--sub);font-size:13px;display:block}
+details{margin-top:12px}summary{cursor:pointer;font-size:14px;color:var(--a)}
+@media (max-width:760px){.layout{grid-template-columns:minmax(0,1fr)}main{width:calc(100% - 24px);padding-top:19px}section,article{padding:13px 14px}.line{gap:6px}button{padding:6px 9px}}
+@media (max-width:390px){td,th{font-size:12px;padding:7px 1px}.need{gap:6px}.roles{gap:8px;font-size:13px}}
+@media (pointer:coarse){button,input{min-height:44px}}
+</style>
+<main>
+<header>
+<div class="tag">IDDCD 3.0　/　ALPHA 223</div>
+<h1>一条经验，何时能改变行动？</h1>
+<p class="sub">模拟世界 32210000　·　成对变化　·　2,240 步　·　前 1,024 步有示范</p>
+</header>
+<section>
+<div class="line end"><div class="line"><span class="step" id="at"></span><span id="phase" class="sub"></span></div>
+<div class="line"><button id="prev" type="button">上一步</button><button id="next" type="button">下一步</button></div></div>
+<svg id="screen" role="img" aria-label="全程最大需要缺口，虚线表示严重阈值"></svg>
+<input id="step" aria-label="回放决策步数" type="range" min="1" max="2240" value="1162">
+<div class="line end sub"><span>1</span><span>最大缺口　·　虚线为 75% 严重阈值</span><span>2,240</span></div>
+<div class="line space" id="jump"><button data-step="1025">撤源后首步</button><button data-step="1162">首次准许投票</button><button data-step="1165">首次行动分叉</button><button data-step="1173">本窗结算</button></div>
+</section>
+<div class="layout">
+<article>
+<div class="line end"><h2>心理结构的五项权限</h2><span class="sub" id="live"></span></div>
+<div class="note" id="window" aria-live="polite"></div>
+<table class="space" aria-label="当步心理结构权限">
+<thead><tr><th>来源与编号</th><th>存在</th><th>激活</th><th>提案</th><th>决策</th><th>发展</th></tr></thead><tbody id="focus"></tbody>
+</table>
+<p class="sub foot">✓ 当步有效　·　— 当步无此权</p>
+<p class="foot" id="grant"></p>
+<p class="foot" id="credit"></p>
+<details><summary id="more"></summary><table aria-label="其他结构"><thead><tr><th>来源与编号</th><th>存在</th><th>激活</th><th>提案</th><th>决策</th><th>发展</th></tr></thead><tbody id="rest"></tbody></table></details>
+<p class="sub space">决策权允许参与投票。发展权允许产生新结构。新结构要用自己的回执重新取得信用。</p>
+</article>
+<div class="right">
+<article>
+<h2>行为与需要缺口</h2>
+<p id="cmd" class="space"></p>
+<div id="gaps" class="space"></div>
+<p class="sub">刻线为行动前读数，横条和数字为结算后读数。</p>
+<p id="compare" class="note"></p>
+</article>
+<article>
+<h2>意识通路与六元情境</h2>
+<div id="route" class="dir foot"></div>
+<div id="roles" class="roles"></div>
+<p class="sub space">A 与 B 的读数表示本次对第二个按键的估计和可归属的他者报告。缺少证据时保留未知。</p>
+</article>
+</div>
+</div>
+<p class="sub">本页回放固定样本。数字仅说明这一段经历。可用源码包中的 example223.py 重现，跨世界效果见简短研究记录。</p>
+</main>
+<script id="records" type="application/json">{{TRACES}}</script>
+<script>
+(()=>{
+const el=id=>document.getElementById(id)
+const {first,data,nodes,result}=JSON.parse(el("records").textContent)
+const names=["生理","安全","认可","尊重","满足他人"]
+const acts=["等待","移动 1","移动 2","移动 3","按键 1","按键 2","付费测量"]
+const origin={external:"示范",differentiated:"分化",generated:"自生",fused:"融合",imported:"导入"}
+const routes={normal:"潜意识 → 前意识 → 可察觉意识",familiar:"潜意识 → 前意识",direct:"潜意识 → 可察觉意识"}
+const role=["A 可察觉","A 不可察觉","有意识环境","无意识环境","B 可察觉","B 不可察觉"]
+const percent=x=>(100*x).toFixed(1)+"%"
+const signed=x=>(x>0?"+":"")+x.toFixed(3)
+const step=el("step")
+const plot=el("screen")
+function draw(){
+ const w=Math.max(1,plot.clientWidth),h=60
+ const x=i=>8+(w-16)*i/(data.length-1),y=v=>h-4-(h-8)*v
+ const points=data.map((r,i)=>x(i).toFixed(2)+","+y(Math.max(...r[7])).toFixed(2)).join(" ")
+ const place=x(+step.value-1)
+ plot.innerHTML='<polyline fill="none" stroke="var(--a)" stroke-opacity=".8" stroke-width="1.35" points="'+points+'"/>'+
+ '<path d="M8 '+y(.75)+' H'+(w-8)+'" stroke="var(--flag)" stroke-dasharray="5 4"/>'+
+ '<path d="M'+place+' 1 V59" stroke="var(--ink)" stroke-width="1.5"/>'+
+ '<circle cx="'+place+'" cy="'+y(Math.max(...data[+step.value-1][7]))+'" r="4" fill="var(--ink)"/>'
+}
+function table(arr,em){
+ return arr.map(([id,m])=>'<tr class="'+(em?"lead":"")+'"><td>'+(nodes[id][0]?"外源":"亲验")+' '+id+'</td>'+
+ [1,2,4,8,16].map(b=>m&b?'<td class="yes" aria-label="有">✓</td>':'<td class="no" aria-label="无">—</td>').join("")+"</tr>").join("")
+}
+function show(value){
+ step.value=String(value)
+ const t=+step.value,r=data[t-1],prev=t>1?data[t-2][7]:first
+ const [cmd,cost,site,path,guard,win,hidden,gaps,six,credit,pair,rights,ids,ps,z]=r
+ el("at").textContent="第 "+t.toLocaleString("en-US")+" 步"
+ el("phase").textContent=t<=result.cut?"示范期":"已撤源"
+ el("prev").disabled=t===1
+ el("next").disabled=t===data.length
+ for(const b of document.querySelectorAll("[data-step]"))b.setAttribute("aria-pressed",String(t===+b.dataset.step))
+ el("live").textContent="在册 "+rights.length+" 个"
+ el("window").textContent=(win?"授权窗口 "+win+"–"+(win+11)+"　·　第 "+(t-win+1)+" 步":t<=result.cut?"示范期只学习，暂不投票":"当前没有外源授权窗口")+(guard&&t>result.cut?"　·　紧迫保护生效":"")
+ const top=ids.length?ids:rights.slice(0,4).map(a=>a[0])
+ const highlighted=top.map(id=>rights.find(a=>a[0]===id)).filter(Boolean)
+ const rest=rights.filter(a=>!top.includes(a[0]))
+ el("focus").innerHTML=highlighted.length?table(highlighted,!!ids.length):'<tr><td colspan="6">暂无相应结构</td></tr>'
+ el("more").textContent="其余 "+rest.length+" 个结构"
+ el("more").parentElement.hidden=!rest.length
+ el("rest").innerHTML=table(rest,false)
+ el("grant").textContent=ids.map((id,i)=>{
+ const [source,type,hold,parents]=nodes[id]
+ return id+" 号 · "+origin[type]+(parents.length?"自 "+parents.join("、")+" 号":"")+" · "+(hold?"暂缓引用":"沿用记录")+" · 授权概率 "+percent(ps[i])+"，"+(z[i]?"抽中":"未抽中")
+ }).join("。")+(ids.length?"。":"")
+ el("credit").textContent=credit?"本窗信用估计　"+credit.map((c,i)=>ids[i]+" 号 "+signed(c)).join("，")+(pair!==null?"，交互 "+signed(pair):"")+"。单次分数含有随机波动。":""
+ el("cmd").textContent="站点 "+site+"　·　"+acts[cmd]+"　·　暂停引用 "+hidden.length+" 条"
+ el("compare").textContent=t===result.first_change.step?"首次行动分叉。保留授权时选择"+acts[cmd]+"，禁用外源投票时选择"+acts[result.first_change.off]+"。":(hidden.length?"暂停引用的站点为 "+hidden.join("、")+"。原始记录仍然保留。":"本步没有因竞争结构暂缓引用旧记录。")
+ el("gaps").innerHTML=names.map((n,i)=>'<div class="need"><span>'+n+'</span><span class="track"><i style="width:'+percent(gaps[i])+';background:var(--'+(gaps[i]>=.75?"flag":"a")+')"></i><b style="left:calc('+percent(prev[i])+' - 1px)"></b></span><span class="num">'+percent(gaps[i])+'</span></div>').join("")
+ el("route").textContent=routes[path]+" → 行为"
+ el("roles").innerHTML=role.map((n,j)=>'<div><span>'+n+'</span>'+(six[j]==null?"未知":typeof six[j]==="boolean"?six[j]?"是":(j===2&&!six[3]?"未在场，仍有影响":"否"):percent(six[j]))+'</div>').join("")
+ draw()
+}
+el("prev").onclick=()=>show(+step.value-1)
+el("next").onclick=()=>show(+step.value+1)
+step.oninput=()=>show(+step.value)
+for(const b of document.querySelectorAll("[data-step]"))b.onclick=()=>show(+b.dataset.step)
+window.addEventListener("resize",draw)
+show(result.example.start)
+})()
+</script>
+</html>

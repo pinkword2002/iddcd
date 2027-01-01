@@ -1,0 +1,106 @@
+{
+  "build": "c9d2f0c8289592ebb7cd4c61d9e853793d1f57b87008d73f36a4e10fedcd30b8",
+  "draws": [
+    32319090,
+    50000
+  ],
+  "files": {
+    "audit217.py": "311b7595e71b32459eb4e8b610b43a9d7f2ec0d33e7519bb846fe0a8dfd886d4",
+    "audit218.py": "0fd8e477a2000cafe2d695b4a9d26dc0931e928ba6a6cf148d6ac779e2bc47f8",
+    "audit220.py": "82fefffae4636ca2e66b728fa6ff8abc674d0b4282d6f41e580b3cc209c35012",
+    "bench222.py": "a7e53adf126c735d26284cffcf94f748aebe0105197f16618c5b078a688c1ef5",
+    "bench223.py": "9a649ae9aadde57fe538a025cb24b3d0bcdc9523788b6bef44d86be6d808346c",
+    "calibrate221.py": "da72a8ff6d004d96ae3e1c54d1a82a8af0c6d6ace1eb4f0950029718a1813909",
+    "check218.py": "0311c6ecb271e5b1ba0e6e65f2121fa621f34082eaadf06f98c67e42fa6808bf",
+    "kernel223.py": "0c588fbe8821b9a1ca91ebeb3c75db57df5905d732e9cd795501b6e18ca7bdee",
+    "mind223.py": "d9311f646601ea2b73af646073d9ecfe26af704e66ca3f2cdd02173c67e95715",
+    "physical221.py": "09440f5be9fad7b75c09e3d5a3ca680369c56897d29bebf8ba3fb17a386b29e2",
+    "plan223.md": "1981cc9a05ea4c0957324e5907dba859c6ea2048f50b4c45d5a4278b702f70f2",
+    "policy223.md": "2e681ccf3cd8f84b38ea47124532892b7d60c49bcf5cf31666fd211b0a626916",
+    "rights223.py": "f64f761312b3fc2c305b61a85f70afab96c623464e0234c4067353858144e2b1",
+    "rival223.py": "2474869ce549a615ab9c730d93cd365d143f89ee544e1fd1d7edfcda30c91fee",
+    "run223.py": "7f72507e2cbdcd7d3e08b067fbf4ea8bc7fc8364e225fb624bb7eacd502ceabb",
+    "signals221.py": "fee5c411e6ada1a62afb4662609baa1b2650571f8919cd6d63d00b7b4c48a71c",
+    "stats220.py": "4c5c0477c200dca8f167cd868227d5dcec341d225777c62b055114a03357a59d"
+  },
+  "previous": "4357015094159a43daa89bf3b5d8e0c3f845203ff90fe1b6ad107d2662529e06",
+  "protocol": {
+    "guard": [
+      32320000,
+      24,
+      3600,
+      [
+        "single12",
+        "wide48",
+        "stable"
+      ],
+      [
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival223"
+      ]
+    ],
+    "long": [
+      32325000,
+      12,
+      10000,
+      [
+        "renewal"
+      ],
+      [
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival223"
+      ]
+    ],
+    "relation": [
+      32310000,
+      40,
+      2240,
+      [
+        "pair",
+        "cycle",
+        "split",
+        "relay"
+      ],
+      [
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival223",
+        "rival222",
+        "native223",
+        "sham223",
+        "child223",
+        "nogrowth223",
+        "nodevvalue223",
+        "noeffect223",
+        "nointeraction223",
+        "duplicates223",
+        "open223",
+        "unshielded223",
+        "flat223"
+      ]
+    ],
+    "transfer": [
+      32330000,
+      40,
+      2240,
+      [
+        "cycle",
+        "relay"
+      ],
+      [
+        "filtered",
+        "legacy",
+        "sample",
+        "tight",
+        "placebo",
+        "blank"
+      ]
+    ]
+  },
+  "window": 12
+}

@@ -1,0 +1,13 @@
+{
+  "archive": "8cc2b5a74ba70cd32d2f063b23cc2afee3da9e8263e60a91be0e6df0edcf8267",
+  "checker": "0da54aea0d44e745291c730f5118ec5b833335279deab772b1d3250c95beebe4",
+  "completed": 61005,
+  "intervals": 2,
+  "lock": "766821828f065443600c7660a775bbfc5d5af72caec8a31ddbc15d50001fb366",
+  "paths": 1152,
+  "physics": "72f665b27b024afd8cb68d526775b440e025bf908627273e9898533528ce1af9",
+  "steps": 2580480,
+  "summary": "db870e72c0f85dbc8526008a8508639f044caf4d90de413fdcc7a2180d358f6d",
+  "windows": 61014,
+  "worlds": 96
+}

@@ -1,0 +1,60 @@
+flowchart TB
+    env["客观环境、身体与他者"] --> cue["刺激与行动回执"]
+    teacher["外部竞争模型的有限示范"]
+    subgraph box["IDDCD 3.0 Alpha 224 · 广义意识容器"]
+        direction TB
+        subgraph U["潜意识"]
+            direction TB
+            motive["需要层次与自主动力<br/>生理、安全、认可、尊重、满足他人"]
+            mem["亲验记录与隐式世界模型<br/>来源、有效期与情境例外"]
+            net["E 存在权 · 动态心理结构网络<br/>生成、竞争、重构与淘汰"]
+            develop["G 发展权 · 分化与融合<br/>后代出生前预测、后续检验与暂停"]
+            motive <--> mem
+            mem <--> net
+            net <--> develop
+        end
+        subgraph P["前意识"]
+            direction TB
+            trans["双向编译与来源追踪"]
+            activation["A 激活权 · 注意与资源分配"]
+            proposal["P 提案权 · 亲验与风险筛查<br/>常规候选与互补候选"]
+            trans <--> activation
+            activation --> proposal
+        end
+        subgraph C["可察觉意识"]
+            direction TB
+            insight["六元情境分析与显式世界模型<br/>自我、他者、客观与主观视角"]
+            judge["确信、怀疑与主动核验<br/>分别评价预测、行动、协同和发展"]
+            mandate["D 决策权 · 限时投票与紧迫需要保护"]
+            action["自主目标、规划与行为选择"]
+            aspiration["自我实现与自我超越<br/>沿用原义，单独检验"]
+            insight <--> judge
+            judge --> mandate
+            mandate -->|"仅调整当下的规划视图"| action
+            action -.-> aspiration
+        end
+        service["三层共享的记忆与世界模型计算<br/>可替换语言模型接口，本轮未调用"]
+        net <--> trans
+        trans <--> insight
+        proposal --> mandate
+        motive --> action
+        judge -->|"12 步与 48 步反馈"| proposal
+        judge -->|"后代的实际表现"| develop
+        mem <--> service
+        trans <--> service
+        insight <--> service
+    end
+    cue --> trans
+    cue --> insight
+    teacher -.->|"提取规则后撤去示范与原标签"| net
+    action --> execute["行为执行"]
+    execute --> env
+    execute -->|"实际结果"| cue
+    style box fill:#101316,stroke:#9aa7b6,color:#f8fafc
+    style U fill:#11291e,stroke:#34d399,color:#f8fafc
+    style P fill:#302511,stroke:#fbbf24,color:#f8fafc
+    style C fill:#251835,stroke:#c084fc,color:#f8fafc
+    classDef item fill:#171a1d,stroke:#475569,color:#f8fafc
+    classDef rights fill:#102e44,stroke:#38bdf8,color:#f0f9ff
+    class env,cue,teacher,motive,mem,trans,insight,judge,action,aspiration,service,execute item
+    class net,develop,activation,proposal,mandate rights

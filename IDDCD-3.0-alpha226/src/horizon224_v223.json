@@ -1,0 +1,481 @@
+{
+  "archive": "1f2802ad8c3b81905946ec8afa2623302604cfe97430461d3614da371ac84252",
+  "ballot_slots": 6085,
+  "branch_steps": 195840,
+  "contrasts": {
+    "arm_pairs": 1186,
+    "later_diverge": 55,
+    "same_short": 736
+  },
+  "factual_steps": 215040,
+  "first": 192,
+  "first_action_changes": {
+    "12": 78,
+    "192": 84,
+    "48": 80
+  },
+  "first_marginal": {
+    "12-192": [
+      {
+        "counts": {
+          "delayed": 10,
+          "null": 120,
+          "reversed": 30,
+          "same": 52,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.07068138472462426,
+            "origin": [
+              62400002,
+              "pair",
+              1543,
+              36
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.028993475623465187,
+            "origin": [
+              62400001,
+              "pair",
+              1030,
+              28
+            ],
+            "short": -0.010057473129911482
+          }
+        },
+        "left": 12,
+        "n": 212,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 34,
+          "null": 125,
+          "reversed": 17,
+          "same": 32,
+          "vanished": 4
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.007835165901113883,
+            "origin": [
+              62400001,
+              "pair",
+              1539,
+              43
+            ],
+            "short": 0.004615967183708408
+          },
+          "reversed": {
+            "long": 0.028993475623465187,
+            "origin": [
+              62400001,
+              "pair",
+              1030,
+              28
+            ],
+            "short": -0.010057473129911482
+          }
+        },
+        "left": 12,
+        "n": 212,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ],
+    "12-48": [
+      {
+        "counts": {
+          "delayed": 5,
+          "null": 125,
+          "reversed": 42,
+          "same": 40,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.04750877855330626,
+            "origin": [
+              62400002,
+              "pair",
+              1543,
+              36
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.04809101950796091,
+            "origin": [
+              62400001,
+              "pair",
+              1539,
+              43
+            ],
+            "short": 0.004615967183708408
+          }
+        },
+        "left": 12,
+        "n": 212,
+        "right": 48,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 28,
+          "null": 131,
+          "reversed": 17,
+          "same": 31,
+          "vanished": 5
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.04809101950796091,
+            "origin": [
+              62400001,
+              "pair",
+              1539,
+              43
+            ],
+            "short": 0.004615967183708408
+          },
+          "reversed": {
+            "long": 0.2092447643750206,
+            "origin": [
+              62400003,
+              "pair",
+              1546,
+              18
+            ],
+            "short": -0.005237558921712349
+          }
+        },
+        "left": 12,
+        "n": 212,
+        "right": 48,
+        "tolerance": 0.005
+      }
+    ],
+    "48-192": [
+      {
+        "counts": {
+          "delayed": 5,
+          "null": 120,
+          "reversed": 26,
+          "same": 61,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.0019224467227144382,
+            "origin": [
+              62400004,
+              "pair",
+              1025,
+              1
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": 0.028993475623465187,
+            "origin": [
+              62400001,
+              "pair",
+              1030,
+              28
+            ],
+            "short": -0.006100263452873067
+          }
+        },
+        "left": 48,
+        "n": 212,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 12,
+          "null": 124,
+          "reversed": 20,
+          "same": 51,
+          "vanished": 5
+        },
+        "examples": {
+          "delayed": {
+            "long": -0.05573495354391539,
+            "origin": [
+              62400005,
+              "pair",
+              1077,
+              8
+            ],
+            "short": -0.0007042902280038899
+          },
+          "reversed": {
+            "long": 0.028993475623465187,
+            "origin": [
+              62400001,
+              "pair",
+              1030,
+              28
+            ],
+            "short": -0.006100263452873067
+          }
+        },
+        "left": 48,
+        "n": 212,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ]
+  },
+  "lock": "1db1ca656390f04c88bd052bd5e466630c73a8217e915d59a55e0d134b838ebd",
+  "openings": 341,
+  "pair": 169,
+  "pair_interaction": {
+    "12-192": [
+      {
+        "counts": {
+          "delayed": 16,
+          "null": 102,
+          "reversed": 23,
+          "same": 28,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.027700444414198278,
+            "origin": [
+              62400000,
+              "relay",
+              1586,
+              42,
+              40
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.04187872626421729,
+            "origin": [
+              62400000,
+              "relay",
+              1123,
+              22,
+              40
+            ],
+            "short": 0.06048073121686909
+          }
+        },
+        "left": 12,
+        "n": 169,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 31,
+          "null": 107,
+          "reversed": 12,
+          "same": 17,
+          "vanished": 2
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.027700444414198278,
+            "origin": [
+              62400000,
+              "relay",
+              1586,
+              42,
+              40
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.04187872626421729,
+            "origin": [
+              62400000,
+              "relay",
+              1123,
+              22,
+              40
+            ],
+            "short": 0.06048073121686909
+          }
+        },
+        "left": 12,
+        "n": 169,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ],
+    "12-48": [
+      {
+        "counts": {
+          "delayed": 3,
+          "null": 115,
+          "reversed": 17,
+          "same": 34,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.0003242765511409229,
+            "origin": [
+              62400006,
+              "pair",
+              1088,
+              8,
+              45
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.006529727492228132,
+            "origin": [
+              62400000,
+              "relay",
+              1123,
+              22,
+              40
+            ],
+            "short": 0.06048073121686909
+          }
+        },
+        "left": 12,
+        "n": 169,
+        "right": 48,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 19,
+          "null": 119,
+          "reversed": 8,
+          "same": 22,
+          "vanished": 1
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.0659703478445024,
+            "origin": [
+              62400001,
+              "pair",
+              1551,
+              43,
+              33
+            ],
+            "short": 0.0005188068152401915
+          },
+          "reversed": {
+            "long": -0.006529727492228132,
+            "origin": [
+              62400000,
+              "relay",
+              1123,
+              22,
+              40
+            ],
+            "short": 0.06048073121686909
+          }
+        },
+        "left": 12,
+        "n": 169,
+        "right": 48,
+        "tolerance": 0.005
+      }
+    ],
+    "48-192": [
+      {
+        "counts": {
+          "delayed": 13,
+          "null": 102,
+          "reversed": 20,
+          "same": 34,
+          "vanished": 0
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.027700444414198278,
+            "origin": [
+              62400000,
+              "relay",
+              1586,
+              42,
+              40
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.006871210212901546,
+            "origin": [
+              62400002,
+              "pair",
+              1028,
+              8,
+              36
+            ],
+            "short": 0.028342304473004287
+          }
+        },
+        "left": 48,
+        "n": 169,
+        "right": 192,
+        "tolerance": 1e-10
+      },
+      {
+        "counts": {
+          "delayed": 13,
+          "null": 107,
+          "reversed": 15,
+          "same": 32,
+          "vanished": 2
+        },
+        "examples": {
+          "delayed": {
+            "long": 0.027700444414198278,
+            "origin": [
+              62400000,
+              "relay",
+              1586,
+              42,
+              40
+            ],
+            "short": 0.0
+          },
+          "reversed": {
+            "long": -0.006871210212901546,
+            "origin": [
+              62400002,
+              "pair",
+              1028,
+              8,
+              36
+            ],
+            "short": 0.028342304473004287
+          }
+        },
+        "left": 48,
+        "n": 169,
+        "right": 192,
+        "tolerance": 0.005
+      }
+    ]
+  },
+  "paths": 1020,
+  "precision": {
+    "12": {
+      "above_tolerance": 0,
+      "ht_rmse": 0.2437665512110248,
+      "max_abs_conditional_error": 1.6653345369377348e-16,
+      "n": 48,
+      "policy_rmse": 0.2437665512110248
+    }
+  },
+  "scenes": 2,
+  "seeds": 48,
+  "version": 223
+}

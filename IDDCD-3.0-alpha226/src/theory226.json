@@ -1,0 +1,329 @@
+{
+  "cdf_at_4": [
+    "1/3",
+    "1"
+  ],
+  "incomplete": {
+    "complete_only": "2/3",
+    "delivery_gain": "-1/2",
+    "gain": [
+      "-1/2",
+      "3/4"
+    ],
+    "minimax_open": "3/5",
+    "regret": "3/10",
+    "valid": [
+      "1/2",
+      "3/4"
+    ]
+  },
+  "interventions": {
+    "opposite": {
+      "both_mean": "3/2",
+      "distinguished_from_same_by": [
+        "3_then_4_if_old",
+        "3_then_4_if_changed",
+        "both"
+      ],
+      "natural_mean": "3/2"
+    },
+    "reactive": {
+      "both_mean": "5/2",
+      "distinguished_from_same_by": [],
+      "natural_mean": "3/2"
+    },
+    "same": {
+      "both_mean": "5/2",
+      "distinguished_from_same_by": [],
+      "natural_mean": "5/2"
+    }
+  },
+  "paths": {
+    "repeat_joint": {
+      "both_returned_8_9": [
+        0,
+        1
+      ],
+      "paths": 64,
+      "remaining": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "width": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "x_valid_9": [
+        0,
+        1
+      ],
+      "y_valid_9": [
+        0,
+        1
+      ]
+    },
+    "repeat_separate": {
+      "both_returned_8_9": [
+        0,
+        1
+      ],
+      "paths": 32768,
+      "remaining": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "width": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "x_valid_9": [
+        0,
+        1
+      ],
+      "y_valid_9": [
+        0,
+        1
+      ]
+    },
+    "single_joint": {
+      "both_returned_8_9": [
+        1
+      ],
+      "paths": 6,
+      "remaining": [
+        4,
+        5,
+        6
+      ],
+      "width": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "x_valid_9": [
+        1
+      ],
+      "y_valid_9": [
+        1
+      ]
+    },
+    "single_separate": {
+      "both_returned_8_9": [
+        0,
+        1
+      ],
+      "paths": 276,
+      "remaining": [
+        4,
+        5,
+        6
+      ],
+      "width": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "x_valid_9": [
+        1
+      ],
+      "y_valid_9": [
+        0,
+        1
+      ]
+    }
+  },
+  "scope": "Exact constructions only. No Alpha 226 performance estimates.",
+  "transfer": {
+    "deadlines": {
+      "local_only": [
+        15,
+        36
+      ],
+      "revised": [
+        15,
+        30
+      ],
+      "teacher": [
+        24,
+        24
+      ]
+    },
+    "decoded": [
+      [
+        24,
+        6
+      ],
+      [
+        25,
+        7
+      ]
+    ],
+    "hold_age24_confirm18": [
+      false,
+      true
+    ],
+    "hold_age26_confirm20": {
+      "after": [
+        false,
+        true
+      ],
+      "before": [
+        false,
+        false
+      ]
+    },
+    "late_revised": [
+      [
+        30,
+        6
+      ],
+      [
+        30,
+        7
+      ]
+    ],
+    "losses": {
+      "local_only": [
+        0
+      ],
+      "revised": [
+        0
+      ],
+      "teacher": [
+        5
+      ]
+    },
+    "probes": [
+      [
+        8,
+        15
+      ],
+      [
+        29,
+        36
+      ]
+    ],
+    "queries": [
+      [
+        [
+          31,
+          null,
+          0
+        ],
+        [
+          23,
+          null,
+          1
+        ],
+        [
+          27,
+          null,
+          0
+        ],
+        [
+          25,
+          null,
+          0
+        ],
+        [
+          24,
+          null,
+          0
+        ],
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          31,
+          null,
+          0
+        ],
+        [
+          23,
+          null,
+          1
+        ],
+        [
+          27,
+          null,
+          0
+        ],
+        [
+          25,
+          null,
+          0
+        ],
+        [
+          24,
+          null,
+          1
+        ],
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ]
+      ]
+    ],
+    "revised_vs_local_late_age32": [
+      -3,
+      2
+    ],
+    "test_ages": [
+      18,
+      26
+    ]
+  }
+}

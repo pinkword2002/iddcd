@@ -1,0 +1,548 @@
+{
+  "archive": "a45e0bdaafeb2b93d3cd4d716b1a269f84d62339f8ade24b85fc31d9e2ff215e",
+  "counts": {
+    "affected_codes": 10,
+    "affected_windows": 8,
+    "branch_steps": 7680,
+    "codes": 756,
+    "different_S": 7,
+    "history_steps": 11208,
+    "same_commands": 20,
+    "same_inception_credits": 20,
+    "same_later_ballots": 20,
+    "same_observations": 20,
+    "swaps": 20,
+    "windows": 253,
+    "worlds": 8
+  },
+  "lock": "2b6e5ff8da286dc575c619e7ea266a3bd3e35b344c9f189c7e8daa01c4adeeb3",
+  "outcomes": [
+    {
+      "at": 1513,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "10",
+      "first_action": 92,
+      "first_plan_mask": 92,
+      "first_severe": 138,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            0.13559147622426038,
+            -0.11893748534467982
+          ],
+          "192": [
+            0.5767091438235308,
+            -0.5058749801367036
+          ],
+          "48": [
+            0.2653676642969511,
+            -0.2327739439245322
+          ]
+        },
+        {
+          "12": [
+            0.10981001546882604,
+            -0.09435576700722577
+          ],
+          "192": [
+            0.5894068599583432,
+            -0.5064559558911839
+          ],
+          "48": [
+            0.21491046585537962,
+            -0.18466477540403664
+          ]
+        }
+      ],
+      "scene": "relay",
+      "seed": 32530035,
+      "severe": [
+        33,
+        23
+      ]
+    },
+    {
+      "at": 1350,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "1",
+      "first_action": 153,
+      "first_plan_mask": 152,
+      "first_severe": 174,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            -0.28617846732622393
+          ],
+          "192": [
+            0.025579934149315982
+          ],
+          "48": [
+            -0.37181760647077217
+          ]
+        },
+        {
+          "12": [
+            -0.3272949796992175
+          ],
+          "192": [
+            0.053495067786104196
+          ],
+          "48": [
+            -0.4252382686183727
+          ]
+        }
+      ],
+      "scene": "relay",
+      "seed": 32530047,
+      "severe": [
+        58,
+        56
+      ]
+    },
+    {
+      "at": 1347,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "1",
+      "first_action": 139,
+      "first_plan_mask": 134,
+      "first_severe": 147,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            -0.2743775789949797
+          ],
+          "192": [
+            0.01734403639659131
+          ],
+          "48": [
+            -0.3796332772779721
+          ]
+        },
+        {
+          "12": [
+            -0.3425553157619987
+          ],
+          "192": [
+            -0.02573931279398167
+          ],
+          "48": [
+            -0.47396510184273327
+          ]
+        }
+      ],
+      "scene": "split",
+      "seed": 32530070,
+      "severe": [
+        23,
+        27
+      ]
+    },
+    {
+      "at": 1584,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "01",
+      "first_action": 43,
+      "first_plan_mask": 37,
+      "first_severe": 83,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            0.0,
+            1.3238075777569431
+          ],
+          "192": [
+            -0.0,
+            -0.050422902638959516
+          ],
+          "48": [
+            0.0,
+            0.8063712599087162
+          ]
+        },
+        {
+          "12": [
+            0.0,
+            0.9669018701205443
+          ],
+          "192": [
+            -0.0,
+            -0.10040181790581296
+          ],
+          "48": [
+            0.0,
+            0.5758377888549886
+          ]
+        }
+      ],
+      "scene": "cycle",
+      "seed": 32530077,
+      "severe": [
+        36,
+        41
+      ]
+    },
+    {
+      "at": 1584,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "11",
+      "first_action": 43,
+      "first_plan_mask": 37,
+      "first_severe": 83,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            0.0,
+            1.3238075777569431
+          ],
+          "192": [
+            -0.0,
+            -0.050422902638959516
+          ],
+          "48": [
+            0.0,
+            0.8063712599087162
+          ]
+        },
+        {
+          "12": [
+            0.0,
+            0.9669018701205443
+          ],
+          "192": [
+            -0.0,
+            -0.10040181790581296
+          ],
+          "48": [
+            0.0,
+            0.5758377888549886
+          ]
+        }
+      ],
+      "scene": "cycle",
+      "seed": 32530077,
+      "severe": [
+        36,
+        41
+      ]
+    },
+    {
+      "at": 1350,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "10",
+      "first_action": 52,
+      "first_plan_mask": 49,
+      "first_severe": null,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            -0.1959109275822071,
+            -0.0
+          ],
+          "192": [
+            0.23186110260380002,
+            0.0
+          ],
+          "48": [
+            -0.02995859301410521,
+            -0.0
+          ]
+        },
+        {
+          "12": [
+            -0.193614985821439,
+            -0.0
+          ],
+          "192": [
+            0.2291438494381111,
+            0.0
+          ],
+          "48": [
+            -0.029607498842668157,
+            -0.0
+          ]
+        }
+      ],
+      "scene": "split",
+      "seed": 32530086,
+      "severe": [
+        13,
+        13
+      ]
+    },
+    {
+      "at": 1350,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "11",
+      "first_action": 52,
+      "first_plan_mask": 49,
+      "first_severe": null,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            -0.1959109275822071,
+            -0.0
+          ],
+          "192": [
+            0.23186110260380002,
+            0.0
+          ],
+          "48": [
+            -0.02995859301410521,
+            -0.0
+          ]
+        },
+        {
+          "12": [
+            -0.193614985821439,
+            -0.0
+          ],
+          "192": [
+            0.2291438494381111,
+            0.0
+          ],
+          "48": [
+            -0.029607498842668157,
+            -0.0
+          ]
+        }
+      ],
+      "scene": "split",
+      "seed": 32530086,
+      "severe": [
+        13,
+        13
+      ]
+    },
+    {
+      "at": 1356,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "00",
+      "first_action": 78,
+      "first_plan_mask": 78,
+      "first_severe": 121,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            0.3875757325314923,
+            0.3754164048731889
+          ],
+          "192": [
+            0.20695528775677619,
+            0.20046252532808453
+          ],
+          "48": [
+            0.4671753332847736,
+            0.4525187449731587
+          ]
+        },
+        {
+          "12": [
+            0.41984245089831423,
+            0.38432611089685165
+          ],
+          "192": [
+            0.1693210622014807,
+            0.154997440562722
+          ],
+          "48": [
+            0.5060689317269854,
+            0.463258310254728
+          ]
+        }
+      ],
+      "scene": "pair",
+      "seed": 32530088,
+      "severe": [
+        51,
+        45
+      ]
+    },
+    {
+      "at": 1355,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "1",
+      "first_action": 132,
+      "first_plan_mask": 120,
+      "first_severe": null,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            -0.6165032568853349
+          ],
+          "192": [
+            -0.009013353738893186
+          ],
+          "48": [
+            -0.224105840883937
+          ]
+        },
+        {
+          "12": [
+            -0.5256993853478434
+          ],
+          "192": [
+            -0.007685789924934859
+          ],
+          "48": [
+            -0.19109761625713442
+          ]
+        }
+      ],
+      "scene": "split",
+      "seed": 32530106,
+      "severe": [
+        39,
+        39
+      ]
+    },
+    {
+      "at": 1353,
+      "base_gets_learn": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "code": "0",
+      "first_action": 14,
+      "first_plan_mask": 13,
+      "first_severe": 23,
+      "learn_gets_base": {
+        "same_commands": true,
+        "same_inception_credits": true,
+        "same_later_ballots": true,
+        "same_observations": true
+      },
+      "learning": [
+        {
+          "12": [
+            0.2039222394527797
+          ],
+          "192": [
+            -0.08581007597980028
+          ],
+          "48": [
+            0.034296643641062025
+          ]
+        },
+        {
+          "12": [
+            0.23022030583086717
+          ],
+          "192": [
+            0.26087649457676865
+          ],
+          "48": [
+            0.13962062581555534
+          ]
+        }
+      ],
+      "scene": "cycle",
+      "seed": 32530125,
+      "severe": [
+        9,
+        43
+      ]
+    }
+  ],
+  "source": "9e89f9269057dbc8ecb59e7a8c77d363d68c53e627a780556d3331e3afd03859"
+}

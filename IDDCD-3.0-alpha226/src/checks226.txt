@@ -1,0 +1,29 @@
+python3 -BES verify226.py --tests --restart
+95 original files and study contracts verified 73f205137881d9c0044f54b4aab16de33185a29d8f669036d99f01dba5ac9fc7
+223 protocol, definitions and build c9d2f0c8289592ebb7cd4c61d9e853793d1f57b87008d73f36a4e10fedcd30b8 0f5aef563a46c3ac533ace1dffdcadd88c2c8c755645512c3ad88e4cc39392f6 84cac88ffa6ced64d65f70968e563e5f1e2e8d4b6489942b64b20d4c1779a639
+224 contracts and installed policy 6a2b2ac383a8f00ad9c3dc03459f2ad479b9d0f45fde6f88b9247da2b5366348
+225 model, preserved definitions and ten protocols debb7826d13ff0aac3afefe03e7515d8a5ecb99beacd6880bd1c025e12fd4365
+226 core · 1152 disjoint worlds · five initial studies plus three supplements 4c236738d1fc598e6c0ec5541239007d22bba21dc796d67e9850cd5cbcca62cc
+checking -m unittest discover -p test_*226*.py
+Ran 110 tests in 40.641s
+OK
+checking verify225.py --tests
+Ran 94 tests in 11.469s
+OK
+Ran 7 tests in 0.027s
+OK
+Ran 109 tests in 36.736s
+OK
+Ran 52 tests in 30.428s
+OK
+Ran 76 tests in 29.949s
+OK
+Ran 12 tests in 12.853s
+OK
+verification successful
+verification successful
+verification successful
+checking journal226.py
+checking detach226.py
+checking flow226.py
+verification successful

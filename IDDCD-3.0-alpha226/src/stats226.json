@@ -1,0 +1,4704 @@
+{
+  "archive": "6ba8112a791a7a67397104e73c79d350872811615582cc82d82b51bf1e28e498",
+  "comparisons": {
+    "longterm": {
+      "adaptive225": {
+        "below_point": 25,
+        "best_seed": 32622052,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 6,
+        "group": "long",
+        "higher": 16,
+        "improved": true,
+        "interval": [
+          -0.011569303436599187,
+          -0.003949243317610063
+        ],
+        "lower": 48,
+        "margin": 0.0,
+        "max": 0.016214622641509434,
+        "mean": -0.007728048840408805,
+        "metric": "S",
+        "min": -0.032134433962264154,
+        "n": 64,
+        "over_point": 6,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32622036
+      },
+      "anchor": {
+        "below_point": 8,
+        "best_seed": 32622014,
+        "comparator": "anchor",
+        "equal": 0,
+        "family": 6,
+        "group": "long",
+        "higher": 44,
+        "improved": false,
+        "interval": [
+          0.0016823566684682914,
+          0.00940634289627555
+        ],
+        "lower": 20,
+        "margin": 0.0,
+        "max": 0.03527908805031447,
+        "mean": 0.005526176788522012,
+        "metric": "S",
+        "min": -0.02564858490566038,
+        "n": 64,
+        "over_point": 19,
+        "passed": false,
+        "strict": true,
+        "worse": true,
+        "worst_seed": 32622056
+      },
+      "mute226": {
+        "below_point": 25,
+        "best_seed": 32622006,
+        "comparator": "mute226",
+        "equal": 0,
+        "family": 6,
+        "group": "long",
+        "higher": 16,
+        "improved": true,
+        "interval": [
+          -0.01236007338549856,
+          -0.004336163982655268
+        ],
+        "lower": 48,
+        "margin": 0.0,
+        "max": 0.0173938679245283,
+        "mean": -0.00824396865172956,
+        "metric": "S",
+        "min": -0.0422562893081761,
+        "n": 64,
+        "over_point": 4,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32622010
+      },
+      "noopen226": {
+        "below_point": 15,
+        "best_seed": 32622014,
+        "comparator": "noopen226",
+        "equal": 0,
+        "family": 6,
+        "group": "long",
+        "higher": 30,
+        "improved": false,
+        "interval": [
+          -0.0034353836027581235,
+          0.004840849230624345
+        ],
+        "lower": 34,
+        "margin": 0.0,
+        "max": 0.030660377358490566,
+        "mean": 0.000681751179245283,
+        "metric": "S",
+        "min": -0.026434748427672957,
+        "n": 64,
+        "over_point": 15,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32622010
+      },
+      "prior226": {
+        "below_point": 9,
+        "best_seed": 32622046,
+        "comparator": "prior226",
+        "equal": 3,
+        "family": 6,
+        "group": "long",
+        "higher": 35,
+        "improved": false,
+        "interval": [
+          -0.0028969370843979297,
+          0.0036549566176952305
+        ],
+        "lower": 26,
+        "margin": 0.0,
+        "max": 0.026729559748427674,
+        "mean": 0.00041150746855345914,
+        "metric": "S",
+        "min": -0.022307389937106917,
+        "n": 64,
+        "over_point": 9,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32622010
+      },
+      "timer": {
+        "below_point": 15,
+        "best_seed": 32622044,
+        "comparator": "timer",
+        "equal": 0,
+        "family": 6,
+        "group": "long",
+        "higher": 30,
+        "improved": false,
+        "interval": [
+          -0.004348466981132075,
+          0.004051109329959382
+        ],
+        "lower": 34,
+        "margin": 0.0,
+        "max": 0.030660377358490566,
+        "mean": -0.00011055424528301887,
+        "metric": "S",
+        "min": -0.03714622641509434,
+        "n": 64,
+        "over_point": 15,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32622010
+      }
+    },
+    "mechanism": {
+      "mute226": {
+        "below_point": 83,
+        "best_seed": 32620161,
+        "comparator": "mute226",
+        "equal": 0,
+        "family": 8,
+        "group": "main",
+        "higher": 64,
+        "improved": true,
+        "interval": [
+          -0.01261126200358073,
+          -0.005132015964441132
+        ],
+        "lower": 128,
+        "margin": 0.0,
+        "max": 0.03289473684210526,
+        "mean": -0.008846885279605263,
+        "metric": "S",
+        "min": -0.0727796052631579,
+        "n": 192,
+        "over_point": 33,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620172
+      },
+      "nocue226": {
+        "below_point": 34,
+        "best_seed": 32620003,
+        "comparator": "nocue226",
+        "equal": 0,
+        "family": 8,
+        "group": "main",
+        "higher": 105,
+        "improved": false,
+        "interval": [
+          -0.001669907151607045,
+          0.0035692281890333743
+        ],
+        "lower": 87,
+        "margin": 0.0,
+        "max": 0.03412828947368421,
+        "mean": 0.0009348016036184211,
+        "metric": "S",
+        "min": -0.04790296052631579,
+        "n": 192,
+        "over_point": 43,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620044
+      },
+      "nonempty226": {
+        "below_point": 51,
+        "best_seed": 32620060,
+        "comparator": "nonempty226",
+        "equal": 1,
+        "family": 8,
+        "group": "main",
+        "higher": 97,
+        "improved": false,
+        "interval": [
+          -0.003626244528251782,
+          0.0032233623036167077
+        ],
+        "lower": 94,
+        "margin": 0.0,
+        "max": 0.043379934210526314,
+        "mean": -0.00017668071546052632,
+        "metric": "S",
+        "min": -0.04194078947368421,
+        "n": 192,
+        "over_point": 51,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620058
+      },
+      "noopen226": {
+        "below_point": 38,
+        "best_seed": 32620003,
+        "comparator": "noopen226",
+        "equal": 1,
+        "family": 8,
+        "group": "main",
+        "higher": 104,
+        "improved": false,
+        "interval": [
+          -0.0016367125929447643,
+          0.003595204938922012
+        ],
+        "lower": 87,
+        "margin": 0.0,
+        "max": 0.037623355263157895,
+        "mean": 0.0010022615131578948,
+        "metric": "S",
+        "min": -0.03926809210526316,
+        "n": 192,
+        "over_point": 51,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620044
+      },
+      "prior226": {
+        "below_point": 9,
+        "best_seed": 32620129,
+        "comparator": "prior226",
+        "equal": 76,
+        "family": 8,
+        "group": "main",
+        "higher": 61,
+        "improved": false,
+        "interval": [
+          -0.0011907209429824562,
+          0.0008295996147289611
+        ],
+        "lower": 55,
+        "margin": 0.0,
+        "max": 0.01870888157894737,
+        "mean": -0.00017025596217105262,
+        "metric": "S",
+        "min": -0.017886513157894735,
+        "n": 192,
+        "over_point": 7,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620098
+      },
+      "sham226": {
+        "below_point": 104,
+        "best_seed": 32620016,
+        "comparator": "sham226",
+        "equal": 0,
+        "family": 8,
+        "group": "main",
+        "higher": 58,
+        "improved": true,
+        "interval": [
+          -0.014827801888449151,
+          -0.0072588870399876645
+        ],
+        "lower": 134,
+        "margin": 0.0,
+        "max": 0.03700657894736842,
+        "mean": -0.011034513774671052,
+        "metric": "S",
+        "min": -0.06846217105263158,
+        "n": 192,
+        "over_point": 24,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620113
+      },
+      "ungraded226": {
+        "below_point": 5,
+        "best_seed": 32620178,
+        "comparator": "ungraded226",
+        "equal": 127,
+        "family": 8,
+        "group": "main",
+        "higher": 35,
+        "improved": false,
+        "interval": [
+          -0.0005953604714912281,
+          0.0011701115390710664
+        ],
+        "lower": 30,
+        "margin": 0.0,
+        "max": 0.024671052631578948,
+        "mean": 0.0002473530016447368,
+        "metric": "S",
+        "min": -0.01665296052631579,
+        "n": 192,
+        "over_point": 7,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620113
+      },
+      "unrated226": {
+        "below_point": 6,
+        "best_seed": 32620050,
+        "comparator": "unrated226",
+        "equal": 146,
+        "family": 8,
+        "group": "main",
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -0.0012110659950657894,
+          0.0002387866639254386
+        ],
+        "lower": 28,
+        "margin": 0.0,
+        "max": 0.016858552631578948,
+        "mean": -0.00044116639254385967,
+        "metric": "S",
+        "min": -0.026110197368421052,
+        "n": 192,
+        "over_point": 2,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620150
+      }
+    },
+    "primary": {
+      "adaptive224": {
+        "below_point": 90,
+        "best_seed": 32620111,
+        "comparator": "adaptive224",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 67,
+        "improved": true,
+        "interval": [
+          -0.010714809637619439,
+          -0.003719006684190946
+        ],
+        "lower": 124,
+        "margin": 0.0,
+        "max": 0.053865131578947366,
+        "mean": -0.007233201411732456,
+        "metric": "S",
+        "min": -0.06352796052631579,
+        "n": 192,
+        "over_point": 34,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620173
+      },
+      "adaptive225": {
+        "below_point": 85,
+        "best_seed": 32620161,
+        "comparator": "adaptive225",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 65,
+        "improved": true,
+        "interval": [
+          -0.012776719478138706,
+          -0.005370921658394032
+        ],
+        "lower": 126,
+        "margin": 0.0,
+        "max": 0.03495065789473684,
+        "mean": -0.009050335800438597,
+        "metric": "S",
+        "min": -0.0727796052631579,
+        "n": 192,
+        "over_point": 33,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620172
+      },
+      "anchor": {
+        "below_point": 37,
+        "best_seed": 32620153,
+        "comparator": "anchor",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 124,
+        "improved": false,
+        "interval": [
+          0.0018085680509868421,
+          0.008613452576754386
+        ],
+        "lower": 67,
+        "margin": 0.0,
+        "max": 0.053865131578947366,
+        "mean": 0.005228678385416667,
+        "metric": "S",
+        "min": -0.049958881578947366,
+        "n": 192,
+        "over_point": 70,
+        "passed": false,
+        "strict": true,
+        "worse": true,
+        "worst_seed": 32620032
+      },
+      "local": {
+        "below_point": 76,
+        "best_seed": 32620035,
+        "comparator": "local",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 65,
+        "improved": true,
+        "interval": [
+          -0.01005459357622572,
+          -0.0027026795504385965
+        ],
+        "lower": 126,
+        "margin": 0.0,
+        "max": 0.055098684210526314,
+        "mean": -0.006381921600877193,
+        "metric": "S",
+        "min": -0.055509868421052634,
+        "n": 192,
+        "over_point": 32,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620044
+      },
+      "native226": {
+        "below_point": 98,
+        "best_seed": 32620016,
+        "comparator": "native226",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 56,
+        "improved": true,
+        "interval": [
+          -0.013616193804824562,
+          -0.006391558730811404
+        ],
+        "lower": 135,
+        "margin": 0.0,
+        "max": 0.043379934210526314,
+        "mean": -0.010003340871710526,
+        "metric": "S",
+        "min": -0.07339638157894737,
+        "n": 192,
+        "over_point": 28,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620173
+      },
+      "plain": {
+        "below_point": 192,
+        "best_seed": 32620068,
+        "comparator": "plain",
+        "equal": 0,
+        "family": 7,
+        "group": "main",
+        "higher": 0,
+        "improved": true,
+        "interval": [
+          -0.1085033751370614,
+          -0.09615558060189536
+        ],
+        "lower": 192,
+        "margin": 0.0,
+        "max": -0.012952302631578948,
+        "mean": -0.10231526692708333,
+        "metric": "S",
+        "min": -0.17660361842105263,
+        "n": 192,
+        "over_point": 0,
+        "passed": true,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620103
+      },
+      "timer": {
+        "below_point": 40,
+        "best_seed": 32620047,
+        "comparator": "timer",
+        "equal": 1,
+        "family": 7,
+        "group": "main",
+        "higher": 104,
+        "improved": false,
+        "interval": [
+          -0.0015037096831434053,
+          0.003908854319636983
+        ],
+        "lower": 87,
+        "margin": 0.0,
+        "max": 0.04070723684210526,
+        "mean": 0.0011982164884868421,
+        "metric": "S",
+        "min": -0.03515625,
+        "n": 192,
+        "over_point": 51,
+        "passed": false,
+        "strict": true,
+        "worse": false,
+        "worst_seed": 32620173
+      }
+    },
+    "protection": {
+      "adaptive225.long.C": {
+        "best_seed": 32622029,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 21,
+        "improved": true,
+        "interval": [
+          -0.008412240896429734,
+          -0.0005973000196540881
+        ],
+        "lower": 43,
+        "margin": 0.005,
+        "max": 0.015723270440251572,
+        "mean": -0.004460556702044025,
+        "metric": "C",
+        "min": -0.02525550314465409,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622045
+      },
+      "adaptive225.long.D": {
+        "best_seed": 32622027,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 18,
+        "improved": true,
+        "interval": [
+          -0.003622830982909535,
+          -0.0008233970129060376
+        ],
+        "lower": 46,
+        "margin": 0.005,
+        "max": 0.0039206685802394,
+        "mean": -0.0022131389331205196,
+        "metric": "D",
+        "min": -0.013132220801777172,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622043
+      },
+      "adaptive225.long.L": {
+        "best_seed": 32622012,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "long",
+        "higher": 28,
+        "improved": false,
+        "interval": [
+          -7.458533135775862,
+          6.55388604525862
+        ],
+        "lower": 33,
+        "margin": 25,
+        "max": 37.0,
+        "mean": -0.3125,
+        "metric": "L",
+        "min": -53.0,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622005
+      },
+      "adaptive225.long.S": {
+        "below_point": 25,
+        "best_seed": 32622052,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 16,
+        "improved": true,
+        "interval": [
+          -0.012652141146638134,
+          -0.002857343433374336
+        ],
+        "lower": 48,
+        "margin": 0.01,
+        "max": 0.016214622641509434,
+        "mean": -0.007728048840408805,
+        "metric": "S",
+        "min": -0.032134433962264154,
+        "n": 64,
+        "over_point": 6,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622036
+      },
+      "adaptive225.long.Y": {
+        "best_seed": 32622012,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "long",
+        "higher": 26,
+        "improved": false,
+        "interval": [
+          -6.7952720905172415,
+          7.36638604525862
+        ],
+        "lower": 35,
+        "margin": 12,
+        "max": 37.0,
+        "mean": 0.328125,
+        "metric": "Y",
+        "min": -53.0,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622005
+      },
+      "adaptive225.main.C": {
+        "best_seed": 32620055,
+        "comparator": "adaptive225",
+        "equal": 1,
+        "family": 58,
+        "group": "main",
+        "higher": 78,
+        "improved": true,
+        "interval": [
+          -0.007869004597464837,
+          -0.000809477836668888
+        ],
+        "lower": 113,
+        "margin": 0.005,
+        "max": 0.033717105263157895,
+        "mean": -0.004279956483004386,
+        "metric": "C",
+        "min": -0.04358552631578947,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620001
+      },
+      "adaptive225.main.D": {
+        "best_seed": 32620016,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "main",
+        "higher": 82,
+        "improved": true,
+        "interval": [
+          -0.002903541108813169,
+          -0.00031477351291976343
+        ],
+        "lower": 110,
+        "margin": 0.005,
+        "max": 0.009984967356509174,
+        "mean": -0.001565943119739497,
+        "metric": "D",
+        "min": -0.020384871127193838,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620109
+      },
+      "adaptive225.main.L": {
+        "best_seed": 32620098,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "main",
+        "higher": 92,
+        "improved": false,
+        "interval": [
+          -1.7747395833333333,
+          1.6998030037715517
+        ],
+        "lower": 97,
+        "margin": 25,
+        "max": 25.75,
+        "mean": -0.02734375,
+        "metric": "L",
+        "min": -19.0,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620180
+      },
+      "adaptive225.main.Y": {
+        "best_seed": 32620123,
+        "comparator": "adaptive225",
+        "equal": 2,
+        "family": 58,
+        "group": "main",
+        "higher": 93,
+        "improved": false,
+        "interval": [
+          -1.4751268408764369,
+          1.830011337104885
+        ],
+        "lower": 97,
+        "margin": 12,
+        "max": 28.0,
+        "mean": 0.17447916666666666,
+        "metric": "Y",
+        "min": -17.0,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620180
+      },
+      "adaptive225.pulses.C": {
+        "best_seed": 32621013,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "guard",
+        "higher": 26,
+        "improved": false,
+        "interval": [
+          -0.001892468944099379,
+          0.004981884057971014
+        ],
+        "lower": 19,
+        "margin": 0.005,
+        "max": 0.02406832298136646,
+        "mean": 0.001536620082815735,
+        "metric": "C",
+        "min": -0.018245341614906832,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621001
+      },
+      "adaptive225.pulses.D": {
+        "best_seed": 32621013,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "guard",
+        "higher": 32,
+        "improved": false,
+        "interval": [
+          -0.0012415558331443036,
+          0.003030810070272745
+        ],
+        "lower": 16,
+        "margin": 0.005,
+        "max": 0.009300248938147904,
+        "mean": 0.0009253665928833669,
+        "metric": "D",
+        "min": -0.009640981881709337,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621007
+      },
+      "adaptive225.pulses.L": {
+        "best_seed": 32621013,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "guard",
+        "higher": 25,
+        "improved": false,
+        "interval": [
+          -3.2083333333333335,
+          5.8125
+        ],
+        "lower": 20,
+        "margin": 25,
+        "max": 34.0,
+        "mean": 1.0833333333333333,
+        "metric": "L",
+        "min": -28.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621001
+      },
+      "adaptive225.pulses.S": {
+        "below_point": 3,
+        "best_seed": 32621013,
+        "comparator": "adaptive225",
+        "equal": 0,
+        "family": 58,
+        "group": "guard",
+        "higher": 30,
+        "improved": false,
+        "interval": [
+          -0.00239306267625116,
+          0.008021115000535447
+        ],
+        "lower": 18,
+        "margin": 0.01,
+        "max": 0.022903726708074536,
+        "mean": 0.0030489777432712215,
+        "metric": "S",
+        "min": -0.029891304347826088,
+        "n": 48,
+        "over_point": 14,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621007
+      },
+      "adaptive225.pulses.Y": {
+        "best_seed": 32621013,
+        "comparator": "adaptive225",
+        "equal": 3,
+        "family": 58,
+        "group": "guard",
+        "higher": 25,
+        "improved": false,
+        "interval": [
+          -3.342681393678161,
+          5.5
+        ],
+        "lower": 20,
+        "margin": 12,
+        "max": 34.0,
+        "mean": 0.875,
+        "metric": "Y",
+        "min": -28.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621001
+      },
+      "adaptive225.single12.C": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 47,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.00033967391304347825
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.002717391304347826,
+        "mean": 5.661231884057971e-05,
+        "metric": "C",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "adaptive225.single12.D": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 47,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.00011473960464891166
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.0009179168371912932,
+        "mean": 1.9123267441485275e-05,
+        "metric": "D",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "adaptive225.single12.L": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 47,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.375
+        ],
+        "lower": 0,
+        "margin": 25,
+        "max": 3.0,
+        "mean": 0.0625,
+        "metric": "L",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "adaptive225.single12.S": {
+        "below_point": 0,
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 47,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.00019409937888198756
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "max": 0.0015527950310559005,
+        "mean": 3.2349896480331265e-05,
+        "metric": "S",
+        "min": 0.0,
+        "n": 48,
+        "over_point": 0,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "adaptive225.single12.Y": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 47,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.375
+        ],
+        "lower": 0,
+        "margin": 12,
+        "max": 3.0,
+        "mean": 0.0625,
+        "metric": "Y",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "adaptive225.stable.C": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "C",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "adaptive225.stable.D": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "D",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "adaptive225.stable.L": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 25,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "L",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "adaptive225.stable.S": {
+        "below_point": 0,
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "S",
+        "min": 0.0,
+        "n": 48,
+        "over_point": 0,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "adaptive225.stable.Y": {
+        "best_seed": 32621000,
+        "comparator": "adaptive225",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 12,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "Y",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "adaptive225.wide48.C": {
+        "best_seed": 32621004,
+        "comparator": "adaptive225",
+        "equal": 7,
+        "family": 58,
+        "group": "guard",
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -0.002615053382906761,
+          0.0022159679089026915
+        ],
+        "lower": 23,
+        "margin": 0.005,
+        "max": 0.01203416149068323,
+        "mean": -0.00016983695652173913,
+        "metric": "C",
+        "min": -0.01358695652173913,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621017
+      },
+      "adaptive225.wide48.D": {
+        "best_seed": 32621046,
+        "comparator": "adaptive225",
+        "equal": 4,
+        "family": 58,
+        "group": "guard",
+        "higher": 27,
+        "improved": false,
+        "interval": [
+          -0.0007464659051684202,
+          0.001819436277578332
+        ],
+        "lower": 17,
+        "margin": 0.005,
+        "max": 0.006060257959636203,
+        "mean": 0.0005286114723446785,
+        "metric": "D",
+        "min": -0.005300903586555286,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621014
+      },
+      "adaptive225.wide48.L": {
+        "best_seed": 32621026,
+        "comparator": "adaptive225",
+        "equal": 17,
+        "family": 58,
+        "group": "guard",
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -1.7916666666666667,
+          2.842681393678161
+        ],
+        "lower": 14,
+        "margin": 25,
+        "max": 14.0,
+        "mean": 0.4375,
+        "metric": "L",
+        "min": -10.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621007
+      },
+      "adaptive225.wide48.S": {
+        "below_point": 2,
+        "best_seed": 32621026,
+        "comparator": "adaptive225",
+        "equal": 7,
+        "family": 58,
+        "group": "guard",
+        "higher": 21,
+        "improved": false,
+        "interval": [
+          -0.0031532852435389447,
+          0.0029636444333636753
+        ],
+        "lower": 20,
+        "margin": 0.01,
+        "max": 0.01591614906832298,
+        "mean": -4.852484472049689e-05,
+        "metric": "S",
+        "min": -0.019021739130434784,
+        "n": 48,
+        "over_point": 4,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621017
+      },
+      "adaptive225.wide48.Y": {
+        "best_seed": 32621026,
+        "comparator": "adaptive225",
+        "equal": 16,
+        "family": 58,
+        "group": "guard",
+        "higher": 18,
+        "improved": false,
+        "interval": [
+          -1.7708333333333333,
+          2.8843480603448275
+        ],
+        "lower": 14,
+        "margin": 12,
+        "max": 14.0,
+        "mean": 0.4791666666666667,
+        "metric": "Y",
+        "min": -10.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621007
+      },
+      "timer.long.C": {
+        "best_seed": 32622044,
+        "comparator": "timer",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 33,
+        "improved": false,
+        "interval": [
+          -0.0033050517254086696,
+          0.0042040925614359684
+        ],
+        "lower": 31,
+        "margin": 0.005,
+        "max": 0.022700471698113206,
+        "mean": 0.00045757173742138365,
+        "metric": "C",
+        "min": -0.02240566037735849,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622021
+      },
+      "timer.long.D": {
+        "best_seed": 32622044,
+        "comparator": "timer",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 36,
+        "improved": false,
+        "interval": [
+          -0.0015475715931329524,
+          0.0017377149068938036
+        ],
+        "lower": 28,
+        "margin": 0.005,
+        "max": 0.008295455254245132,
+        "mean": 0.0001151023302767085,
+        "metric": "D",
+        "min": -0.011353075152318148,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622012
+      },
+      "timer.long.L": {
+        "best_seed": 32622008,
+        "comparator": "timer",
+        "equal": 3,
+        "family": 58,
+        "group": "long",
+        "higher": 25,
+        "improved": false,
+        "interval": [
+          -9.13201104525862,
+          5.903044181034483
+        ],
+        "lower": 36,
+        "margin": 25,
+        "max": 42.0,
+        "mean": -1.65625,
+        "metric": "L",
+        "min": -43.0,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622005
+      },
+      "timer.long.S": {
+        "below_point": 15,
+        "best_seed": 32622044,
+        "comparator": "timer",
+        "equal": 0,
+        "family": 58,
+        "group": "long",
+        "higher": 30,
+        "improved": false,
+        "interval": [
+          -0.00550727852511318,
+          0.0051291775791331195
+        ],
+        "lower": 34,
+        "margin": 0.01,
+        "max": 0.030660377358490566,
+        "mean": -0.00011055424528301887,
+        "metric": "S",
+        "min": -0.03714622641509434,
+        "n": 64,
+        "over_point": 15,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622010
+      },
+      "timer.long.Y": {
+        "best_seed": 32622016,
+        "comparator": "timer",
+        "equal": 4,
+        "family": 58,
+        "group": "long",
+        "higher": 26,
+        "improved": false,
+        "interval": [
+          -8.15625,
+          6.6546470905172415
+        ],
+        "lower": 34,
+        "margin": 12,
+        "max": 42.0,
+        "mean": -0.90625,
+        "metric": "Y",
+        "min": -39.0,
+        "n": 64,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32622005
+      },
+      "timer.main.C": {
+        "best_seed": 32620041,
+        "comparator": "timer",
+        "equal": 2,
+        "family": 58,
+        "group": "main",
+        "higher": 105,
+        "improved": false,
+        "interval": [
+          -0.0016775741623303274,
+          0.0031322181549349195
+        ],
+        "lower": 85,
+        "margin": 0.005,
+        "max": 0.027549342105263157,
+        "mean": 0.0008030941611842105,
+        "metric": "C",
+        "min": -0.02734375,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620113
+      },
+      "timer.main.D": {
+        "best_seed": 32620135,
+        "comparator": "timer",
+        "equal": 0,
+        "family": 58,
+        "group": "main",
+        "higher": 93,
+        "improved": false,
+        "interval": [
+          -0.0010916276452532642,
+          0.0008500481810452028
+        ],
+        "lower": 99,
+        "margin": 0.005,
+        "max": 0.010222673860962497,
+        "mean": -9.806756453617031e-05,
+        "metric": "D",
+        "min": -0.010124108840191479,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620113
+      },
+      "timer.main.L": {
+        "best_seed": 32620003,
+        "comparator": "timer",
+        "equal": 7,
+        "family": 58,
+        "group": "main",
+        "higher": 105,
+        "improved": false,
+        "interval": [
+          -0.8015989807830459,
+          1.7844384204382184
+        ],
+        "lower": 80,
+        "margin": 25,
+        "max": 18.0,
+        "mean": 0.5065104166666666,
+        "metric": "L",
+        "min": -14.75,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620173
+      },
+      "timer.main.Y": {
+        "best_seed": 32620161,
+        "comparator": "timer",
+        "equal": 10,
+        "family": 58,
+        "group": "main",
+        "higher": 100,
+        "improved": false,
+        "interval": [
+          -0.8583900188577587,
+          1.7399004355244252
+        ],
+        "lower": 82,
+        "margin": 12,
+        "max": 18.0,
+        "mean": 0.47265625,
+        "metric": "Y",
+        "min": -15.5,
+        "n": 192,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32620173
+      },
+      "timer.pulses.C": {
+        "best_seed": 32621034,
+        "comparator": "timer",
+        "equal": 2,
+        "family": 58,
+        "group": "guard",
+        "higher": 20,
+        "improved": false,
+        "interval": [
+          -0.004239806017750054,
+          0.002118088556168344
+        ],
+        "lower": 26,
+        "margin": 0.005,
+        "max": 0.017080745341614908,
+        "mean": -0.0010028467908902692,
+        "metric": "C",
+        "min": -0.020186335403726708,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621025
+      },
+      "timer.pulses.D": {
+        "best_seed": 32621034,
+        "comparator": "timer",
+        "equal": 1,
+        "family": 58,
+        "group": "guard",
+        "higher": 23,
+        "improved": false,
+        "interval": [
+          -0.002176335942748294,
+          0.0017775409895446738
+        ],
+        "lower": 24,
+        "margin": 0.005,
+        "max": 0.009736241172594418,
+        "mean": -7.089865444568986e-05,
+        "metric": "D",
+        "min": -0.013653839735575712,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621023
+      },
+      "timer.pulses.L": {
+        "best_seed": 32621034,
+        "comparator": "timer",
+        "equal": 6,
+        "family": 58,
+        "group": "guard",
+        "higher": 16,
+        "improved": false,
+        "interval": [
+          -5.3125,
+          4.125
+        ],
+        "lower": 26,
+        "margin": 25,
+        "max": 31.0,
+        "mean": -0.7916666666666666,
+        "metric": "L",
+        "min": -25.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621001
+      },
+      "timer.pulses.S": {
+        "below_point": 5,
+        "best_seed": 32621034,
+        "comparator": "timer",
+        "equal": 3,
+        "family": 58,
+        "group": "guard",
+        "higher": 24,
+        "improved": false,
+        "interval": [
+          -0.006363182805918469,
+          0.004099519715588635
+        ],
+        "lower": 21,
+        "margin": 0.01,
+        "max": 0.021350931677018632,
+        "mean": -0.0006065605590062111,
+        "metric": "S",
+        "min": -0.03998447204968944,
+        "n": 48,
+        "over_point": 5,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621025
+      },
+      "timer.pulses.Y": {
+        "best_seed": 32621034,
+        "comparator": "timer",
+        "equal": 6,
+        "family": 58,
+        "group": "guard",
+        "higher": 17,
+        "improved": false,
+        "interval": [
+          -5.196848060344828,
+          4.166666666666667
+        ],
+        "lower": 25,
+        "margin": 12,
+        "max": 31.0,
+        "mean": -0.75,
+        "metric": "Y",
+        "min": -25.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621001
+      },
+      "timer.single12.C": {
+        "best_seed": 32621020,
+        "comparator": "timer",
+        "equal": 44,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.001447657867494824,
+          0.00019409937888198756
+        ],
+        "lower": 3,
+        "margin": 0.005,
+        "max": 0.002329192546583851,
+        "mean": -0.00033158643892339544,
+        "metric": "C",
+        "min": -0.01125776397515528,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "timer.single12.D": {
+        "best_seed": 32621001,
+        "comparator": "timer",
+        "equal": 43,
+        "family": 58,
+        "group": "guard",
+        "higher": 2,
+        "improved": false,
+        "interval": [
+          -0.0007392209753464669,
+          0.0001813913471121828
+        ],
+        "lower": 3,
+        "margin": 0.005,
+        "max": 0.002029507374979811,
+        "mean": -0.00016265694628451606,
+        "metric": "D",
+        "min": -0.004960141972584209,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621026
+      },
+      "timer.single12.L": {
+        "best_seed": 32621020,
+        "comparator": "timer",
+        "equal": 44,
+        "family": 58,
+        "group": "guard",
+        "higher": 2,
+        "improved": false,
+        "interval": [
+          -3.155181393678161,
+          0.3125
+        ],
+        "lower": 2,
+        "margin": 25,
+        "max": 3.0,
+        "mean": -0.5,
+        "metric": "L",
+        "min": -26.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "timer.single12.S": {
+        "below_point": 0,
+        "best_seed": 32621015,
+        "comparator": "timer",
+        "equal": 44,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -0.001180771221532091,
+          0.0002587991718426501
+        ],
+        "lower": 3,
+        "margin": 0.01,
+        "max": 0.003105590062111801,
+        "mean": -0.00028306159420289856,
+        "metric": "S",
+        "min": -0.008152173913043478,
+        "n": 48,
+        "over_point": 0,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "timer.single12.Y": {
+        "best_seed": 32621020,
+        "comparator": "timer",
+        "equal": 44,
+        "family": 58,
+        "group": "guard",
+        "higher": 1,
+        "improved": false,
+        "interval": [
+          -3.1666666666666665,
+          0.2708333333333333
+        ],
+        "lower": 3,
+        "margin": 12,
+        "max": 3.0,
+        "mean": -0.5416666666666666,
+        "metric": "Y",
+        "min": -26.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621031
+      },
+      "timer.stable.C": {
+        "best_seed": 32621000,
+        "comparator": "timer",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "C",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "timer.stable.D": {
+        "best_seed": 32621000,
+        "comparator": "timer",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.005,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "D",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "timer.stable.L": {
+        "best_seed": 32621000,
+        "comparator": "timer",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 25,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "L",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "timer.stable.S": {
+        "below_point": 0,
+        "best_seed": 32621000,
+        "comparator": "timer",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 0.01,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "S",
+        "min": 0.0,
+        "n": 48,
+        "over_point": 0,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "timer.stable.Y": {
+        "best_seed": 32621000,
+        "comparator": "timer",
+        "equal": 48,
+        "family": 58,
+        "group": "guard",
+        "higher": 0,
+        "improved": false,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "lower": 0,
+        "margin": 12,
+        "max": 0.0,
+        "mean": 0.0,
+        "metric": "Y",
+        "min": 0.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621000
+      },
+      "timer.wide48.C": {
+        "best_seed": 32621027,
+        "comparator": "timer",
+        "equal": 35,
+        "family": 58,
+        "group": "guard",
+        "higher": 9,
+        "improved": false,
+        "interval": [
+          -0.0006469979296066253,
+          0.00207765118556793
+        ],
+        "lower": 4,
+        "margin": 0.005,
+        "max": 0.012422360248447204,
+        "mean": 0.0005984730848861284,
+        "metric": "C",
+        "min": -0.007763975155279503,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621017
+      },
+      "timer.wide48.D": {
+        "best_seed": 32621021,
+        "comparator": "timer",
+        "equal": 33,
+        "family": 58,
+        "group": "guard",
+        "higher": 7,
+        "improved": false,
+        "interval": [
+          -0.0006093622211601131,
+          0.0011933531977032662
+        ],
+        "lower": 8,
+        "margin": 0.005,
+        "max": 0.008855988193533143,
+        "mean": 0.00016972227300141463,
+        "metric": "D",
+        "min": -0.0038684439767794065,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621011
+      },
+      "timer.wide48.L": {
+        "best_seed": 32621027,
+        "comparator": "timer",
+        "equal": 38,
+        "family": 58,
+        "group": "guard",
+        "higher": 6,
+        "improved": false,
+        "interval": [
+          -0.5,
+          1.7916666666666667
+        ],
+        "lower": 4,
+        "margin": 25,
+        "max": 11.0,
+        "mean": 0.4166666666666667,
+        "metric": "L",
+        "min": -4.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621019
+      },
+      "timer.wide48.S": {
+        "below_point": 0,
+        "best_seed": 32621038,
+        "comparator": "timer",
+        "equal": 34,
+        "family": 58,
+        "group": "guard",
+        "higher": 9,
+        "improved": false,
+        "interval": [
+          -0.0012454710144927535,
+          0.002255575616209752
+        ],
+        "lower": 5,
+        "margin": 0.01,
+        "max": 0.01436335403726708,
+        "mean": 0.0003720238095238095,
+        "metric": "S",
+        "min": -0.008152173913043478,
+        "n": 48,
+        "over_point": 2,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621017
+      },
+      "timer.wide48.Y": {
+        "best_seed": 32621027,
+        "comparator": "timer",
+        "equal": 38,
+        "family": 58,
+        "group": "guard",
+        "higher": 6,
+        "improved": false,
+        "interval": [
+          -0.5,
+          1.7916666666666667
+        ],
+        "lower": 4,
+        "margin": 12,
+        "max": 11.0,
+        "mean": 0.4166666666666667,
+        "metric": "Y",
+        "min": -4.0,
+        "n": 48,
+        "passed": true,
+        "strict": false,
+        "worse": false,
+        "worst_seed": 32621019
+      }
+    }
+  },
+  "decision": {
+    "all_main": false,
+    "guard_passed": 58,
+    "passed": {
+      "longterm": [
+        "adaptive225",
+        "mute226"
+      ],
+      "mechanism": [
+        "mute226",
+        "sham226"
+      ],
+      "primary": [
+        "adaptive225",
+        "adaptive224",
+        "native226",
+        "local",
+        "plain"
+      ]
+    },
+    "promotion_discussion": false,
+    "unresolved": []
+  },
+  "estimates": {
+    "guard": {
+      "adaptive225": {
+        "metrics": {
+          "C": 0.012104926889233954,
+          "D": 0.12270363098906577,
+          "L": 17.953125,
+          "S": 0.053268148291925464,
+          "Y": 17.890625,
+          "checks": 0.0005115327380952381,
+          "fee": 3.0155522127329193,
+          "paid": 0.005636969461697723,
+          "reads": 0.002519248188405797
+        },
+        "paths": 192,
+        "post_steps": 494592,
+        "scenes": {
+          "pulses": {
+            "C": 0.014428053830227744,
+            "D": 0.13040850068946355,
+            "L": 20.3125,
+            "S": 0.05916796066252588,
+            "Y": 20.3125,
+            "checks": 0.0005014233954451346,
+            "fee": 3.095796130952381,
+            "paid": 0.009365295031055902,
+            "reads": 0.0027416537267080745
+          },
+          "single12": {
+            "C": 0.011015139751552794,
+            "D": 0.12020617951738578,
+            "L": 18.0625,
+            "S": 0.052228907867494824,
+            "Y": 18.020833333333332,
+            "checks": 0.0005095108695652174,
+            "fee": 3.017396156832298,
+            "paid": 0.0036798007246376815,
+            "reads": 0.0026284290890269154
+          },
+          "stable": {
+            "C": 0.009308682712215322,
+            "D": 0.1184190916480621,
+            "L": 15.520833333333334,
+            "S": 0.04566996635610766,
+            "Y": 15.416666666666666,
+            "checks": 0.0005984730848861284,
+            "fee": 2.8140204451345756,
+            "paid": 0.0025152044513457555,
+            "reads": 0.002547554347826087
+          },
+          "wide48": {
+            "C": 0.013667831262939958,
+            "D": 0.1217807521013516,
+            "L": 17.916666666666668,
+            "S": 0.0560057582815735,
+            "Y": 17.8125,
+            "checks": 0.000436723602484472,
+            "fee": 3.134996118012422,
+            "paid": 0.006987577639751553,
+            "reads": 0.0021593555900621115
+          }
+        },
+        "versus_full": {
+          "command_paths": 93,
+          "command_steps": 151940,
+          "cost_paths": 93,
+          "cost_steps": 14615,
+          "flags_paths": 93,
+          "flags_steps": 101177,
+          "mask_paths": 99,
+          "mask_steps": 40774,
+          "paths": 192
+        }
+      },
+      "adaptive226": {
+        "admission": {
+          "accepted": 131,
+          "certified": 99,
+          "checked": 26192,
+          "correct": 14770,
+          "exact": 97,
+          "lost": 47,
+          "presided": 99,
+          "released": 68,
+          "revived": 43,
+          "taught": 390762,
+          "unique": 93
+        },
+        "authority": {
+          "held": 89515,
+          "opposed": 18121,
+          "present": 337456,
+          "proposals": 240254,
+          "proposed": 112945,
+          "qualified": 220861,
+          "suppressed": 55019,
+          "used": 185235
+        },
+        "episodes": {
+          "error": 36,
+          "returns": 11687,
+          "reversal": 859,
+          "right": 1344,
+          "same": 254036,
+          "silent": 852,
+          "starts": 13885,
+          "strong": 9326,
+          "tested": 175,
+          "third": 356,
+          "updates": 12675
+        },
+        "expression": {
+          "2.0.16.6": 1,
+          "2.0.24.-1": 7,
+          "2.0.24.3": 3,
+          "2.0.24.6": 97,
+          "2.1.12.3": 1,
+          "2.1.12.6": 2,
+          "2.1.16.6": 1,
+          "2.1.24.6": 18,
+          "2.1.8.-1": 1
+        },
+        "metrics": {
+          "C": 0.012460775750517598,
+          "D": 0.12307190632223314,
+          "L": 18.348958333333332,
+          "S": 0.05402634899068323,
+          "Y": 18.244791666666668,
+          "checks": 0.0004892921842650104,
+          "fee": 2.983707783385093,
+          "paid": 0.005701669254658385,
+          "reads": 0.002507116977225673
+        },
+        "paths": 192,
+        "post_steps": 494592,
+        "release": {
+          "before": 117245,
+          "different": 3304,
+          "empty_takeover": 165663,
+          "opportunities": 24956,
+          "released": 9016,
+          "right_count": 185235,
+          "urgent": 77,
+          "visible": 8978
+        },
+        "scenes": {
+          "pulses": {
+            "C": 0.015964673913043476,
+            "D": 0.13133386728234692,
+            "L": 21.395833333333332,
+            "S": 0.0622169384057971,
+            "Y": 21.1875,
+            "checks": 0.00042054865424430643,
+            "fee": 2.9651106366459623,
+            "paid": 0.009583656832298136,
+            "reads": 0.0027012163561076605
+          },
+          "single12": {
+            "C": 0.011071752070393374,
+            "D": 0.12022530278482728,
+            "L": 18.125,
+            "S": 0.05226125776397516,
+            "Y": 18.083333333333332,
+            "checks": 0.0005095108695652174,
+            "fee": 3.012212085921325,
+            "paid": 0.0036555383022774325,
+            "reads": 0.002620341614906832
+          },
+          "stable": {
+            "C": 0.009308682712215322,
+            "D": 0.1184190916480621,
+            "L": 15.520833333333334,
+            "S": 0.04566996635610766,
+            "Y": 15.416666666666666,
+            "checks": 0.0005984730848861284,
+            "fee": 2.8140204451345756,
+            "paid": 0.0025152044513457555,
+            "reads": 0.002547554347826087
+          },
+          "wide48": {
+            "C": 0.013497994306418218,
+            "D": 0.12230936357369628,
+            "L": 18.354166666666668,
+            "S": 0.055957233436853,
+            "Y": 18.291666666666668,
+            "checks": 0.0004286361283643892,
+            "fee": 3.1434879658385095,
+            "paid": 0.007052277432712215,
+            "reads": 0.0021593555900621115
+          }
+        },
+        "versus_full": {}
+      },
+      "anchor": {
+        "metrics": {
+          "C": 0.012616459627329192,
+          "D": 0.12288202005067955,
+          "L": 18.635416666666668,
+          "S": 0.05444689764492754,
+          "Y": 18.59375,
+          "checks": 0.0004953577898550724,
+          "fee": 3.017782333721532,
+          "paid": 0.006134349120082816,
+          "reads": 0.0025576636904761905
+        },
+        "paths": 192,
+        "post_steps": 494592,
+        "scenes": {
+          "pulses": {
+            "C": 0.016102160973084884,
+            "D": 0.13120240620179732,
+            "L": 21.979166666666668,
+            "S": 0.0638586956521739,
+            "Y": 21.916666666666668,
+            "checks": 0.00042054865424430643,
+            "fee": 2.9872864906832297,
+            "paid": 0.010804865424430642,
+            "reads": 0.00281444099378882
+          },
+          "single12": {
+            "C": 0.011136451863354038,
+            "D": 0.1200628814357611,
+            "L": 18.354166666666668,
+            "S": 0.05172748447204969,
+            "Y": 18.354166666666668,
+            "checks": 0.0005337732919254659,
+            "fee": 3.0097454063147,
+            "paid": 0.003631275879917184,
+            "reads": 0.0026284290890269154
+          },
+          "stable": {
+            "C": 0.009308682712215322,
+            "D": 0.1184190916480621,
+            "L": 15.520833333333334,
+            "S": 0.04566996635610766,
+            "Y": 15.416666666666666,
+            "checks": 0.0005984730848861284,
+            "fee": 2.8140204451345756,
+            "paid": 0.0025152044513457555,
+            "reads": 0.002547554347826087
+          },
+          "wide48": {
+            "C": 0.013918542960662526,
+            "D": 0.12184370091709766,
+            "L": 18.6875,
+            "S": 0.05653144409937888,
+            "Y": 18.6875,
+            "checks": 0.00042863612836438925,
+            "fee": 3.260076992753623,
+            "paid": 0.007586050724637681,
+            "reads": 0.00224023033126294
+          }
+        },
+        "versus_full": {
+          "command_paths": 112,
+          "command_steps": 182231,
+          "cost_paths": 112,
+          "cost_steps": 17006,
+          "flags_paths": 112,
+          "flags_steps": 122540,
+          "mask_paths": 119,
+          "mask_steps": 37967,
+          "paths": 192
+        }
+      },
+      "noopen226": {
+        "admission": {
+          "accepted": 131,
+          "certified": 99,
+          "checked": 26298,
+          "correct": 14898,
+          "exact": 97,
+          "lost": 48,
+          "presided": 99,
+          "released": 0,
+          "revived": 43,
+          "taught": 390762,
+          "unique": 93
+        },
+        "authority": {
+          "held": 93153,
+          "opposed": 18568,
+          "present": 337456,
+          "proposals": 240590,
+          "proposed": 114104,
+          "qualified": 222544,
+          "suppressed": 53709,
+          "used": 186881
+        },
+        "episodes": {
+          "error": 73,
+          "returns": 11749,
+          "reversal": 899,
+          "right": 1345,
+          "same": 253992,
+          "silent": 883,
+          "starts": 13981,
+          "strong": 9295,
+          "tested": 377,
+          "third": 342,
+          "updates": 12752
+        },
+        "expression": {
+          "2.0.16.6": 1,
+          "2.0.24.-1": 7,
+          "2.0.24.3": 3,
+          "2.0.24.6": 97,
+          "2.1.12.3": 1,
+          "2.1.12.6": 2,
+          "2.1.16.6": 1,
+          "2.1.24.6": 18,
+          "2.1.8.-1": 1
+        },
+        "metrics": {
+          "C": 0.012616459627329192,
+          "D": 0.12313233819114998,
+          "L": 18.692708333333332,
+          "S": 0.05449137875258799,
+          "Y": 18.557291666666668,
+          "checks": 0.00047513910455486544,
+          "fee": 3.0171191608436856,
+          "paid": 0.005784565864389233,
+          "reads": 0.0025232919254658385
+        },
+        "paths": 192,
+        "post_steps": 494592,
+        "release": {
+          "before": 118346,
+          "empty_takeover": 166458,
+          "opportunities": 25323,
+          "right_count": 186881
+        },
+        "scenes": {
+          "pulses": {
+            "C": 0.01671680900621118,
+            "D": 0.1315655554191564,
+            "L": 22.979166666666668,
+            "S": 0.06398809523809525,
+            "Y": 22.645833333333332,
+            "checks": 0.00034776138716356106,
+            "fee": 3.088476966873706,
+            "paid": 0.009890980848861284,
+            "reads": 0.0028791407867494825
+          },
+          "single12": {
+            "C": 0.011015139751552794,
+            "D": 0.12020617951738578,
+            "L": 18.0625,
+            "S": 0.052228907867494824,
+            "Y": 18.020833333333332,
+            "checks": 0.0005095108695652174,
+            "fee": 3.017396156832298,
+            "paid": 0.0036798007246376815,
+            "reads": 0.0026284290890269154
+          },
+          "stable": {
+            "C": 0.009308682712215322,
+            "D": 0.1184190916480621,
+            "L": 15.520833333333334,
+            "S": 0.04566996635610766,
+            "Y": 15.416666666666666,
+            "checks": 0.0005984730848861284,
+            "fee": 2.8140204451345756,
+            "paid": 0.0025152044513457555,
+            "reads": 0.002547554347826087
+          },
+          "wide48": {
+            "C": 0.013425207039337474,
+            "D": 0.12233852617999558,
+            "L": 18.208333333333332,
+            "S": 0.05607854554865424,
+            "Y": 18.145833333333332,
+            "checks": 0.0004448110766045548,
+            "fee": 3.148583074534162,
+            "paid": 0.007052277432712215,
+            "reads": 0.0020380434782608695
+          }
+        },
+        "versus_full": {
+          "command_paths": 53,
+          "command_steps": 83075,
+          "cost_paths": 53,
+          "cost_steps": 8045,
+          "flags_paths": 53,
+          "flags_steps": 55784,
+          "mask_paths": 68,
+          "mask_steps": 26061,
+          "paths": 192
+        }
+      },
+      "timer": {
+        "metrics": {
+          "C": 0.012644765786749482,
+          "D": 0.12308786465416534,
+          "L": 18.567708333333332,
+          "S": 0.05415574857660455,
+          "Y": 18.463541666666668,
+          "checks": 0.0004791828416149068,
+          "fee": 3.026532980719462,
+          "paid": 0.005812872023809524,
+          "reads": 0.0024666796066252585
+        },
+        "paths": 192,
+        "post_steps": 494592,
+        "scenes": {
+          "pulses": {
+            "C": 0.016967520703933748,
+            "D": 0.1314047659367926,
+            "L": 22.1875,
+            "S": 0.06282349896480331,
+            "Y": 21.9375,
+            "checks": 0.0003639363354037267,
+            "fee": 3.0847648162525876,
+            "paid": 0.009890980848861284,
+            "reads": 0.002547554347826087
+          },
+          "single12": {
+            "C": 0.01140333850931677,
+            "D": 0.12038795973111178,
+            "L": 18.625,
+            "S": 0.052544319358178056,
+            "Y": 18.625,
+            "checks": 0.0005014233954451346,
+            "fee": 3.025847567287785,
+            "paid": 0.0037606754658385095,
+            "reads": 0.0025799042443064185
+          },
+          "stable": {
+            "C": 0.009308682712215322,
+            "D": 0.1184190916480621,
+            "L": 15.520833333333334,
+            "S": 0.04566996635610766,
+            "Y": 15.416666666666666,
+            "checks": 0.0005984730848861284,
+            "fee": 2.8140204451345756,
+            "paid": 0.0025152044513457555,
+            "reads": 0.002547554347826087
+          },
+          "wide48": {
+            "C": 0.01289952122153209,
+            "D": 0.12213964130069487,
+            "L": 17.9375,
+            "S": 0.05558520962732919,
+            "Y": 17.875,
+            "checks": 0.0004528985507246377,
+            "fee": 3.1814990942028984,
+            "paid": 0.007084627329192547,
+            "reads": 0.002191705486542443
+          }
+        },
+        "versus_full": {
+          "command_paths": 67,
+          "command_steps": 108894,
+          "cost_paths": 67,
+          "cost_steps": 10345,
+          "flags_paths": 67,
+          "flags_steps": 72690,
+          "mask_paths": 79,
+          "mask_steps": 31139,
+          "paths": 192
+        }
+      }
+    },
+    "long": {
+      "adaptive225": {
+        "metrics": {
+          "C": 0.04880969929245283,
+          "D": 0.18281363560178304,
+          "L": 49.0625,
+          "S": 0.16691848466981132,
+          "Y": 47.421875,
+          "checks": 0.0004191848466981132,
+          "fee": 3.068446897110849,
+          "paid": 0.014869545990566037,
+          "reads": 0.001624533215408805
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "stages": [
+          {
+            "C": 0.05341539884868421,
+            "D": 0.18685232316660916,
+            "L": 34.96875,
+            "S": 0.1764879728618421,
+            "Y": 33.71875
+          },
+          {
+            "C": 0.05219029017857143,
+            "D": 0.18351291281734938,
+            "L": 39.8125,
+            "S": 0.16928013392857144,
+            "Y": 37.765625
+          },
+          {
+            "C": 0.04683314732142857,
+            "D": 0.1818674717307771,
+            "L": 35.984375,
+            "S": 0.16605050223214285,
+            "Y": 34.984375
+          },
+          {
+            "C": 0.047530691964285714,
+            "D": 0.18198891012121787,
+            "L": 37.515625,
+            "S": 0.16549246651785715,
+            "Y": 36.125
+          },
+          {
+            "C": 0.04618443080357143,
+            "D": 0.18169281734545364,
+            "L": 36.484375,
+            "S": 0.16165597098214285,
+            "Y": 35.546875
+          }
+        ],
+        "versus_full": {
+          "command_paths": 64,
+          "command_steps": 503598,
+          "cost_paths": 64,
+          "cost_steps": 55258,
+          "flags_paths": 64,
+          "flags_steps": 371417,
+          "mask_paths": 64,
+          "mask_steps": 555516,
+          "paths": 64
+        }
+      },
+      "adaptive226": {
+        "admission": {
+          "accepted": 64,
+          "certified": 64,
+          "checked": 136213,
+          "correct": 104876,
+          "exact": 64,
+          "lost": 17,
+          "presided": 64,
+          "released": 64,
+          "revived": 13,
+          "taught": 255503,
+          "unique": 64
+        },
+        "authority": {
+          "held": 2905460,
+          "opposed": 476344,
+          "present": 651264,
+          "proposals": 586445,
+          "proposed": 2912632,
+          "qualified": 647843,
+          "suppressed": 2310,
+          "used": 584135
+        },
+        "episodes": {
+          "error": 254,
+          "returns": 56606,
+          "reversal": 44,
+          "right": 8667,
+          "same": 112604,
+          "silent": 2450,
+          "starts": 67802,
+          "strong": 29888,
+          "tested": 1646,
+          "third": 9916,
+          "updates": 55357
+        },
+        "expression": {
+          "2.0.24.6": 64
+        },
+        "metrics": {
+          "C": 0.044349142590408806,
+          "D": 0.18060049666866254,
+          "L": 48.75,
+          "S": 0.1591904358294025,
+          "Y": 47.75,
+          "checks": 0.0003884753341194969,
+          "fee": 2.9040573408018866,
+          "paid": 0.014989313089622642,
+          "reads": 0.0023876646029874216
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "release": {
+          "before": 2913277,
+          "different": 53642,
+          "empty_takeover": 94230,
+          "opportunities": 490904,
+          "released": 94311,
+          "right_count": 584135,
+          "urgent": 1435,
+          "visible": 94311
+        },
+        "stages": [
+          {
+            "C": 0.04620682565789474,
+            "D": 0.1845123727499539,
+            "L": 32.734375,
+            "S": 0.1649876644736842,
+            "Y": 32.3125
+          },
+          {
+            "C": 0.04307338169642857,
+            "D": 0.1798973652910971,
+            "L": 37.328125,
+            "S": 0.15804268973214286,
+            "Y": 36.4375
+          },
+          {
+            "C": 0.042850167410714284,
+            "D": 0.17968082149142658,
+            "L": 35.578125,
+            "S": 0.15624302455357142,
+            "Y": 34.734375
+          },
+          {
+            "C": 0.04578683035714286,
+            "D": 0.180924957723082,
+            "L": 37.984375,
+            "S": 0.16187918526785713,
+            "Y": 36.875
+          },
+          {
+            "C": 0.044677734375,
+            "D": 0.1797752522963434,
+            "L": 37.953125,
+            "S": 0.15744977678571428,
+            "Y": 36.75
+          }
+        ],
+        "versus_full": {}
+      },
+      "anchor": {
+        "metrics": {
+          "C": 0.04102330237814465,
+          "D": 0.17807185944345005,
+          "L": 49.515625,
+          "S": 0.1536642590408805,
+          "Y": 48.015625,
+          "checks": 0.0004268622248427673,
+          "fee": 2.9981697130503147,
+          "paid": 0.014511780169025157,
+          "reads": 0.0026870823506289308
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "stages": [
+          {
+            "C": 0.04438219572368421,
+            "D": 0.1811141761355181,
+            "L": 31.984375,
+            "S": 0.15811317845394737,
+            "Y": 31.453125
+          },
+          {
+            "C": 0.039871651785714286,
+            "D": 0.17845959000523345,
+            "L": 35.765625,
+            "S": 0.15621512276785715,
+            "Y": 35.171875
+          },
+          {
+            "C": 0.04094587053571429,
+            "D": 0.17729134272854777,
+            "L": 35.90625,
+            "S": 0.15177873883928572,
+            "Y": 34.390625
+          },
+          {
+            "C": 0.04115513392857143,
+            "D": 0.17763347913145414,
+            "L": 37.3125,
+            "S": 0.15318777901785716,
+            "Y": 36.453125
+          },
+          {
+            "C": 0.04029715401785714,
+            "D": 0.17725148256144221,
+            "L": 36.96875,
+            "S": 0.15106026785714285,
+            "Y": 35.671875
+          }
+        ],
+        "versus_full": {
+          "command_paths": 64,
+          "command_steps": 503884,
+          "cost_paths": 64,
+          "cost_steps": 55075,
+          "flags_paths": 64,
+          "flags_steps": 366270,
+          "mask_paths": 64,
+          "mask_steps": 538209,
+          "paths": 64
+        }
+      },
+      "mute226": {
+        "admission": {
+          "accepted": 64,
+          "certified": 64,
+          "checked": 123537,
+          "correct": 92274,
+          "exact": 64,
+          "lost": 26,
+          "presided": 0,
+          "released": 64,
+          "revived": 22,
+          "taught": 255503,
+          "unique": 64
+        },
+        "authority": {
+          "opposed": 452365,
+          "present": 651264,
+          "proposals": 588999,
+          "proposed": 3278574,
+          "qualified": 642292,
+          "suppressed": 588999
+        },
+        "episodes": {
+          "error": 257,
+          "returns": 51028,
+          "reversal": 44,
+          "right": 9446,
+          "same": 119186,
+          "silent": 3040,
+          "starts": 63590,
+          "strong": 32397,
+          "tested": 1952,
+          "third": 9935,
+          "updates": 50539
+        },
+        "expression": {
+          "2.0.24.6": 64
+        },
+        "metrics": {
+          "C": 0.04903694968553459,
+          "D": 0.18297020528061814,
+          "L": 48.390625,
+          "S": 0.1674344044811321,
+          "Y": 47.40625,
+          "checks": 0.0004069010416666667,
+          "fee": 3.0718172661163523,
+          "paid": 0.015010809748427672,
+          "reads": 0.0015907527515723271
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "release": {
+          "before": 4383189,
+          "different": 48526,
+          "opportunities": 504928,
+          "released": 98181,
+          "urgent": 846,
+          "visible": 10731
+        },
+        "stages": [
+          {
+            "C": 0.05162931743421053,
+            "D": 0.1860699286775821,
+            "L": 34.78125,
+            "S": 0.17399516858552633,
+            "Y": 33.828125
+          },
+          {
+            "C": 0.050272042410714285,
+            "D": 0.18342627944376447,
+            "L": 38.234375,
+            "S": 0.16925920758928573,
+            "Y": 36.875
+          },
+          {
+            "C": 0.047788783482142855,
+            "D": 0.18142081060923573,
+            "L": 36.21875,
+            "S": 0.16365792410714286,
+            "Y": 34.609375
+          },
+          {
+            "C": 0.04778180803571429,
+            "D": 0.18209631646124913,
+            "L": 38.15625,
+            "S": 0.16646205357142857,
+            "Y": 37.015625
+          },
+          {
+            "C": 0.04889787946428571,
+            "D": 0.1832547076212999,
+            "L": 37.9375,
+            "S": 0.166796875,
+            "Y": 36.875
+          }
+        ],
+        "versus_full": {
+          "command_paths": 64,
+          "command_steps": 504402,
+          "cost_paths": 64,
+          "cost_steps": 55453,
+          "flags_paths": 64,
+          "flags_steps": 372215,
+          "mask_paths": 64,
+          "mask_steps": 555130,
+          "paths": 64
+        }
+      },
+      "noopen226": {
+        "admission": {
+          "accepted": 64,
+          "certified": 64,
+          "checked": 137022,
+          "correct": 104434,
+          "exact": 64,
+          "lost": 15,
+          "presided": 64,
+          "released": 0,
+          "revived": 14,
+          "taught": 255503,
+          "unique": 64
+        },
+        "authority": {
+          "held": 2903779,
+          "opposed": 475578,
+          "present": 651264,
+          "proposals": 587033,
+          "proposed": 2912538,
+          "qualified": 647380,
+          "suppressed": 2800,
+          "used": 584233
+        },
+        "episodes": {
+          "error": 415,
+          "returns": 56224,
+          "reversal": 60,
+          "right": 9022,
+          "same": 113051,
+          "silent": 2442,
+          "starts": 67756,
+          "strong": 29843,
+          "tested": 2883,
+          "third": 9988,
+          "updates": 55258
+        },
+        "expression": {
+          "2.0.24.6": 64
+        },
+        "metrics": {
+          "C": 0.04349388266509434,
+          "D": 0.1805228821716191,
+          "L": 48.671875,
+          "S": 0.15850868465015724,
+          "Y": 47.375,
+          "checks": 0.0004330041273584906,
+          "fee": 2.877244865369497,
+          "paid": 0.015291801788522012,
+          "reads": 0.0025734571540880504
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "release": {
+          "before": 2913369,
+          "empty_takeover": 95823,
+          "opportunities": 489613,
+          "right_count": 584233
+        },
+        "stages": [
+          {
+            "C": 0.04853258634868421,
+            "D": 0.1847800425639009,
+            "L": 34.875,
+            "S": 0.1664525082236842,
+            "Y": 33.3125
+          },
+          {
+            "C": 0.043464006696428574,
+            "D": 0.18041697946384622,
+            "L": 35.5,
+            "S": 0.15846819196428572,
+            "Y": 34.4375
+          },
+          {
+            "C": 0.04163643973214286,
+            "D": 0.18055632795633106,
+            "L": 36.0625,
+            "S": 0.15784737723214284,
+            "Y": 35.4375
+          },
+          {
+            "C": 0.04471958705357143,
+            "D": 0.18006241574214182,
+            "L": 37.203125,
+            "S": 0.1588169642857143,
+            "Y": 36.375
+          },
+          {
+            "C": 0.04142020089285714,
+            "D": 0.1787447755969186,
+            "L": 35.78125,
+            "S": 0.15458984375,
+            "Y": 35.09375
+          }
+        ],
+        "versus_full": {
+          "command_paths": 64,
+          "command_steps": 485312,
+          "cost_paths": 64,
+          "cost_steps": 52552,
+          "flags_paths": 64,
+          "flags_steps": 354854,
+          "mask_paths": 64,
+          "mask_steps": 523358,
+          "paths": 64
+        }
+      },
+      "prior226": {
+        "admission": {
+          "accepted": 64,
+          "certified": 64,
+          "checked": 136059,
+          "correct": 104556,
+          "exact": 64,
+          "lost": 18,
+          "presided": 64,
+          "released": 64,
+          "revived": 16,
+          "taught": 255503,
+          "unique": 64
+        },
+        "authority": {
+          "held": 2894184,
+          "opposed": 474785,
+          "present": 651264,
+          "proposals": 585863,
+          "proposed": 2902377,
+          "qualified": 647131,
+          "suppressed": 2481,
+          "used": 583382
+        },
+        "episodes": {
+          "error": 184,
+          "returns": 56300,
+          "reversal": 49,
+          "right": 8849,
+          "same": 112662,
+          "silent": 2505,
+          "starts": 67707,
+          "strong": 29783,
+          "tested": 1425,
+          "third": 9910,
+          "updates": 55239
+        },
+        "expression": {
+          "2.0.24.6": 64
+        },
+        "metrics": {
+          "C": 0.04403129913522012,
+          "D": 0.18054839439261938,
+          "L": 50.234375,
+          "S": 0.15877892836084906,
+          "Y": 49.34375,
+          "checks": 0.0004330041273584906,
+          "fee": 2.8898587976611636,
+          "paid": 0.01513518327437107,
+          "reads": 0.002383058176100629
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "release": {
+          "before": 2903239,
+          "different": 43852,
+          "empty_takeover": 95083,
+          "opportunities": 489385,
+          "released": 81844,
+          "right_count": 583382,
+          "urgent": 549,
+          "visible": 81844
+        },
+        "stages": [
+          {
+            "C": 0.04887952302631579,
+            "D": 0.18539931587091915,
+            "L": 34.734375,
+            "S": 0.16798159950657895,
+            "Y": 34.46875
+          },
+          {
+            "C": 0.04377092633928571,
+            "D": 0.1800028570500632,
+            "L": 37.4375,
+            "S": 0.15765904017857144,
+            "Y": 36.15625
+          },
+          {
+            "C": 0.04554268973214286,
+            "D": 0.18049332266804105,
+            "L": 37.828125,
+            "S": 0.15901227678571428,
+            "Y": 37.21875
+          },
+          {
+            "C": 0.043380301339285714,
+            "D": 0.18019312067170393,
+            "L": 36.609375,
+            "S": 0.15989815848214287,
+            "Y": 35.953125
+          },
+          {
+            "C": 0.04079938616071429,
+            "D": 0.17887091980673517,
+            "L": 35.53125,
+            "S": 0.15355050223214287,
+            "Y": 34.671875
+          }
+        ],
+        "versus_full": {
+          "command_paths": 61,
+          "command_steps": 316270,
+          "cost_paths": 61,
+          "cost_steps": 33979,
+          "flags_paths": 61,
+          "flags_steps": 233203,
+          "mask_paths": 64,
+          "mask_steps": 342396,
+          "paths": 64
+        }
+      },
+      "timer": {
+        "metrics": {
+          "C": 0.04389157085298742,
+          "D": 0.1804853943383858,
+          "L": 50.40625,
+          "S": 0.15930099007468554,
+          "Y": 48.65625,
+          "checks": 0.0004529653105345912,
+          "fee": 2.8787834119496853,
+          "paid": 0.015353220813679245,
+          "reads": 0.002485935043238994
+        },
+        "paths": 64,
+        "post_steps": 651264,
+        "stages": [
+          {
+            "C": 0.04864823190789474,
+            "D": 0.18471370798275644,
+            "L": 34.765625,
+            "S": 0.16616981907894737,
+            "Y": 33.125
+          },
+          {
+            "C": 0.04213169642857143,
+            "D": 0.18011074613489444,
+            "L": 35.625,
+            "S": 0.158349609375,
+            "Y": 34.265625
+          },
+          {
+            "C": 0.041713169642857144,
+            "D": 0.18029248503378675,
+            "L": 34.484375,
+            "S": 0.15785435267857142,
+            "Y": 34.015625
+          },
+          {
+            "C": 0.04497767857142857,
+            "D": 0.17983086006073787,
+            "L": 38.265625,
+            "S": 0.15904017857142858,
+            "Y": 36.90625
+          },
+          {
+            "C": 0.04416155133928572,
+            "D": 0.1794121158600373,
+            "L": 38.953125,
+            "S": 0.1582310267857143,
+            "Y": 38.21875
+          }
+        ],
+        "versus_full": {
+          "command_paths": 64,
+          "command_steps": 486127,
+          "cost_paths": 64,
+          "cost_steps": 52689,
+          "flags_paths": 64,
+          "flags_steps": 355319,
+          "mask_paths": 64,
+          "mask_steps": 524399,
+          "paths": 64
+        }
+      }
+    },
+    "main": {
+      "adaptive224": {
+        "metrics": {
+          "C": 0.04902407997532895,
+          "D": 0.18380786816060854,
+          "L": 33.544270833333336,
+          "S": 0.17004822848135967,
+          "Y": 32.481770833333336,
+          "checks": 0.0003437243009868421,
+          "fee": 2.6307405170641447,
+          "paid": 0.017050224438048246,
+          "reads": 0.0017753734923245613
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.053989343475877194,
+            "D": 0.18543838123507797,
+            "L": 34.739583333333336,
+            "S": 0.17918636924342105,
+            "Y": 33.802083333333336,
+            "checks": 0.0003512198464912281,
+            "fee": 2.5204135827850878,
+            "paid": 0.01631459018640351,
+            "reads": 0.0018674616228070175
+          },
+          "pair": {
+            "C": 0.04164096765350877,
+            "D": 0.179794582944064,
+            "L": 30.833333333333332,
+            "S": 0.15434398985745615,
+            "Y": 30.114583333333332,
+            "checks": 0.0003812020285087719,
+            "fee": 2.6632187157346494,
+            "paid": 0.019064384594298246,
+            "reads": 0.0017175507127192983
+          },
+          "relay": {
+            "C": 0.05300421463815789,
+            "D": 0.18637321066576262,
+            "L": 35.640625,
+            "S": 0.17874520285087717,
+            "Y": 34.239583333333336,
+            "checks": 0.0003469366776315789,
+            "fee": 2.7629822848135963,
+            "paid": 0.01649876644736842,
+            "reads": 0.001713267543859649
+          },
+          "split": {
+            "C": 0.04746179413377193,
+            "D": 0.18362529779752948,
+            "L": 32.963541666666664,
+            "S": 0.1679173519736842,
+            "Y": 31.770833333333332,
+            "checks": 0.00029553865131578947,
+            "fee": 2.5763474849232457,
+            "paid": 0.016323156524122806,
+            "reads": 0.0018032140899122806
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 721287,
+          "cost_paths": 768,
+          "cost_steps": 79379,
+          "flags_paths": 768,
+          "flags_steps": 535202,
+          "mask_paths": 768,
+          "mask_steps": 841375,
+          "paths": 768
+        }
+      },
+      "adaptive225": {
+        "metrics": {
+          "C": 0.05043859649122807,
+          "D": 0.18525944637033617,
+          "L": 33.63671875,
+          "S": 0.1718653628700658,
+          "Y": 32.337239583333336,
+          "checks": 0.0003886975740131579,
+          "fee": 2.8527425130208335,
+          "paid": 0.017299719024122806,
+          "reads": 0.0013545521518640352
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.05360814144736842,
+            "D": 0.18668854339914695,
+            "L": 33.973958333333336,
+            "S": 0.17964895148026316,
+            "Y": 32.875,
+            "checks": 0.00037263569078947365,
+            "fee": 2.843797114857456,
+            "paid": 0.016588712993421052,
+            "reads": 0.0012378358004385963
+          },
+          "pair": {
+            "C": 0.04380396792763158,
+            "D": 0.18186800943016487,
+            "L": 30.651041666666668,
+            "S": 0.1567896792763158,
+            "Y": 29.380208333333332,
+            "checks": 0.0004326000548245614,
+            "fee": 2.8873226768092106,
+            "paid": 0.018310546875,
+            "reads": 0.0014819764254385963
+          },
+          "relay": {
+            "C": 0.052524499725877194,
+            "D": 0.1864547425049784,
+            "L": 35.052083333333336,
+            "S": 0.17563990542763155,
+            "Y": 33.645833333333336,
+            "checks": 0.000385485197368421,
+            "fee": 2.8353592722039473,
+            "paid": 0.017822265625,
+            "reads": 0.0014905427631578946
+          },
+          "split": {
+            "C": 0.05181777686403508,
+            "D": 0.1860264901470545,
+            "L": 34.869791666666664,
+            "S": 0.17538291529605263,
+            "Y": 33.447916666666664,
+            "checks": 0.00036406935307017543,
+            "fee": 2.844490988212719,
+            "paid": 0.016477350603070175,
+            "reads": 0.0012078536184210525
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 720813,
+          "cost_paths": 768,
+          "cost_steps": 80840,
+          "flags_paths": 768,
+          "flags_steps": 536018,
+          "mask_paths": 768,
+          "mask_steps": 855294,
+          "paths": 768
+        }
+      },
+      "adaptive226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 255589,
+          "correct": 192670,
+          "exact": 768,
+          "lost": 32,
+          "presided": 768,
+          "released": 768,
+          "revived": 1,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4391954,
+          "opposed": 725640,
+          "present": 933888,
+          "proposals": 902661,
+          "proposed": 4399566,
+          "qualified": 931994,
+          "suppressed": 2861,
+          "used": 899800
+        },
+        "episodes": {
+          "error": 345,
+          "returns": 119501,
+          "reversal": 128,
+          "right": 25882,
+          "same": 254575,
+          "silent": 6698,
+          "starts": 152794,
+          "strong": 64801,
+          "tested": 2262,
+          "third": 26721,
+          "updates": 118662
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04615864000822368,
+          "D": 0.18369350325059666,
+          "L": 33.609375,
+          "S": 0.1628150270696272,
+          "Y": 32.51171875,
+          "checks": 0.00033194558662280697,
+          "fee": 2.84668182908443,
+          "paid": 0.01681679173519737,
+          "reads": 0.0026684141995614035
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4400601,
+          "different": 69728,
+          "empty_takeover": 158899,
+          "opportunities": 742106,
+          "released": 125091,
+          "right_count": 899800,
+          "urgent": 1375,
+          "visible": 125083
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.04706774259868421,
+            "D": 0.18450023865868145,
+            "L": 33.010416666666664,
+            "S": 0.16637969435307018,
+            "Y": 32.177083333333336,
+            "checks": 0.0003469366776315789,
+            "fee": 2.8219700863486845,
+            "paid": 0.01627175849780702,
+            "reads": 0.0026726973684210523
+          },
+          "pair": {
+            "C": 0.04096851014254386,
+            "D": 0.17958527587763107,
+            "L": 31.197916666666668,
+            "S": 0.15075469435307018,
+            "Y": 29.973958333333332,
+            "checks": 0.0003255208333333333,
+            "fee": 2.8666049890350878,
+            "paid": 0.018361944901315787,
+            "reads": 0.002548485471491228
+          },
+          "relay": {
+            "C": 0.05377946820175439,
+            "D": 0.18735193729737945,
+            "L": 38.260416666666664,
+            "S": 0.17455198053728072,
+            "Y": 37.125,
+            "checks": 0.0003597861842105263,
+            "fee": 2.8323910361842106,
+            "paid": 0.01645593475877193,
+            "reads": 0.0028440241228070173
+          },
+          "split": {
+            "C": 0.042818839089912276,
+            "D": 0.18333656116869468,
+            "L": 31.96875,
+            "S": 0.15957373903508773,
+            "Y": 30.770833333333332,
+            "checks": 0.00029553865131578947,
+            "fee": 2.8657612047697367,
+            "paid": 0.016177528782894735,
+            "reads": 0.0026084498355263158
+          }
+        },
+        "versus_full": {}
+      },
+      "anchor": {
+        "metrics": {
+          "C": 0.041416101288377194,
+          "D": 0.18113255319710428,
+          "L": 31.415364583333332,
+          "S": 0.15758634868421054,
+          "Y": 30.338541666666668,
+          "checks": 0.0003812020285087719,
+          "fee": 2.9491063168174345,
+          "paid": 0.01668187191611842,
+          "reads": 0.002877218681469298
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.043923896655701754,
+            "D": 0.18159982253811016,
+            "L": 31.859375,
+            "S": 0.16048177083333334,
+            "Y": 31.010416666666668,
+            "checks": 0.0004026178728070175,
+            "fee": 2.935032894736842,
+            "paid": 0.015453673245614035,
+            "reads": 0.002736944901315789
+          },
+          "pair": {
+            "C": 0.03583727384868421,
+            "D": 0.17717762070059798,
+            "L": 29.3125,
+            "S": 0.14466831140350878,
+            "Y": 27.979166666666668,
+            "checks": 0.000385485197368421,
+            "fee": 2.9425327234100878,
+            "paid": 0.018383360745614034,
+            "reads": 0.002758360745614035
+          },
+          "relay": {
+            "C": 0.04504608689692982,
+            "D": 0.1843916079336708,
+            "L": 33.671875,
+            "S": 0.16706928453947367,
+            "Y": 32.484375,
+            "checks": 0.0003512198464912281,
+            "fee": 2.9532877604166665,
+            "paid": 0.016224643640350877,
+            "reads": 0.0032680578399122803
+          },
+          "split": {
+            "C": 0.04085714775219298,
+            "D": 0.18136116161603813,
+            "L": 30.817708333333332,
+            "S": 0.1581260279605263,
+            "Y": 29.880208333333332,
+            "checks": 0.000385485197368421,
+            "fee": 2.9655718887061404,
+            "paid": 0.016665810032894735,
+            "reads": 0.0027455112390350877
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 713221,
+          "cost_paths": 768,
+          "cost_steps": 81151,
+          "flags_paths": 768,
+          "flags_steps": 524496,
+          "mask_paths": 768,
+          "mask_steps": 810036,
+          "paths": 768
+        }
+      },
+      "local": {
+        "metrics": {
+          "C": 0.049153645833333336,
+          "D": 0.18480972089217007,
+          "L": 34.897135416666664,
+          "S": 0.1691969486705044,
+          "Y": 33.489583333333336,
+          "checks": 0.00035336143092105265,
+          "fee": 2.8101924427768643,
+          "paid": 0.016469855057565787,
+          "reads": 0.0027701394599780704
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.053244072094298246,
+            "D": 0.18644837172762577,
+            "L": 36.072916666666664,
+            "S": 0.17634662828947367,
+            "Y": 34.5625,
+            "checks": 0.00029125548245614033,
+            "fee": 2.754330283717105,
+            "paid": 0.01548365542763158,
+            "reads": 0.002839740953947368
+          },
+          "pair": {
+            "C": 0.04287880345394737,
+            "D": 0.181014925076407,
+            "L": 32.864583333333336,
+            "S": 0.15678539610745615,
+            "Y": 31.510416666666668,
+            "checks": 0.00038976836622807014,
+            "fee": 2.848688493695175,
+            "paid": 0.018173485471491228,
+            "reads": 0.002711245888157894
+          },
+          "relay": {
+            "C": 0.055621230811403514,
+            "D": 0.18812689507417682,
+            "L": 38.161458333333336,
+            "S": 0.1805955317982456,
+            "Y": 36.432291666666664,
+            "checks": 0.000385485197368421,
+            "fee": 2.825015419407895,
+            "paid": 0.015993352521929825,
+            "reads": 0.0031267132675438596
+          },
+          "split": {
+            "C": 0.04487047697368421,
+            "D": 0.1836486916904707,
+            "L": 32.489583333333336,
+            "S": 0.16306023848684212,
+            "Y": 31.453125,
+            "checks": 0.0003469366776315789,
+            "fee": 2.812735574287281,
+            "paid": 0.016228926809210526,
+            "reads": 0.0024028577302631577
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 710915,
+          "cost_paths": 768,
+          "cost_steps": 79483,
+          "flags_paths": 768,
+          "flags_steps": 527536,
+          "mask_paths": 768,
+          "mask_steps": 832894,
+          "paths": 768
+        }
+      },
+      "mute226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 236694,
+          "correct": 173411,
+          "exact": 768,
+          "lost": 56,
+          "presided": 0,
+          "released": 768,
+          "revived": 8,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "opposed": 695601,
+          "present": 933888,
+          "proposals": 907606,
+          "proposed": 5060146,
+          "qualified": 930425,
+          "suppressed": 907606
+        },
+        "episodes": {
+          "error": 447,
+          "returns": 111858,
+          "reversal": 112,
+          "right": 26702,
+          "same": 269496,
+          "silent": 6927,
+          "starts": 146333,
+          "strong": 68674,
+          "tested": 2815,
+          "third": 26764,
+          "updates": 111796
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.050317596970942985,
+          "D": 0.18532016197105539,
+          "L": 33.602864583333336,
+          "S": 0.17166191234923245,
+          "Y": 32.325520833333336,
+          "checks": 0.0003822728207236842,
+          "fee": 2.850305389939693,
+          "paid": 0.01730614377741228,
+          "reads": 0.0013513397752192983
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 6762932,
+          "different": 66104,
+          "opportunities": 774367,
+          "released": 130804,
+          "urgent": 1547,
+          "visible": 3052
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.053912246436403514,
+            "D": 0.18670222698070124,
+            "L": 34.208333333333336,
+            "S": 0.1793277138157895,
+            "Y": 33.020833333333336,
+            "checks": 0.0003597861842105263,
+            "fee": 2.842859100877193,
+            "paid": 0.016661526864035086,
+            "reads": 0.0012378358004385963
+          },
+          "pair": {
+            "C": 0.04364549067982456,
+            "D": 0.18203956046512038,
+            "L": 30.484375,
+            "S": 0.15687962582236842,
+            "Y": 29.34375,
+            "checks": 0.00042831688596491226,
+            "fee": 2.8955078125,
+            "paid": 0.018357661732456138,
+            "reads": 0.0015033922697368421
+          },
+          "relay": {
+            "C": 0.05227179276315789,
+            "D": 0.18642354497436556,
+            "L": 34.760416666666664,
+            "S": 0.17554567571271928,
+            "Y": 33.432291666666664,
+            "checks": 0.000385485197368421,
+            "fee": 2.8346953810307016,
+            "paid": 0.017762301260964914,
+            "reads": 0.001430578399122807
+          },
+          "split": {
+            "C": 0.05144085800438597,
+            "D": 0.18611531546403445,
+            "L": 34.958333333333336,
+            "S": 0.17489463404605263,
+            "Y": 33.505208333333336,
+            "checks": 0.00035550301535087716,
+            "fee": 2.828159265350877,
+            "paid": 0.01644308525219298,
+            "reads": 0.0012335526315789473
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 720658,
+          "cost_paths": 768,
+          "cost_steps": 80813,
+          "flags_paths": 768,
+          "flags_steps": 536059,
+          "mask_paths": 768,
+          "mask_steps": 855132,
+          "paths": 768
+        }
+      },
+      "native226": {
+        "admission": {
+          "accepted": 0,
+          "certified": 0,
+          "checked": 0,
+          "correct": 0,
+          "exact": 0,
+          "lost": 0,
+          "presided": 0,
+          "released": 768,
+          "revived": 0,
+          "taught": 0,
+          "unique": 0
+        },
+        "authority": {},
+        "episodes": {
+          "error": 435,
+          "returns": 111981,
+          "reversal": 105,
+          "right": 26699,
+          "same": 270698,
+          "silent": 6760,
+          "starts": 146257,
+          "strong": 68729,
+          "tested": 2774,
+          "third": 26666,
+          "updates": 112014
+        },
+        "expression": {},
+        "metrics": {
+          "C": 0.050573516310307015,
+          "D": 0.18538508480770619,
+          "L": 33.666666666666664,
+          "S": 0.17281836794133773,
+          "Y": 32.45703125,
+          "checks": 0.00035336143092105265,
+          "fee": 2.8233578330592106,
+          "paid": 0.017448559141995616,
+          "reads": 0.0012646056058114035
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 6779024,
+          "different": 66777,
+          "opportunities": 776262,
+          "released": 131418,
+          "urgent": 1636,
+          "visible": 4102
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.05359957510964913,
+            "D": 0.18665801775900961,
+            "L": 34.3125,
+            "S": 0.17885228207236845,
+            "Y": 33.083333333333336,
+            "checks": 0.00036406935307017543,
+            "fee": 2.812452885142544,
+            "paid": 0.0166101288377193,
+            "reads": 0.0011350397478070175
+          },
+          "pair": {
+            "C": 0.04436077987938597,
+            "D": 0.18170216603275516,
+            "L": 31.546875,
+            "S": 0.15926963404605263,
+            "Y": 30.364583333333332,
+            "checks": 0.00032980400219298245,
+            "fee": 2.8162306400767547,
+            "paid": 0.01880311129385965,
+            "reads": 0.0013020833333333333
+          },
+          "relay": {
+            "C": 0.05518006441885965,
+            "D": 0.18730377758684424,
+            "L": 35.427083333333336,
+            "S": 0.17945620888157895,
+            "Y": 34.125,
+            "checks": 0.000385485197368421,
+            "fee": 2.828668962445175,
+            "paid": 0.01767663788377193,
+            "reads": 0.001533374451754386
+          },
+          "split": {
+            "C": 0.049153645833333336,
+            "D": 0.18587637785221575,
+            "L": 33.380208333333336,
+            "S": 0.1736953467653509,
+            "Y": 32.255208333333336,
+            "checks": 0.00033408717105263153,
+            "fee": 2.836078844572368,
+            "paid": 0.01670435855263158,
+            "reads": 0.001087924890350877
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 721021,
+          "cost_paths": 768,
+          "cost_steps": 80645,
+          "flags_paths": 768,
+          "flags_steps": 537636,
+          "mask_paths": 768,
+          "mask_steps": 857242,
+          "paths": 768
+        }
+      },
+      "nocue226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 256992,
+          "correct": 192451,
+          "exact": 768,
+          "lost": 39,
+          "presided": 768,
+          "released": 545,
+          "revived": 0,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4383193,
+          "opposed": 723369,
+          "present": 933888,
+          "proposals": 902124,
+          "proposed": 4391674,
+          "qualified": 931905,
+          "suppressed": 3218,
+          "used": 898906
+        },
+        "episodes": {
+          "error": 48,
+          "returns": 119069,
+          "reversal": 124,
+          "right": 26305,
+          "same": 255275,
+          "silent": 6650,
+          "starts": 152792,
+          "strong": 64642,
+          "tested": 184,
+          "third": 27086,
+          "updates": 118288
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.045611465186403514,
+          "D": 0.1838641044229942,
+          "L": 33.233072916666664,
+          "S": 0.16188022546600878,
+          "Y": 32.190104166666664,
+          "checks": 0.00035550301535087716,
+          "fee": 2.807683576617325,
+          "paid": 0.01658228824013158,
+          "reads": 0.0026866176672149123
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4392670,
+          "different": 10101,
+          "empty_takeover": 160143,
+          "opportunities": 740074,
+          "released": 12868,
+          "right_count": 898906,
+          "urgent": 515,
+          "visible": 12868
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.049359237938596486,
+            "D": 0.18584995353895958,
+            "L": 34.302083333333336,
+            "S": 0.16804156387061406,
+            "Y": 33.083333333333336,
+            "checks": 0.0003512198464912281,
+            "fee": 2.736919202302632,
+            "paid": 0.015852007949561403,
+            "reads": 0.0026769805372807015
+          },
+          "pair": {
+            "C": 0.039152446546052634,
+            "D": 0.1795284536764633,
+            "L": 30.703125,
+            "S": 0.14923416940789472,
+            "Y": 29.770833333333332,
+            "checks": 0.0003212376644736842,
+            "fee": 2.897084018640351,
+            "paid": 0.018361944901315787,
+            "reads": 0.0023600260416666665
+          },
+          "relay": {
+            "C": 0.05113675301535087,
+            "D": 0.18671769027138765,
+            "L": 36.447916666666664,
+            "S": 0.1710312157346491,
+            "Y": 35.541666666666664,
+            "checks": 0.00043688322368421053,
+            "fee": 2.7954315720942984,
+            "paid": 0.016297457510964914,
+            "reads": 0.003148129111842105
+          },
+          "split": {
+            "C": 0.04279742324561404,
+            "D": 0.18336032020516624,
+            "L": 31.479166666666668,
+            "S": 0.1592139528508772,
+            "Y": 30.364583333333332,
+            "checks": 0.00031267132675438596,
+            "fee": 2.8012995134320176,
+            "paid": 0.015817742598684213,
+            "reads": 0.0025613349780701754
+          }
+        },
+        "versus_full": {
+          "command_paths": 726,
+          "command_steps": 491545,
+          "cost_paths": 726,
+          "cost_steps": 53126,
+          "flags_paths": 726,
+          "flags_steps": 359754,
+          "mask_paths": 768,
+          "mask_steps": 557931,
+          "paths": 768
+        }
+      },
+      "nonempty226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 255650,
+          "correct": 191923,
+          "exact": 768,
+          "lost": 38,
+          "presided": 768,
+          "released": 768,
+          "revived": 1,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4458233,
+          "opposed": 725459,
+          "present": 933888,
+          "proposals": 903806,
+          "proposed": 4466666,
+          "qualified": 931460,
+          "suppressed": 156658,
+          "used": 747148
+        },
+        "episodes": {
+          "error": 375,
+          "returns": 120003,
+          "reversal": 118,
+          "right": 25609,
+          "same": 256702,
+          "silent": 6524,
+          "starts": 152852,
+          "strong": 65842,
+          "tested": 2396,
+          "third": 26462,
+          "updates": 119150
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04508891858552632,
+          "D": 0.18305039943802323,
+          "L": 33.091145833333336,
+          "S": 0.16299170778508773,
+          "Y": 31.932291666666668,
+          "checks": 0.00031267132675438596,
+          "fee": 2.743983218544408,
+          "paid": 0.01717979029605263,
+          "reads": 0.002398574561403509
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4590977,
+          "different": 72110,
+          "opportunities": 786500,
+          "released": 128520,
+          "right_count": 747148,
+          "urgent": 1456,
+          "visible": 128486
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.04920076069078947,
+            "D": 0.1844861062234191,
+            "L": 34.442708333333336,
+            "S": 0.16929653234649122,
+            "Y": 32.979166666666664,
+            "checks": 0.0003255208333333333,
+            "fee": 2.7548314144736845,
+            "paid": 0.016250342653508772,
+            "reads": 0.0023900082236842104
+          },
+          "pair": {
+            "C": 0.03888260690789474,
+            "D": 0.1790109700408978,
+            "L": 31.390625,
+            "S": 0.15097313596491227,
+            "Y": 30.213541666666668,
+            "checks": 0.00029553865131578947,
+            "fee": 2.7338481702302633,
+            "paid": 0.01894873903508772,
+            "reads": 0.0023086280153508773
+          },
+          "relay": {
+            "C": 0.05006167763157895,
+            "D": 0.1862929867893254,
+            "L": 35.098958333333336,
+            "S": 0.17263740405701755,
+            "Y": 34.286458333333336,
+            "checks": 0.0003597861842105263,
+            "fee": 2.698704769736842,
+            "paid": 0.016820004111842105,
+            "reads": 0.0026255825109649123
+          },
+          "split": {
+            "C": 0.04221062911184211,
+            "D": 0.1824115346984505,
+            "L": 31.432291666666668,
+            "S": 0.15905975877192982,
+            "Y": 30.25,
+            "checks": 0.0002698396381578947,
+            "fee": 2.788548519736842,
+            "paid": 0.01670007538377193,
+            "reads": 0.002270079495614035
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 666866,
+          "cost_paths": 768,
+          "cost_steps": 74087,
+          "flags_paths": 768,
+          "flags_steps": 492053,
+          "mask_paths": 768,
+          "mask_steps": 786834,
+          "paths": 768
+        }
+      },
+      "noopen226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 257145,
+          "correct": 192546,
+          "exact": 768,
+          "lost": 35,
+          "presided": 768,
+          "released": 0,
+          "revived": 0,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4380503,
+          "opposed": 723591,
+          "present": 933888,
+          "proposals": 901684,
+          "proposed": 4388821,
+          "qualified": 932276,
+          "suppressed": 2898,
+          "used": 898786
+        },
+        "episodes": {
+          "error": 637,
+          "returns": 119164,
+          "reversal": 130,
+          "right": 26275,
+          "same": 255197,
+          "silent": 6668,
+          "starts": 152850,
+          "strong": 64636,
+          "tested": 3920,
+          "third": 27080,
+          "updates": 118359
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04539623595120614,
+          "D": 0.18384356342867159,
+          "L": 33.02734375,
+          "S": 0.1618127655564693,
+          "Y": 31.993489583333332,
+          "checks": 0.0003447950932017544,
+          "fee": 2.799696537486294,
+          "paid": 0.016640111019736843,
+          "reads": 0.002700537966008772
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4389857,
+          "empty_takeover": 160121,
+          "opportunities": 739985,
+          "right_count": 898786
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.04869962993421053,
+            "D": 0.1857811396305823,
+            "L": 33.609375,
+            "S": 0.16848701343201755,
+            "Y": 32.401041666666664,
+            "checks": 0.0003597861842105263,
+            "fee": 2.7288882606907894,
+            "paid": 0.015856291118421052,
+            "reads": 0.002728378563596491
+          },
+          "pair": {
+            "C": 0.03961502878289474,
+            "D": 0.17966809259483452,
+            "L": 31.0,
+            "S": 0.14903286047149122,
+            "Y": 30.046875,
+            "checks": 0.0003083881578947368,
+            "fee": 2.896060341282895,
+            "paid": 0.018524705317982455,
+            "reads": 0.0024242735745614035
+          },
+          "relay": {
+            "C": 0.0500316954495614,
+            "D": 0.18650541586500183,
+            "L": 35.947916666666664,
+            "S": 0.17074424342105263,
+            "Y": 34.984375,
+            "checks": 0.00041118421052631577,
+            "fee": 2.784770764802632,
+            "paid": 0.016276041666666668,
+            "reads": 0.0031138637609649123
+          },
+          "split": {
+            "C": 0.04323858963815789,
+            "D": 0.1834196056242677,
+            "L": 31.552083333333332,
+            "S": 0.1589869449013158,
+            "Y": 30.541666666666668,
+            "checks": 0.0002998218201754386,
+            "fee": 2.7890667831688596,
+            "paid": 0.015903405975877194,
+            "reads": 0.0025356359649122803
+          }
+        },
+        "versus_full": {
+          "command_paths": 728,
+          "command_steps": 492708,
+          "cost_paths": 727,
+          "cost_steps": 53323,
+          "flags_paths": 728,
+          "flags_steps": 359886,
+          "mask_paths": 768,
+          "mask_steps": 560018,
+          "paths": 768
+        }
+      },
+      "plain": {
+        "metrics": {
+          "C": 0.10628362287554825,
+          "D": 0.21205343864347434,
+          "L": 57.266927083333336,
+          "S": 0.2651302939967105,
+          "Y": 52.013020833333336,
+          "checks": 0.0004208213404605263,
+          "fee": 3.381679601836623,
+          "paid": 0.01499644496984649,
+          "reads": 0.00727282072368421
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.10688219572368422,
+            "D": 0.2105227838767895,
+            "L": 53.484375,
+            "S": 0.2659762198464912,
+            "Y": 47.989583333333336,
+            "checks": 0.0004411663925438596,
+            "fee": 3.355704324287281,
+            "paid": 0.0146484375,
+            "reads": 0.0067459909539473685
+          },
+          "pair": {
+            "C": 0.09751490542763158,
+            "D": 0.20890547491547665,
+            "L": 58.098958333333336,
+            "S": 0.2500471148574562,
+            "Y": 52.572916666666664,
+            "checks": 0.00037691885964912284,
+            "fee": 3.392325418037281,
+            "paid": 0.0158777069627193,
+            "reads": 0.006861636513157895
+          },
+          "relay": {
+            "C": 0.12164199561403509,
+            "D": 0.21850557947238147,
+            "L": 62.666666666666664,
+            "S": 0.28998766447368424,
+            "Y": 56.25,
+            "checks": 0.00042831688596491226,
+            "fee": 3.3757752535635963,
+            "paid": 0.014884011787280702,
+            "reads": 0.00834361293859649
+          },
+          "split": {
+            "C": 0.0990953947368421,
+            "D": 0.21027991630924966,
+            "L": 54.817708333333336,
+            "S": 0.25451017680921056,
+            "Y": 51.239583333333336,
+            "checks": 0.00043688322368421053,
+            "fee": 3.4029134114583335,
+            "paid": 0.014575623629385965,
+            "reads": 0.007140042489035087
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 725324,
+          "cost_paths": 768,
+          "cost_steps": 87880,
+          "flags_paths": 768,
+          "flags_steps": 563643,
+          "mask_paths": 768,
+          "mask_steps": 741593,
+          "paths": 768
+        }
+      },
+      "prior226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 255659,
+          "correct": 192607,
+          "exact": 768,
+          "lost": 35,
+          "presided": 768,
+          "released": 768,
+          "revived": 1,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4392760,
+          "opposed": 725732,
+          "present": 933888,
+          "proposals": 902440,
+          "proposed": 4400508,
+          "qualified": 931785,
+          "suppressed": 2954,
+          "used": 899486
+        },
+        "episodes": {
+          "error": 308,
+          "returns": 119396,
+          "reversal": 130,
+          "right": 25970,
+          "same": 254646,
+          "silent": 6691,
+          "starts": 152744,
+          "strong": 64770,
+          "tested": 2153,
+          "third": 26814,
+          "updates": 118552
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04632032963267544,
+          "D": 0.18381384602846318,
+          "L": 33.450520833333336,
+          "S": 0.16298528303179824,
+          "Y": 32.407552083333336,
+          "checks": 0.00032980400219298245,
+          "fee": 2.8435711777001096,
+          "paid": 0.016798588267543862,
+          "reads": 0.0026512815241228065
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4401565,
+          "different": 61936,
+          "empty_takeover": 158694,
+          "opportunities": 742021,
+          "released": 114330,
+          "right_count": 899486,
+          "urgent": 904,
+          "visible": 114326
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.047393263432017545,
+            "D": 0.18462939697315872,
+            "L": 33.109375,
+            "S": 0.16676946271929824,
+            "Y": 32.291666666666664,
+            "checks": 0.0003383703399122807,
+            "fee": 2.8212290981359653,
+            "paid": 0.016168962445175437,
+            "reads": 0.0026812637061403508
+          },
+          "pair": {
+            "C": 0.04133257949561404,
+            "D": 0.17998513164869565,
+            "L": 31.369791666666668,
+            "S": 0.1511915775767544,
+            "Y": 30.255208333333332,
+            "checks": 0.00031695449561403504,
+            "fee": 2.8578887404057016,
+            "paid": 0.018434758771929825,
+            "reads": 0.002471388432017544
+          },
+          "relay": {
+            "C": 0.05353961074561404,
+            "D": 0.1874698900646271,
+            "L": 37.411458333333336,
+            "S": 0.17481325383771928,
+            "Y": 36.302083333333336,
+            "checks": 0.00036406935307017543,
+            "fee": 2.852127878289474,
+            "paid": 0.016391687225877194,
+            "reads": 0.0028697231359649123
+          },
+          "split": {
+            "C": 0.04301586485745614,
+            "D": 0.1831709654273713,
+            "L": 31.911458333333332,
+            "S": 0.15916683799342105,
+            "Y": 30.78125,
+            "checks": 0.0002998218201754386,
+            "fee": 2.8430389939692984,
+            "paid": 0.01619894462719298,
+            "reads": 0.002582750822368421
+          }
+        },
+        "versus_full": {
+          "command_paths": 184,
+          "command_steps": 82278,
+          "cost_paths": 185,
+          "cost_steps": 8707,
+          "flags_paths": 185,
+          "flags_steps": 59319,
+          "mask_paths": 612,
+          "mask_steps": 90963,
+          "paths": 768
+        }
+      },
+      "sham226": {
+        "admission": {
+          "accepted": 0,
+          "certified": 0,
+          "checked": 0,
+          "correct": 0,
+          "exact": 0,
+          "lost": 0,
+          "presided": 0,
+          "released": 768,
+          "revived": 0,
+          "taught": 1591215,
+          "unique": 0
+        },
+        "authority": {},
+        "episodes": {
+          "error": 388,
+          "returns": 111892,
+          "reversal": 111,
+          "right": 26565,
+          "same": 270838,
+          "silent": 6756,
+          "starts": 146012,
+          "strong": 68788,
+          "tested": 2804,
+          "third": 26541,
+          "updates": 111916
+        },
+        "expression": {},
+        "metrics": {
+          "C": 0.05052318907620614,
+          "D": 0.18538170909696527,
+          "L": 33.916666666666664,
+          "S": 0.17384954084429824,
+          "Y": 32.575520833333336,
+          "checks": 0.0003619277686403508,
+          "fee": 2.8295887729577847,
+          "paid": 0.017234400699013157,
+          "reads": 0.0012613932291666667
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 6779417,
+          "different": 66631,
+          "opportunities": 775100,
+          "released": 132465,
+          "urgent": 1803,
+          "visible": 3607
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.05426774945175439,
+            "D": 0.18595651863434648,
+            "L": 34.213541666666664,
+            "S": 0.18033425849780702,
+            "Y": 32.739583333333336,
+            "checks": 0.000385485197368421,
+            "fee": 2.7919879043311404,
+            "paid": 0.016314590186403508,
+            "reads": 0.0011350397478070175
+          },
+          "pair": {
+            "C": 0.04333710252192982,
+            "D": 0.18199488013189333,
+            "L": 31.078125,
+            "S": 0.15989069353070176,
+            "Y": 30.020833333333332,
+            "checks": 0.0003512198464912281,
+            "fee": 2.858985231633772,
+            "paid": 0.01864463404605263,
+            "reads": 0.0012078536184210525
+          },
+          "relay": {
+            "C": 0.0546875,
+            "D": 0.18806767837396335,
+            "L": 36.208333333333336,
+            "S": 0.18185050027412283,
+            "Y": 34.734375,
+            "checks": 0.00035550301535087716,
+            "fee": 2.8333247669956143,
+            "paid": 0.017282586348684213,
+            "reads": 0.0014734100877192983
+          },
+          "split": {
+            "C": 0.04980040433114035,
+            "D": 0.18550775924765797,
+            "L": 34.166666666666664,
+            "S": 0.1733227110745614,
+            "Y": 32.807291666666664,
+            "checks": 0.00035550301535087716,
+            "fee": 2.8340571888706143,
+            "paid": 0.01669579221491228,
+            "reads": 0.0012292694627192983
+          }
+        },
+        "versus_full": {
+          "command_paths": 768,
+          "command_steps": 719917,
+          "cost_paths": 768,
+          "cost_steps": 80595,
+          "flags_paths": 768,
+          "flags_steps": 536432,
+          "mask_paths": 768,
+          "mask_steps": 857562,
+          "paths": 768
+        }
+      },
+      "timer": {
+        "metrics": {
+          "C": 0.04535554584703947,
+          "D": 0.18379157081513284,
+          "L": 33.102864583333336,
+          "S": 0.16161681058114036,
+          "Y": 32.0390625,
+          "checks": 0.0003447950932017544,
+          "fee": 2.8057540090460527,
+          "paid": 0.016588712993421052,
+          "reads": 0.0027230246025219296
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "scenes": {
+          "cycle": {
+            "C": 0.04897375274122807,
+            "D": 0.1858789508863121,
+            "L": 33.708333333333336,
+            "S": 0.1689453125,
+            "Y": 32.385416666666664,
+            "checks": 0.0003597861842105263,
+            "fee": 2.7461451480263155,
+            "paid": 0.01578347724780702,
+            "reads": 0.002775493421052631
+          },
+          "pair": {
+            "C": 0.03960217927631579,
+            "D": 0.1797158075094489,
+            "L": 31.119791666666668,
+            "S": 0.14897289610745615,
+            "Y": 30.067708333333332,
+            "checks": 0.00031267132675438596,
+            "fee": 2.900476288377193,
+            "paid": 0.018584669682017545,
+            "reads": 0.002445689418859649
+          },
+          "relay": {
+            "C": 0.04974472313596492,
+            "D": 0.18628016992110605,
+            "L": 35.770833333333336,
+            "S": 0.17045727110745615,
+            "Y": 34.859375,
+            "checks": 0.0004069010416666667,
+            "fee": 2.79016327439693,
+            "paid": 0.01625462582236842,
+            "reads": 0.003071032072368421
+          },
+          "split": {
+            "C": 0.04310152823464913,
+            "D": 0.18329135494366436,
+            "L": 31.8125,
+            "S": 0.1580917626096491,
+            "Y": 30.84375,
+            "checks": 0.0002998218201754386,
+            "fee": 2.786231325383772,
+            "paid": 0.015732079221491228,
+            "reads": 0.0025998834978070173
+          }
+        },
+        "versus_full": {
+          "command_paths": 735,
+          "command_steps": 501524,
+          "cost_paths": 734,
+          "cost_steps": 54331,
+          "flags_paths": 735,
+          "flags_steps": 366382,
+          "mask_paths": 768,
+          "mask_steps": 569523,
+          "paths": 768
+        }
+      },
+      "ungraded226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 255552,
+          "correct": 192621,
+          "exact": 768,
+          "lost": 34,
+          "presided": 768,
+          "released": 768,
+          "revived": 1,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4390316,
+          "opposed": 725627,
+          "present": 933888,
+          "proposals": 902500,
+          "proposed": 4397771,
+          "qualified": 931879,
+          "suppressed": 2995,
+          "used": 899505
+        },
+        "episodes": {
+          "error": 344,
+          "returns": 119483,
+          "reversal": 127,
+          "right": 25870,
+          "same": 254655,
+          "silent": 6697,
+          "starts": 152779,
+          "strong": 64759,
+          "tested": 2183,
+          "third": 26697,
+          "updates": 118656
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04600444592927632,
+          "D": 0.1836501677005832,
+          "L": 33.536458333333336,
+          "S": 0.16256767406798245,
+          "Y": 32.486979166666664,
+          "checks": 0.000324450041118421,
+          "fee": 2.848900510553728,
+          "paid": 0.016785738760964914,
+          "reads": 0.002685546875
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4398732,
+          "different": 73076,
+          "empty_takeover": 158566,
+          "opportunities": 742143,
+          "released": 131052,
+          "right_count": 899505,
+          "urgent": 1437,
+          "visible": 131044
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.04704204358552632,
+            "D": 0.18438629328881764,
+            "L": 32.817708333333336,
+            "S": 0.16592567845394737,
+            "Y": 32.067708333333336,
+            "checks": 0.00032980400219298245,
+            "fee": 2.830956174616228,
+            "paid": 0.01615182976973684,
+            "reads": 0.0027026795504385965
+          },
+          "pair": {
+            "C": 0.04090854577850877,
+            "D": 0.17958418345124083,
+            "L": 31.15625,
+            "S": 0.1508874725877193,
+            "Y": 30.03125,
+            "checks": 0.0003041049890350877,
+            "fee": 2.858475534539474,
+            "paid": 0.018344812225877194,
+            "reads": 0.0025185032894736842
+          },
+          "relay": {
+            "C": 0.05355674342105263,
+            "D": 0.18757231215113312,
+            "L": 38.213541666666664,
+            "S": 0.17525442023026316,
+            "Y": 37.046875,
+            "checks": 0.00037263569078947365,
+            "fee": 2.8411372669956143,
+            "paid": 0.016588712993421052,
+            "reads": 0.0028997053179824557
+          },
+          "split": {
+            "C": 0.042510450932017545,
+            "D": 0.18305788191114122,
+            "L": 31.958333333333332,
+            "S": 0.158203125,
+            "Y": 30.802083333333332,
+            "checks": 0.00029125548245614033,
+            "fee": 2.8650330660635963,
+            "paid": 0.016057600054824563,
+            "reads": 0.002621299342105263
+          }
+        },
+        "versus_full": {
+          "command_paths": 87,
+          "command_steps": 38961,
+          "cost_paths": 87,
+          "cost_steps": 4008,
+          "flags_paths": 87,
+          "flags_steps": 28048,
+          "mask_paths": 143,
+          "mask_steps": 42879,
+          "paths": 768
+        }
+      },
+      "unrated226": {
+        "admission": {
+          "accepted": 768,
+          "certified": 768,
+          "checked": 255525,
+          "correct": 192652,
+          "exact": 768,
+          "lost": 28,
+          "presided": 768,
+          "released": 768,
+          "revived": 1,
+          "taught": 3065647,
+          "unique": 768
+        },
+        "authority": {
+          "held": 4395633,
+          "opposed": 725439,
+          "present": 933888,
+          "proposals": 902648,
+          "proposed": 4395633,
+          "qualified": 932352,
+          "used": 902648
+        },
+        "episodes": {
+          "error": 347,
+          "returns": 119425,
+          "reversal": 127,
+          "right": 25909,
+          "same": 254386,
+          "silent": 6681,
+          "starts": 152757,
+          "strong": 64847,
+          "tested": 2262,
+          "third": 26750,
+          "updates": 118584
+        },
+        "expression": {
+          "2.0.24.6": 768
+        },
+        "metrics": {
+          "C": 0.04657624897203947,
+          "D": 0.18377352179379325,
+          "L": 33.821614583333336,
+          "S": 0.16325619346217105,
+          "Y": 32.739583333333336,
+          "checks": 0.00033408717105263153,
+          "fee": 2.84771514357182,
+          "paid": 0.016806083813048246,
+          "reads": 0.0026866176672149123
+        },
+        "paths": 768,
+        "post_steps": 933888,
+        "release": {
+          "before": 4395633,
+          "different": 69801,
+          "empty_takeover": 161013,
+          "opportunities": 741635,
+          "released": 125414,
+          "right_count": 902648,
+          "urgent": 1409,
+          "visible": 125414
+        },
+        "scenes": {
+          "cycle": {
+            "C": 0.04699064555921053,
+            "D": 0.1845873882687644,
+            "L": 33.078125,
+            "S": 0.16655102110745615,
+            "Y": 32.276041666666664,
+            "checks": 0.0003512198464912281,
+            "fee": 2.833928693804825,
+            "paid": 0.016190378289473683,
+            "reads": 0.002664131030701754
+          },
+          "pair": {
+            "C": 0.04095566063596491,
+            "D": 0.1795003800643099,
+            "L": 31.145833333333332,
+            "S": 0.15075897752192982,
+            "Y": 29.96875,
+            "checks": 0.00031267132675438596,
+            "fee": 2.8624417489035086,
+            "paid": 0.01840049342105263,
+            "reads": 0.0025699013157894734
+          },
+          "relay": {
+            "C": 0.05457613760964913,
+            "D": 0.18751696084948485,
+            "L": 38.723958333333336,
+            "S": 0.17519017269736845,
+            "Y": 37.546875,
+            "checks": 0.00037691885964912284,
+            "fee": 2.830819113212719,
+            "paid": 0.016524465460526317,
+            "reads": 0.0028825726425438596
+          },
+          "split": {
+            "C": 0.043782552083333336,
+            "D": 0.18348935799261387,
+            "L": 32.338541666666664,
+            "S": 0.16052460252192982,
+            "Y": 31.166666666666668,
+            "checks": 0.00029553865131578947,
+            "fee": 2.863671018366228,
+            "paid": 0.01610899808114035,
+            "reads": 0.002629865679824561
+          }
+        },
+        "versus_full": {
+          "command_paths": 54,
+          "command_steps": 28251,
+          "cost_paths": 53,
+          "cost_steps": 2812,
+          "flags_paths": 55,
+          "flags_steps": 21029,
+          "mask_paths": 112,
+          "mask_steps": 30445,
+          "paths": 768
+        }
+      }
+    }
+  },
+  "lock": "8a30909bcb422a939f6b8864aebb81609c2f96fbf129a18c492263d4aecdf61d",
+  "size": {
+    "guard": {
+      "arms": 5,
+      "executed": 3062784,
+      "logical": 3456000,
+      "rows": 192,
+      "trajectories": 960,
+      "worlds": 48
+    },
+    "long": {
+      "arms": 7,
+      "executed": 4755456,
+      "logical": 5017600,
+      "rows": 64,
+      "trajectories": 448,
+      "worlds": 64
+    },
+    "main": {
+      "arms": 16,
+      "executed": 18874368,
+      "logical": 27525120,
+      "rows": 768,
+      "trajectories": 12288,
+      "worlds": 192
+    }
+  }
+}

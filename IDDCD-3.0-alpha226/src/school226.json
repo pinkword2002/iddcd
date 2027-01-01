@@ -1,0 +1,2913 @@
+{
+  "all": {
+    "arms": {
+      "anchor": {
+        "f1": {
+          "anchor": 0.8663660200074202,
+          "brief": 0.7078624533526293,
+          "patient": 0.8649036522099496,
+          "quorum": 0.8831517359268384,
+          "standard": 0.9934741242591575
+        },
+        "harm": 28,
+        "help": 24,
+        "metrics": {
+          "C": 0.004551478794642857,
+          "D": 0.10855008842423398,
+          "L": 15.078125,
+          "S": 0.023931594122023808,
+          "Y": 15.0,
+          "checks": 0.00043015252976190475,
+          "fee": 2.9095691499255953,
+          "paid": 0.008382161458333334,
+          "reads": 0.0017787388392857143
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 17565,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 79,
+          "personal": 6956,
+          "reinstated": 69,
+          "trained": 518426,
+          "unique": 121,
+          "used": 128,
+          "uses": 116791,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 128980,
+          "cost_paths": 128,
+          "cost_steps": 11206,
+          "flags_paths": 128,
+          "flags_steps": 86070,
+          "mask_paths": 128,
+          "mask_steps": 76533,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 125425,
+            "n": 3437513,
+            "pred": 553629,
+            "target": 433062,
+            "tp": 430633
+          },
+          "brief": {
+            "error": 288908,
+            "n": 3437513,
+            "pred": 553629,
+            "target": 430951,
+            "tp": 347836
+          },
+          "patient": {
+            "error": 157663,
+            "n": 3437513,
+            "pred": 553629,
+            "target": 602718,
+            "tp": 499342
+          },
+          "quorum": {
+            "error": 128436,
+            "n": 3437513,
+            "pred": 553629,
+            "target": 546327,
+            "tp": 485760
+          },
+          "standard": {
+            "error": 6828,
+            "n": 3437513,
+            "pred": 553629,
+            "target": 553841,
+            "tp": 550321
+          }
+        }
+      },
+      "brief": {
+        "f1": {
+          "anchor": 0.6249380691158992,
+          "brief": 1.0,
+          "patient": 0.6202985157739614,
+          "quorum": 0.6874822624529385,
+          "standard": 0.7068353119393399
+        },
+        "harm": 35,
+        "help": 16,
+        "metrics": {
+          "C": 0.004423595610119048,
+          "D": 0.10878072620238251,
+          "L": 15.15625,
+          "S": 0.024262927827380952,
+          "Y": 14.8359375,
+          "checks": 0.00043596540178571425,
+          "fee": 2.9208461216517856,
+          "paid": 0.008446103050595238,
+          "reads": 0.0016682942708333333
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 13985,
+          "every_mask": 128,
+          "exact": 128,
+          "lost": 44,
+          "personal": 5732,
+          "reinstated": 34,
+          "trained": 518426,
+          "unique": 126,
+          "used": 128,
+          "uses": 124663,
+          "withdraw_live": 126
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 129753,
+          "cost_paths": 128,
+          "cost_steps": 11437,
+          "flags_paths": 128,
+          "flags_steps": 86305,
+          "mask_paths": 128,
+          "mask_steps": 70241,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 322201,
+            "n": 3437513,
+            "pred": 430951,
+            "target": 433062,
+            "tp": 270906
+          },
+          "brief": {
+            "error": 0,
+            "n": 3437513,
+            "pred": 430951,
+            "target": 430951,
+            "tp": 430951
+          },
+          "patient": {
+            "error": 394589,
+            "n": 3437513,
+            "pred": 430951,
+            "target": 602718,
+            "tp": 319540
+          },
+          "quorum": {
+            "error": 307862,
+            "n": 3437513,
+            "pred": 430951,
+            "target": 546327,
+            "tp": 334708
+          },
+          "standard": {
+            "error": 290232,
+            "n": 3437513,
+            "pred": 430951,
+            "target": 553841,
+            "tp": 347280
+          }
+        }
+      },
+      "mute": {
+        "harm": 0,
+        "help": 0,
+        "metrics": {
+          "C": 0.003941127232142857,
+          "D": 0.11008108941808689,
+          "L": 14.140625,
+          "S": 0.022315615699404764,
+          "Y": 14.03125,
+          "checks": 0.00048828125,
+          "fee": 2.875674293154762,
+          "paid": 0.008707682291666666,
+          "reads": 0.0015752883184523808
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 16661,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 78,
+          "personal": 6947,
+          "reinstated": 70,
+          "trained": 172838,
+          "unique": 110,
+          "used": 0,
+          "uses": 0,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 0,
+          "command_steps": 0,
+          "cost_paths": 0,
+          "cost_steps": 0,
+          "flags_paths": 0,
+          "flags_steps": 0,
+          "mask_paths": 0,
+          "mask_steps": 0,
+          "paths": 128
+        }
+      },
+      "panel": {
+        "f1": {
+          "anchor": 0.7982179434164944,
+          "brief": 0.6754479189882844,
+          "patient": 0.9220352574599532,
+          "quorum": 0.8688685085617615,
+          "standard": 0.9051332006482851
+        },
+        "harm": 22,
+        "help": 23,
+        "metrics": {
+          "C": 0.0038016183035714285,
+          "D": 0.10888865434210854,
+          "L": 14.1875,
+          "S": 0.022943405877976192,
+          "Y": 13.984375,
+          "checks": 0.000511532738095238,
+          "fee": 3.022181919642857,
+          "paid": 0.00842866443452381,
+          "reads": 0.0015869140625
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 17660,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 83,
+          "personal": 6947,
+          "reinstated": 70,
+          "trained": 172838,
+          "unique": 110,
+          "used": 128,
+          "uses": 116123,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 129122,
+          "cost_paths": 128,
+          "cost_steps": 11429,
+          "flags_paths": 128,
+          "flags_steps": 85526,
+          "mask_paths": 128,
+          "mask_steps": 79228,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 195254,
+            "n": 3437513,
+            "pred": 571104,
+            "target": 433062,
+            "tp": 404456
+          },
+          "brief": {
+            "error": 329341,
+            "n": 3437513,
+            "pred": 571104,
+            "target": 430951,
+            "tp": 336357
+          },
+          "patient": {
+            "error": 90560,
+            "n": 3437513,
+            "pred": 571104,
+            "target": 602718,
+            "tp": 541631
+          },
+          "quorum": {
+            "error": 144299,
+            "n": 3437513,
+            "pred": 571104,
+            "target": 546327,
+            "tp": 486566
+          },
+          "standard": {
+            "error": 104845,
+            "n": 3437513,
+            "pred": 571104,
+            "target": 553841,
+            "tp": 510050
+          }
+        }
+      },
+      "patient": {
+        "f1": {
+          "anchor": 0.7668084054437901,
+          "brief": 0.6188502502639711,
+          "patient": 0.9977815540581654,
+          "quorum": 0.8761252418523551,
+          "standard": 0.8648761263801202
+        },
+        "harm": 23,
+        "help": 21,
+        "metrics": {
+          "C": 0.003993443080357143,
+          "D": 0.1085227009248299,
+          "L": 14.15625,
+          "S": 0.02297247023809524,
+          "Y": 13.9375,
+          "checks": 0.0004708426339285714,
+          "fee": 3.0346737816220237,
+          "paid": 0.008696056547619048,
+          "reads": 0.0015520368303571428
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 17987,
+          "every_mask": 124,
+          "exact": 124,
+          "lost": 80,
+          "personal": 7163,
+          "reinstated": 67,
+          "trained": 518426,
+          "unique": 124,
+          "used": 128,
+          "uses": 117151,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 130445,
+          "cost_paths": 128,
+          "cost_steps": 11538,
+          "flags_paths": 128,
+          "flags_steps": 86938,
+          "mask_paths": 128,
+          "mask_steps": 82598,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 236991,
+            "n": 3437513,
+            "pred": 604211,
+            "target": 433062,
+            "tp": 400141
+          },
+          "brief": {
+            "error": 396458,
+            "n": 3437513,
+            "pred": 604211,
+            "target": 430951,
+            "tp": 319352
+          },
+          "patient": {
+            "error": 2291,
+            "n": 3437513,
+            "pred": 604211,
+            "target": 602718,
+            "tp": 602319
+          },
+          "quorum": {
+            "error": 141902,
+            "n": 3437513,
+            "pred": 604211,
+            "target": 546327,
+            "tp": 504318
+          },
+          "standard": {
+            "error": 157640,
+            "n": 3437513,
+            "pred": 604211,
+            "target": 553841,
+            "tp": 500206
+          }
+        }
+      },
+      "quorum": {
+        "f1": {
+          "anchor": 0.7876017863088566,
+          "brief": 0.6829555091565807,
+          "patient": 0.8825889149697308,
+          "quorum": 0.9139738587393299,
+          "standard": 0.8876373148598168
+        },
+        "harm": 21,
+        "help": 28,
+        "metrics": {
+          "C": 0.003842308407738095,
+          "D": 0.10778725188032107,
+          "L": 13.9453125,
+          "S": 0.021519252232142856,
+          "Y": 13.765625,
+          "checks": 0.00048828125,
+          "fee": 2.9756382533482144,
+          "paid": 0.00865536644345238,
+          "reads": 0.0015055338541666665
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 17225,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 61,
+          "personal": 7073,
+          "reinstated": 51,
+          "trained": 518426,
+          "unique": 121,
+          "used": 128,
+          "uses": 118611,
+          "withdraw_live": 127
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 129996,
+          "cost_paths": 128,
+          "cost_steps": 11367,
+          "flags_paths": 128,
+          "flags_steps": 87135,
+          "mask_paths": 128,
+          "mask_steps": 78494,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 206032,
+            "n": 3437513,
+            "pred": 562706,
+            "target": 433062,
+            "tp": 394868
+          },
+          "brief": {
+            "error": 320795,
+            "n": 3437513,
+            "pred": 562706,
+            "target": 430951,
+            "tp": 336431
+          },
+          "patient": {
+            "error": 134896,
+            "n": 3437513,
+            "pred": 562706,
+            "target": 602718,
+            "tp": 515264
+          },
+          "quorum": {
+            "error": 94585,
+            "n": 3437513,
+            "pred": 562706,
+            "target": 546327,
+            "tp": 507224
+          },
+          "standard": {
+            "error": 125047,
+            "n": 3437513,
+            "pred": 562706,
+            "target": 553841,
+            "tp": 495750
+          }
+        }
+      },
+      "self": {
+        "harm": 0,
+        "help": 0,
+        "metrics": {
+          "C": 0.003941127232142857,
+          "D": 0.11008108941808689,
+          "L": 14.140625,
+          "S": 0.022315615699404764,
+          "Y": 14.03125,
+          "checks": 0.00048828125,
+          "fee": 2.875674293154762,
+          "paid": 0.008707682291666666,
+          "reads": 0.0015752883184523808
+        },
+        "model": {
+          "accepted": 0,
+          "after_checks": 0,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 0,
+          "personal": 0,
+          "reinstated": 0,
+          "trained": 0,
+          "unique": 0,
+          "used": 0,
+          "uses": 0,
+          "withdraw_live": 0
+        },
+        "move": {
+          "command_paths": 0,
+          "command_steps": 0,
+          "cost_paths": 0,
+          "cost_steps": 0,
+          "flags_paths": 0,
+          "flags_steps": 0,
+          "mask_paths": 0,
+          "mask_steps": 0,
+          "paths": 128
+        }
+      },
+      "sham": {
+        "f1": {
+          "anchor": 0.0,
+          "brief": 0.0,
+          "patient": 0.0,
+          "quorum": 0.0,
+          "standard": 0.0
+        },
+        "harm": 0,
+        "help": 0,
+        "metrics": {
+          "C": 0.003941127232142857,
+          "D": 0.11008108941808689,
+          "L": 14.140625,
+          "S": 0.022315615699404764,
+          "Y": 14.03125,
+          "checks": 0.00048828125,
+          "fee": 2.875674293154762,
+          "paid": 0.008707682291666666,
+          "reads": 0.0015752883184523808
+        },
+        "model": {
+          "accepted": 0,
+          "after_checks": 0,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 0,
+          "personal": 0,
+          "reinstated": 0,
+          "trained": 275297,
+          "unique": 0,
+          "used": 0,
+          "uses": 0,
+          "withdraw_live": 0
+        },
+        "move": {
+          "command_paths": 0,
+          "command_steps": 0,
+          "cost_paths": 0,
+          "cost_steps": 0,
+          "flags_paths": 0,
+          "flags_steps": 0,
+          "mask_paths": 0,
+          "mask_steps": 0,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 433062,
+            "n": 3437513,
+            "pred": 0,
+            "target": 433062,
+            "tp": 0
+          },
+          "brief": {
+            "error": 430951,
+            "n": 3437513,
+            "pred": 0,
+            "target": 430951,
+            "tp": 0
+          },
+          "patient": {
+            "error": 602718,
+            "n": 3437513,
+            "pred": 0,
+            "target": 602718,
+            "tp": 0
+          },
+          "quorum": {
+            "error": 546327,
+            "n": 3437513,
+            "pred": 0,
+            "target": 546327,
+            "tp": 0
+          },
+          "standard": {
+            "error": 553841,
+            "n": 3437513,
+            "pred": 0,
+            "target": 553841,
+            "tp": 0
+          }
+        }
+      },
+      "slot0": {
+        "harm": 20,
+        "help": 19,
+        "metrics": {
+          "C": 0.0038771856398809525,
+          "D": 0.10851974279915513,
+          "L": 14.2109375,
+          "S": 0.02318173363095238,
+          "Y": 14.0625,
+          "checks": 0.00040690104166666663,
+          "fee": 2.935854957217262,
+          "paid": 0.00855073474702381,
+          "reads": 0.0016915457589285713
+        },
+        "model": {
+          "accepted": 127,
+          "after_checks": 16414,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 62,
+          "personal": 6688,
+          "reinstated": 51,
+          "trained": 172837,
+          "unique": 114,
+          "used": 127,
+          "uses": 119452,
+          "withdraw_live": 127
+        },
+        "move": {
+          "command_paths": 127,
+          "command_steps": 129439,
+          "cost_paths": 127,
+          "cost_steps": 11267,
+          "flags_paths": 127,
+          "flags_steps": 88151,
+          "mask_paths": 127,
+          "mask_steps": 75768,
+          "paths": 128
+        }
+      },
+      "slot1": {
+        "harm": 37,
+        "help": 19,
+        "metrics": {
+          "C": 0.004609607514880952,
+          "D": 0.10903641269561032,
+          "L": 15.015625,
+          "S": 0.024222237723214284,
+          "Y": 14.765625,
+          "checks": 0.0005057198660714285,
+          "fee": 2.9754871186755953,
+          "paid": 0.008475167410714286,
+          "reads": 0.0016741071428571428
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 16456,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 72,
+          "personal": 6571,
+          "reinstated": 63,
+          "trained": 173557,
+          "unique": 108,
+          "used": 128,
+          "uses": 119226,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 130604,
+          "cost_paths": 128,
+          "cost_steps": 11435,
+          "flags_paths": 128,
+          "flags_steps": 86876,
+          "mask_paths": 128,
+          "mask_steps": 76064,
+          "paths": 128
+        }
+      },
+      "slot2": {
+        "harm": 26,
+        "help": 23,
+        "metrics": {
+          "C": 0.004249209449404762,
+          "D": 0.10852580680786238,
+          "L": 14.921875,
+          "S": 0.023164295014880952,
+          "Y": 14.703125,
+          "checks": 0.0004243396577380952,
+          "fee": 2.9569498697916665,
+          "paid": 0.008504231770833334,
+          "reads": 0.0015811011904761905
+        },
+        "model": {
+          "accepted": 127,
+          "after_checks": 16466,
+          "every_mask": 0,
+          "exact": 0,
+          "lost": 73,
+          "personal": 6597,
+          "reinstated": 64,
+          "trained": 172035,
+          "unique": 117,
+          "used": 127,
+          "uses": 117709,
+          "withdraw_live": 127
+        },
+        "move": {
+          "command_paths": 127,
+          "command_steps": 127737,
+          "cost_paths": 127,
+          "cost_steps": 11285,
+          "flags_paths": 127,
+          "flags_steps": 84089,
+          "mask_paths": 127,
+          "mask_steps": 76235,
+          "paths": 128
+        }
+      },
+      "standard": {
+        "f1": {
+          "anchor": 0.8697503879158922,
+          "brief": 0.7062923524241134,
+          "patient": 0.866480701657434,
+          "quorum": 0.8830536468780394,
+          "standard": 0.9980189428750389
+        },
+        "harm": 26,
+        "help": 23,
+        "metrics": {
+          "C": 0.004586356026785714,
+          "D": 0.10853377402080093,
+          "L": 15.0625,
+          "S": 0.023733956473214284,
+          "Y": 14.984375,
+          "checks": 0.0004243396577380952,
+          "fee": 2.9302862258184526,
+          "paid": 0.008399600074404762,
+          "reads": 0.0017671130952380952
+        },
+        "model": {
+          "accepted": 128,
+          "after_checks": 17619,
+          "every_mask": 124,
+          "exact": 124,
+          "lost": 83,
+          "personal": 6961,
+          "reinstated": 74,
+          "trained": 518426,
+          "unique": 124,
+          "used": 128,
+          "uses": 116658,
+          "withdraw_live": 128
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 129107,
+          "cost_paths": 128,
+          "cost_steps": 11231,
+          "flags_paths": 128,
+          "flags_steps": 86559,
+          "mask_paths": 128,
+          "mask_steps": 76606,
+          "paths": 128
+        },
+        "tape": {
+          "anchor": {
+            "error": 122220,
+            "n": 3437513,
+            "pred": 554660,
+            "target": 433062,
+            "tp": 432751
+          },
+          "brief": {
+            "error": 290943,
+            "n": 3437513,
+            "pred": 554660,
+            "target": 430951,
+            "tp": 347334
+          },
+          "patient": {
+            "error": 155846,
+            "n": 3437513,
+            "pred": 554660,
+            "target": 602718,
+            "tp": 500766
+          },
+          "quorum": {
+            "error": 128745,
+            "n": 3437513,
+            "pred": 554660,
+            "target": 546327,
+            "tp": 486121
+          },
+          "standard": {
+            "error": 1849,
+            "n": 3437513,
+            "pred": 554660,
+            "target": 553841,
+            "tp": 553326
+          }
+        }
+      },
+      "timer": {
+        "harm": 27,
+        "help": 24,
+        "metrics": {
+          "C": 0.004580543154761905,
+          "D": 0.10865281394627557,
+          "L": 15.171875,
+          "S": 0.024082728794642856,
+          "Y": 15.0546875,
+          "checks": 0.0003952752976190476,
+          "fee": 2.9245489211309526,
+          "paid": 0.008353097098214286,
+          "reads": 0.0017787388392857143
+        },
+        "move": {
+          "command_paths": 128,
+          "command_steps": 128662,
+          "cost_paths": 128,
+          "cost_steps": 11211,
+          "flags_paths": 128,
+          "flags_steps": 85481,
+          "mask_paths": 128,
+          "mask_steps": 76675,
+          "paths": 128
+        }
+      }
+    },
+    "chosen": {
+      "brief": 7,
+      "patient": 71,
+      "standard": 50
+    },
+    "eligible": {
+      "2": 2,
+      "3": 126
+    },
+    "mean_regret": 0.006580171130952381,
+    "n": 128,
+    "slots": {
+      "avoidable": 84,
+      "best": 2815,
+      "best_tie": 44,
+      "first": 3988,
+      "gap": 1132,
+      "one_available": 382,
+      "score": 3947,
+      "worst": 5442
+    }
+  },
+  "archive": "6f220d5ec1e1d2985749ab49c3d77b7216a6d4078b7b7d98ca5afe8354764a97",
+  "groups": {
+    "dense": {
+      "arms": {
+        "anchor": {
+          "f1": {
+            "anchor": 0.8673769437831201,
+            "brief": 0.7050395156917219,
+            "patient": 0.8696779194742623,
+            "quorum": 0.886712636639698,
+            "standard": 0.998727319964049
+          },
+          "harm": 22,
+          "help": 11,
+          "metrics": {
+            "C": 0.007021949404761905,
+            "D": 0.11014708168943643,
+            "L": 17.8125,
+            "S": 0.028483072916666668,
+            "Y": 17.65625,
+            "checks": 0.0004185267857142857,
+            "fee": 2.9397088913690474,
+            "paid": 0.008486793154761904,
+            "reads": 0.001767113095238095
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 9127,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 39,
+            "personal": 4739,
+            "reinstated": 34,
+            "trained": 255370,
+            "unique": 63,
+            "used": 64,
+            "uses": 58250,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66190,
+            "cost_paths": 64,
+            "cost_steps": 5907,
+            "flags_paths": 64,
+            "flags_steps": 44426,
+            "mask_paths": 64,
+            "mask_steps": 40363,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 64203,
+              "n": 1720320,
+              "pred": 286720,
+              "target": 223367,
+              "tp": 222942
+            },
+            "brief": {
+              "error": 151686,
+              "n": 1720320,
+              "pred": 286720,
+              "target": 224954,
+              "tp": 179994
+            },
+            "patient": {
+              "error": 78494,
+              "n": 1720320,
+              "pred": 286720,
+              "target": 310894,
+              "tp": 259560
+            },
+            "quorum": {
+              "error": 64810,
+              "n": 1720320,
+              "pred": 286720,
+              "target": 283458,
+              "tp": 252684
+            },
+            "standard": {
+              "error": 725,
+              "n": 1720320,
+              "pred": 286720,
+              "target": 287113,
+              "tp": 286554
+            }
+          }
+        },
+        "brief": {
+          "f1": {
+            "anchor": 0.6219732164744094,
+            "brief": 1.0,
+            "patient": 0.6206415791333818,
+            "quorum": 0.6852833299057207,
+            "standard": 0.7040194735664517
+          },
+          "harm": 20,
+          "help": 8,
+          "metrics": {
+            "C": 0.005394345238095238,
+            "D": 0.10890302227527571,
+            "L": 16.921875,
+            "S": 0.026460193452380952,
+            "Y": 16.28125,
+            "checks": 0.00038364955357142856,
+            "fee": 2.9239095052083335,
+            "paid": 0.008382161458333334,
+            "reads": 0.0016741071428571428
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 7150,
+            "every_mask": 64,
+            "exact": 64,
+            "lost": 22,
+            "personal": 3760,
+            "reinstated": 17,
+            "trained": 255370,
+            "unique": 64,
+            "used": 64,
+            "uses": 62073,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 65981,
+            "cost_paths": 64,
+            "cost_steps": 5904,
+            "flags_paths": 64,
+            "flags_steps": 43788,
+            "mask_paths": 64,
+            "mask_steps": 36967,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 168473,
+              "n": 1720320,
+              "pred": 224954,
+              "target": 223367,
+              "tp": 139924
+            },
+            "brief": {
+              "error": 0,
+              "n": 1720320,
+              "pred": 224954,
+              "target": 224954,
+              "tp": 224954
+            },
+            "patient": {
+              "error": 204286,
+              "n": 1720320,
+              "pred": 224954,
+              "target": 310894,
+              "tp": 165781
+            },
+            "quorum": {
+              "error": 161200,
+              "n": 1720320,
+              "pred": 224954,
+              "target": 283458,
+              "tp": 173606
+            },
+            "standard": {
+              "error": 152329,
+              "n": 1720320,
+              "pred": 224954,
+              "target": 287113,
+              "tp": 179869
+            }
+          }
+        },
+        "mute": {
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.005080450148809524,
+            "D": 0.11036724931399688,
+            "L": 15.65625,
+            "S": 0.024088541666666668,
+            "Y": 15.4375,
+            "checks": 0.00036039806547619044,
+            "fee": 2.8474004836309526,
+            "paid": 0.009137834821428572,
+            "reads": 0.0015462239583333333
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8691,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 43,
+            "personal": 4784,
+            "reinstated": 39,
+            "trained": 85159,
+            "unique": 62,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          }
+        },
+        "panel": {
+          "f1": {
+            "anchor": 0.8069489242167451,
+            "brief": 0.6525232523779513,
+            "patient": 0.9499784945802421,
+            "quorum": 0.8838142514136728,
+            "standard": 0.9188181037503272
+          },
+          "harm": 14,
+          "help": 13,
+          "metrics": {
+            "C": 0.005185081845238095,
+            "D": 0.1097329596914212,
+            "L": 16.0625,
+            "S": 0.025669642857142856,
+            "Y": 15.65625,
+            "checks": 0.0005231584821428571,
+            "fee": 3.027587890625,
+            "paid": 0.008649553571428572,
+            "reads": 0.0015345982142857143
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 9239,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 43,
+            "personal": 4784,
+            "reinstated": 36,
+            "trained": 85159,
+            "unique": 62,
+            "used": 64,
+            "uses": 57415,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 65767,
+            "cost_paths": 64,
+            "cost_steps": 5933,
+            "flags_paths": 64,
+            "flags_steps": 43809,
+            "mask_paths": 64,
+            "mask_steps": 41543,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 97631,
+              "n": 1720320,
+              "pred": 299302,
+              "target": 223367,
+              "tp": 212519
+            },
+            "brief": {
+              "error": 182912,
+              "n": 1720320,
+              "pred": 299302,
+              "target": 224954,
+              "tp": 170672
+            },
+            "patient": {
+              "error": 31468,
+              "n": 1720320,
+              "pred": 299302,
+              "target": 310894,
+              "tp": 289364
+            },
+            "quorum": {
+              "error": 67444,
+              "n": 1720320,
+              "pred": 299302,
+              "target": 283458,
+              "tp": 257658
+            },
+            "standard": {
+              "error": 47805,
+              "n": 1720320,
+              "pred": 299302,
+              "target": 287113,
+              "tp": 269305
+            }
+          }
+        },
+        "patient": {
+          "f1": {
+            "anchor": 0.7675140163924887,
+            "brief": 0.6206415791333818,
+            "patient": 1.0,
+            "quorum": 0.881070243380988,
+            "standard": 0.8705216817535262
+          },
+          "harm": 16,
+          "help": 14,
+          "metrics": {
+            "C": 0.005208333333333333,
+            "D": 0.1092069410306465,
+            "L": 16.09375,
+            "S": 0.02587890625,
+            "Y": 15.65625,
+            "checks": 0.0004534040178571428,
+            "fee": 3.048525855654762,
+            "paid": 0.008754185267857142,
+            "reads": 0.001476469494047619
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 9234,
+            "every_mask": 64,
+            "exact": 64,
+            "lost": 39,
+            "personal": 4883,
+            "reinstated": 31,
+            "trained": 255370,
+            "unique": 64,
+            "used": 64,
+            "uses": 58449,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66603,
+            "cost_paths": 64,
+            "cost_steps": 5936,
+            "flags_paths": 64,
+            "flags_steps": 44630,
+            "mask_paths": 64,
+            "mask_steps": 42978,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 121353,
+              "n": 1720320,
+              "pred": 310894,
+              "target": 223367,
+              "tp": 206454
+            },
+            "brief": {
+              "error": 204286,
+              "n": 1720320,
+              "pred": 310894,
+              "target": 224954,
+              "tp": 165781
+            },
+            "patient": {
+              "error": 0,
+              "n": 1720320,
+              "pred": 310894,
+              "target": 310894,
+              "tp": 310894
+            },
+            "quorum": {
+              "error": 70684,
+              "n": 1720320,
+              "pred": 310894,
+              "target": 283458,
+              "tp": 261834
+            },
+            "standard": {
+              "error": 78077,
+              "n": 1720320,
+              "pred": 310894,
+              "target": 287113,
+              "tp": 259965
+            }
+          }
+        },
+        "quorum": {
+          "f1": {
+            "anchor": 0.7820338562725542,
+            "brief": 0.6670563412079887,
+            "patient": 0.8928435554627598,
+            "quorum": 0.9131189944706632,
+            "standard": 0.8853989895656746
+          },
+          "harm": 12,
+          "help": 13,
+          "metrics": {
+            "C": 0.004836309523809524,
+            "D": 0.1086043446819859,
+            "L": 14.96875,
+            "S": 0.023704892113095236,
+            "Y": 14.703125,
+            "checks": 0.0004650297619047619,
+            "fee": 2.946742466517857,
+            "paid": 0.008858816964285714,
+            "reads": 0.001476469494047619
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8986,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 33,
+            "personal": 4840,
+            "reinstated": 28,
+            "trained": 255370,
+            "unique": 62,
+            "used": 64,
+            "uses": 59416,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66669,
+            "cost_paths": 64,
+            "cost_steps": 5918,
+            "flags_paths": 64,
+            "flags_steps": 45296,
+            "mask_paths": 64,
+            "mask_steps": 41254,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 110303,
+              "n": 1720320,
+              "pred": 296998,
+              "target": 223367,
+              "tp": 205031
+            },
+            "brief": {
+              "error": 177104,
+              "n": 1720320,
+              "pred": 296998,
+              "target": 224954,
+              "tp": 172424
+            },
+            "patient": {
+              "error": 63882,
+              "n": 1720320,
+              "pred": 296998,
+              "target": 310894,
+              "tp": 272005
+            },
+            "quorum": {
+              "error": 50294,
+              "n": 1720320,
+              "pred": 296998,
+              "target": 283458,
+              "tp": 265081
+            },
+            "standard": {
+              "error": 66765,
+              "n": 1720320,
+              "pred": 296998,
+              "target": 287113,
+              "tp": 258673
+            }
+          }
+        },
+        "self": {
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.005080450148809524,
+            "D": 0.11036724931399688,
+            "L": 15.65625,
+            "S": 0.024088541666666668,
+            "Y": 15.4375,
+            "checks": 0.00036039806547619044,
+            "fee": 2.8474004836309526,
+            "paid": 0.009137834821428572,
+            "reads": 0.0015462239583333333
+          },
+          "model": {
+            "accepted": 0,
+            "after_checks": 0,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 0,
+            "personal": 0,
+            "reinstated": 0,
+            "trained": 0,
+            "unique": 0,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 0
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          }
+        },
+        "sham": {
+          "f1": {
+            "anchor": 0.0,
+            "brief": 0.0,
+            "patient": 0.0,
+            "quorum": 0.0,
+            "standard": 0.0
+          },
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.005080450148809524,
+            "D": 0.11036724931399688,
+            "L": 15.65625,
+            "S": 0.024088541666666668,
+            "Y": 15.4375,
+            "checks": 0.00036039806547619044,
+            "fee": 2.8474004836309526,
+            "paid": 0.009137834821428572,
+            "reads": 0.0015462239583333333
+          },
+          "model": {
+            "accepted": 0,
+            "after_checks": 0,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 0,
+            "personal": 0,
+            "reinstated": 0,
+            "trained": 132521,
+            "unique": 0,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 0
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 223367,
+              "n": 1720320,
+              "pred": 0,
+              "target": 223367,
+              "tp": 0
+            },
+            "brief": {
+              "error": 224954,
+              "n": 1720320,
+              "pred": 0,
+              "target": 224954,
+              "tp": 0
+            },
+            "patient": {
+              "error": 310894,
+              "n": 1720320,
+              "pred": 0,
+              "target": 310894,
+              "tp": 0
+            },
+            "quorum": {
+              "error": 283458,
+              "n": 1720320,
+              "pred": 0,
+              "target": 283458,
+              "tp": 0
+            },
+            "standard": {
+              "error": 287113,
+              "n": 1720320,
+              "pred": 0,
+              "target": 287113,
+              "tp": 0
+            }
+          }
+        },
+        "slot0": {
+          "harm": 15,
+          "help": 10,
+          "metrics": {
+            "C": 0.005173456101190476,
+            "D": 0.1095634239278573,
+            "L": 15.890625,
+            "S": 0.027076357886904764,
+            "Y": 15.59375,
+            "checks": 0.00038364955357142856,
+            "fee": 2.9417317708333335,
+            "paid": 0.00842866443452381,
+            "reads": 0.0015345982142857143
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8437,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 30,
+            "personal": 4483,
+            "reinstated": 23,
+            "trained": 85320,
+            "unique": 64,
+            "used": 64,
+            "uses": 59702,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66490,
+            "cost_paths": 64,
+            "cost_steps": 5907,
+            "flags_paths": 64,
+            "flags_steps": 45061,
+            "mask_paths": 64,
+            "mask_steps": 39626,
+            "paths": 64
+          }
+        },
+        "slot1": {
+          "harm": 24,
+          "help": 10,
+          "metrics": {
+            "C": 0.006661551339285714,
+            "D": 0.10976867762378638,
+            "L": 17.71875,
+            "S": 0.028192429315476192,
+            "Y": 17.21875,
+            "checks": 0.00040690104166666663,
+            "fee": 3.0444568452380953,
+            "paid": 0.00818452380952381,
+            "reads": 0.0018019903273809523
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8531,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 36,
+            "personal": 4441,
+            "reinstated": 29,
+            "trained": 85440,
+            "unique": 61,
+            "used": 64,
+            "uses": 59814,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66418,
+            "cost_paths": 64,
+            "cost_steps": 5897,
+            "flags_paths": 64,
+            "flags_steps": 44741,
+            "mask_paths": 64,
+            "mask_steps": 40107,
+            "paths": 64
+          }
+        },
+        "slot2": {
+          "harm": 17,
+          "help": 13,
+          "metrics": {
+            "C": 0.005429222470238095,
+            "D": 0.10883773505654497,
+            "L": 16.65625,
+            "S": 0.02487909226190476,
+            "Y": 16.21875,
+            "checks": 0.0004650297619047619,
+            "fee": 2.9491373697916665,
+            "paid": 0.009102957589285714,
+            "reads": 0.0015229724702380952
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8557,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 35,
+            "personal": 4463,
+            "reinstated": 31,
+            "trained": 84610,
+            "unique": 61,
+            "used": 64,
+            "uses": 59029,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66006,
+            "cost_paths": 64,
+            "cost_steps": 5943,
+            "flags_paths": 64,
+            "flags_steps": 43321,
+            "mask_paths": 64,
+            "mask_steps": 40411,
+            "paths": 64
+          }
+        },
+        "standard": {
+          "f1": {
+            "anchor": 0.868313014593223,
+            "brief": 0.7040194735664517,
+            "patient": 0.8705216817535262,
+            "quorum": 0.8867059738841362,
+            "standard": 1.0
+          },
+          "harm": 21,
+          "help": 11,
+          "metrics": {
+            "C": 0.006859188988095238,
+            "D": 0.11006052236990131,
+            "L": 17.59375,
+            "S": 0.028006417410714284,
+            "Y": 17.4375,
+            "checks": 0.0004185267857142857,
+            "fee": 2.96435546875,
+            "paid": 0.008463541666666666,
+            "reads": 0.001708984375
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 9137,
+            "every_mask": 64,
+            "exact": 64,
+            "lost": 40,
+            "personal": 4743,
+            "reinstated": 35,
+            "trained": 255370,
+            "unique": 64,
+            "used": 64,
+            "uses": 58112,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 66196,
+            "cost_paths": 64,
+            "cost_steps": 5912,
+            "flags_paths": 64,
+            "flags_steps": 44402,
+            "mask_paths": 64,
+            "mask_steps": 40384,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 63746,
+              "n": 1720320,
+              "pred": 287113,
+              "target": 223367,
+              "tp": 223367
+            },
+            "brief": {
+              "error": 152329,
+              "n": 1720320,
+              "pred": 287113,
+              "target": 224954,
+              "tp": 179869
+            },
+            "patient": {
+              "error": 78077,
+              "n": 1720320,
+              "pred": 287113,
+              "target": 310894,
+              "tp": 259965
+            },
+            "quorum": {
+              "error": 64869,
+              "n": 1720320,
+              "pred": 287113,
+              "target": 283458,
+              "tp": 252851
+            },
+            "standard": {
+              "error": 0,
+              "n": 1720320,
+              "pred": 287113,
+              "target": 287113,
+              "tp": 287113
+            }
+          }
+        },
+        "timer": {
+          "harm": 22,
+          "help": 12,
+          "metrics": {
+            "C": 0.0068359375,
+            "D": 0.11016923617312266,
+            "L": 17.890625,
+            "S": 0.028238932291666668,
+            "Y": 17.65625,
+            "checks": 0.00038364955357142856,
+            "fee": 2.9774111793154763,
+            "paid": 0.008405412946428572,
+            "reads": 0.0017671130952380952
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 65954,
+            "cost_paths": 64,
+            "cost_steps": 5909,
+            "flags_paths": 64,
+            "flags_steps": 43712,
+            "mask_paths": 64,
+            "mask_steps": 40417,
+            "paths": 64
+          }
+        }
+      },
+      "chosen": {
+        "patient": 39,
+        "standard": 25
+      },
+      "eligible": {
+        "3": 64
+      },
+      "mean_regret": 0.007114955357142857,
+      "n": 64,
+      "slots": {
+        "avoidable": 40,
+        "best": 1596,
+        "best_tie": 24,
+        "first": 2329,
+        "gap": 612,
+        "one_available": 192,
+        "score": 2208,
+        "worst": 3140
+      }
+    },
+    "sparse": {
+      "arms": {
+        "anchor": {
+          "f1": {
+            "anchor": 0.8653550962317205,
+            "brief": 0.7106853910135368,
+            "patient": 0.8601293849456367,
+            "quorum": 0.8795908352139786,
+            "standard": 0.988220928554266
+          },
+          "harm": 6,
+          "help": 13,
+          "metrics": {
+            "C": 0.0020810081845238095,
+            "D": 0.10695309515903155,
+            "L": 12.34375,
+            "S": 0.019380115327380952,
+            "Y": 12.34375,
+            "checks": 0.00044177827380952376,
+            "fee": 2.879429408482143,
+            "paid": 0.008277529761904762,
+            "reads": 0.0017903645833333333
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8438,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 40,
+            "personal": 2217,
+            "reinstated": 35,
+            "trained": 263056,
+            "unique": 58,
+            "used": 64,
+            "uses": 58541,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 62790,
+            "cost_paths": 64,
+            "cost_steps": 5299,
+            "flags_paths": 64,
+            "flags_steps": 41644,
+            "mask_paths": 64,
+            "mask_steps": 36170,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 61222,
+              "n": 1717193,
+              "pred": 266909,
+              "target": 209695,
+              "tp": 207691
+            },
+            "brief": {
+              "error": 137222,
+              "n": 1717193,
+              "pred": 266909,
+              "target": 205997,
+              "tp": 167842
+            },
+            "patient": {
+              "error": 79169,
+              "n": 1717193,
+              "pred": 266909,
+              "target": 291824,
+              "tp": 239782
+            },
+            "quorum": {
+              "error": 63626,
+              "n": 1717193,
+              "pred": 266909,
+              "target": 262869,
+              "tp": 233076
+            },
+            "standard": {
+              "error": 6103,
+              "n": 1717193,
+              "pred": 266909,
+              "target": 266728,
+              "tp": 263767
+            }
+          }
+        },
+        "brief": {
+          "f1": {
+            "anchor": 0.627902921757389,
+            "brief": 1.0,
+            "patient": 0.619955452414541,
+            "quorum": 0.6896811950001562,
+            "standard": 0.7096511503122281
+          },
+          "harm": 15,
+          "help": 8,
+          "metrics": {
+            "C": 0.003452845982142857,
+            "D": 0.10865843012948931,
+            "L": 13.390625,
+            "S": 0.022065662202380952,
+            "Y": 13.390625,
+            "checks": 0.00048828125,
+            "fee": 2.917782738095238,
+            "paid": 0.008510044642857142,
+            "reads": 0.0016624813988095238
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 6835,
+            "every_mask": 64,
+            "exact": 64,
+            "lost": 22,
+            "personal": 1972,
+            "reinstated": 17,
+            "trained": 263056,
+            "unique": 62,
+            "used": 64,
+            "uses": 62590,
+            "withdraw_live": 62
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 63772,
+            "cost_paths": 64,
+            "cost_steps": 5533,
+            "flags_paths": 64,
+            "flags_steps": 42517,
+            "mask_paths": 64,
+            "mask_steps": 33274,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 153728,
+              "n": 1717193,
+              "pred": 205997,
+              "target": 209695,
+              "tp": 130982
+            },
+            "brief": {
+              "error": 0,
+              "n": 1717193,
+              "pred": 205997,
+              "target": 205997,
+              "tp": 205997
+            },
+            "patient": {
+              "error": 190303,
+              "n": 1717193,
+              "pred": 205997,
+              "target": 291824,
+              "tp": 153759
+            },
+            "quorum": {
+              "error": 146662,
+              "n": 1717193,
+              "pred": 205997,
+              "target": 262869,
+              "tp": 161102
+            },
+            "standard": {
+              "error": 137903,
+              "n": 1717193,
+              "pred": 205997,
+              "target": 266728,
+              "tp": 167411
+            }
+          }
+        },
+        "mute": {
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.0028018043154761905,
+            "D": 0.1097949295221769,
+            "L": 12.625,
+            "S": 0.020542689732142856,
+            "Y": 12.625,
+            "checks": 0.0006161644345238095,
+            "fee": 2.9039481026785716,
+            "paid": 0.008277529761904762,
+            "reads": 0.0016043526785714285
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 7970,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 35,
+            "personal": 2163,
+            "reinstated": 31,
+            "trained": 87679,
+            "unique": 48,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          }
+        },
+        "panel": {
+          "f1": {
+            "anchor": 0.7894869626162437,
+            "brief": 0.6983725855986175,
+            "patient": 0.8940920203396642,
+            "quorum": 0.8539227657098503,
+            "standard": 0.8914482975462429
+          },
+          "harm": 8,
+          "help": 10,
+          "metrics": {
+            "C": 0.002418154761904762,
+            "D": 0.10804434899279586,
+            "L": 12.3125,
+            "S": 0.020217168898809524,
+            "Y": 12.3125,
+            "checks": 0.000499906994047619,
+            "fee": 3.0167759486607144,
+            "paid": 0.008207775297619048,
+            "reads": 0.0016392299107142855
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8421,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 40,
+            "personal": 2163,
+            "reinstated": 34,
+            "trained": 87679,
+            "unique": 48,
+            "used": 64,
+            "uses": 58708,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 63355,
+            "cost_paths": 64,
+            "cost_steps": 5496,
+            "flags_paths": 64,
+            "flags_steps": 41717,
+            "mask_paths": 64,
+            "mask_steps": 37685,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 97623,
+              "n": 1717193,
+              "pred": 271802,
+              "target": 209695,
+              "tp": 191937
+            },
+            "brief": {
+              "error": 146429,
+              "n": 1717193,
+              "pred": 271802,
+              "target": 205997,
+              "tp": 165685
+            },
+            "patient": {
+              "error": 59092,
+              "n": 1717193,
+              "pred": 271802,
+              "target": 291824,
+              "tp": 252267
+            },
+            "quorum": {
+              "error": 76855,
+              "n": 1717193,
+              "pred": 271802,
+              "target": 262869,
+              "tp": 228908
+            },
+            "standard": {
+              "error": 57040,
+              "n": 1717193,
+              "pred": 271802,
+              "target": 266728,
+              "tp": 240745
+            }
+          }
+        },
+        "patient": {
+          "f1": {
+            "anchor": 0.7661027944950916,
+            "brief": 0.6170589213945605,
+            "patient": 0.9955631081163306,
+            "quorum": 0.871180240323722,
+            "standard": 0.8592305710067144
+          },
+          "harm": 7,
+          "help": 7,
+          "metrics": {
+            "C": 0.0027785528273809525,
+            "D": 0.10783846081901331,
+            "L": 12.21875,
+            "S": 0.020066034226190476,
+            "Y": 12.21875,
+            "checks": 0.00048828125,
+            "fee": 3.0208217075892856,
+            "paid": 0.008637927827380952,
+            "reads": 0.0016276041666666665
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8753,
+            "every_mask": 60,
+            "exact": 60,
+            "lost": 41,
+            "personal": 2280,
+            "reinstated": 36,
+            "trained": 263056,
+            "unique": 60,
+            "used": 64,
+            "uses": 58702,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 63842,
+            "cost_paths": 64,
+            "cost_steps": 5602,
+            "flags_paths": 64,
+            "flags_steps": 42308,
+            "mask_paths": 64,
+            "mask_steps": 39620,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 115638,
+              "n": 1717193,
+              "pred": 293317,
+              "target": 209695,
+              "tp": 193687
+            },
+            "brief": {
+              "error": 192172,
+              "n": 1717193,
+              "pred": 293317,
+              "target": 205997,
+              "tp": 153571
+            },
+            "patient": {
+              "error": 2291,
+              "n": 1717193,
+              "pred": 293317,
+              "target": 291824,
+              "tp": 291425
+            },
+            "quorum": {
+              "error": 71218,
+              "n": 1717193,
+              "pred": 293317,
+              "target": 262869,
+              "tp": 242484
+            },
+            "standard": {
+              "error": 79563,
+              "n": 1717193,
+              "pred": 293317,
+              "target": 266728,
+              "tp": 240241
+            }
+          }
+        },
+        "quorum": {
+          "f1": {
+            "anchor": 0.7931697163451591,
+            "brief": 0.6988546771051727,
+            "patient": 0.8723342744767018,
+            "quorum": 0.9148287230079967,
+            "standard": 0.889875640153959
+          },
+          "harm": 9,
+          "help": 15,
+          "metrics": {
+            "C": 0.0028483072916666665,
+            "D": 0.10697015907865624,
+            "L": 12.921875,
+            "S": 0.019333612351190476,
+            "Y": 12.828125,
+            "checks": 0.000511532738095238,
+            "fee": 3.0045340401785716,
+            "paid": 0.008451915922619048,
+            "reads": 0.0015345982142857143
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8239,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 28,
+            "personal": 2233,
+            "reinstated": 23,
+            "trained": 263056,
+            "unique": 59,
+            "used": 64,
+            "uses": 59195,
+            "withdraw_live": 63
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 63327,
+            "cost_paths": 64,
+            "cost_steps": 5449,
+            "flags_paths": 64,
+            "flags_steps": 41839,
+            "mask_paths": 64,
+            "mask_steps": 37240,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 95729,
+              "n": 1717193,
+              "pred": 265708,
+              "target": 209695,
+              "tp": 189837
+            },
+            "brief": {
+              "error": 143691,
+              "n": 1717193,
+              "pred": 265708,
+              "target": 205997,
+              "tp": 164007
+            },
+            "patient": {
+              "error": 71014,
+              "n": 1717193,
+              "pred": 265708,
+              "target": 291824,
+              "tp": 243259
+            },
+            "quorum": {
+              "error": 44291,
+              "n": 1717193,
+              "pred": 265708,
+              "target": 262869,
+              "tp": 242143
+            },
+            "standard": {
+              "error": 58282,
+              "n": 1717193,
+              "pred": 265708,
+              "target": 266728,
+              "tp": 237077
+            }
+          }
+        },
+        "self": {
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.0028018043154761905,
+            "D": 0.1097949295221769,
+            "L": 12.625,
+            "S": 0.020542689732142856,
+            "Y": 12.625,
+            "checks": 0.0006161644345238095,
+            "fee": 2.9039481026785716,
+            "paid": 0.008277529761904762,
+            "reads": 0.0016043526785714285
+          },
+          "model": {
+            "accepted": 0,
+            "after_checks": 0,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 0,
+            "personal": 0,
+            "reinstated": 0,
+            "trained": 0,
+            "unique": 0,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 0
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          }
+        },
+        "sham": {
+          "f1": {
+            "anchor": 0.0,
+            "brief": 0.0,
+            "patient": 0.0,
+            "quorum": 0.0,
+            "standard": 0.0
+          },
+          "harm": 0,
+          "help": 0,
+          "metrics": {
+            "C": 0.0028018043154761905,
+            "D": 0.1097949295221769,
+            "L": 12.625,
+            "S": 0.020542689732142856,
+            "Y": 12.625,
+            "checks": 0.0006161644345238095,
+            "fee": 2.9039481026785716,
+            "paid": 0.008277529761904762,
+            "reads": 0.0016043526785714285
+          },
+          "model": {
+            "accepted": 0,
+            "after_checks": 0,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 0,
+            "personal": 0,
+            "reinstated": 0,
+            "trained": 142776,
+            "unique": 0,
+            "used": 0,
+            "uses": 0,
+            "withdraw_live": 0
+          },
+          "move": {
+            "command_paths": 0,
+            "command_steps": 0,
+            "cost_paths": 0,
+            "cost_steps": 0,
+            "flags_paths": 0,
+            "flags_steps": 0,
+            "mask_paths": 0,
+            "mask_steps": 0,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 209695,
+              "n": 1717193,
+              "pred": 0,
+              "target": 209695,
+              "tp": 0
+            },
+            "brief": {
+              "error": 205997,
+              "n": 1717193,
+              "pred": 0,
+              "target": 205997,
+              "tp": 0
+            },
+            "patient": {
+              "error": 291824,
+              "n": 1717193,
+              "pred": 0,
+              "target": 291824,
+              "tp": 0
+            },
+            "quorum": {
+              "error": 262869,
+              "n": 1717193,
+              "pred": 0,
+              "target": 262869,
+              "tp": 0
+            },
+            "standard": {
+              "error": 266728,
+              "n": 1717193,
+              "pred": 0,
+              "target": 266728,
+              "tp": 0
+            }
+          }
+        },
+        "slot0": {
+          "harm": 5,
+          "help": 9,
+          "metrics": {
+            "C": 0.0025809151785714285,
+            "D": 0.10747606167045297,
+            "L": 12.53125,
+            "S": 0.019287109375,
+            "Y": 12.53125,
+            "checks": 0.00043015252976190475,
+            "fee": 2.9299781436011907,
+            "paid": 0.00867280505952381,
+            "reads": 0.0018484933035714285
+          },
+          "model": {
+            "accepted": 63,
+            "after_checks": 7977,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 32,
+            "personal": 2205,
+            "reinstated": 28,
+            "trained": 87517,
+            "unique": 50,
+            "used": 63,
+            "uses": 59750,
+            "withdraw_live": 63
+          },
+          "move": {
+            "command_paths": 63,
+            "command_steps": 62949,
+            "cost_paths": 63,
+            "cost_steps": 5360,
+            "flags_paths": 63,
+            "flags_steps": 43090,
+            "mask_paths": 63,
+            "mask_steps": 36142,
+            "paths": 64
+          }
+        },
+        "slot1": {
+          "harm": 13,
+          "help": 9,
+          "metrics": {
+            "C": 0.0025576636904761905,
+            "D": 0.10830414776743424,
+            "L": 12.3125,
+            "S": 0.02025204613095238,
+            "Y": 12.3125,
+            "checks": 0.0006045386904761905,
+            "fee": 2.9065173921130953,
+            "paid": 0.008765811011904762,
+            "reads": 0.0015462239583333333
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 7925,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 36,
+            "personal": 2130,
+            "reinstated": 34,
+            "trained": 88117,
+            "unique": 47,
+            "used": 64,
+            "uses": 59412,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 64186,
+            "cost_paths": 64,
+            "cost_steps": 5538,
+            "flags_paths": 64,
+            "flags_steps": 42135,
+            "mask_paths": 64,
+            "mask_steps": 35957,
+            "paths": 64
+          }
+        },
+        "slot2": {
+          "harm": 9,
+          "help": 10,
+          "metrics": {
+            "C": 0.0030691964285714285,
+            "D": 0.10821387855917979,
+            "L": 13.1875,
+            "S": 0.021449497767857144,
+            "Y": 13.1875,
+            "checks": 0.00038364955357142856,
+            "fee": 2.9647623697916665,
+            "paid": 0.007905505952380952,
+            "reads": 0.0016392299107142855
+          },
+          "model": {
+            "accepted": 63,
+            "after_checks": 7909,
+            "every_mask": 0,
+            "exact": 0,
+            "lost": 38,
+            "personal": 2134,
+            "reinstated": 33,
+            "trained": 87425,
+            "unique": 56,
+            "used": 63,
+            "uses": 58680,
+            "withdraw_live": 63
+          },
+          "move": {
+            "command_paths": 63,
+            "command_steps": 61731,
+            "cost_paths": 63,
+            "cost_steps": 5342,
+            "flags_paths": 63,
+            "flags_steps": 40768,
+            "mask_paths": 63,
+            "mask_steps": 35824,
+            "paths": 64
+          }
+        },
+        "standard": {
+          "f1": {
+            "anchor": 0.8711877612385613,
+            "brief": 0.708565231281775,
+            "patient": 0.8624397215613417,
+            "quorum": 0.8794013198719427,
+            "standard": 0.9960378857500778
+          },
+          "harm": 5,
+          "help": 12,
+          "metrics": {
+            "C": 0.0023135230654761905,
+            "D": 0.10700702567170055,
+            "L": 12.53125,
+            "S": 0.019461495535714284,
+            "Y": 12.53125,
+            "checks": 0.00043015252976190475,
+            "fee": 2.8962169828869047,
+            "paid": 0.008335658482142856,
+            "reads": 0.0018252418154761905
+          },
+          "model": {
+            "accepted": 64,
+            "after_checks": 8482,
+            "every_mask": 60,
+            "exact": 60,
+            "lost": 43,
+            "personal": 2218,
+            "reinstated": 39,
+            "trained": 263056,
+            "unique": 60,
+            "used": 64,
+            "uses": 58546,
+            "withdraw_live": 64
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 62911,
+            "cost_paths": 64,
+            "cost_steps": 5319,
+            "flags_paths": 64,
+            "flags_steps": 42157,
+            "mask_paths": 64,
+            "mask_steps": 36222,
+            "paths": 64
+          },
+          "tape": {
+            "anchor": {
+              "error": 58474,
+              "n": 1717193,
+              "pred": 267547,
+              "target": 209695,
+              "tp": 209384
+            },
+            "brief": {
+              "error": 138614,
+              "n": 1717193,
+              "pred": 267547,
+              "target": 205997,
+              "tp": 167465
+            },
+            "patient": {
+              "error": 77769,
+              "n": 1717193,
+              "pred": 267547,
+              "target": 291824,
+              "tp": 240801
+            },
+            "quorum": {
+              "error": 63876,
+              "n": 1717193,
+              "pred": 267547,
+              "target": 262869,
+              "tp": 233270
+            },
+            "standard": {
+              "error": 1849,
+              "n": 1717193,
+              "pred": 267547,
+              "target": 266728,
+              "tp": 266213
+            }
+          }
+        },
+        "timer": {
+          "harm": 5,
+          "help": 12,
+          "metrics": {
+            "C": 0.0023251488095238095,
+            "D": 0.1071363917194285,
+            "L": 12.453125,
+            "S": 0.019926525297619048,
+            "Y": 12.453125,
+            "checks": 0.00040690104166666663,
+            "fee": 2.8716866629464284,
+            "paid": 0.00830078125,
+            "reads": 0.0017903645833333333
+          },
+          "move": {
+            "command_paths": 64,
+            "command_steps": 62708,
+            "cost_paths": 64,
+            "cost_steps": 5302,
+            "flags_paths": 64,
+            "flags_steps": 41769,
+            "mask_paths": 64,
+            "mask_steps": 36258,
+            "paths": 64
+          }
+        }
+      },
+      "chosen": {
+        "brief": 7,
+        "patient": 32,
+        "standard": 25
+      },
+      "eligible": {
+        "2": 2,
+        "3": 62
+      },
+      "mean_regret": 0.006045386904761905,
+      "n": 64,
+      "slots": {
+        "avoidable": 44,
+        "best": 1219,
+        "best_tie": 20,
+        "first": 1659,
+        "gap": 520,
+        "one_available": 190,
+        "score": 1739,
+        "worst": 2302
+      }
+    }
+  },
+  "identity": {
+    "brief_patient": {
+      "best_seed": 32640055,
+      "equal": 0,
+      "family": 3,
+      "higher": 0,
+      "improved": true,
+      "interval": [
+        -0.38481511600345214,
+        -0.3736557735839767
+      ],
+      "lower": 128,
+      "margin": 0.0,
+      "max": -0.2995988093697425,
+      "mean": -0.37931639401011635,
+      "min": -0.44877049180327866,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640049
+    },
+    "standard_brief": {
+      "best_seed": 32640099,
+      "equal": 0,
+      "family": 3,
+      "higher": 0,
+      "improved": true,
+      "interval": [
+        -0.2966329030437008,
+        -0.28797069021211474
+      ],
+      "lower": 128,
+      "margin": 0.0,
+      "max": -0.2259217028146262,
+      "mean": -0.2924456392557928,
+      "min": -0.33524498192245356,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640025
+    },
+    "standard_patient": {
+      "best_seed": 32640064,
+      "equal": 0,
+      "family": 3,
+      "higher": 0,
+      "improved": true,
+      "interval": [
+        -0.13754651824923217,
+        -0.12678660396016983
+      ],
+      "lower": 128,
+      "margin": 0.0,
+      "max": -0.05042288030249881,
+      "mean": -0.13222183444782498,
+      "min": -0.1916575790621592,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640080
+    }
+  },
+  "lock": "6b392a157b241e4b167eea99e253faa4e75318565b2fcb2b26de2a0fa56ed41f",
+  "paid": 3416576,
+  "passes": {
+    "allocation": false,
+    "benchmark": false,
+    "discriminate": true
+  },
+  "policy": {
+    "anchor": {
+      "best_seed": 32640004,
+      "equal": 47,
+      "family": 10,
+      "higher": 41,
+      "improved": false,
+      "interval": [
+        -0.0037551153273809525,
+        0.0016217912946428572
+      ],
+      "lower": 40,
+      "margin": 0.0,
+      "max": 0.026041666666666668,
+      "mean": -0.000988188244047619,
+      "min": -0.03943452380952381,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640036
+    },
+    "average": {
+      "best_seed": 32640089,
+      "equal": 0,
+      "family": 10,
+      "higher": 57,
+      "improved": false,
+      "interval": [
+        -0.0023716614738343252,
+        0.0012749565972222222
+      ],
+      "lower": 71,
+      "margin": 0.0,
+      "max": 0.021577380952380952,
+      "mean": -0.0005793495783730159,
+      "min": -0.020089285714285716,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640119
+    },
+    "brief": {
+      "best_seed": 32640089,
+      "equal": 11,
+      "family": 10,
+      "higher": 54,
+      "improved": false,
+      "interval": [
+        -0.004243425641741071,
+        0.0015753028506324406
+      ],
+      "lower": 63,
+      "margin": 0.0,
+      "max": 0.029017857142857144,
+      "mean": -0.001319521949404762,
+      "min": -0.03794642857142857,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640069
+    },
+    "patient": {
+      "best_seed": 32640052,
+      "equal": 67,
+      "family": 10,
+      "higher": 31,
+      "improved": false,
+      "interval": [
+        -0.002307710193452381,
+        0.0023367745535714285
+      ],
+      "lower": 30,
+      "margin": 0.0,
+      "max": 0.046875,
+      "mean": -2.9064360119047617e-05,
+      "min": -0.03050595238095238,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640119
+    },
+    "quorum": {
+      "best_seed": 32640072,
+      "equal": 13,
+      "family": 10,
+      "higher": 67,
+      "improved": false,
+      "interval": [
+        -0.0024414207821800596,
+        0.004993257068452381
+      ],
+      "lower": 48,
+      "margin": 0.0,
+      "max": 0.049107142857142856,
+      "mean": 0.0014241536458333333,
+      "min": -0.08258928571428571,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640020
+    },
+    "self": {
+      "best_seed": 32640046,
+      "equal": 3,
+      "family": 10,
+      "higher": 70,
+      "improved": false,
+      "interval": [
+        -0.0026041666666666665,
+        0.0038132440476190475
+      ],
+      "lower": 55,
+      "margin": 0.0,
+      "max": 0.041666666666666664,
+      "mean": 0.0006277901785714286,
+      "min": -0.04389880952380952,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640119
+    },
+    "sham": {
+      "best_seed": 32640046,
+      "equal": 3,
+      "family": 10,
+      "higher": 70,
+      "improved": false,
+      "interval": [
+        -0.0026041666666666665,
+        0.0038132440476190475
+      ],
+      "lower": 55,
+      "margin": 0.0,
+      "max": 0.041666666666666664,
+      "mean": 0.0006277901785714286,
+      "min": -0.04389880952380952,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640119
+    },
+    "slot0": {
+      "best_seed": 32640004,
+      "equal": 44,
+      "family": 10,
+      "higher": 47,
+      "improved": false,
+      "interval": [
+        -0.0029064505440848216,
+        0.0022903006417410716
+      ],
+      "lower": 37,
+      "margin": 0.0,
+      "max": 0.029017857142857144,
+      "mean": -0.00023832775297619047,
+      "min": -0.03943452380952381,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640069
+    },
+    "standard": {
+      "best_seed": 32640004,
+      "equal": 47,
+      "family": 10,
+      "higher": 42,
+      "improved": false,
+      "interval": [
+        -0.0034877377464657736,
+        0.0017322503952752976
+      ],
+      "lower": 39,
+      "margin": 0.0,
+      "max": 0.026041666666666668,
+      "mean": -0.0007905505952380952,
+      "min": -0.03943452380952381,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640036
+    },
+    "timer": {
+      "best_seed": 32640004,
+      "equal": 21,
+      "family": 10,
+      "higher": 48,
+      "improved": false,
+      "interval": [
+        -0.0040283203125,
+        0.0016915602911086308
+      ],
+      "lower": 59,
+      "margin": 0.0,
+      "max": 0.026041666666666668,
+      "mean": -0.0011393229166666667,
+      "min": -0.03943452380952381,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640036
+    }
+  },
+  "simulated": 3940352,
+  "specific": {
+    "anchor_self": {
+      "best_seed": 32640046,
+      "equal": 3,
+      "family": 5,
+      "higher": 68,
+      "improved": false,
+      "interval": [
+        -0.001685732886904762,
+        0.004946754092261905
+      ],
+      "lower": 57,
+      "margin": 0.0,
+      "max": 0.04389880952380952,
+      "mean": 0.0016159784226190475,
+      "min": -0.04389880952380952,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640117
+    },
+    "quorum_self": {
+      "best_seed": 32640035,
+      "equal": 2,
+      "family": 5,
+      "higher": 54,
+      "improved": false,
+      "interval": [
+        -0.003906279064360119,
+        0.002540225074404762
+      ],
+      "lower": 72,
+      "margin": 0.0,
+      "max": 0.07291666666666667,
+      "mean": -0.0007963634672619048,
+      "min": -0.03050595238095238,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640072
+    },
+    "standard_self": {
+      "best_seed": 32640046,
+      "equal": 3,
+      "family": 5,
+      "higher": 67,
+      "improved": false,
+      "interval": [
+        -0.0017671421595982144,
+        0.004673578171502976
+      ],
+      "lower": 58,
+      "margin": 0.0,
+      "max": 0.04389880952380952,
+      "mean": 0.0014183407738095238,
+      "min": -0.04389880952380952,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640117
+    },
+    "standard_sham": {
+      "best_seed": 32640046,
+      "equal": 3,
+      "family": 5,
+      "higher": 67,
+      "improved": false,
+      "interval": [
+        -0.0017671421595982144,
+        0.004673578171502976
+      ],
+      "lower": 58,
+      "margin": 0.0,
+      "max": 0.04389880952380952,
+      "mean": 0.0014183407738095238,
+      "min": -0.04389880952380952,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640117
+    },
+    "standard_timer": {
+      "best_seed": 32640089,
+      "equal": 68,
+      "family": 5,
+      "higher": 23,
+      "improved": false,
+      "interval": [
+        -0.0019182477678571428,
+        0.0011742001488095238
+      ],
+      "lower": 37,
+      "margin": 0.0,
+      "max": 0.026041666666666668,
+      "mean": -0.00034877232142857144,
+      "min": -0.034970238095238096,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32640121
+    }
+  },
+  "worlds": 128
+}

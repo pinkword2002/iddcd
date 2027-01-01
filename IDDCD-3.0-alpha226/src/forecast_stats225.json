@@ -1,0 +1,338 @@
+{
+  "archive": "a45e0bdaafeb2b93d3cd4d716b1a269f84d62339f8ade24b85fc31d9e2ff215e",
+  "behavior_family": {
+    "learn-base": {
+      "best_seed": 32530125,
+      "equal": 62,
+      "family": 3,
+      "higher": 42,
+      "improved": false,
+      "interval": [
+        -0.0011290845181437341,
+        0.0005994847339138631
+      ],
+      "lower": 24,
+      "margin": 0.0,
+      "max": 0.008085047946295387,
+      "mean": -6.243937207804385e-05,
+      "min": -0.04207276407621306,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530059
+    },
+    "long-equal": {
+      "best_seed": 32530032,
+      "equal": 100,
+      "family": 3,
+      "higher": 16,
+      "improved": false,
+      "interval": [
+        -0.0026041666666666657,
+        0.004604166666666667
+      ],
+      "lower": 9,
+      "margin": 0.0,
+      "max": 0.05989583333333334,
+      "mean": 0.001145833333333334,
+      "min": -0.10677083333333331,
+      "n": 125,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530004
+    },
+    "long-medium": {
+      "best_seed": 32530084,
+      "equal": 112,
+      "family": 3,
+      "higher": 7,
+      "improved": false,
+      "interval": [
+        -0.002708333333333333,
+        0.004916666666666667
+      ],
+      "lower": 6,
+      "margin": 0.0,
+      "max": 0.11458333333333334,
+      "mean": 0.0008541666666666668,
+      "min": -0.06770833333333334,
+      "n": 125,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530057
+    }
+  },
+  "counts": {
+    "48_late_opposed": 42,
+    "branches": 1512,
+    "different_factual_lottery": 12,
+    "distinct_command_paths": 96,
+    "distinct_costs": 91,
+    "early_192_comparable": 75,
+    "early_192_reverse": 27,
+    "executed": 765657,
+    "late_only": 40,
+    "marginal_command_change_12": 98,
+    "marginal_command_change_192": 123,
+    "merged_branches": 968,
+    "nonzero_48": 79,
+    "nonzero_forecast": 245,
+    "nonzero_target": 115,
+    "physical_replay": 577024,
+    "right_sign": 33,
+    "shifted_probability_windows": 181,
+    "signal_pair": 98,
+    "slots": 378,
+    "two_distinct_choices": 29,
+    "two_ranked": 80,
+    "two_ties": 45,
+    "width1": 128,
+    "width2": 125,
+    "windows": 253,
+    "within_code_action_change": 8,
+    "worlds_without_any": 0,
+    "worlds_without_pair": 3,
+    "worlds_without_single": 0
+  },
+  "examples": {
+    "best": {
+      "S": {
+        "0": 0.046875,
+        "1": 0.046875
+      },
+      "S_base": {
+        "0": 0.22395833333333334,
+        "1": 0.046875
+      },
+      "at": 1353,
+      "expected_difference": -0.08765413370825595,
+      "p": {
+        "0": 0.5588223254595952,
+        "1": 0.4411776745404048
+      },
+      "p_base": {
+        "0": 0.49498804917603356,
+        "1": 0.5050119508239664
+      },
+      "scene": "cycle",
+      "seed": 32530125,
+      "slots": [
+        {
+          "delta12": 0.0,
+          "delta192": 0.0,
+          "delta48": 0.0,
+          "delta_late": 0.0,
+          "forecast": -0.005473754354026873,
+          "p": 0.4411776745404048,
+          "uid": 6
+        }
+      ]
+    },
+    "first_reversal": {
+      "S": {
+        "0": 0.125,
+        "1": 0.11979166666666667
+      },
+      "S_base": {
+        "0": 0.125,
+        "1": 0.11979166666666667
+      },
+      "at": 1363,
+      "expected_difference": 0.0,
+      "p": {
+        "0": 0.43826330828282545,
+        "1": 0.5617366917171746
+      },
+      "p_base": {
+        "0": 0.43826330828282545,
+        "1": 0.5617366917171746
+      },
+      "scene": "pair",
+      "seed": 32530000,
+      "slots": [
+        {
+          "delta12": 0.0,
+          "delta192": 0.005208333333333329,
+          "delta48": -0.08333333333333334,
+          "delta_late": 0.03472222222222224,
+          "forecast": 0.0,
+          "p": 0.5617366917171746,
+          "uid": 6
+        }
+      ]
+    },
+    "worst": {
+      "S": {
+        "00": 0.22395833333333334,
+        "01": 0.22395833333333334,
+        "10": 0.171875,
+        "11": 0.22395833333333334
+      },
+      "S_base": {
+        "00": 0.22395833333333334,
+        "01": 0.22395833333333334,
+        "10": 0.11979166666666667,
+        "11": 0.22395833333333334
+      },
+      "at": 1513,
+      "expected_difference": 0.014910172385526194,
+      "p": {
+        "00": 0.25752471469860017,
+        "01": 0.3977353807902797,
+        "10": 0.1354867268213733,
+        "11": 0.20925317768974677
+      },
+      "p_base": {
+        "00": 0.28451840504829545,
+        "01": 0.28980282269669627,
+        "10": 0.21088101831173817,
+        "11": 0.2147977539432701
+      },
+      "scene": "relay",
+      "seed": 32530035,
+      "slots": [
+        {
+          "delta12": 0.0,
+          "delta192": 0.02046934591249862,
+          "delta48": 0.057314168554996124,
+          "delta_late": 0.00818773836499944,
+          "forecast": -0.007546195022539498,
+          "p": 0.3447399045111201,
+          "uid": 27
+        },
+        {
+          "delta12": 0.0,
+          "delta192": -0.017955203359954174,
+          "delta48": -0.05027456940787167,
+          "delta_late": -0.007182081343981662,
+          "forecast": 0.009433962264150941,
+          "p": 0.6069885584800265,
+          "uid": 6
+        }
+      ]
+    }
+  },
+  "forecast_family": {
+    "mse192-mse0": {
+      "best_seed": 32530022,
+      "equal": 14,
+      "family": 4,
+      "higher": 99,
+      "improved": false,
+      "interval": [
+        2.6797079748628055e-05,
+        0.000144171728238025
+      ],
+      "lower": 15,
+      "margin": 0.0,
+      "max": 0.0018078936350734995,
+      "mean": 7.981794515849253e-05,
+      "min": -0.0006458005651713821,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": true,
+      "worst_seed": 32530059
+    },
+    "mse192-mse12": {
+      "best_seed": 32530051,
+      "equal": 6,
+      "family": 4,
+      "higher": 33,
+      "improved": true,
+      "interval": [
+        -0.000379815812543792,
+        -3.783636830283037e-05
+      ],
+      "lower": 89,
+      "margin": 0.0,
+      "max": 0.002509234943725936,
+      "mean": -0.0001992873997221281,
+      "min": -0.004771225658032311,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530007
+    },
+    "mse192-mse48": {
+      "best_seed": 32530022,
+      "equal": 8,
+      "family": 4,
+      "higher": 39,
+      "improved": true,
+      "interval": [
+        -0.00030839370171225613,
+        -4.687092177554766e-05
+      ],
+      "lower": 81,
+      "margin": 0.0,
+      "max": 0.002443223422063596,
+      "mean": -0.000170545479166012,
+      "min": -0.002866498855533169,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530081
+    },
+    "mseMerged-mseRaw": {
+      "best_seed": 32530067,
+      "equal": 6,
+      "family": 4,
+      "higher": 0,
+      "improved": true,
+      "interval": [
+        -0.022760971933729154,
+        -0.011895724193250499
+      ],
+      "lower": 122,
+      "margin": 0.0,
+      "max": 0.0,
+      "mean": -0.016941452870451287,
+      "min": -0.12905488692908518,
+      "n": 128,
+      "passed": true,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32530024
+    }
+  },
+  "lock": "2b6e5ff8da286dc575c619e7ea266a3bd3e35b344c9f189c7e8daa01c4adeeb3",
+  "max_identity_error": 8.326672684688674e-17,
+  "means": {
+    "base": 0.19753204937365423,
+    "composition": 0.00027871150875959756,
+    "learn": 0.19746961000157617,
+    "learning": -0.0003411508808376417,
+    "mae192": 0.018677570095867714,
+    "mean_abs_late": 0.01924136692622666,
+    "mean_abs_target": 0.016115502871249722,
+    "mean_forecast": 0.00015900838877745308,
+    "mean_target": 0.0031972397450311077,
+    "mse0": 0.001401822949997195,
+    "mse12": 0.0016809282948778155,
+    "mse192": 0.0014816408951556874,
+    "mse48": 0.0016521863743216994,
+    "mseMerged": 0.02239168327263529,
+    "mseRaw": 0.039333136143086575
+  },
+  "pair_means": {
+    "equal": 0.19585416666666666,
+    "long": 0.197,
+    "medium": 0.19614583333333335
+  },
+  "rmse": {
+    "mse0": 0.03744092613701209,
+    "mse12": 0.04099912553796502,
+    "mse192": 0.038492088734643735,
+    "mse48": 0.04064709552134936,
+    "mseMerged": 0.14963850865547706,
+    "mseRaw": 0.1983258332721347
+  },
+  "two_worlds": 125,
+  "worlds": 128
+}

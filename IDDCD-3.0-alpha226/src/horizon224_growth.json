@@ -1,0 +1,112 @@
+{
+  "archive": "12c0f61ceb9e78c6ba87a3f454f013f94100b1a4212c770e5ca9c9fd91753282",
+  "counts": {
+    "child_actions": 13,
+    "child_before_97": 6,
+    "child_without_vote": 3,
+    "decided": 12,
+    "differentiated": 83,
+    "ever_P": 53,
+    "executed": 182292,
+    "fused": 1,
+    "live_192": 48,
+    "live_96": 51,
+    "newborns": 111,
+    "no_trigger": 12,
+    "nominated": 25,
+    "other_parent": 81,
+    "parent_retained_96": 77,
+    "paths_with_D": 12,
+    "paths_with_nomination": 25,
+    "pause_actions": 15,
+    "pause_before_97": 6,
+    "pause_without_child_action": 8,
+    "pause_without_vote": 8,
+    "prefix_steps": 133824,
+    "present_192": 49,
+    "present_96": 51,
+    "resumed_birth": 36,
+    "trigger_pair": 41,
+    "trigger_relay": 43,
+    "triggered": 84,
+    "witnesses": 6
+  },
+  "covered_worlds": 47,
+  "examples": {
+    "child": {
+      "at": 1344,
+      "data": {
+        "benefit": [
+          0.0,
+          0.0,
+          -0.0011441176526366115
+        ],
+        "first": 182,
+        "severe": 0
+      },
+      "scene": "pair",
+      "seed": 62410001
+    },
+    "pause": {
+      "at": 1056,
+      "data": {
+        "benefit": [
+          0.0,
+          -0.001996279339381346,
+          -0.0012241679709460995
+        ],
+        "first": 75,
+        "severe": -1
+      },
+      "scene": "pair",
+      "seed": 62410000
+    }
+  },
+  "first_time": [
+    1056,
+    1968
+  ],
+  "lock": "f329c9d10b35237201b747fbc43b8bdf8f80f36632f7ebf667cb9edb9a9d9d06",
+  "scenes": 96,
+  "summary": {
+    "child": {
+      "clear_harm": false,
+      "clear_improvement": false,
+      "eligible": 84,
+      "helped": 7,
+      "hurt": 6,
+      "interval": [
+        -0.000328923651770164,
+        0.005352944009956383
+      ],
+      "mean": [
+        0.0,
+        0.0006403749547147035,
+        0.002477355841085534
+      ],
+      "severe_steps": 48,
+      "tied": 71,
+      "unconditional": 0.0021676863609498428
+    },
+    "pause": {
+      "clear_harm": false,
+      "clear_improvement": false,
+      "eligible": 84,
+      "helped": 10,
+      "hurt": 5,
+      "interval": [
+        -0.0004422078740778092,
+        0.005584844492851806
+      ],
+      "mean": [
+        0.0,
+        0.0010693946577696506,
+        0.0022114630126936438
+      ],
+      "severe_steps": 34,
+      "tied": 69,
+      "unconditional": 0.0019350301361069383
+    }
+  },
+  "worlds": 48
+}

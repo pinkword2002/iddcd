@@ -1,0 +1,241 @@
+{
+  "archive": "1932dbf5a7bc79460f6836f52c597bf0753e03ebf60e9a7f4ed92fc7c54a66d3",
+  "differing": 37,
+  "donor_counts": [
+    593,
+    564,
+    546
+  ],
+  "executed": 586,
+  "lock": "faa7064aad91d9a5bc142f2560d498b5584abfa78d90b49d4a1e9fb92fe6792f",
+  "nominal": 768,
+  "periods": {
+    "early": {
+      "S": {
+        "blank": 0.19794921875,
+        "equal_real": 0.18924386160714285,
+        "equal_sham": 0.19239676339285713,
+        "full_real": 0.18830217633928573,
+        "full_sham": 0.19275948660714284
+      },
+      "contrasts": {
+        "equal_vs_blank": {
+          "equal": 1,
+          "higher": 25,
+          "improved": false,
+          "interval": [
+            -0.020247998918805805,
+            0.0029314967564173194
+          ],
+          "lower": 38,
+          "margin": 0.0,
+          "mean": -0.008705357142857143,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "equal_vs_equal_sham": {
+          "equal": 0,
+          "higher": 28,
+          "improved": false,
+          "interval": [
+            -0.012510506766183037,
+            0.006881321498325832
+          ],
+          "lower": 36,
+          "margin": 0.0,
+          "mean": -0.003152901785714286,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_blank": {
+          "equal": 0,
+          "higher": 25,
+          "improved": false,
+          "interval": [
+            -0.02144777570452009,
+            0.00265592302594863
+          ],
+          "lower": 39,
+          "margin": 0.0,
+          "mean": -0.009647042410714287,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_full_sham": {
+          "equal": 0,
+          "higher": 28,
+          "improved": false,
+          "interval": [
+            -0.013668430873325893,
+            0.005123508998325832
+          ],
+          "lower": 36,
+          "margin": 0.0,
+          "mean": -0.004457310267857143,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "passes": {
+        "equal": false,
+        "full": false
+      }
+    },
+    "late": {
+      "S": {
+        "blank": 0.17646484375,
+        "equal_real": 0.1697963169642857,
+        "equal_sham": 0.174951171875,
+        "full_real": 0.16939871651785715,
+        "full_sham": 0.17532784598214285
+      },
+      "contrasts": {
+        "equal_vs_blank": {
+          "equal": 2,
+          "higher": 22,
+          "improved": false,
+          "interval": [
+            -0.01521697998046875,
+            0.00204036167689726
+          ],
+          "lower": 40,
+          "margin": 0.0,
+          "mean": -0.0066685267857142854,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "equal_vs_equal_sham": {
+          "equal": 2,
+          "higher": 28,
+          "improved": false,
+          "interval": [
+            -0.0130859375,
+            0.0029175458635601766
+          ],
+          "lower": 34,
+          "margin": 0.0,
+          "mean": -0.005154854910714286,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_blank": {
+          "equal": 0,
+          "higher": 25,
+          "improved": false,
+          "interval": [
+            -0.01672548566545759,
+            0.002669873918805773
+          ],
+          "lower": 39,
+          "margin": 0.0,
+          "mean": -0.007066127232142857,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_full_sham": {
+          "equal": 0,
+          "higher": 28,
+          "improved": false,
+          "interval": [
+            -0.013705030168805804,
+            0.001803196498325832
+          ],
+          "lower": 36,
+          "margin": 0.0,
+          "mean": -0.005929129464285714,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "passes": {
+        "equal": false,
+        "full": false
+      }
+    },
+    "whole": {
+      "S": {
+        "blank": 0.18720703125,
+        "equal_real": 0.17952008928571428,
+        "equal_sham": 0.18367396763392857,
+        "full_real": 0.17885044642857142,
+        "full_sham": 0.18404366629464286
+      },
+      "contrasts": {
+        "equal_vs_blank": {
+          "equal": 0,
+          "higher": 23,
+          "improved": true,
+          "interval": [
+            -0.014721723284040178,
+            -0.000509207589285714
+          ],
+          "lower": 41,
+          "margin": 0.0,
+          "mean": -0.007686941964285714,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "equal_vs_equal_sham": {
+          "equal": 1,
+          "higher": 22,
+          "improved": false,
+          "interval": [
+            -0.009127371651785714,
+            0.0009504263741629413
+          ],
+          "lower": 41,
+          "margin": 0.0,
+          "mean": -0.004153878348214285,
+          "passed": false,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_blank": {
+          "equal": 0,
+          "higher": 25,
+          "improved": true,
+          "interval": [
+            -0.01582728794642857,
+            -0.0007742745535714284
+          ],
+          "lower": 39,
+          "margin": 0.0,
+          "mean": -0.008356584821428571,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        },
+        "full_vs_full_sham": {
+          "equal": 0,
+          "higher": 21,
+          "improved": true,
+          "interval": [
+            -0.009783063616071428,
+            -0.0003470066615513443
+          ],
+          "lower": 43,
+          "margin": 0.0,
+          "mean": -0.005193219866071429,
+          "passed": true,
+          "strict": true,
+          "worse": false
+        }
+      },
+      "passes": {
+        "equal": false,
+        "full": true
+      }
+    }
+  },
+  "steps": 1312640,
+  "worlds": 64
+}

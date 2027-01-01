@@ -1,0 +1,2352 @@
+{
+  "archive": "f111415d70f1a5be06c8a6e32ace6323f0e7bf423510395db5137d8a0c2a53d9",
+  "example": [
+    {
+      "any_remaining": "1/2",
+      "confirmed": 0,
+      "one_unseen": "1/8"
+    },
+    {
+      "any_remaining": "3/7",
+      "confirmed": 1,
+      "one_unseen": "1/7"
+    },
+    {
+      "any_remaining": "1/3",
+      "confirmed": 2,
+      "one_unseen": "1/6"
+    },
+    {
+      "any_remaining": "1/5",
+      "confirmed": 3,
+      "one_unseen": "1/5"
+    }
+  ],
+  "lock": "f01fb2a196cb0f66df22c4f8abbc8458c0d46e42ee55f1040307cfdd771ef1c4",
+  "methods": {
+    "adaptive224": {
+      "conflicting": 134,
+      "conflicting_worlds": 48,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.08645161290322581,
+      "first_window": 48,
+      "median_seen": 8.5,
+      "records": 775,
+      "revealed": 48,
+      "withheld": 60
+    },
+    "adaptive225": {
+      "conflicting": 127,
+      "conflicting_worlds": 48,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.0822538860103627,
+      "first_window": 48,
+      "median_seen": 6.5,
+      "records": 772,
+      "revealed": 48,
+      "withheld": 85
+    },
+    "hold": {
+      "conflicting": 118,
+      "conflicting_worlds": 45,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.08274894810659186,
+      "first_window": 48,
+      "median_seen": 6.0,
+      "records": 713,
+      "revealed": 48,
+      "withheld": 26
+    },
+    "local": {
+      "conflicting": 109,
+      "conflicting_worlds": 45,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.08257575757575758,
+      "first_window": 48,
+      "median_seen": 9.5,
+      "records": 660,
+      "revealed": 48,
+      "withheld": 17
+    },
+    "plain": {
+      "conflicting": 111,
+      "conflicting_worlds": 46,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.07510148849797023,
+      "first_window": 47,
+      "median_seen": 7.0,
+      "records": 739,
+      "revealed": 48,
+      "withheld": 0
+    },
+    "timer": {
+      "conflicting": 122,
+      "conflicting_worlds": 47,
+      "distinct_behavior": 48,
+      "equal_weight_floor": 0.08714285714285715,
+      "first_window": 48,
+      "median_seen": 6.0,
+      "records": 700,
+      "revealed": 48,
+      "withheld": 26
+    }
+  },
+  "paired": [
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1088,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 4
+        },
+        "hold": {
+          "conflicting": 1,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 11,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1066,
+          "first_receipt": 1065,
+          "records": 12,
+          "withheld": 0
+        }
+      },
+      "seed": 32571000
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1078,
+          "first_receipt": 1073,
+          "records": 9,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1087,
+          "first_receipt": 1066,
+          "records": 20,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1079,
+          "first_receipt": 1074,
+          "records": 9,
+          "withheld": 2
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1079,
+          "first_receipt": 1074,
+          "records": 9,
+          "withheld": 2
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 10,
+          "withheld": 1
+        }
+      },
+      "seed": 32571001
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 1,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 8,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 8,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1063,
+          "first_receipt": 1061,
+          "records": 10,
+          "withheld": 0
+        }
+      },
+      "seed": 32571002
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1072,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 12,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1075,
+          "first_receipt": 1072,
+          "records": 10,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1091,
+          "first_receipt": 1086,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571003
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1081,
+          "first_receipt": 1064,
+          "records": 10,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 1,
+          "first_command": 1083,
+          "first_receipt": 1066,
+          "records": 9,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 0,
+          "first_command": 1085,
+          "first_receipt": 1070,
+          "records": 9,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 0,
+          "first_command": 1085,
+          "first_receipt": 1070,
+          "records": 9,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1091,
+          "first_receipt": 1071,
+          "records": 12,
+          "withheld": 0
+        }
+      },
+      "seed": 32571004
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1081,
+          "first_receipt": 1076,
+          "records": 20,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1106,
+          "first_receipt": 1062,
+          "records": 20,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1076,
+          "first_receipt": 1075,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1083,
+          "first_receipt": 1074,
+          "records": 11,
+          "withheld": 1
+        }
+      },
+      "seed": 32571005
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1072,
+          "first_receipt": 1063,
+          "records": 12,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 2
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 2
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1071,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571006
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1066,
+          "first_receipt": 1061,
+          "records": 13,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1101,
+          "first_receipt": 1062,
+          "records": 13,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 14,
+          "withheld": 2
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 14,
+          "withheld": 2
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1063,
+          "first_receipt": 1062,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1069,
+          "records": 13,
+          "withheld": 1
+        }
+      },
+      "seed": 32571007
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1066,
+          "first_receipt": 1065,
+          "records": 10,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 1,
+          "first_command": 1068,
+          "first_receipt": 1065,
+          "records": 10,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 12,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1088,
+          "first_receipt": 1068,
+          "records": 19,
+          "withheld": 2
+        }
+      },
+      "seed": 32571008
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1074,
+          "records": 13,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1063,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1078,
+          "first_receipt": 1074,
+          "records": 9,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1074,
+          "first_receipt": 1073,
+          "records": 9,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1066,
+          "records": 9,
+          "withheld": 0
+        }
+      },
+      "seed": 32571009
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1097,
+          "first_receipt": 1092,
+          "records": 19,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 1,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 11,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 11,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1095,
+          "first_receipt": 1074,
+          "records": 8,
+          "withheld": 0
+        }
+      },
+      "seed": 32571010
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 20,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1074,
+          "first_receipt": 1073,
+          "records": 20,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1084,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1094,
+          "first_receipt": 1070,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1088,
+          "first_receipt": 1070,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571011
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1068,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1070,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 1,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 10,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 10,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 15,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 15,
+          "withheld": 0
+        }
+      },
+      "seed": 32571012
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1082,
+          "first_receipt": 1061,
+          "records": 8,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1073,
+          "records": 8,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1073,
+          "records": 8,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1075,
+          "first_receipt": 1074,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1076,
+          "first_receipt": 1073,
+          "records": 8,
+          "withheld": 1
+        }
+      },
+      "seed": 32571013
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1096,
+          "first_receipt": 1090,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1071,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1085,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1090,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1069,
+          "first_receipt": 1067,
+          "records": 12,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571014
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1069,
+          "records": 12,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1077,
+          "first_receipt": 1069,
+          "records": 15,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1074,
+          "records": 13,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1074,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1079,
+          "first_receipt": 1074,
+          "records": 13,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1099,
+          "first_receipt": 1066,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571015
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1077,
+          "first_receipt": 1074,
+          "records": 12,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 12,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1078,
+          "first_receipt": 1076,
+          "records": 12,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1068,
+          "records": 10,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1068,
+          "records": 10,
+          "withheld": 0
+        }
+      },
+      "seed": 32571016
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 2
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1073,
+          "first_receipt": 1065,
+          "records": 19,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1063,
+          "first_receipt": 1061,
+          "records": 10,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1070,
+          "first_receipt": 1068,
+          "records": 12,
+          "withheld": 0
+        }
+      },
+      "seed": 32571017
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1078,
+          "first_receipt": 1077,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1097,
+          "first_receipt": 1076,
+          "records": 10,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 11,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1072,
+          "first_receipt": 1066,
+          "records": 15,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1070,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571018
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1086,
+          "first_receipt": 1079,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1070,
+          "first_receipt": 1065,
+          "records": 19,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1069,
+          "first_receipt": 1067,
+          "records": 20,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1080,
+          "first_receipt": 1076,
+          "records": 19,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1072,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 0
+        }
+      },
+      "seed": 32571019
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1070,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1066,
+          "records": 20,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1072,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1072,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1094,
+          "first_receipt": 1086,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 2
+        }
+      },
+      "seed": 32571020
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1067,
+          "records": 12,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1098,
+          "first_receipt": 1081,
+          "records": 20,
+          "withheld": 4
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1082,
+          "first_receipt": 1075,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1078,
+          "first_receipt": 1073,
+          "records": 12,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 3
+        }
+      },
+      "seed": 32571021
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1090,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1080,
+          "first_receipt": 1079,
+          "records": 14,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1104,
+          "first_receipt": 1095,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 0
+        }
+      },
+      "seed": 32571022
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 12,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 12,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1073,
+          "first_receipt": 1071,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 10,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1082,
+          "first_receipt": 1070,
+          "records": 13,
+          "withheld": 0
+        }
+      },
+      "seed": 32571023
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1091,
+          "first_receipt": 1088,
+          "records": 9,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 1,
+          "first_command": 1091,
+          "first_receipt": 1088,
+          "records": 9,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 13,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1072,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 13,
+          "withheld": 0
+        }
+      },
+      "seed": 32571024
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1063,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1073,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 0,
+          "first_command": 1080,
+          "first_receipt": 1071,
+          "records": 10,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 0,
+          "first_command": 1076,
+          "first_receipt": 1071,
+          "records": 10,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 0,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 8,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1073,
+          "first_receipt": 1062,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571025
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1086,
+          "first_receipt": 1069,
+          "records": 19,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1084,
+          "first_receipt": 1069,
+          "records": 19,
+          "withheld": 4
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1072,
+          "first_receipt": 1065,
+          "records": 19,
+          "withheld": 2
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1074,
+          "first_receipt": 1071,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1066,
+          "first_receipt": 1063,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1065,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 1
+        }
+      },
+      "seed": 32571026
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1072,
+          "records": 11,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1078,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1069,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571027
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1103,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 20,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1066,
+          "first_receipt": 1064,
+          "records": 9,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 19,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 0,
+          "first_command": 1073,
+          "first_receipt": 1072,
+          "records": 6,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571028
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1073,
+          "first_receipt": 1069,
+          "records": 12,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1082,
+          "first_receipt": 1079,
+          "records": 20,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1077,
+          "first_receipt": 1072,
+          "records": 20,
+          "withheld": 0
+        }
+      },
+      "seed": 32571029
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1076,
+          "first_receipt": 1071,
+          "records": 20,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1080,
+          "first_receipt": 1075,
+          "records": 11,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1082,
+          "first_receipt": 1075,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1070,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 0
+        }
+      },
+      "seed": 32571030
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 10,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 10,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 12,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1077,
+          "first_receipt": 1066,
+          "records": 12,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1077,
+          "first_receipt": 1066,
+          "records": 12,
+          "withheld": 0
+        }
+      },
+      "seed": 32571031
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1081,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1089,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1064,
+          "records": 13,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571032
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1081,
+          "first_receipt": 1077,
+          "records": 11,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1067,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1177,
+          "first_receipt": 1173,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1063,
+          "first_receipt": 1062,
+          "records": 10,
+          "withheld": 0
+        }
+      },
+      "seed": 32571033
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1072,
+          "first_receipt": 1069,
+          "records": 11,
+          "withheld": 3
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1078,
+          "first_receipt": 1077,
+          "records": 13,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1086,
+          "first_receipt": 1075,
+          "records": 19,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1068,
+          "records": 15,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 1
+        }
+      },
+      "seed": 32571034
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 14,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1066,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 0,
+          "first_command": 1083,
+          "first_receipt": 1064,
+          "records": 7,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 0,
+          "first_command": 1083,
+          "first_receipt": 1064,
+          "records": 7,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1066,
+          "records": 15,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 0,
+          "first_command": 1083,
+          "first_receipt": 1064,
+          "records": 7,
+          "withheld": 0
+        }
+      },
+      "seed": 32571035
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1085,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 4
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1069,
+          "first_receipt": 1068,
+          "records": 19,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1066,
+          "first_receipt": 1065,
+          "records": 11,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1065,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571036
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1072,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1084,
+          "first_receipt": 1067,
+          "records": 20,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1083,
+          "first_receipt": 1068,
+          "records": 20,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1086,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 1,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 7,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 9,
+          "withheld": 1
+        }
+      },
+      "seed": 32571037
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1095,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 2
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1073,
+          "first_receipt": 1064,
+          "records": 11,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1069,
+          "first_receipt": 1066,
+          "records": 19,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1081,
+          "first_receipt": 1076,
+          "records": 20,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1072,
+          "first_receipt": 1064,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1083,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 1
+        }
+      },
+      "seed": 32571038
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1066,
+          "first_receipt": 1065,
+          "records": 10,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 1,
+          "first_command": 1089,
+          "first_receipt": 1082,
+          "records": 10,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 1,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 10,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 1,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 10,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1062,
+          "first_receipt": 1061,
+          "records": 10,
+          "withheld": 0
+        }
+      },
+      "seed": 32571039
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 3
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 13,
+          "withheld": 1
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 13,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1065,
+          "first_receipt": 1064,
+          "records": 13,
+          "withheld": 1
+        }
+      },
+      "seed": 32571040
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 19,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1072,
+          "first_receipt": 1071,
+          "records": 11,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1061,
+          "records": 13,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1068,
+          "first_receipt": 1063,
+          "records": 11,
+          "withheld": 1
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 13,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1066,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 1
+        }
+      },
+      "seed": 32571041
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 4,
+          "first_command": 1070,
+          "first_receipt": 1067,
+          "records": 20,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1066,
+          "first_receipt": 1065,
+          "records": 20,
+          "withheld": 3
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1073,
+          "first_receipt": 1062,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1085,
+          "first_receipt": 1084,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1069,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1068,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 3
+        }
+      },
+      "seed": 32571042
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1067,
+          "first_receipt": 1066,
+          "records": 12,
+          "withheld": 0
+        },
+        "adaptive225": {
+          "conflicting": 4,
+          "first_command": 1069,
+          "first_receipt": 1064,
+          "records": 19,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1100,
+          "first_receipt": 1065,
+          "records": 13,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1082,
+          "first_receipt": 1065,
+          "records": 13,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 14,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 3,
+          "first_command": 1082,
+          "first_receipt": 1065,
+          "records": 13,
+          "withheld": 0
+        }
+      },
+      "seed": 32571043
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 3,
+          "first_command": 1078,
+          "first_receipt": 1075,
+          "records": 19,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1091,
+          "first_receipt": 1071,
+          "records": 19,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1069,
+          "first_receipt": 1063,
+          "records": 20,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1075,
+          "first_receipt": 1072,
+          "records": 19,
+          "withheld": 0
+        }
+      },
+      "seed": 32571044
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1079,
+          "first_receipt": 1075,
+          "records": 20,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 3,
+          "first_command": 1103,
+          "first_receipt": 1073,
+          "records": 20,
+          "withheld": 2
+        },
+        "hold": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1081,
+          "first_receipt": 1080,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 4,
+          "first_command": 1076,
+          "first_receipt": 1069,
+          "records": 20,
+          "withheld": 0
+        }
+      },
+      "seed": 32571045
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 1,
+          "first_command": 1087,
+          "first_receipt": 1076,
+          "records": 12,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 1,
+          "first_command": 1071,
+          "first_receipt": 1061,
+          "records": 12,
+          "withheld": 0
+        },
+        "hold": {
+          "conflicting": 2,
+          "first_command": 1071,
+          "first_receipt": 1064,
+          "records": 12,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 3,
+          "first_command": 1070,
+          "first_receipt": 1061,
+          "records": 20,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 4,
+          "first_command": 1071,
+          "first_receipt": 1070,
+          "records": 19,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 1,
+          "first_command": 1082,
+          "first_receipt": 1065,
+          "records": 12,
+          "withheld": 0
+        }
+      },
+      "seed": 32571046
+    },
+    {
+      "arms": {
+        "adaptive224": {
+          "conflicting": 2,
+          "first_command": 1097,
+          "first_receipt": 1084,
+          "records": 11,
+          "withheld": 1
+        },
+        "adaptive225": {
+          "conflicting": 2,
+          "first_command": 1065,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 1
+        },
+        "hold": {
+          "conflicting": 3,
+          "first_command": 1064,
+          "first_receipt": 1063,
+          "records": 19,
+          "withheld": 0
+        },
+        "local": {
+          "conflicting": 2,
+          "first_command": 1063,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        },
+        "plain": {
+          "conflicting": 2,
+          "first_command": 1091,
+          "first_receipt": 1090,
+          "records": 15,
+          "withheld": 0
+        },
+        "timer": {
+          "conflicting": 2,
+          "first_command": 1063,
+          "first_receipt": 1061,
+          "records": 11,
+          "withheld": 0
+        }
+      },
+      "seed": 32571047
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>一次放行，四条路径 · IDDCD 3.0 Alpha 226</title>
+<style>
+:root{color-scheme:light;--paper:#f3f5f1;--ink:#192e29;--soft:#51655f;--line:#d9e1db;--mute:#f6f8f6;--a:#006d62;--ap:#e4f3ed;--b:#61519f;--bp:#f0eefb;--amber:#985223;--face:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",system-ui,sans-serif;--digits:"SFMono-Regular","DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--face);font-variant-numeric:tabular-nums}button,input,select{font:inherit;color:inherit;min-width:0}button,select,input[type=search]{border:1px solid #c9d4cc;background:white;border-radius:9px;min-height:39px;padding:6px 12px}input[type=range]{accent-color:var(--a);min-height:30px;cursor:pointer}button,select{cursor:pointer}button:hover:not(:disabled),select:hover{border-color:var(--a)}button:disabled{opacity:.47;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd822d;outline-offset:3px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-1px;line-height:1.3;font-weight:780}h2{font-size:19px;font-weight:720;line-height:1.45}h3{font-size:15px}small,.fine{font-size:13px;line-height:1.65;color:var(--soft)}strong{font-weight:740}main{width:min(1176px,94%);margin:0 auto;padding:30px 0 46px;display:grid;gap:16px}header{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:5px}header p{color:var(--soft);margin-top:9px}.mark{display:flex;align-items:center;gap:12px;color:var(--a);font:600 12px/1.5 var(--digits);letter-spacing:1.6px;margin-bottom:13px}.stamp{width:32px;display:block}.countbox{text-align:right;min-width:160px}.countbox b{display:block;font:600 24px/1.45 var(--digits)}.card{border:1px solid var(--line);background:white;border-radius:16px;padding:21px 24px;min-width:0;box-shadow:0 2px 3px #16302603}.filters{display:grid;grid-template-columns:1.15fr 1fr 1.1fr 1fr;align-items:end;gap:15px}label.field{display:grid;gap:5px;font-size:13px;font-weight:600;color:var(--soft)}.field select,.field input{font:500 14px/1.5 var(--face);color:var(--ink);width:100%}.flow,.edge,.switch,.leg{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.edge{justify-content:space-between}.toolbar{padding-top:16px;margin-top:16px;border-top:1px solid var(--line)}.switch{gap:4px;padding:4px;background:#f0f3f0;border-radius:10px}.switch button{min-height:32px;padding:3px 14px;border-color:transparent;background:none;color:var(--soft);font-size:14px}.switch [aria-pressed=true]{color:white;background:var(--ink);font-weight:650}.number,output{font-family:var(--digits);font-size:14px}.case{font-size:14px;font-weight:570}.pill{font-size:13px;background:var(--ap);color:#125d4e;border-radius:7px;padding:4px 9px;font-weight:600}.summary{display:grid;grid-template-columns:1fr 1fr 1.16fr;gap:12px;margin-top:16px}.metric{display:grid;align-content:start;gap:5px;padding:17px 21px;border-radius:12px;background:var(--mute);font-size:14px}.metric:first-child{background:var(--ap);color:var(--a)}.metric:nth-child(2){background:var(--bp);color:var(--b)}.metric b{font-size:26px;line-height:1.36;letter-spacing:-.4px}.metric small{font-size:12px}.metric .fine{color:inherit}.tag{font:700 12px var(--digits);padding-right:7px}.line-key{display:inline-block;height:0;width:24px;border-top:3px solid currentColor}.line-key.dash{border-top-style:dashed}.leg{font-size:13px;gap:7px}.a{color:var(--a)}.b{color:var(--b)}.warn{color:var(--amber)}.sep{color:#a1ada6}.plot{margin:15px 0 0;min-width:0}.plot .edge{gap:8px}.plot svg{width:100%;height:207px;display:block;touch-action:pan-y;cursor:crosshair;overflow:visible}.plot .fine{font-size:12px}.scrub{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:10px}.scrub input{width:100%;margin:0}.scrub button{min-height:32px;padding:3px 10px;font-size:13px}.jumper{font-size:13px;background:transparent;color:var(--a);border-color:transparent;font-weight:600;min-height:31px;padding:2px 6px}.flexnotes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.branch{padding:12px 15px 13px;background:var(--mute);border-radius:10px;border-left:3px solid currentColor}.branch b{font-size:17px}.branch .fine{font-size:13px;margin-top:3px}.annotation{margin-top:15px;background:#f5f5ec;border-radius:9px;padding:13px 16px;font-size:14px}.subgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}.subgrid h2{margin-bottom:5px}.needrow{display:grid;grid-template-columns:70px 1fr 54px 54px;gap:9px;align-items:center;font-size:14px;margin:17px 0}.needrow i{display:block;height:6px;border-radius:3px;max-width:100%;background:currentColor}.needrow i+i{margin-top:4px}.needrow b{text-align:right;font:500 13px var(--digits)}.tracks{background:linear-gradient(to right,#ecf0ed 0%,#ecf0ed 74.6%,#9c886b 74.6%,#9c886b 75%,#ecf0ed 75%);border-radius:4px}.needrow.keys{margin:10px 0 -5px;color:var(--soft);font-size:12px}.needrow.keys b{font:600 12px var(--face)}.scroll{max-height:260px;overflow:auto;margin:10px 0}table{border-spacing:0;width:100%;font-size:13px;white-space:nowrap}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--soft);font-size:12px;font-weight:500;background:var(--mute);position:sticky;top:0}td:last-child,th:last-child{text-align:right}.mini{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:14px 0}.mini div{background:var(--mute);padding:12px 6px;text-align:center;border-radius:9px}.mini b{display:block;color:var(--a);font-size:18px}.stack{display:grid;gap:6px}.muted{color:var(--soft)}#empty{padding:30px;text-align:center}.mt{margin-top:12px}.nudge{margin-top:5px}.fcode{font:11px/1.6 var(--digits);color:var(--soft);word-break:break-all}footer{color:var(--soft);font-size:13px;padding:2px 6px}footer p+p{margin-top:6px}[hidden]{display:none!important}.card,.filters>*,.subgrid>*,main>*{min-width:0}
+@media(max-width:850px){.subgrid{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}header{align-items:start}.summary{gap:8px}.metric{padding:13px}.metric b{font-size:22px}.card{padding:18px}}
+@media(max-width:630px){body{font-size:14px}main{padding-top:20px;width:93%;gap:12px}header{display:block}.countbox{min-width:unset;margin-top:9px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;text-align:left}.countbox b{font-size:16px}.mark{font-size:11px}.filters{gap:9px}.filters label{gap:3px}.field select,.field input{font-size:13px;padding:6px}.toolbar{padding-top:12px;margin-top:12px}.edge{gap:9px}.toolbar .flow{width:100%;justify-content:space-between;gap:6px}.toolbar button{padding:5px 9px}.switch{gap:2px}.switch button{padding:2px 8px}.summary{grid-template-columns:1fr 1fr;margin-top:12px}.metric{padding:11px;font-size:13px}.metric b{font-size:20px}.metric:last-child{grid-column:1/-1}.card{padding:14px}.plot svg{height:184px}.flexnotes{grid-template-columns:1fr;gap:8px}.scrub{grid-template-columns:auto 1fr auto}.scrub output{grid-column:1/-1;text-align:center}.needrow{grid-template-columns:61px 1fr 42px 42px;gap:6px}.needrow b{font-size:12px}.mini{gap:4px}.mini b{font-size:15px}.mini div{padding:10px 1px}.mini small{font-size:11px}.case{font-size:13px}.flow{gap:7px}.panel-title{display:block}.panel-title .switch{margin-top:10px;width:max-content}.jumper{padding-left:0}.leg{font-size:12px}.line-key{width:18px}h2{font-size:17px}}
+@media print{main{width:100%}.card{break-inside:avoid}.filters,.scrub,.jumper,.toolbar button,.switch button[aria-pressed=false]{display:none}.toolbar{border:none;margin:0;padding:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<div class="mark"><svg class="stamp" viewBox="0 0 40 28" aria-hidden="true"><path d="M0 14h11C21 14 15 3 26 3h14M11 14C21 14 15 25 26 25h14M10 14h30" stroke="currentColor" stroke-width="3" fill="none"/></svg>IDDCD 3.0　/　ALPHA 226</div>
+<h1>一次放行，四条路径</h1>
+<p>从相同记忆与需要出发，比较旧经验获准参与规划之后的行动与代价。</p>
+</div>
+<div class="countbox"><b id="total"></b><small id="caption"></small></div>
+</header>
+<section class="card" aria-label="选择对照与窗口">
+<div class="filters">
+<label class="field">对照策略<select id="arm"><option value="1">仅禁止当次放行</option><option value="2" selected>连续 12 步禁止放行</option><option value="3">连续 12 步全面放行</option></select></label>
+<label class="field">实际环境变化<select id="kind"><option value="">全部六种</option></select></label>
+<label class="field">筛选当前时段<select id="effect"><option value="">全部触发窗口</option><option value="action">行动出现分歧</option><option value="better">候选严重步数更少</option><option value="worse">候选严重步数更多</option><option value="tie">严重步数相等</option><option value="same">行动序列相同</option></select></label>
+<label class="field">查找世界编号<input id="search" type="search" maxlength="8" placeholder="输入部分或完整编号" inputmode="numeric" autocomplete="off"></label>
+</div>
+<div class="edge toolbar">
+<div class="flow"><span class="pill" id="event"></span><span id="location" class="case"></span></div>
+<div class="flow"><button id="back">上一个</button><span class="number" id="index"></span><button id="next">下一个</button><button id="clear">重置</button></div>
+</div>
+</section>
+<div id="empty" class="card" hidden>没有符合同一组筛选条件的窗口。可重置筛选或更换对照。</div>
+<section id="detail" class="card">
+<div class="edge panel-title"><h2>行动后出现严重需要缺口的步数</h2>
+<div class="switch" role="group" aria-label="观察时段"><button data-h="0" aria-pressed="false">12 步</button><button data-h="1" aria-pressed="false">48 步</button><button data-h="2" aria-pressed="true">192 步</button></div>
+</div>
+<div class="summary">
+<div class="metric"><span><span class="tag">A</span>选择性放行</span><b id="scoreA"></b><small id="descA"></small></div>
+<div class="metric"><span><span class="tag">B</span><span id="labelB"></span></span><b id="scoreB"></b><small id="descB"></small></div>
+<div class="metric"><span>本窗口差异</span><b id="diff"></b><small id="why"></small></div>
+</div>
+<div class="plot">
+<div class="edge">
+<div class="flow"><strong>五类需要的最大缺口</strong><span class="a leg"><i class="line-key"></i>候选</span><span class="b leg"><i class="line-key dash"></i>对照</span></div>
+<button class="jumper" id="jump">定位首次行动分歧 →</button>
+</div>
+<svg id="plot" role="img" aria-label="两条路径每步的最大需要缺口，横轴为距首次放行的步序，纵轴为缺口百分比"></svg>
+<div class="scrub"><button id="minus" aria-label="上一步">−1</button><input id="time" min="1" max="192" type="range" value="1" aria-label="逐步回放"><button id="plus" aria-label="下一步">+1</button><output id="step" for="time"></output></div>
+</div>
+<div class="flexnotes" id="pair" aria-live="polite"></div>
+<div class="annotation" id="population"></div>
+</section>
+<div id="secondary" class="subgrid">
+<section class="card"><h2>这一刻的五类需要</h2><p class="fine">条越长，缺口越大。刻线为 75% 的严重阈值。</p><div id="bars"></div>
+<p class="fine">每步只要有一项达到阈值就计一次。缺口显示到 0.5 个百分点，严重步数按原值计算。环境收取的计算费已计入缺口。</p></section>
+<section class="card"><h2>触发当步的放行依据</h2><p id="gate" class="fine"></p>
+<div class="scroll"><table><thead><tr><th>站号</th><th>证据</th><th>分值</th><th>规划</th><th>事后核对</th></tr></thead><tbody id="items"></tbody></table></div>
+<p class="fine">分值只用于决策。观察到别站回归，不能保证本站已经恢复。事后核对来自隐藏日历，个体在行动前看不到它。</p><p class="fine nudge" id="caseinfo"></p>
+</section>
+</div>
+<section class="card stack" id="timing"><h2>放行前最近一次记录的时长预测</h2><p id="alarm" class="muted"></p><div class="mini" id="estimates"></div>
+<p class="fine" id="truth"></p><p class="fine">预测对象是从发现冲突到该站首次回到所记旧用途的时间。此处选本窗口最近一次留档的预报，站点可能与获准记录不同。</p></section>
+<footer><p id="scope"></p><p>同一窗口内，四条路径共用触发前的全部经历和未来的外生变化。图中的米色区域标记施加干预的时间。行动会改变之后的观察和学习。全面放行仅解除额外持续隔离，普通投票与局部核验继续生效。临时干预结束后，各路径按相同策略继续运行。</p><p>本页离线运行，数据来自合成环境。分析单位为独立世界。筛选后的个例只用来追踪机制，不能替代总体检验。</p><p class="fcode" id="fingerprint"></p></footer>
+</main>
+<script type="application/json" id="payload">__TRIALS_226__</script>
+<script>
+"use strict";
+const id=x=>document.getElementById(x);
+const [meta,...trials]=JSON.parse(id("payload").textContent);
+id("payload").remove();
+const horizon=[12,48,192],groups={whole:"同步恢复",stagger:"错时恢复",partial:"部分恢复",local:"局部换位",relapse:"恢复后复发",extended:"持续变化"};
+const descriptions={whole:"两组同时回到原用途。",stagger:"第二组比第一组晚 27 步恢复。",partial:"第二组保持换位到区间结束。",local:"只有 4 个站点换位。",relapse:"回归 9 步后，全部再换位 31 步。",extended:"两组保持换位 165 步。"};
+const act=["休息","出口甲","出口乙","出口丙","按一号键","按二号键","独立测量"];
+const arms=["","stop1","stop12","wide12"], needs=["生理","安全","认可","尊重","满足他人"];
+const tags={duration:"时长",related:"相关站回归",other:"其他站回归"};
+const states={wrong:"仍不符",returned:"已复原",intact:"未曾改变"};
+const text=(key,val)=>id(key).textContent=val, pct=x=>(100*x).toFixed(1)+"%", point=x=>(x>0?"+":"")+(100*x).toFixed(3);
+const site=s=>"S"+String(s+1).padStart(2,"0");
+for (const [v,k] of Object.entries(groups)) id("kind").add(new Option(k,v));
+text("total",meta.count+" / "+meta.planned);
+text("caption",meta.worlds+" 个模拟世界内的触发窗口");
+text("scope","共 "+meta.planned+" 个预定窗口，"+meta.count+" 次触发，"+(meta.planned-meta.count)+" 次未触发。每个窗口仅记录开放供给后的首次放行。未触发的窗口在总体差值中记为零。");
+text("fingerprint",meta.archive==="development"?"开发样例，仅用于校验界面。":"原始记录 SHA-256　"+meta.archive);
+let which=2,ht=2,limit=192,pos=0,selection=trials,current,paths,time=1;
+function decode(data){
+ const raw=atob(data),out=[];
+ for(let i=0;i<raw.length;i+=12){
+  const get=j=>raw.charCodeAt(i+j),v=get(0)+get(1)*256,mask=get(3)+256*get(4)+65536*get(5);
+  const gaps=needs.map((_,j)=>get(j+7)/200);
+  out.push({cmd:v&7,cost:(v>>3)&511,s:get(2),hit:(v>>13)&1,high:(v>>12)&1,mask,gaps,peak:Math.max(...gaps)});
+ }
+ return out;
+}
+function count(n){let k=0;while(n){n&=n-1;k++}return k}
+function subset(preserve=true){
+ which=+id("arm").value;limit=horizon[ht];
+ const k=id("kind").value,e=id("effect").value,search=id("search").value.trim();
+ selection=trials.filter(r=>{
+   const d=r.totals[0][ht]-r.totals[which][ht];
+   const changed=r.first[which-1]>0&&r.first[which-1]<=limit;
+   return (!k||r.case===k)&&String(r.seed).includes(search)&&
+     (!e||({better:d<0,worse:d>0,tie:d===0,same:!changed,action:changed})[e]);
+ });
+ pos=preserve?Math.max(0,selection.indexOf(current)):0;
+ show();
+}
+function show(){
+ const n=selection.length;
+ for(const k of ["detail","secondary","timing"])id(k).hidden=!n;
+ id("empty").hidden=!!n;id("event").hidden=!n;
+ text("index",n?(pos+1)+" / "+n:"0 / 0");
+ id("back").disabled=!pos;id("next").disabled=pos>=n-1;
+ if(!n){text("location","无匹配窗口");current=null;return}
+ current=selection[pos];
+ const r=current;
+ text("event",groups[r.case]);text("location","世界 "+r.seed+"　窗口 "+r.block+"　触发于第 "+r.at+" 步");
+ paths=[decode(r.series[0]),decode(r.series[which])];
+ for(const b of document.querySelectorAll("[data-h]"))b.setAttribute("aria-pressed",String(+b.dataset.h===ht));
+ text("labelB",id("arm").selectedOptions[0].text);
+ const a=r.totals[0][ht],b=r.totals[which][ht],d=a-b,first=r.first[which-1];
+ for(const [k,z] of [["A",a],["B",b]]){
+   text("score"+k,z+" / "+limit);text("desc"+k,"严重缺口时间占比 "+pct(z/limit));
+ }
+ text("diff",!d?"步数相同":"候选"+(d<0?"少 ":"多 ")+Math.abs(d)+" 步");
+ id("diff").className=d<0?"a":d>0?"warn":"";
+ const diverged=first&&first<=limit;
+ text("why",diverged?"第 "+first+" 步首次选择不同行动":"本时段行动序列一致");
+ id("jump").disabled=!diverged;
+ text("jump",diverged?"定位首次行动分歧 →":"本时段未出现行动分歧");
+ const pop=meta.effects[arms[which]+"."+limit];
+ text("population",pop?"全部 "+meta.planned+" 个窗口中，候选减对照为 "+point(pop[0])+" 个百分点。按世界配对、九项校正的 95% 区间为 ["+point(pop[1])+", "+point(pop[2])+"]。"+(pop[2]<0?"支持候选在此时段降低严重占比。":pop[1]>0?"支持候选在此时段提高严重占比。":"区间包含零，尚难判断哪种做法更好。"):"开发样例没有总体统计结论。");
+ text("gate",(r.source==="program"?"习得的时间规则":"原有隔离机制")+"提出隔离 "+r.before+" 条旧记录，候选放行 "+r.items.length+" 条。");
+ id("items").innerHTML=r.items.map(([s,visible,real,tag,w,m,v])=>
+   '<tr><td>'+site(s)+'</td><td>'+(tags[tag]||tag)+'</td><td>'+v.toFixed(3)+'</td><td>'+(visible?"可见":"被挡")+'</td><td class="'+(real==="wrong"?"warn":"a")+'">'+states[real]+'</td></tr>').join("");
+ text("caseinfo","首次换位设定为 "+r.width+" 步。"+descriptions[r.case]+" 触发时距开站已过 "+r.age+" 步。");
+ id("timing").hidden=!r.latest;
+ if(r.latest){
+   const [s,start,date,age,back,p]=r.latest;
+   text("alarm",site(s)+" 在第 "+start+" 步发现冲突。以下为第 "+date+" 步预测的各期尚未发生首次恢复的概率。");
+   id("estimates").innerHTML=p.map((z,i)=>"<div><small>再过 "+[1,8,24,48,96][i]+" 步</small><b>"+pct(z)+"</b></div>").join("");
+   text("truth","事后核对显示，"+(back?"该站在发现冲突 "+back+" 步后首次回到记录的用途。":"发现冲突后的 144 步内，该站没有回到记录的用途。"));
+ }
+ id("time").max=limit;
+ draw();seek(diverged?first:1);
+}
+function draw(){
+ if(!current)return;
+ const svg=id("plot"),W=Math.max(240,svg.clientWidth),H=svg.clientHeight;
+ const lx=41, right=W-15,top=14,bottom=H-28, x=i=>lx+(right-lx)*(i-1)/(limit-1), y=v=>top+(bottom-top)*(1-v);
+ const label=(a,b,t,anchor)=>'<text x="'+a+'" y="'+b+'" text-anchor="'+anchor+'" font-size="11" fill="#526860">'+t+'</text>';
+ let out='<rect x="'+lx+'" y="'+top+'" width="'+(x(Math.min(limit,(which===1?1:12)+.5))-lx)+'" height="'+(bottom-top)+'" fill="#f2f0e6"/>';
+ for(const v of [0,.25,.5,.75,1]){
+  out+='<path d="M'+lx+' '+y(v)+'H'+right+'" stroke="'+(v===.75?"#ac6b3b":"#dbe4df")+'" '+(v===.75?'stroke-dasharray="4 4"':'')+'/>'+label(lx-8,y(v)+4,(v*100)+"%","end");
+ }
+ for(const at of [1,limit/4,limit/2,limit*.75,limit])out+=label(x(at),bottom+18,at,"middle");
+ for(const j of [0,1]){
+  const d=paths[j].slice(0,limit).map((f,i)=>(i?"L":"M")+x(i+1).toFixed(2)+" "+y(f.peak).toFixed(2)).join("");
+  out+='<path d="'+d+'" fill="none" stroke="'+(j?"#61519f":"#006d62")+'" stroke-width="2.2" '+(j?'stroke-dasharray="5 4"':'')+' stroke-linejoin="round"/>';
+ }
+ out+='<line id="cross" y1="'+top+'" y2="'+bottom+'" stroke="#45564b" stroke-width="1.3"/>';
+ for(const j of [0,1])out+='<circle id="mark'+j+'" r="'+(j?3.4:5)+'" stroke="white" stroke-width="1.5" fill="'+(j?"#61519f":"#006d62")+'"/>';
+ svg.innerHTML=out;
+ svg.point=x;svg.level=y;svg.first=lx;svg.last=right;
+}
+function cursor(){
+ const chart=id("plot");if(!current||!chart.point)return;
+ for(const axis of ["x1","x2"])id("cross").setAttribute(axis,chart.point(time));
+ paths.forEach((p,j)=>{const dot=id("mark"+j);dot.setAttribute("cx",chart.point(time));dot.setAttribute("cy",chart.level(p[time-1].peak))});
+}
+function seek(n){
+ if(!current)return;
+ time=Math.min(limit,Math.max(1,n));
+ id("time").value=time;id("minus").disabled=time===1;id("plus").disabled=time===limit;
+ text("step",time+" / "+limit+"　全程第 "+(current.at+time-1)+" 步");
+ cursor();
+ const frames=paths.map(p=>p[time-1]);
+ id("pair").innerHTML=frames.map((v,j)=>'<div class="branch '+(j?"b":"a")+'"><b>'+(j?"B 对照":"A 候选")+"　"+site(v.s)+" · "+act[v.cmd]+'</b><p class="fine">规划时排除 '+count(v.mask)+" 站　计算费 "+v.cost+"　"+(v.hit?"成功摄入　":"")+(v.high?"严重缺口":"阈值以下")+"</p></div>").join("");
+ let rows='<div class="needrow keys"><span>需要</span><span></span><b class="a">候选</b><b class="b">对照</b></div>';
+ needs.forEach((name,i)=>{
+  const [a,b]=frames.map(v=>v.gaps[i]);
+  rows+='<div class="needrow"><span>'+name+'</span><div class="tracks"><i class="a" style="width:'+pct(a)+'"></i><i class="b" style="width:'+pct(b)+'"></i></div><b class="a">'+pct(a)+'</b><b class="b">'+pct(b)+'</b></div>';
+ });
+ id("bars").innerHTML=rows;
+}
+for(const key of ["kind","effect","arm"])id(key).onchange=()=>subset();
+id("search").oninput=()=>subset();
+id("clear").onclick=()=>{ht=2;id("arm").value="2";for(const k of ["kind","effect","search"])id(k).value="";subset(false)};
+id("next").onclick=()=>{pos++;show()};id("back").onclick=()=>{pos--;show()};
+for(const key of ["plus","minus"])id(key).onclick=()=>seek(time+(key==="plus"?1:-1));
+id("time").oninput=e=>seek(+e.target.value);
+id("jump").onclick=()=>seek(current.first[which-1]);
+id("plot").onclick=e=>{const q=e.currentTarget;seek(1+Math.round((limit-1)*(e.clientX-q.getBoundingClientRect().left-q.first)/(q.last-q.first)))};
+for(const b of document.querySelectorAll("[data-h]"))b.onclick=()=>{ht=+b.dataset.h;subset()};
+window.addEventListener("resize",()=>{draw();cursor()});
+subset(false);
+</script>
+</body>
+</html>

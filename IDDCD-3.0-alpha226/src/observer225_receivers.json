@@ -1,0 +1,12 @@
+{
+  "archive": "55cb2fae53abd6922a2a40604247c0e97cf225bf079f45dd289f7953fc224cfc",
+  "counts": {
+    "episodes": 256,
+    "grade_bad": 16532,
+    "graded_risk": 50107,
+    "steps": 196608
+  },
+  "group": "receivers",
+  "lock": "81747934c98d7cebc2638fafd2dec47ae8795b6c5ee7809aeba828e41daef0af",
+  "observer": "6dbece01a9c424078391c95b7dc2e737b4808e78ef48d7c9adf94a1b2d53691b"
+}

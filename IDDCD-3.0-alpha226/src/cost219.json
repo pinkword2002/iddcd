@@ -1,0 +1,2651 @@
+{
+  "os": "Linux",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 99.47839192708334,
+          "end_bytes": 28575,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 65.80156640625,
+          "tokens": 4130,
+          "us": 165.27995833333333
+        },
+        "adaptive219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 129.41520442708332,
+          "end_bytes": 28709,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 84.90484635416666,
+          "tokens": 4130,
+          "us": 214.32005078125
+        },
+        "legacy219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 124.59714973958334,
+          "end_bytes": 28708,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 66.22414583333334,
+          "tokens": 4130,
+          "us": 190.82129557291668
+        },
+        "offline219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 140.34595833333333,
+          "end_bytes": 28708,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 69.99688802083334,
+          "tokens": 4130,
+          "us": 210.34284635416668
+        },
+        "passive219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 98.38223177083334,
+          "end_bytes": 28709,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 51.43271614583333,
+          "tokens": 4130,
+          "us": 149.81494791666668
+        },
+        "rival219": {
+          "commands": "5874dad1ac8811eb7e5c570206981e544f6304eb30ba8e7ff32d077d6002803f",
+          "decide_us": 87.99561197916667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 49.64003255208333,
+          "tokens": 1272,
+          "us": 137.63564453125
+        },
+        "shadow": {
+          "commands": "e116a866cf409455e65f1ab86eb535906260a38bfb4c4610f0fbc8d51c7c0916",
+          "decide_us": 342.5644518229167,
+          "end_bytes": 18957,
+          "paid": 0,
+          "reads": 1218,
+          "receive_us": 50.08706380208333,
+          "tokens": 8033,
+          "us": 392.651515625
+        }
+      },
+      "order": [
+        "adaptive219",
+        "rival219",
+        "adaptive218",
+        "legacy219",
+        "offline219",
+        "passive219",
+        "shadow"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "1da59daa35f5998d603af20538bb28c3106b55c9cb86bbf4abf99beb15b965ec",
+          "decide_us": 133.096921875,
+          "end_bytes": 30752,
+          "paid": 1,
+          "reads": 27,
+          "receive_us": 63.05330989583334,
+          "tokens": 6688,
+          "us": 196.15023177083333
+        },
+        "adaptive219": {
+          "commands": "48c1579a20648086a5a99d2fc491eb1a9cb1b1f40b41465fa786970ff4d3b875",
+          "decide_us": 204.81845572916666,
+          "end_bytes": 30851,
+          "paid": 2,
+          "reads": 29,
+          "receive_us": 79.60824479166666,
+          "tokens": 6579,
+          "us": 284.4267005208333
+        },
+        "legacy219": {
+          "commands": "c89fe25d175ac23747032f37f7e7d568d41e2571f1aa6558c4cd676a92e8f949",
+          "decide_us": 198.13321354166666,
+          "end_bytes": 31939,
+          "paid": 3,
+          "reads": 25,
+          "receive_us": 76.45902604166666,
+          "tokens": 6791,
+          "us": 274.5922395833333
+        },
+        "offline219": {
+          "commands": "48c1579a20648086a5a99d2fc491eb1a9cb1b1f40b41465fa786970ff4d3b875",
+          "decide_us": 209.26554427083332,
+          "end_bytes": 30827,
+          "paid": 2,
+          "reads": 29,
+          "receive_us": 83.67887239583334,
+          "tokens": 6579,
+          "us": 292.94441666666665
+        },
+        "passive219": {
+          "commands": "1e93924518aa083909c48a634976ca18ae316540384fb5f084c7230c660101a9",
+          "decide_us": 153.51766276041667,
+          "end_bytes": 30800,
+          "paid": 0,
+          "reads": 22,
+          "receive_us": 65.141125,
+          "tokens": 5636,
+          "us": 218.65878776041666
+        },
+        "rival219": {
+          "commands": "0db48fdabb32023109852a3f2bee1482ac5e222e9dc9e0747a95664dc99794fe",
+          "decide_us": 108.30489973958333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 53.931652343749995,
+          "tokens": 1986,
+          "us": 162.23655208333335
+        },
+        "shadow": {
+          "commands": "15d58543240c386d6a7de18728147e2fb9fb74f3bf003fecebf394f58e0154d5",
+          "decide_us": 190.86199218750002,
+          "end_bytes": 18524,
+          "paid": 0,
+          "reads": 560,
+          "receive_us": 44.377234375,
+          "tokens": 11303,
+          "us": 235.2392265625
+        }
+      },
+      "order": [
+        "adaptive218",
+        "passive219",
+        "shadow",
+        "rival219",
+        "legacy219",
+        "adaptive219",
+        "offline219"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "6589acfc1b9612724421a2b439cb2f0bf5f35cfe85de44c703ca447cc06ce2fc",
+          "decide_us": 130.92480859375,
+          "end_bytes": 31131,
+          "paid": 1,
+          "reads": 14,
+          "receive_us": 73.45821223958333,
+          "tokens": 5328,
+          "us": 204.38302083333335
+        },
+        "adaptive219": {
+          "commands": "f6cb535e4269abdb4ea23314e2726b3990cd49b244149f499e4d6cd283402ced",
+          "decide_us": 145.98050651041666,
+          "end_bytes": 32372,
+          "paid": 2,
+          "reads": 10,
+          "receive_us": 69.96938020833333,
+          "tokens": 4061,
+          "us": 215.94988671875
+        },
+        "legacy219": {
+          "commands": "ad43bc1b2e04a3a75201ca7afd98026ad6479e9c46cd84dbf149b1cfb3aa05e9",
+          "decide_us": 151.32921484375,
+          "end_bytes": 31975,
+          "paid": 3,
+          "reads": 7,
+          "receive_us": 74.956140625,
+          "tokens": 4795,
+          "us": 226.28535546875
+        },
+        "offline219": {
+          "commands": "ad43bc1b2e04a3a75201ca7afd98026ad6479e9c46cd84dbf149b1cfb3aa05e9",
+          "decide_us": 133.60315104166668,
+          "end_bytes": 31800,
+          "paid": 3,
+          "reads": 7,
+          "receive_us": 65.71420833333333,
+          "tokens": 4795,
+          "us": 199.317359375
+        },
+        "passive219": {
+          "commands": "4ffbcb5e60d7d2ba978781cb87d5256f137fc2a02aea498ae91922ffa07b0337",
+          "decide_us": 148.12151692708332,
+          "end_bytes": 28941,
+          "paid": 2,
+          "reads": 18,
+          "receive_us": 79.66669921875,
+          "tokens": 4484,
+          "us": 227.78821614583333
+        },
+        "rival219": {
+          "commands": "022fcd42c4e26175ef6ecfe5727b4a95a87f67f5f0e7ac5b5d011a90cd5b0f09",
+          "decide_us": 81.69155989583334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 46.462066406249996,
+          "tokens": 939,
+          "us": 128.15362630208332
+        },
+        "shadow": {
+          "commands": "ce3e12c6a0dda42f264db941aeb5a9017a55cd499d45fe210c9fcb511becde98",
+          "decide_us": 297.0664765625,
+          "end_bytes": 19269,
+          "paid": 2,
+          "reads": 1053,
+          "receive_us": 46.89079947916667,
+          "tokens": 9302,
+          "us": 343.9572760416667
+        }
+      },
+      "order": [
+        "rival219",
+        "shadow",
+        "legacy219",
+        "adaptive218",
+        "adaptive219",
+        "offline219",
+        "passive219"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "d40cb59f91a2576f26bf66997ec8d663957645934be9a14a95838655644dc1d2",
+          "decide_us": 106.53489322916666,
+          "end_bytes": 30128,
+          "paid": 0,
+          "reads": 9,
+          "receive_us": 58.41352734375,
+          "tokens": 4767,
+          "us": 164.94842057291666
+        },
+        "adaptive219": {
+          "commands": "ea75a20bb356c62b18ab61d14e398c85de7bba447509c4c136ea04fe23ac8108",
+          "decide_us": 112.621703125,
+          "end_bytes": 29859,
+          "paid": 0,
+          "reads": 12,
+          "receive_us": 50.728942708333335,
+          "tokens": 4434,
+          "us": 163.35064583333335
+        },
+        "legacy219": {
+          "commands": "73ea90f06cef1dcdc92a0d0aece1559c851d68a274c13969ca2e42fc2ed2113e",
+          "decide_us": 117.80456249999999,
+          "end_bytes": 29781,
+          "paid": 0,
+          "reads": 17,
+          "receive_us": 53.50826953125,
+          "tokens": 4651,
+          "us": 171.31283203125
+        },
+        "offline219": {
+          "commands": "ba973fd9beb3bbc7461e962810c171a10939217d6cdea76f8c64684bf00df9b6",
+          "decide_us": 126.03378515625,
+          "end_bytes": 30222,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 60.99706770833333,
+          "tokens": 4752,
+          "us": 187.03085286458335
+        },
+        "passive219": {
+          "commands": "91369e8709a5dbd2758a522d16e43056b678797e9f23c5e13df4d505f88c829a",
+          "decide_us": 118.34688802083333,
+          "end_bytes": 30008,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 59.82129166666667,
+          "tokens": 5288,
+          "us": 178.16817968750001
+        },
+        "rival219": {
+          "commands": "31789c612dc375d2e3fe667da4422b5da30e1d52f424bde0e728642c6727bfdc",
+          "decide_us": 95.36914843749999,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.08474609375,
+          "tokens": 1481,
+          "us": 145.45389453125
+        },
+        "shadow": {
+          "commands": "64a2295edf8efb5609dcb7bc5d79ac247ad4f1c37dc60eb67760bf0e07df5920",
+          "decide_us": 255.68007552083336,
+          "end_bytes": 18993,
+          "paid": 4,
+          "reads": 1053,
+          "receive_us": 40.34832421875,
+          "tokens": 10148,
+          "us": 296.02839973958334
+        }
+      },
+      "order": [
+        "legacy219",
+        "passive219",
+        "adaptive219",
+        "rival219",
+        "offline219",
+        "adaptive218",
+        "shadow"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "90f68678f612ce1aa79778534867bc1d8e5acb192b13ceda372aa0e13fafe336",
+          "decide_us": 108.13908463541667,
+          "end_bytes": 32084,
+          "paid": 3,
+          "reads": 14,
+          "receive_us": 55.692735677083334,
+          "tokens": 9907,
+          "us": 163.8318203125
+        },
+        "adaptive219": {
+          "commands": "8183abde273f4f59895a5afa1b3dc825efb48ce6dbed4ad41f42a79a56f1f0d2",
+          "decide_us": 142.87814192708333,
+          "end_bytes": 33339,
+          "paid": 0,
+          "reads": 33,
+          "receive_us": 56.86733463541666,
+          "tokens": 8342,
+          "us": 199.74547656250002
+        },
+        "legacy219": {
+          "commands": "996c253dfbb9275c906859207628a59502205f9cec3067b4a451aafee7b09eff",
+          "decide_us": 202.9133880208333,
+          "end_bytes": 32401,
+          "paid": 1,
+          "reads": 24,
+          "receive_us": 77.66770833333334,
+          "tokens": 5071,
+          "us": 280.5810963541667
+        },
+        "offline219": {
+          "commands": "8183abde273f4f59895a5afa1b3dc825efb48ce6dbed4ad41f42a79a56f1f0d2",
+          "decide_us": 147.59727083333334,
+          "end_bytes": 33341,
+          "paid": 0,
+          "reads": 33,
+          "receive_us": 57.76502473958333,
+          "tokens": 8342,
+          "us": 205.36229557291665
+        },
+        "passive219": {
+          "commands": "a54e4f30a6b5f9554b143c131ca83e9ccf5ee30abfdea53948196f6424ae0a83",
+          "decide_us": 157.53165494791668,
+          "end_bytes": 28789,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 71.18697265625,
+          "tokens": 6753,
+          "us": 228.71862760416664
+        },
+        "rival219": {
+          "commands": "5da7d04b489944b0d91c69399838c9ac8ffb215dadaec61ee4c58deb2d635458",
+          "decide_us": 92.88141536458333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 48.46815755208333,
+          "tokens": 2111,
+          "us": 141.34957291666666
+        },
+        "shadow": {
+          "commands": "4b01eac188d6813c4097ac091c704f80ece7c55ddaccc5b0bb9225b620aebda8",
+          "decide_us": 263.8170234375,
+          "end_bytes": 19214,
+          "paid": 1,
+          "reads": 874,
+          "receive_us": 44.88489713541667,
+          "tokens": 10766,
+          "us": 308.70192057291666
+        }
+      },
+      "order": [
+        "legacy219",
+        "offline219",
+        "adaptive218",
+        "passive219",
+        "adaptive219",
+        "shadow",
+        "rival219"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 121.50932682291666,
+          "end_bytes": 28136,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 70.68133854166666,
+          "tokens": 4342,
+          "us": 192.19066536458334
+        },
+        "adaptive219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 142.23284635416667,
+          "end_bytes": 28279,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 78.60029166666666,
+          "tokens": 4342,
+          "us": 220.83313802083333
+        },
+        "legacy219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 93.66337239583333,
+          "end_bytes": 28279,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 52.835809895833336,
+          "tokens": 4342,
+          "us": 146.49918229166667
+        },
+        "offline219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 126.15892447916667,
+          "end_bytes": 28280,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 70.77577864583334,
+          "tokens": 4342,
+          "us": 196.93470312500003
+        },
+        "passive219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 113.10824479166666,
+          "end_bytes": 28280,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 69.69129296875,
+          "tokens": 4342,
+          "us": 182.79953776041668
+        },
+        "rival219": {
+          "commands": "06ce2230475aec650e4d782d70372908e8c3dfbe383368d1e5572d730c1af080",
+          "decide_us": 96.56591666666667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 58.13174869791666,
+          "tokens": 953,
+          "us": 154.69766536458334
+        },
+        "shadow": {
+          "commands": "92468067f4f6ac597d33c552089912ae264b08fb8e36923e1f6f62ee3dbb8bd1",
+          "decide_us": 406.83844401041665,
+          "end_bytes": 19019,
+          "paid": 0,
+          "reads": 1435,
+          "receive_us": 60.696979166666665,
+          "tokens": 6448,
+          "us": 467.5354231770834
+        }
+      },
+      "order": [
+        "rival219",
+        "offline219",
+        "adaptive218",
+        "passive219",
+        "adaptive219",
+        "shadow",
+        "legacy219"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "8dc8727e16ae7b096cf5c02f3a2e298f74f278033339f1a6379c0ec35085deb5",
+          "decide_us": 124.25234765625,
+          "end_bytes": 28915,
+          "paid": 3,
+          "reads": 5,
+          "receive_us": 54.205279947916665,
+          "tokens": 5224,
+          "us": 178.45762760416667
+        },
+        "adaptive219": {
+          "commands": "a42b2deab1ce737b45011fa2502c102eac00e910ad6a1d08e51b2e6199baca28",
+          "decide_us": 171.76609895833334,
+          "end_bytes": 30882,
+          "paid": 3,
+          "reads": 14,
+          "receive_us": 69.48958984375,
+          "tokens": 5118,
+          "us": 241.25568880208334
+        },
+        "legacy219": {
+          "commands": "ba96c0b7a323f98c5373ebbeaa551fabc4078e5645a8a263cec4a45fd090f91d",
+          "decide_us": 170.70510026041666,
+          "end_bytes": 31311,
+          "paid": 2,
+          "reads": 12,
+          "receive_us": 68.13580598958333,
+          "tokens": 5855,
+          "us": 238.84090625
+        },
+        "offline219": {
+          "commands": "5cb81185af6a1a2fef8ce19c13bc251460a909fe1fce9f25b9067dfa35d3a4b9",
+          "decide_us": 188.52503645833335,
+          "end_bytes": 31561,
+          "paid": 2,
+          "reads": 20,
+          "receive_us": 73.66162630208333,
+          "tokens": 4812,
+          "us": 262.18666276041665
+        },
+        "passive219": {
+          "commands": "ba5711e12ca0d83fa9fedf0444e75fa394318a755f45471614e6779f807d8fdd",
+          "decide_us": 138.99095703125,
+          "end_bytes": 29157,
+          "paid": 2,
+          "reads": 11,
+          "receive_us": 60.31932682291667,
+          "tokens": 5230,
+          "us": 199.31028385416667
+        },
+        "rival219": {
+          "commands": "8fbdd9938c221c14652f9c345f94d8f023b60bfe1cafd5445899eb71fc07479c",
+          "decide_us": 87.69527734374999,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.94961588541667,
+          "tokens": 1882,
+          "us": 130.64489322916668
+        },
+        "shadow": {
+          "commands": "6d23a78c9518970412578b223f80da90a5a929727cf9b450a3931471befe5cba",
+          "decide_us": 281.56788671875,
+          "end_bytes": 18656,
+          "paid": 5,
+          "reads": 925,
+          "receive_us": 47.443884114583334,
+          "tokens": 11696,
+          "us": 329.01177083333334
+        }
+      },
+      "order": [
+        "offline219",
+        "legacy219",
+        "passive219",
+        "rival219",
+        "adaptive218",
+        "adaptive219",
+        "shadow"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "ad8492bacc92b90b580feb93f4cc95b135e3b80c59c1d001efe30ced9ac5dcb8",
+          "decide_us": 97.18443489583332,
+          "end_bytes": 30857,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 55.07198697916667,
+          "tokens": 5221,
+          "us": 152.256421875
+        },
+        "adaptive219": {
+          "commands": "4bbcc5fd49ba69616c0ffcb2e8af4c549f2b911696f8ad815769ba0e92f4b417",
+          "decide_us": 125.42723307291668,
+          "end_bytes": 32535,
+          "paid": 6,
+          "reads": 24,
+          "receive_us": 62.464097656250004,
+          "tokens": 6061,
+          "us": 187.89133072916664
+        },
+        "legacy219": {
+          "commands": "c9cf5a3d4fdf962d56f626b9305d2f27320bbe3511e0454dfdb507e7a320a840",
+          "decide_us": 124.04836458333334,
+          "end_bytes": 32299,
+          "paid": 4,
+          "reads": 21,
+          "receive_us": 59.07219531250001,
+          "tokens": 6061,
+          "us": 183.12055989583334
+        },
+        "offline219": {
+          "commands": "4bbcc5fd49ba69616c0ffcb2e8af4c549f2b911696f8ad815769ba0e92f4b417",
+          "decide_us": 131.95153255208334,
+          "end_bytes": 32485,
+          "paid": 6,
+          "reads": 24,
+          "receive_us": 60.204729166666674,
+          "tokens": 6061,
+          "us": 192.15626171875
+        },
+        "passive219": {
+          "commands": "dfb8d31ae03537a624d6c3b3b2211a33609c2def0c1b7fbcef5f06fc47591b5d",
+          "decide_us": 106.29417578124999,
+          "end_bytes": 29133,
+          "paid": 6,
+          "reads": 19,
+          "receive_us": 53.57162760416667,
+          "tokens": 6268,
+          "us": 159.86580338541668
+        },
+        "rival219": {
+          "commands": "0356fad8bd25ed67364757a0a82600de59da2865c192ef120bdff6048f88575d",
+          "decide_us": 81.144671875,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 47.532165364583335,
+          "tokens": 1463,
+          "us": 128.67683723958334
+        },
+        "shadow": {
+          "commands": "07416f323b2e0f83c4c297a76b95c666f3ab9b69e055378c04bfacb456ed42c2",
+          "decide_us": 256.85010546875,
+          "end_bytes": 19569,
+          "paid": 6,
+          "reads": 940,
+          "receive_us": 48.47900390625,
+          "tokens": 10862,
+          "us": 305.329109375
+        }
+      },
+      "order": [
+        "legacy219",
+        "adaptive219",
+        "rival219",
+        "shadow",
+        "adaptive218",
+        "offline219",
+        "passive219"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "c1523a481d2d16ce79497b29a6ec34651d243d238d409297578eb8f832702d2f",
+          "decide_us": 101.08863541666666,
+          "end_bytes": 29690,
+          "paid": 2,
+          "reads": 6,
+          "receive_us": 56.972700520833335,
+          "tokens": 6442,
+          "us": 158.0613359375
+        },
+        "adaptive219": {
+          "commands": "822db08d286817d9f2ed086da98b10c0a789f716c846bf1ce3f3cc3af5d4a86d",
+          "decide_us": 113.52692578125,
+          "end_bytes": 30364,
+          "paid": 2,
+          "reads": 19,
+          "receive_us": 54.13880598958334,
+          "tokens": 5801,
+          "us": 167.66573177083333
+        },
+        "legacy219": {
+          "commands": "2c5a9ce8cfcc4f00e2bf51fa559ac292350ed6cf32d5a2148c21e9b073ef9268",
+          "decide_us": 104.26588020833333,
+          "end_bytes": 30143,
+          "paid": 2,
+          "reads": 15,
+          "receive_us": 51.12530208333334,
+          "tokens": 5496,
+          "us": 155.39118229166667
+        },
+        "offline219": {
+          "commands": "822db08d286817d9f2ed086da98b10c0a789f716c846bf1ce3f3cc3af5d4a86d",
+          "decide_us": 122.68352734374999,
+          "end_bytes": 30352,
+          "paid": 2,
+          "reads": 19,
+          "receive_us": 55.79959635416666,
+          "tokens": 5801,
+          "us": 178.48312369791665
+        },
+        "passive219": {
+          "commands": "1fd45ec914aa63529b603d41cbe52e8f2f133924b84cbe1b579368e330cb3254",
+          "decide_us": 109.92976302083333,
+          "end_bytes": 29239,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 56.875011718749995,
+          "tokens": 6343,
+          "us": 166.80477473958334
+        },
+        "rival219": {
+          "commands": "91c906f01356f7614e3adde55a60975b9bbe888fe1c8111b4da1fd077665fbed",
+          "decide_us": 62.143708333333336,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 36.18215755208333,
+          "tokens": 1267,
+          "us": 98.32586588541666
+        },
+        "shadow": {
+          "commands": "cc8a5b35fdd7ae99383dac67676170fe6b8a91f2529541ed538f1ef4df646596",
+          "decide_us": 256.29207682291667,
+          "end_bytes": 19372,
+          "paid": 1,
+          "reads": 1050,
+          "receive_us": 44.689971354166666,
+          "tokens": 12583,
+          "us": 300.9820481770833
+        }
+      },
+      "order": [
+        "adaptive218",
+        "legacy219",
+        "rival219",
+        "shadow",
+        "passive219",
+        "adaptive219",
+        "offline219"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "638d4212b64e9e89caa544b7abae47ff5ed7a10a1ff5f93543e1829513f3efc1",
+          "decide_us": 113.10785677083334,
+          "end_bytes": 31419,
+          "paid": 1,
+          "reads": 15,
+          "receive_us": 66.50804166666667,
+          "tokens": 9406,
+          "us": 179.61589843750002
+        },
+        "adaptive219": {
+          "commands": "ab4e2efa4af4f85dcf441d457d9e209a705922e57060cb96c23f3b640f3373d6",
+          "decide_us": 139.54134114583334,
+          "end_bytes": 32018,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 60.28524088541667,
+          "tokens": 7499,
+          "us": 199.82658203125
+        },
+        "legacy219": {
+          "commands": "317eec1d4e5fa706e34b581504254f106a85824c7c93b58270bc18f71c09796d",
+          "decide_us": 151.41370572916665,
+          "end_bytes": 31994,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 68.33967317708333,
+          "tokens": 7186,
+          "us": 219.75337890625
+        },
+        "offline219": {
+          "commands": "ab4e2efa4af4f85dcf441d457d9e209a705922e57060cb96c23f3b640f3373d6",
+          "decide_us": 156.202421875,
+          "end_bytes": 31980,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 68.50013020833333,
+          "tokens": 7499,
+          "us": 224.70255208333333
+        },
+        "passive219": {
+          "commands": "65cef83dd9829179ef00b38d18716a7676a6505ff257bbe48f36b9e844bc62cf",
+          "decide_us": 138.60707812500002,
+          "end_bytes": 29905,
+          "paid": 0,
+          "reads": 19,
+          "receive_us": 66.60873567708333,
+          "tokens": 8981,
+          "us": 205.21581380208332
+        },
+        "rival219": {
+          "commands": "ac5e2f14519d71686de379da64edb26b9902adc2bd185ba7a2142470eabda536",
+          "decide_us": 71.19726171875,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 38.90550130208333,
+          "tokens": 2117,
+          "us": 110.10276302083334
+        },
+        "shadow": {
+          "commands": "c921ef9c32707b354a3c90acd768e03b8b74d4f78ffd8007d9e4415da6a59e31",
+          "decide_us": 230.32286067708333,
+          "end_bytes": 18963,
+          "paid": 2,
+          "reads": 864,
+          "receive_us": 45.58368880208334,
+          "tokens": 12580,
+          "us": 275.9065494791667
+        }
+      },
+      "order": [
+        "adaptive218",
+        "shadow",
+        "adaptive219",
+        "passive219",
+        "offline219",
+        "legacy219",
+        "rival219"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 99.54043619791666,
+          "end_bytes": 29608,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 57.76317317708333,
+          "tokens": 5081,
+          "us": 157.303609375
+        },
+        "adaptive219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 111.80849088541667,
+          "end_bytes": 29746,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 62.76388932291667,
+          "tokens": 5081,
+          "us": 174.57238020833333
+        },
+        "legacy219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 112.05634114583334,
+          "end_bytes": 29745,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 58.93812500000001,
+          "tokens": 5081,
+          "us": 170.99446614583334
+        },
+        "offline219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 118.53049609375,
+          "end_bytes": 29746,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 64.29162630208333,
+          "tokens": 5081,
+          "us": 182.82212239583336
+        },
+        "passive219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 95.91546093749999,
+          "end_bytes": 29747,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 54.02502604166667,
+          "tokens": 5081,
+          "us": 149.94048697916665
+        },
+        "rival219": {
+          "commands": "01e85a22cf65f03cf18af4e34f380036db1eb7f87f483159fc7cfd633f220b85",
+          "decide_us": 88.14283854166666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 51.34487630208333,
+          "tokens": 1167,
+          "us": 139.48771484375
+        },
+        "shadow": {
+          "commands": "f68c56e7e52367f7612c5ddf75a9c4d6c360eca49a9cd57c4617288e4de578f8",
+          "decide_us": 378.50249609375004,
+          "end_bytes": 19279,
+          "paid": 1,
+          "reads": 1221,
+          "receive_us": 54.20464973958334,
+          "tokens": 11649,
+          "us": 432.7071458333333
+        }
+      },
+      "order": [
+        "adaptive219",
+        "offline219",
+        "adaptive218",
+        "shadow",
+        "passive219",
+        "rival219",
+        "legacy219"
+      ],
+      "repeat": 0,
+      "scene": "clean",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "3546319e9085cdf3507c118b1f5ad44c2e9ce0784ab92b1bfbc1cad1a7202aa6",
+          "decide_us": 126.72171614583334,
+          "end_bytes": 31464,
+          "paid": 4,
+          "reads": 13,
+          "receive_us": 62.954162760416665,
+          "tokens": 5546,
+          "us": 189.67587890625
+        },
+        "adaptive219": {
+          "commands": "46bad7bda4553a2a32ba47533ede618701f1c0980a0a7fd4d4548338f1bc240f",
+          "decide_us": 145.504859375,
+          "end_bytes": 31556,
+          "paid": 6,
+          "reads": 28,
+          "receive_us": 60.69995703125,
+          "tokens": 6907,
+          "us": 206.20481640625
+        },
+        "legacy219": {
+          "commands": "fba9e0cdedf8289bb7df3fe7f67278f9c0864019f4a62b74933bb8f1f09409f5",
+          "decide_us": 154.52624348958332,
+          "end_bytes": 32039,
+          "paid": 4,
+          "reads": 25,
+          "receive_us": 69.33848307291667,
+          "tokens": 6689,
+          "us": 223.86472656249998
+        },
+        "offline219": {
+          "commands": "46bad7bda4553a2a32ba47533ede618701f1c0980a0a7fd4d4548338f1bc240f",
+          "decide_us": 155.05633463541668,
+          "end_bytes": 31483,
+          "paid": 6,
+          "reads": 28,
+          "receive_us": 64.66076953125,
+          "tokens": 6907,
+          "us": 219.71710416666667
+        },
+        "passive219": {
+          "commands": "8e992ca94d921d5c0902f63c73cf525c5a22bd1bd9a8acb11e40e9d4e799a3ac",
+          "decide_us": 122.51088151041667,
+          "end_bytes": 29471,
+          "paid": 4,
+          "reads": 14,
+          "receive_us": 59.0943359375,
+          "tokens": 6796,
+          "us": 181.60521744791666
+        },
+        "rival219": {
+          "commands": "0d257077ae1e965e395f76c13693a5995f1de4398a414867a8640616ccc65cd1",
+          "decide_us": 83.00779296875,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 40.909484375,
+          "tokens": 1986,
+          "us": 123.91727734375
+        },
+        "shadow": {
+          "commands": "8f14e24a02c81eccda7e5166e919245852c6e1596ff34d0f3b6eb748aa81df7a",
+          "decide_us": 227.8537578125,
+          "end_bytes": 19178,
+          "paid": 4,
+          "reads": 876,
+          "receive_us": 43.46450520833333,
+          "tokens": 10660,
+          "us": 271.31826302083334
+        }
+      },
+      "order": [
+        "offline219",
+        "adaptive219",
+        "adaptive218",
+        "legacy219",
+        "rival219",
+        "shadow",
+        "passive219"
+      ],
+      "repeat": 0,
+      "scene": "switch",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "ac732e5abdf549d6574f8118289df5eee9b754e667fc214822da0b554dcac775",
+          "decide_us": 140.39251171875,
+          "end_bytes": 31097,
+          "paid": 3,
+          "reads": 2,
+          "receive_us": 72.99804947916667,
+          "tokens": 6486,
+          "us": 213.39056119791667
+        },
+        "adaptive219": {
+          "commands": "b0fd39b9e40eb34fe7a07952ea0e0568dd348e2cdc59f14ad6737a98237a423f",
+          "decide_us": 127.39758723958333,
+          "end_bytes": 31858,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 55.48297005208334,
+          "tokens": 6800,
+          "us": 182.8805572916667
+        },
+        "legacy219": {
+          "commands": "cd67a194f5c11799692f9efb91cf21d26624e91e1c675e0b31dc77519d9b8554",
+          "decide_us": 131.35052083333332,
+          "end_bytes": 30851,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 59.62994140625,
+          "tokens": 6382,
+          "us": 190.98046223958332
+        },
+        "offline219": {
+          "commands": "b0fd39b9e40eb34fe7a07952ea0e0568dd348e2cdc59f14ad6737a98237a423f",
+          "decide_us": 177.55221223958333,
+          "end_bytes": 31859,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 75.53458203125,
+          "tokens": 6800,
+          "us": 253.08679427083334
+        },
+        "passive219": {
+          "commands": "1a96d0e81390fcf8effd3c9bc8294f83759fd39c53b62aae3a9b72afd3a6e498",
+          "decide_us": 99.46589322916667,
+          "end_bytes": 30073,
+          "paid": 5,
+          "reads": 12,
+          "receive_us": 51.17001953125,
+          "tokens": 6911,
+          "us": 150.63591276041666
+        },
+        "rival219": {
+          "commands": "3b33e236275d803161eebdb3666f33bc9b90d765688b1da04fb77b1644d87f02",
+          "decide_us": 99.03858333333334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 56.355151041666666,
+          "tokens": 1152,
+          "us": 155.393734375
+        },
+        "shadow": {
+          "commands": "2433c92abaaf11fe768e3b868a42a721b39548fa50af6ab470c37f64af50a2a6",
+          "decide_us": 301.8006783854167,
+          "end_bytes": 20134,
+          "paid": 3,
+          "reads": 1187,
+          "receive_us": 45.41461848958334,
+          "tokens": 12438,
+          "us": 347.215296875
+        }
+      },
+      "order": [
+        "legacy219",
+        "adaptive218",
+        "adaptive219",
+        "shadow",
+        "passive219",
+        "offline219",
+        "rival219"
+      ],
+      "repeat": 0,
+      "scene": "burst",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "5796f2e36bf655a41f90718c197a0fea9da2de29bde32b5582a1be3b49368793",
+          "decide_us": 122.76579817708334,
+          "end_bytes": 31085,
+          "paid": 2,
+          "reads": 13,
+          "receive_us": 68.61685546875,
+          "tokens": 6024,
+          "us": 191.38265364583333
+        },
+        "adaptive219": {
+          "commands": "0816d55ba383fd5175bb32bf233c8039d15dd4cf2f5a7021fe1101d74d14228c",
+          "decide_us": 137.36049609375002,
+          "end_bytes": 31149,
+          "paid": 0,
+          "reads": 8,
+          "receive_us": 67.05401302083334,
+          "tokens": 4430,
+          "us": 204.41450911458332
+        },
+        "legacy219": {
+          "commands": "be7b8da78b4f67a34e61be19cc7320213337ca231515978077aa276d46b1a71c",
+          "decide_us": 122.8604296875,
+          "end_bytes": 31953,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 59.88815625,
+          "tokens": 5072,
+          "us": 182.7485859375
+        },
+        "offline219": {
+          "commands": "0816d55ba383fd5175bb32bf233c8039d15dd4cf2f5a7021fe1101d74d14228c",
+          "decide_us": 118.37516145833332,
+          "end_bytes": 31123,
+          "paid": 0,
+          "reads": 8,
+          "receive_us": 55.8207265625,
+          "tokens": 4430,
+          "us": 174.19588802083334
+        },
+        "passive219": {
+          "commands": "be7b8da78b4f67a34e61be19cc7320213337ca231515978077aa276d46b1a71c",
+          "decide_us": 107.41934114583334,
+          "end_bytes": 29996,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 59.19747135416667,
+          "tokens": 5072,
+          "us": 166.6168125
+        },
+        "rival219": {
+          "commands": "10b1f423d343f22f6caabb1d741c0dbec90d1d5cb222d664eac15e7712c6236c",
+          "decide_us": 98.14310156250001,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 57.159259114583335,
+          "tokens": 954,
+          "us": 155.30236067708333
+        },
+        "shadow": {
+          "commands": "1d105416c56e2ec7b6b0b6d6b6c5b7878c1ec813949ca6601c2586522a3ab811",
+          "decide_us": 293.556015625,
+          "end_bytes": 20324,
+          "paid": 3,
+          "reads": 1137,
+          "receive_us": 46.593375,
+          "tokens": 9741,
+          "us": 340.14939062499997
+        }
+      },
+      "order": [
+        "adaptive218",
+        "shadow",
+        "offline219",
+        "adaptive219",
+        "rival219",
+        "passive219",
+        "legacy219"
+      ],
+      "repeat": 0,
+      "scene": "outage",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "246dd68e6565c348678924f39400b9fcb975a1cd9aad413797651e93cd8a3c43",
+          "decide_us": 100.61848307291666,
+          "end_bytes": 32104,
+          "paid": 3,
+          "reads": 19,
+          "receive_us": 51.831380208333336,
+          "tokens": 8352,
+          "us": 152.44986328125
+        },
+        "adaptive219": {
+          "commands": "df41b5e5efe838e4ff8680565f4dcd85181ebc38ed6a2e74ccaf74a255fdbb5e",
+          "decide_us": 208.8068255208333,
+          "end_bytes": 31672,
+          "paid": 4,
+          "reads": 27,
+          "receive_us": 77.40046354166667,
+          "tokens": 7916,
+          "us": 286.2072890625
+        },
+        "legacy219": {
+          "commands": "100ab5855360612eae7041f60afa9581cacad2c0ac8fc2d4645b11b946a21614",
+          "decide_us": 153.041203125,
+          "end_bytes": 32770,
+          "paid": 2,
+          "reads": 39,
+          "receive_us": 65.91937239583334,
+          "tokens": 8756,
+          "us": 218.96057552083334
+        },
+        "offline219": {
+          "commands": "df41b5e5efe838e4ff8680565f4dcd85181ebc38ed6a2e74ccaf74a255fdbb5e",
+          "decide_us": 169.25445963541668,
+          "end_bytes": 31675,
+          "paid": 4,
+          "reads": 27,
+          "receive_us": 69.41075130208334,
+          "tokens": 7916,
+          "us": 238.6652109375
+        },
+        "passive219": {
+          "commands": "3a28a7121f1a91b857e301237950179276e569e0d4a8996092c67ebac5c1dd7a",
+          "decide_us": 139.67687890624998,
+          "end_bytes": 30282,
+          "paid": 2,
+          "reads": 33,
+          "receive_us": 65.15855729166667,
+          "tokens": 8664,
+          "us": 204.83543619791666
+        },
+        "rival219": {
+          "commands": "c3142c7b99e90e420abc1c0f02011cd3d6185713280e9b56b2beaef56dd09699",
+          "decide_us": 93.42102734375,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.458733072916665,
+          "tokens": 2222,
+          "us": 143.87976041666667
+        },
+        "shadow": {
+          "commands": "0c038773467a8a417ea80c84e400180a27ad1ef81e2b1a92143c8850aabfc7e6",
+          "decide_us": 255.04776692708333,
+          "end_bytes": 19247,
+          "paid": 1,
+          "reads": 952,
+          "receive_us": 45.28518880208333,
+          "tokens": 13428,
+          "us": 300.33295572916666
+        }
+      },
+      "order": [
+        "offline219",
+        "passive219",
+        "rival219",
+        "adaptive219",
+        "shadow",
+        "legacy219",
+        "adaptive218"
+      ],
+      "repeat": 0,
+      "scene": "patch",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 89.09427213541666,
+          "end_bytes": 28575,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 49.857453125,
+          "tokens": 4130,
+          "us": 138.95172526041668
+        },
+        "adaptive219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 99.53719010416667,
+          "end_bytes": 28709,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 53.32521354166667,
+          "tokens": 4130,
+          "us": 152.86240364583333
+        },
+        "legacy219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 138.53327213541667,
+          "end_bytes": 28708,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 72.46646744791667,
+          "tokens": 4130,
+          "us": 210.9997395833333
+        },
+        "offline219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 127.93502473958334,
+          "end_bytes": 28708,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 68.51226041666666,
+          "tokens": 4130,
+          "us": 196.44728515625002
+        },
+        "passive219": {
+          "commands": "56c519e0a0eabdd8a6d9255e13687a3ebaf1bd04d3895b46446a531139bcbfe7",
+          "decide_us": 99.27655729166666,
+          "end_bytes": 28709,
+          "paid": 0,
+          "reads": 16,
+          "receive_us": 52.611332031249994,
+          "tokens": 4130,
+          "us": 151.88788932291666
+        },
+        "rival219": {
+          "commands": "5874dad1ac8811eb7e5c570206981e544f6304eb30ba8e7ff32d077d6002803f",
+          "decide_us": 92.182125,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 53.01882942708334,
+          "tokens": 1272,
+          "us": 145.20095442708333
+        },
+        "shadow": {
+          "commands": "e116a866cf409455e65f1ab86eb535906260a38bfb4c4610f0fbc8d51c7c0916",
+          "decide_us": 291.86929296875,
+          "end_bytes": 18957,
+          "paid": 0,
+          "reads": 1218,
+          "receive_us": 49.057622395833334,
+          "tokens": 8033,
+          "us": 340.92691536458335
+        }
+      },
+      "order": [
+        "rival219",
+        "adaptive218",
+        "passive219",
+        "adaptive219",
+        "shadow",
+        "legacy219",
+        "offline219"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "1da59daa35f5998d603af20538bb28c3106b55c9cb86bbf4abf99beb15b965ec",
+          "decide_us": 161.14871484375,
+          "end_bytes": 30752,
+          "paid": 1,
+          "reads": 27,
+          "receive_us": 75.52762369791667,
+          "tokens": 6688,
+          "us": 236.6763385416667
+        },
+        "adaptive219": {
+          "commands": "48c1579a20648086a5a99d2fc491eb1a9cb1b1f40b41465fa786970ff4d3b875",
+          "decide_us": 189.66476171875001,
+          "end_bytes": 30851,
+          "paid": 2,
+          "reads": 29,
+          "receive_us": 72.99059765625,
+          "tokens": 6579,
+          "us": 262.655359375
+        },
+        "legacy219": {
+          "commands": "c89fe25d175ac23747032f37f7e7d568d41e2571f1aa6558c4cd676a92e8f949",
+          "decide_us": 168.82940104166667,
+          "end_bytes": 31939,
+          "paid": 3,
+          "reads": 25,
+          "receive_us": 65.04398046875001,
+          "tokens": 6791,
+          "us": 233.8733815104167
+        },
+        "offline219": {
+          "commands": "48c1579a20648086a5a99d2fc491eb1a9cb1b1f40b41465fa786970ff4d3b875",
+          "decide_us": 150.868484375,
+          "end_bytes": 30827,
+          "paid": 2,
+          "reads": 29,
+          "receive_us": 59.14362369791667,
+          "tokens": 6579,
+          "us": 210.01210807291667
+        },
+        "passive219": {
+          "commands": "1e93924518aa083909c48a634976ca18ae316540384fb5f084c7230c660101a9",
+          "decide_us": 151.407796875,
+          "end_bytes": 30800,
+          "paid": 0,
+          "reads": 22,
+          "receive_us": 63.7303203125,
+          "tokens": 5636,
+          "us": 215.1381171875
+        },
+        "rival219": {
+          "commands": "0db48fdabb32023109852a3f2bee1482ac5e222e9dc9e0747a95664dc99794fe",
+          "decide_us": 89.25575520833333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 43.83354166666667,
+          "tokens": 1986,
+          "us": 133.089296875
+        },
+        "shadow": {
+          "commands": "15d58543240c386d6a7de18728147e2fb9fb74f3bf003fecebf394f58e0154d5",
+          "decide_us": 169.37346744791668,
+          "end_bytes": 18524,
+          "paid": 0,
+          "reads": 560,
+          "receive_us": 40.56405989583333,
+          "tokens": 11303,
+          "us": 209.93752734375002
+        }
+      },
+      "order": [
+        "adaptive218",
+        "legacy219",
+        "adaptive219",
+        "passive219",
+        "rival219",
+        "offline219",
+        "shadow"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "6589acfc1b9612724421a2b439cb2f0bf5f35cfe85de44c703ca447cc06ce2fc",
+          "decide_us": 110.88631770833332,
+          "end_bytes": 31131,
+          "paid": 1,
+          "reads": 14,
+          "receive_us": 60.69546354166667,
+          "tokens": 5328,
+          "us": 171.58178124999998
+        },
+        "adaptive219": {
+          "commands": "f6cb535e4269abdb4ea23314e2726b3990cd49b244149f499e4d6cd283402ced",
+          "decide_us": 146.95847265625,
+          "end_bytes": 32372,
+          "paid": 2,
+          "reads": 10,
+          "receive_us": 71.88867708333333,
+          "tokens": 4061,
+          "us": 218.84714973958333
+        },
+        "legacy219": {
+          "commands": "ad43bc1b2e04a3a75201ca7afd98026ad6479e9c46cd84dbf149b1cfb3aa05e9",
+          "decide_us": 150.12977864583334,
+          "end_bytes": 31975,
+          "paid": 3,
+          "reads": 7,
+          "receive_us": 73.74863541666666,
+          "tokens": 4795,
+          "us": 223.8784140625
+        },
+        "offline219": {
+          "commands": "ad43bc1b2e04a3a75201ca7afd98026ad6479e9c46cd84dbf149b1cfb3aa05e9",
+          "decide_us": 153.47259895833335,
+          "end_bytes": 31800,
+          "paid": 3,
+          "reads": 7,
+          "receive_us": 74.34611067708333,
+          "tokens": 4795,
+          "us": 227.81870963541667
+        },
+        "passive219": {
+          "commands": "4ffbcb5e60d7d2ba978781cb87d5256f137fc2a02aea498ae91922ffa07b0337",
+          "decide_us": 133.65147135416666,
+          "end_bytes": 28941,
+          "paid": 2,
+          "reads": 18,
+          "receive_us": 70.51361458333334,
+          "tokens": 4484,
+          "us": 204.16508593749998
+        },
+        "rival219": {
+          "commands": "022fcd42c4e26175ef6ecfe5727b4a95a87f67f5f0e7ac5b5d011a90cd5b0f09",
+          "decide_us": 81.89110416666666,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 48.52382682291667,
+          "tokens": 939,
+          "us": 130.41493098958333
+        },
+        "shadow": {
+          "commands": "ce3e12c6a0dda42f264db941aeb5a9017a55cd499d45fe210c9fcb511becde98",
+          "decide_us": 325.86532421875,
+          "end_bytes": 19269,
+          "paid": 2,
+          "reads": 1053,
+          "receive_us": 52.07126171875,
+          "tokens": 9302,
+          "us": 377.9365859375
+        }
+      },
+      "order": [
+        "passive219",
+        "legacy219",
+        "adaptive219",
+        "shadow",
+        "offline219",
+        "rival219",
+        "adaptive218"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "d40cb59f91a2576f26bf66997ec8d663957645934be9a14a95838655644dc1d2",
+          "decide_us": 131.17729166666666,
+          "end_bytes": 30128,
+          "paid": 0,
+          "reads": 9,
+          "receive_us": 70.8628515625,
+          "tokens": 4767,
+          "us": 202.04014322916666
+        },
+        "adaptive219": {
+          "commands": "ea75a20bb356c62b18ab61d14e398c85de7bba447509c4c136ea04fe23ac8108",
+          "decide_us": 127.28376692708333,
+          "end_bytes": 29859,
+          "paid": 0,
+          "reads": 12,
+          "receive_us": 57.105227864583334,
+          "tokens": 4434,
+          "us": 184.38899479166665
+        },
+        "legacy219": {
+          "commands": "73ea90f06cef1dcdc92a0d0aece1559c851d68a274c13969ca2e42fc2ed2113e",
+          "decide_us": 117.15370312499999,
+          "end_bytes": 29781,
+          "paid": 0,
+          "reads": 17,
+          "receive_us": 57.4590859375,
+          "tokens": 4651,
+          "us": 174.6127890625
+        },
+        "offline219": {
+          "commands": "ba973fd9beb3bbc7461e962810c171a10939217d6cdea76f8c64684bf00df9b6",
+          "decide_us": 146.73967838541668,
+          "end_bytes": 30222,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 68.24711197916666,
+          "tokens": 4752,
+          "us": 214.98679036458336
+        },
+        "passive219": {
+          "commands": "91369e8709a5dbd2758a522d16e43056b678797e9f23c5e13df4d505f88c829a",
+          "decide_us": 131.06535937499999,
+          "end_bytes": 30008,
+          "paid": 1,
+          "reads": 7,
+          "receive_us": 66.57622005208333,
+          "tokens": 5288,
+          "us": 197.64157942708334
+        },
+        "rival219": {
+          "commands": "31789c612dc375d2e3fe667da4422b5da30e1d52f424bde0e728642c6727bfdc",
+          "decide_us": 83.03477473958334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 44.429990885416665,
+          "tokens": 1481,
+          "us": 127.464765625
+        },
+        "shadow": {
+          "commands": "64a2295edf8efb5609dcb7bc5d79ac247ad4f1c37dc60eb67760bf0e07df5920",
+          "decide_us": 296.8159752604167,
+          "end_bytes": 18993,
+          "paid": 4,
+          "reads": 1053,
+          "receive_us": 53.43500520833334,
+          "tokens": 10148,
+          "us": 350.25098046875
+        }
+      },
+      "order": [
+        "shadow",
+        "offline219",
+        "adaptive219",
+        "rival219",
+        "adaptive218",
+        "passive219",
+        "legacy219"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "90f68678f612ce1aa79778534867bc1d8e5acb192b13ceda372aa0e13fafe336",
+          "decide_us": 120.25256510416666,
+          "end_bytes": 32084,
+          "paid": 3,
+          "reads": 14,
+          "receive_us": 62.38985416666667,
+          "tokens": 9907,
+          "us": 182.64241927083333
+        },
+        "adaptive219": {
+          "commands": "8183abde273f4f59895a5afa1b3dc825efb48ce6dbed4ad41f42a79a56f1f0d2",
+          "decide_us": 174.45511067708333,
+          "end_bytes": 33339,
+          "paid": 0,
+          "reads": 33,
+          "receive_us": 69.74289192708333,
+          "tokens": 8342,
+          "us": 244.19800260416665
+        },
+        "legacy219": {
+          "commands": "996c253dfbb9275c906859207628a59502205f9cec3067b4a451aafee7b09eff",
+          "decide_us": 149.4176875,
+          "end_bytes": 32401,
+          "paid": 1,
+          "reads": 24,
+          "receive_us": 60.516523437500005,
+          "tokens": 5071,
+          "us": 209.93421093749998
+        },
+        "offline219": {
+          "commands": "8183abde273f4f59895a5afa1b3dc825efb48ce6dbed4ad41f42a79a56f1f0d2",
+          "decide_us": 178.96049739583336,
+          "end_bytes": 33341,
+          "paid": 0,
+          "reads": 33,
+          "receive_us": 70.23988802083333,
+          "tokens": 8342,
+          "us": 249.20038541666668
+        },
+        "passive219": {
+          "commands": "a54e4f30a6b5f9554b143c131ca83e9ccf5ee30abfdea53948196f6424ae0a83",
+          "decide_us": 112.4058984375,
+          "end_bytes": 28789,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 52.497760416666665,
+          "tokens": 6753,
+          "us": 164.90365885416665
+        },
+        "rival219": {
+          "commands": "5da7d04b489944b0d91c69399838c9ac8ffb215dadaec61ee4c58deb2d635458",
+          "decide_us": 80.92770052083334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 41.90726171875,
+          "tokens": 2111,
+          "us": 122.83496223958333
+        },
+        "shadow": {
+          "commands": "4b01eac188d6813c4097ac091c704f80ece7c55ddaccc5b0bb9225b620aebda8",
+          "decide_us": 243.65497786458332,
+          "end_bytes": 19214,
+          "paid": 1,
+          "reads": 874,
+          "receive_us": 44.12432552083334,
+          "tokens": 10766,
+          "us": 287.77930338541665
+        }
+      },
+      "order": [
+        "shadow",
+        "rival219",
+        "adaptive218",
+        "offline219",
+        "adaptive219",
+        "passive219",
+        "legacy219"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2194701
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 95.27952734374999,
+          "end_bytes": 28136,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 57.80900130208334,
+          "tokens": 4342,
+          "us": 153.08852864583335
+        },
+        "adaptive219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 126.95089713541667,
+          "end_bytes": 28279,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 56.67633333333333,
+          "tokens": 4342,
+          "us": 183.62723046874999
+        },
+        "legacy219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 106.03323828125001,
+          "end_bytes": 28279,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 57.708550781250004,
+          "tokens": 4342,
+          "us": 163.7417890625
+        },
+        "offline219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 112.83209895833333,
+          "end_bytes": 28280,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 61.15770052083334,
+          "tokens": 4342,
+          "us": 173.98979947916666
+        },
+        "passive219": {
+          "commands": "c20c59b88e46f9a363349c70e14c641ce5a357aa9ab5e5abe35faf3947b6dfe4",
+          "decide_us": 89.20920052083333,
+          "end_bytes": 28280,
+          "paid": 1,
+          "reads": 4,
+          "receive_us": 49.24684895833334,
+          "tokens": 4342,
+          "us": 138.45604947916667
+        },
+        "rival219": {
+          "commands": "06ce2230475aec650e4d782d70372908e8c3dfbe383368d1e5572d730c1af080",
+          "decide_us": 95.94574088541667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 58.484595052083336,
+          "tokens": 953,
+          "us": 154.43033593750002
+        },
+        "shadow": {
+          "commands": "92468067f4f6ac597d33c552089912ae264b08fb8e36923e1f6f62ee3dbb8bd1",
+          "decide_us": 348.23975,
+          "end_bytes": 19019,
+          "paid": 0,
+          "reads": 1435,
+          "receive_us": 47.169794270833336,
+          "tokens": 6448,
+          "us": 395.40954427083335
+        }
+      },
+      "order": [
+        "legacy219",
+        "offline219",
+        "adaptive218",
+        "passive219",
+        "adaptive219",
+        "shadow",
+        "rival219"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "8dc8727e16ae7b096cf5c02f3a2e298f74f278033339f1a6379c0ec35085deb5",
+          "decide_us": 156.02442447916667,
+          "end_bytes": 28915,
+          "paid": 3,
+          "reads": 5,
+          "receive_us": 74.25194010416666,
+          "tokens": 5224,
+          "us": 230.27636458333333
+        },
+        "adaptive219": {
+          "commands": "a42b2deab1ce737b45011fa2502c102eac00e910ad6a1d08e51b2e6199baca28",
+          "decide_us": 182.47390885416667,
+          "end_bytes": 30882,
+          "paid": 3,
+          "reads": 14,
+          "receive_us": 74.8877109375,
+          "tokens": 5118,
+          "us": 257.36161979166667
+        },
+        "legacy219": {
+          "commands": "ba96c0b7a323f98c5373ebbeaa551fabc4078e5645a8a263cec4a45fd090f91d",
+          "decide_us": 159.16880208333333,
+          "end_bytes": 31311,
+          "paid": 2,
+          "reads": 12,
+          "receive_us": 66.90963020833333,
+          "tokens": 5855,
+          "us": 226.07843229166667
+        },
+        "offline219": {
+          "commands": "5cb81185af6a1a2fef8ce19c13bc251460a909fe1fce9f25b9067dfa35d3a4b9",
+          "decide_us": 159.9128125,
+          "end_bytes": 31561,
+          "paid": 2,
+          "reads": 20,
+          "receive_us": 61.23838541666667,
+          "tokens": 4812,
+          "us": 221.15119791666666
+        },
+        "passive219": {
+          "commands": "ba5711e12ca0d83fa9fedf0444e75fa394318a755f45471614e6779f807d8fdd",
+          "decide_us": 151.99965625000002,
+          "end_bytes": 29157,
+          "paid": 2,
+          "reads": 11,
+          "receive_us": 70.19787239583333,
+          "tokens": 5230,
+          "us": 222.19752864583333
+        },
+        "rival219": {
+          "commands": "8fbdd9938c221c14652f9c345f94d8f023b60bfe1cafd5445899eb71fc07479c",
+          "decide_us": 110.07535807291667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 59.09017317708333,
+          "tokens": 1882,
+          "us": 169.16553125
+        },
+        "shadow": {
+          "commands": "6d23a78c9518970412578b223f80da90a5a929727cf9b450a3931471befe5cba",
+          "decide_us": 301.36423697916666,
+          "end_bytes": 18656,
+          "paid": 5,
+          "reads": 925,
+          "receive_us": 57.247598958333334,
+          "tokens": 11696,
+          "us": 358.6118359375
+        }
+      },
+      "order": [
+        "passive219",
+        "rival219",
+        "adaptive219",
+        "adaptive218",
+        "shadow",
+        "legacy219",
+        "offline219"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "ad8492bacc92b90b580feb93f4cc95b135e3b80c59c1d001efe30ced9ac5dcb8",
+          "decide_us": 107.37418359375,
+          "end_bytes": 30857,
+          "paid": 4,
+          "reads": 7,
+          "receive_us": 92.00044791666666,
+          "tokens": 5221,
+          "us": 199.37463151041666
+        },
+        "adaptive219": {
+          "commands": "4bbcc5fd49ba69616c0ffcb2e8af4c549f2b911696f8ad815769ba0e92f4b417",
+          "decide_us": 136.10509765625,
+          "end_bytes": 32535,
+          "paid": 6,
+          "reads": 24,
+          "receive_us": 61.65754296875,
+          "tokens": 6061,
+          "us": 197.76264062500002
+        },
+        "legacy219": {
+          "commands": "c9cf5a3d4fdf962d56f626b9305d2f27320bbe3511e0454dfdb507e7a320a840",
+          "decide_us": 123.54742447916668,
+          "end_bytes": 32299,
+          "paid": 4,
+          "reads": 21,
+          "receive_us": 57.60148177083334,
+          "tokens": 6061,
+          "us": 181.14890624999998
+        },
+        "offline219": {
+          "commands": "4bbcc5fd49ba69616c0ffcb2e8af4c549f2b911696f8ad815769ba0e92f4b417",
+          "decide_us": 135.58015755208334,
+          "end_bytes": 32485,
+          "paid": 6,
+          "reads": 24,
+          "receive_us": 60.901148437500005,
+          "tokens": 6061,
+          "us": 196.48130598958335
+        },
+        "passive219": {
+          "commands": "dfb8d31ae03537a624d6c3b3b2211a33609c2def0c1b7fbcef5f06fc47591b5d",
+          "decide_us": 111.86902473958332,
+          "end_bytes": 29133,
+          "paid": 6,
+          "reads": 19,
+          "receive_us": 58.134859375,
+          "tokens": 6268,
+          "us": 170.00388411458331
+        },
+        "rival219": {
+          "commands": "0356fad8bd25ed67364757a0a82600de59da2865c192ef120bdff6048f88575d",
+          "decide_us": 71.14920572916667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 42.182032552083335,
+          "tokens": 1463,
+          "us": 113.33123828125001
+        },
+        "shadow": {
+          "commands": "07416f323b2e0f83c4c297a76b95c666f3ab9b69e055378c04bfacb456ed42c2",
+          "decide_us": 260.856375,
+          "end_bytes": 19569,
+          "paid": 6,
+          "reads": 940,
+          "receive_us": 85.0777265625,
+          "tokens": 10862,
+          "us": 345.9341015625
+        }
+      },
+      "order": [
+        "rival219",
+        "shadow",
+        "legacy219",
+        "passive219",
+        "adaptive218",
+        "offline219",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "c1523a481d2d16ce79497b29a6ec34651d243d238d409297578eb8f832702d2f",
+          "decide_us": 129.2031015625,
+          "end_bytes": 29690,
+          "paid": 2,
+          "reads": 6,
+          "receive_us": 70.14194791666667,
+          "tokens": 6442,
+          "us": 199.34504947916665
+        },
+        "adaptive219": {
+          "commands": "822db08d286817d9f2ed086da98b10c0a789f716c846bf1ce3f3cc3af5d4a86d",
+          "decide_us": 120.12168489583333,
+          "end_bytes": 30364,
+          "paid": 2,
+          "reads": 19,
+          "receive_us": 58.21719791666666,
+          "tokens": 5801,
+          "us": 178.33888281249997
+        },
+        "legacy219": {
+          "commands": "2c5a9ce8cfcc4f00e2bf51fa559ac292350ed6cf32d5a2148c21e9b073ef9268",
+          "decide_us": 137.28021744791667,
+          "end_bytes": 30143,
+          "paid": 2,
+          "reads": 15,
+          "receive_us": 64.17619401041667,
+          "tokens": 5496,
+          "us": 201.45641145833335
+        },
+        "offline219": {
+          "commands": "822db08d286817d9f2ed086da98b10c0a789f716c846bf1ce3f3cc3af5d4a86d",
+          "decide_us": 110.71368229166666,
+          "end_bytes": 30352,
+          "paid": 2,
+          "reads": 19,
+          "receive_us": 50.446832031250004,
+          "tokens": 5801,
+          "us": 161.16051432291667
+        },
+        "passive219": {
+          "commands": "1fd45ec914aa63529b603d41cbe52e8f2f133924b84cbe1b579368e330cb3254",
+          "decide_us": 92.07881510416667,
+          "end_bytes": 29239,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 47.6536328125,
+          "tokens": 6343,
+          "us": 139.73244791666667
+        },
+        "rival219": {
+          "commands": "91c906f01356f7614e3adde55a60975b9bbe888fe1c8111b4da1fd077665fbed",
+          "decide_us": 60.73078776041667,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 35.55912369791667,
+          "tokens": 1267,
+          "us": 96.28991145833334
+        },
+        "shadow": {
+          "commands": "cc8a5b35fdd7ae99383dac67676170fe6b8a91f2529541ed538f1ef4df646596",
+          "decide_us": 283.8979479166667,
+          "end_bytes": 19372,
+          "paid": 1,
+          "reads": 1050,
+          "receive_us": 47.73676041666667,
+          "tokens": 12583,
+          "us": 331.6347083333333
+        }
+      },
+      "order": [
+        "passive219",
+        "rival219",
+        "offline219",
+        "shadow",
+        "adaptive219",
+        "legacy219",
+        "adaptive218"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "638d4212b64e9e89caa544b7abae47ff5ed7a10a1ff5f93543e1829513f3efc1",
+          "decide_us": 148.11115234375,
+          "end_bytes": 31419,
+          "paid": 1,
+          "reads": 15,
+          "receive_us": 72.78960416666666,
+          "tokens": 9406,
+          "us": 220.90075651041664
+        },
+        "adaptive219": {
+          "commands": "ab4e2efa4af4f85dcf441d457d9e209a705922e57060cb96c23f3b640f3373d6",
+          "decide_us": 156.15554166666666,
+          "end_bytes": 32018,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 66.90086328125,
+          "tokens": 7499,
+          "us": 223.05640494791666
+        },
+        "legacy219": {
+          "commands": "317eec1d4e5fa706e34b581504254f106a85824c7c93b58270bc18f71c09796d",
+          "decide_us": 162.349578125,
+          "end_bytes": 31994,
+          "paid": 0,
+          "reads": 6,
+          "receive_us": 70.78079947916667,
+          "tokens": 7186,
+          "us": 233.13037760416668
+        },
+        "offline219": {
+          "commands": "ab4e2efa4af4f85dcf441d457d9e209a705922e57060cb96c23f3b640f3373d6",
+          "decide_us": 142.41528385416666,
+          "end_bytes": 31980,
+          "paid": 0,
+          "reads": 10,
+          "receive_us": 62.10590364583334,
+          "tokens": 7499,
+          "us": 204.5211875
+        },
+        "passive219": {
+          "commands": "65cef83dd9829179ef00b38d18716a7676a6505ff257bbe48f36b9e844bc62cf",
+          "decide_us": 143.08649088541668,
+          "end_bytes": 29905,
+          "paid": 0,
+          "reads": 19,
+          "receive_us": 66.31470963541666,
+          "tokens": 8981,
+          "us": 209.40120052083333
+        },
+        "rival219": {
+          "commands": "ac5e2f14519d71686de379da64edb26b9902adc2bd185ba7a2142470eabda536",
+          "decide_us": 81.40689192708334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 47.887468750000004,
+          "tokens": 2117,
+          "us": 129.29436067708335
+        },
+        "shadow": {
+          "commands": "c921ef9c32707b354a3c90acd768e03b8b74d4f78ffd8007d9e4415da6a59e31",
+          "decide_us": 295.18919791666667,
+          "end_bytes": 18963,
+          "paid": 2,
+          "reads": 864,
+          "receive_us": 48.59540494791667,
+          "tokens": 12580,
+          "us": 343.78460286458335
+        }
+      },
+      "order": [
+        "shadow",
+        "rival219",
+        "adaptive218",
+        "legacy219",
+        "offline219",
+        "adaptive219",
+        "passive219"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2194702
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 100.30481770833335,
+          "end_bytes": 29608,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 62.875869791666666,
+          "tokens": 5081,
+          "us": 163.1806875
+        },
+        "adaptive219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 93.15247786458333,
+          "end_bytes": 29746,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 49.27174479166666,
+          "tokens": 5081,
+          "us": 142.42422265625
+        },
+        "legacy219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 139.6019375,
+          "end_bytes": 29745,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 75.20757552083333,
+          "tokens": 5081,
+          "us": 214.80951302083335
+        },
+        "offline219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 90.56758333333333,
+          "end_bytes": 29746,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 49.47792838541667,
+          "tokens": 5081,
+          "us": 140.04551171875
+        },
+        "passive219": {
+          "commands": "df6e75427d562621332ea9f46815b411bb5bc6c3645f7dc843ecf90d929a90bc",
+          "decide_us": 122.03608984375,
+          "end_bytes": 29747,
+          "paid": 2,
+          "reads": 5,
+          "receive_us": 66.36963541666667,
+          "tokens": 5081,
+          "us": 188.4057252604167
+        },
+        "rival219": {
+          "commands": "01e85a22cf65f03cf18af4e34f380036db1eb7f87f483159fc7cfd633f220b85",
+          "decide_us": 69.60824609375,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 41.493578125,
+          "tokens": 1167,
+          "us": 111.10182421875
+        },
+        "shadow": {
+          "commands": "f68c56e7e52367f7612c5ddf75a9c4d6c360eca49a9cd57c4617288e4de578f8",
+          "decide_us": 412.42616145833335,
+          "end_bytes": 19279,
+          "paid": 1,
+          "reads": 1221,
+          "receive_us": 59.925148437500006,
+          "tokens": 11649,
+          "us": 472.3513098958333
+        }
+      },
+      "order": [
+        "rival219",
+        "adaptive218",
+        "shadow",
+        "legacy219",
+        "passive219",
+        "adaptive219",
+        "offline219"
+      ],
+      "repeat": 1,
+      "scene": "clean",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "3546319e9085cdf3507c118b1f5ad44c2e9ce0784ab92b1bfbc1cad1a7202aa6",
+          "decide_us": 117.00343359375,
+          "end_bytes": 31464,
+          "paid": 4,
+          "reads": 13,
+          "receive_us": 58.05699869791667,
+          "tokens": 5546,
+          "us": 175.06043229166667
+        },
+        "adaptive219": {
+          "commands": "46bad7bda4553a2a32ba47533ede618701f1c0980a0a7fd4d4548338f1bc240f",
+          "decide_us": 127.03073697916666,
+          "end_bytes": 31556,
+          "paid": 6,
+          "reads": 28,
+          "receive_us": 52.21376953125,
+          "tokens": 6907,
+          "us": 179.24450651041664
+        },
+        "legacy219": {
+          "commands": "fba9e0cdedf8289bb7df3fe7f67278f9c0864019f4a62b74933bb8f1f09409f5",
+          "decide_us": 178.76264192708334,
+          "end_bytes": 32039,
+          "paid": 4,
+          "reads": 25,
+          "receive_us": 76.56519140625001,
+          "tokens": 6689,
+          "us": 255.32783333333336
+        },
+        "offline219": {
+          "commands": "46bad7bda4553a2a32ba47533ede618701f1c0980a0a7fd4d4548338f1bc240f",
+          "decide_us": 176.98212890624998,
+          "end_bytes": 31483,
+          "paid": 6,
+          "reads": 28,
+          "receive_us": 68.97494921875,
+          "tokens": 6907,
+          "us": 245.95707812499998
+        },
+        "passive219": {
+          "commands": "8e992ca94d921d5c0902f63c73cf525c5a22bd1bd9a8acb11e40e9d4e799a3ac",
+          "decide_us": 125.17840755208334,
+          "end_bytes": 29471,
+          "paid": 4,
+          "reads": 14,
+          "receive_us": 59.2589375,
+          "tokens": 6796,
+          "us": 184.43734505208332
+        },
+        "rival219": {
+          "commands": "0d257077ae1e965e395f76c13693a5995f1de4398a414867a8640616ccc65cd1",
+          "decide_us": 84.14865234375,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 41.64820572916667,
+          "tokens": 1986,
+          "us": 125.79685807291666
+        },
+        "shadow": {
+          "commands": "8f14e24a02c81eccda7e5166e919245852c6e1596ff34d0f3b6eb748aa81df7a",
+          "decide_us": 298.3258645833333,
+          "end_bytes": 19178,
+          "paid": 4,
+          "reads": 876,
+          "receive_us": 54.66886458333334,
+          "tokens": 10660,
+          "us": 352.9947291666667
+        }
+      },
+      "order": [
+        "rival219",
+        "shadow",
+        "passive219",
+        "offline219",
+        "adaptive219",
+        "adaptive218",
+        "legacy219"
+      ],
+      "repeat": 1,
+      "scene": "switch",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "ac732e5abdf549d6574f8118289df5eee9b754e667fc214822da0b554dcac775",
+          "decide_us": 101.79200651041667,
+          "end_bytes": 31097,
+          "paid": 3,
+          "reads": 2,
+          "receive_us": 55.78625390625,
+          "tokens": 6486,
+          "us": 157.57826041666667
+        },
+        "adaptive219": {
+          "commands": "b0fd39b9e40eb34fe7a07952ea0e0568dd348e2cdc59f14ad6737a98237a423f",
+          "decide_us": 148.15523828125,
+          "end_bytes": 31858,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 68.51872265625,
+          "tokens": 6800,
+          "us": 216.67396093750003
+        },
+        "legacy219": {
+          "commands": "cd67a194f5c11799692f9efb91cf21d26624e91e1c675e0b31dc77519d9b8554",
+          "decide_us": 125.26582291666666,
+          "end_bytes": 30851,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 58.41343359375,
+          "tokens": 6382,
+          "us": 183.67925651041665
+        },
+        "offline219": {
+          "commands": "b0fd39b9e40eb34fe7a07952ea0e0568dd348e2cdc59f14ad6737a98237a423f",
+          "decide_us": 114.52855078124999,
+          "end_bytes": 31859,
+          "paid": 4,
+          "reads": 6,
+          "receive_us": 52.403205729166665,
+          "tokens": 6800,
+          "us": 166.93175651041668
+        },
+        "passive219": {
+          "commands": "1a96d0e81390fcf8effd3c9bc8294f83759fd39c53b62aae3a9b72afd3a6e498",
+          "decide_us": 123.2212109375,
+          "end_bytes": 30073,
+          "paid": 5,
+          "reads": 12,
+          "receive_us": 62.38458333333333,
+          "tokens": 6911,
+          "us": 185.60579427083334
+        },
+        "rival219": {
+          "commands": "3b33e236275d803161eebdb3666f33bc9b90d765688b1da04fb77b1644d87f02",
+          "decide_us": 73.96883333333334,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 40.52709895833333,
+          "tokens": 1152,
+          "us": 114.49593229166668
+        },
+        "shadow": {
+          "commands": "2433c92abaaf11fe768e3b868a42a721b39548fa50af6ab470c37f64af50a2a6",
+          "decide_us": 282.06303125,
+          "end_bytes": 20134,
+          "paid": 3,
+          "reads": 1187,
+          "receive_us": 44.9361171875,
+          "tokens": 12438,
+          "us": 326.99914843749997
+        }
+      },
+      "order": [
+        "shadow",
+        "legacy219",
+        "adaptive218",
+        "adaptive219",
+        "rival219",
+        "passive219",
+        "offline219"
+      ],
+      "repeat": 1,
+      "scene": "burst",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "5796f2e36bf655a41f90718c197a0fea9da2de29bde32b5582a1be3b49368793",
+          "decide_us": 87.1369609375,
+          "end_bytes": 31085,
+          "paid": 2,
+          "reads": 13,
+          "receive_us": 47.979044270833334,
+          "tokens": 6024,
+          "us": 135.11600520833335
+        },
+        "adaptive219": {
+          "commands": "0816d55ba383fd5175bb32bf233c8039d15dd4cf2f5a7021fe1101d74d14228c",
+          "decide_us": 97.56070703125,
+          "end_bytes": 31149,
+          "paid": 0,
+          "reads": 8,
+          "receive_us": 48.585342447916666,
+          "tokens": 4430,
+          "us": 146.14604947916666
+        },
+        "legacy219": {
+          "commands": "be7b8da78b4f67a34e61be19cc7320213337ca231515978077aa276d46b1a71c",
+          "decide_us": 113.01948307291667,
+          "end_bytes": 31953,
+          "paid": 0,
+          "reads": 15,
+          "receive_us": 55.372760416666665,
+          "tokens": 5072,
+          "us": 168.39224348958334
+        },
+        "offline219": {
+          "commands": "0816d55ba383fd5175bb32bf233c8039d15dd4cf2f5a7021fe1101d74d14228c",
+          "decide_us": 99.08167447916667,
+          "end_bytes": 31123,
+          "paid": 0,
+          "reads": 8,
+          "receive_us": 49.00172135416667,
+          "tokens": 4430,
+          "us": 148.08339583333333
+        },
+        "passive219": {
+          "commands": "be7b8da78b4f67a34e61be19cc7320213337ca231515978077aa276d46b1a71c",
+          "decide_us": 100.25947656250001,
+          "end_bytes": 29996,
+          "paid": 0,
+          "reads": 4,
+          "receive_us": 51.550238281249996,
+          "tokens": 5072,
+          "us": 151.80971484375002
+        },
+        "rival219": {
+          "commands": "10b1f423d343f22f6caabb1d741c0dbec90d1d5cb222d664eac15e7712c6236c",
+          "decide_us": 64.11829036458333,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 36.83198046875,
+          "tokens": 954,
+          "us": 100.95027083333333
+        },
+        "shadow": {
+          "commands": "1d105416c56e2ec7b6b0b6d6b6c5b7878c1ec813949ca6601c2586522a3ab811",
+          "decide_us": 237.71969270833333,
+          "end_bytes": 20324,
+          "paid": 3,
+          "reads": 1137,
+          "receive_us": 39.2670703125,
+          "tokens": 9741,
+          "us": 276.98676302083334
+        }
+      },
+      "order": [
+        "passive219",
+        "legacy219",
+        "rival219",
+        "offline219",
+        "adaptive218",
+        "adaptive219",
+        "shadow"
+      ],
+      "repeat": 1,
+      "scene": "outage",
+      "seed": 2194703
+    },
+    {
+      "arms": {
+        "adaptive218": {
+          "commands": "246dd68e6565c348678924f39400b9fcb975a1cd9aad413797651e93cd8a3c43",
+          "decide_us": 123.65816536458334,
+          "end_bytes": 32104,
+          "paid": 3,
+          "reads": 19,
+          "receive_us": 61.6274765625,
+          "tokens": 8352,
+          "us": 185.28564192708333
+        },
+        "adaptive219": {
+          "commands": "df41b5e5efe838e4ff8680565f4dcd85181ebc38ed6a2e74ccaf74a255fdbb5e",
+          "decide_us": 169.18614192708333,
+          "end_bytes": 31672,
+          "paid": 4,
+          "reads": 27,
+          "receive_us": 69.41491145833334,
+          "tokens": 7916,
+          "us": 238.60105338541666
+        },
+        "legacy219": {
+          "commands": "100ab5855360612eae7041f60afa9581cacad2c0ac8fc2d4645b11b946a21614",
+          "decide_us": 144.57421354166667,
+          "end_bytes": 32770,
+          "paid": 2,
+          "reads": 39,
+          "receive_us": 58.429345052083335,
+          "tokens": 8756,
+          "us": 203.00355859375
+        },
+        "offline219": {
+          "commands": "df41b5e5efe838e4ff8680565f4dcd85181ebc38ed6a2e74ccaf74a255fdbb5e",
+          "decide_us": 135.92274869791666,
+          "end_bytes": 31675,
+          "paid": 4,
+          "reads": 27,
+          "receive_us": 56.75717578125,
+          "tokens": 7916,
+          "us": 192.67992447916666
+        },
+        "passive219": {
+          "commands": "3a28a7121f1a91b857e301237950179276e569e0d4a8996092c67ebac5c1dd7a",
+          "decide_us": 122.27551692708333,
+          "end_bytes": 30282,
+          "paid": 2,
+          "reads": 33,
+          "receive_us": 60.02757552083333,
+          "tokens": 8664,
+          "us": 182.30309244791667
+        },
+        "rival219": {
+          "commands": "c3142c7b99e90e420abc1c0f02011cd3d6185713280e9b56b2beaef56dd09699",
+          "decide_us": 95.17566796875,
+          "end_bytes": null,
+          "paid": 0,
+          "reads": 0,
+          "receive_us": 50.411022135416665,
+          "tokens": 2222,
+          "us": 145.58669010416665
+        },
+        "shadow": {
+          "commands": "0c038773467a8a417ea80c84e400180a27ad1ef81e2b1a92143c8850aabfc7e6",
+          "decide_us": 271.112484375,
+          "end_bytes": 19247,
+          "paid": 1,
+          "reads": 952,
+          "receive_us": 44.96829557291667,
+          "tokens": 13428,
+          "us": 316.08077994791665
+        }
+      },
+      "order": [
+        "offline219",
+        "shadow",
+        "adaptive218",
+        "passive219",
+        "legacy219",
+        "rival219",
+        "adaptive219"
+      ],
+      "repeat": 1,
+      "scene": "patch",
+      "seed": 2194703
+    }
+  ],
+  "steps": 161280,
+  "summary": {
+    "adaptive218": {
+      "decide_us": 115.05564518229167,
+      "end_bytes": 30857.0,
+      "paid": 2.0,
+      "reads": 11.266666666666667,
+      "receive_us": 62.63286197916667,
+      "tokens": 6196.266666666666,
+      "us": 179.03676302083335
+    },
+    "adaptive219": {
+      "decide_us": 138.45091861979168,
+      "end_bytes": 31149.0,
+      "paid": 2.1333333333333333,
+      "reads": 16.333333333333332,
+      "receive_us": 62.613993489583336,
+      "tokens": 5833.4,
+      "us": 202.12054557291668
+    },
+    "legacy219": {
+      "decide_us": 139.06760481770834,
+      "end_bytes": 31939.0,
+      "paid": 1.8666666666666667,
+      "reads": 15.8,
+      "receive_us": 64.61008723958334,
+      "tokens": 5757.2,
+      "us": 206.46888476562498
+    },
+    "offline219": {
+      "decide_us": 138.13435351562498,
+      "end_bytes": 31483.0,
+      "paid": 2.1333333333333333,
+      "reads": 16.133333333333333,
+      "receive_us": 63.19876497395833,
+      "tokens": 5883.133333333333,
+      "us": 201.9192734375
+    },
+    "passive219": {
+      "decide_us": 122.15580338541668,
+      "end_bytes": 29471.0,
+      "paid": 1.6666666666666667,
+      "reads": 13.333333333333334,
+      "receive_us": 59.924433593749995,
+      "tokens": 5998.6,
+      "us": 182.5513151041667
+    },
+    "rival219": {
+      "decide_us": 85.92196484375,
+      "paid": 0.0,
+      "reads": 0.0,
+      "receive_us": 47.70981705729167,
+      "tokens": 1530.1333333333334,
+      "us": 130.529912109375
+    },
+    "shadow": {
+      "decide_us": 282.98048958333334,
+      "end_bytes": 19214.0,
+      "paid": 2.2,
+      "reads": 1023.0,
+      "receive_us": 47.030296875000005,
+      "tokens": 10775.8,
+      "us": 335.89204947916664
+    }
+  }
+}

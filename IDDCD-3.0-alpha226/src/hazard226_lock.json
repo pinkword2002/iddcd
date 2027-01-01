@@ -1,0 +1,32 @@
+{
+  "development": [
+    32600200,
+    32600201,
+    32600202,
+    32600203
+  ],
+  "development_files": {
+    "32600200": "2b4a4f2ce43d1a17c5347cbb74a19e33f01dc7df551b6bc2acd1b3612b073c21",
+    "32600201": "a7f6ac02f89decd96e0ddc21864d7cd0056937ad9a460d51283907222ceb7447",
+    "32600202": "2c780f543adee869adb3a13f1b98950f1fd56b0db5dceaa1f010f2f4a9115935",
+    "32600203": "0c811f5f13517ab53d79bd6b026ad9cc10bd8437d4ec58bd9a28f55ef361aa57"
+  },
+  "development_scores_seen": true,
+  "files": {
+    "hazard226.md": "e0ac652c1fb060e13f52106dbe0afe3eb3e1df0bf72d2c95a5f9f75a1bdaba12",
+    "hazard226.py": "074e3ef29a38a80bb6c3938e49d37774b10aacbb85a54e3c8ccc6610ac815623",
+    "hazard226_study.py": "f14cbecb6311efcfa484e2633c9ef7438e5baa2b39ac922cbc1442b1138858e0",
+    "test_hazard226.py": "64f7dfdcb9a9da494c93a6a884fff3b904819fbd0b26e14d37fde3d60dd9e13f"
+  },
+  "frozen_utc": "2026-12-31T17:14:02+00:00",
+  "groups": [
+    "start",
+    "later"
+  ],
+  "primary": "df714fed42278a8d76cb18b09dbde99aa9db436a23f327792d80447ef05a7145",
+  "reps": 50000,
+  "scope": "post-primary-lock sensitivity only",
+  "seed": 32639992,
+  "sign": "learned - empirical",
+  "started_utc": "2026-12-31T17:06:00+00:00"
+}

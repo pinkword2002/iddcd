@@ -1,0 +1,51 @@
+{
+  "future": {
+    "archive": "633f0f8128e7fe5505ebfc14ee0c039025d7c3e6327703bac9d24e4fd52ffc84",
+    "max_error": 1.3010426069826053e-18,
+    "n": 128,
+    "stats": "2a118b0623f92ee7fbf040f8408c48d193757dd503c35a49eda9fa59ab9f2003",
+    "tests": 6
+  },
+  "reopen": {
+    "archive": "cc7973569ed6282529161de9da4b3c38dbe5c2cc3c8bb625e2624f8985cd2986",
+    "max_error": 5.204170427930421e-18,
+    "n": 64,
+    "stats": "09c4d6a0995442170046b64b9bb504d307037d95857c51dfc80a2ff5ee6cd0a5",
+    "tests": 24,
+    "trigger_windows": {
+      "long16.broad": {
+        "any": 638,
+        "mid": 60
+      },
+      "long16.full": {
+        "any": 638,
+        "mid": 60
+      },
+      "long16.off": {
+        "any": 639,
+        "mid": 59
+      },
+      "long16.pair": {
+        "any": 638,
+        "mid": 60
+      },
+      "quick16.broad": {
+        "any": 590,
+        "mid": 584
+      },
+      "quick16.full": {
+        "any": 590,
+        "mid": 584
+      },
+      "quick16.off": {
+        "any": 567,
+        "mid": 555
+      },
+      "quick16.pair": {
+        "any": 590,
+        "mid": 584
+      }
+    }
+  },
+  "script": "133ac4f3bc3711cfbf1ae767ee457d058e34f7641b86a7d30a4ab04eada78cd0"
+}

@@ -1,0 +1,186 @@
+{
+  "archive": "633f0f8128e7fe5505ebfc14ee0c039025d7c3e6327703bac9d24e4fd52ffc84",
+  "behavior": {
+    "agree-base": {
+      "best_seed": 32560094,
+      "equal": 98,
+      "family": 3,
+      "higher": 19,
+      "improved": false,
+      "interval": [
+        -0.0011590325606655623,
+        0.0011527677915513354
+      ],
+      "lower": 11,
+      "margin": 0.0,
+      "max": 0.01507096564544158,
+      "mean": 0.0001948595730548685,
+      "min": -0.05196190778378945,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32560056
+    },
+    "agree-learn": {
+      "best_seed": 32560111,
+      "equal": 117,
+      "family": 3,
+      "higher": 8,
+      "improved": false,
+      "interval": [
+        4.624818025532355e-06,
+        0.0007090197889345073
+      ],
+      "lower": 3,
+      "margin": 0.0,
+      "max": 0.017923493576869592,
+      "mean": 0.0002495879265488176,
+      "min": -0.0006972543468540815,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": true,
+      "worst_seed": 32560072
+    },
+    "learn-base": {
+      "best_seed": 32560094,
+      "equal": 87,
+      "family": 3,
+      "higher": 22,
+      "improved": false,
+      "interval": [
+        -0.0014660452317056588,
+        0.0009752599085171282
+      ],
+      "lower": 19,
+      "margin": 0.0,
+      "max": 0.01507096564544158,
+      "mean": -5.47283534939491e-05,
+      "min": -0.05196190778378945,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32560056
+    }
+  },
+  "counts": {
+    "allocated_steps": 393216,
+    "allowed": 62,
+    "branches": 2048,
+    "cost_direction_flip": 9,
+    "environments": 128,
+    "lost_shift": 27,
+    "nonzero_forecast": 89,
+    "nonzero_future": 38,
+    "opposed": 27,
+    "opposite_future": 12,
+    "realized_steps": 199646,
+    "unchanged": 93
+  },
+  "examples": {
+    "first_flip": {
+      "at": 1344,
+      "base": [
+        0.1934949704134396,
+        0.23504956936261706,
+        0.19203376397071625,
+        0.2371853451679575
+      ],
+      "gains": [
+        -0.078125,
+        0.03645833333333334,
+        -0.036458333333333315,
+        0.03125
+      ],
+      "learn": [
+        0.18586479795533212,
+        0.2386103165097339,
+        0.18847301682359943,
+        0.24023741415120048
+      ],
+      "medium": -0.008003346195067124,
+      "prediction": -0.00964426818237256,
+      "scene": "pair",
+      "seed": 32560028
+    }
+  },
+  "lock": "5c717af97f3a7c95c6ecfcf14545e43b6c0c038ef849efbf1c69f4a74c8abbb2",
+  "means": {
+    "agree": 0.20215798038895327,
+    "base": 0.20196312081589843,
+    "learn": 0.20190839246240447,
+    "mean_g": -0.0007120768229166657,
+    "mean_sq_bar": 0.0015156533983018664,
+    "mse0": 0.0021647347344292537,
+    "mse192": 0.002350755487068141,
+    "mseAgree": 0.002365218267295506,
+    "variance": 0.0008654417815031828
+  },
+  "prediction": {
+    "mse192-mse0": {
+      "best_seed": 32560094,
+      "equal": 39,
+      "family": 3,
+      "higher": 76,
+      "improved": false,
+      "interval": [
+        -3.8910906875573135e-06,
+        0.00044357359058034375
+      ],
+      "lower": 13,
+      "margin": 0.0,
+      "max": 0.008757736908885105,
+      "mean": 0.0001860207526388874,
+      "min": -0.0023256668400832205,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32560103
+    },
+    "mseAgree-mse0": {
+      "best_seed": 32560094,
+      "equal": 66,
+      "family": 3,
+      "higher": 55,
+      "improved": false,
+      "interval": [
+        1.3989086152214324e-05,
+        0.00045452642914362696
+      ],
+      "lower": 7,
+      "margin": 0.0,
+      "max": 0.008757736908885105,
+      "mean": 0.00020048353286625256,
+      "min": -0.0023256668400832205,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": true,
+      "worst_seed": 32560103
+    },
+    "mseAgree-mse192": {
+      "best_seed": 32560111,
+      "equal": 101,
+      "family": 3,
+      "higher": 6,
+      "improved": false,
+      "interval": [
+        -5.25316202155281e-06,
+        4.6238968696956214e-05
+      ],
+      "lower": 21,
+      "margin": 0.0,
+      "max": 0.0010869592732729095,
+      "mean": 1.4462780227365154e-05,
+      "min": -0.00013010414259352013,
+      "n": 128,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32560062
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cases": {
+    "admit": {
+      "result": "13a40dc3a927ef94c226f2fb9258aedef4864e44fda87f7a6007a66e18648b13",
+      "scene": "switch",
+      "seed": 2202000,
+      "sha256": "fc32193c1b9d06ab28c4dfe96a435304e650b2c65f2b022cbc67da0ad3a39752",
+      "t": 149
+    },
+    "changed": {
+      "result": "2212e7d0ff4bd8ece4382ed365280afc1a3e43edb15f6d28d9d2e584fb4d849a",
+      "scene": "switch",
+      "seed": 2202000,
+      "sha256": "fc32193c1b9d06ab28c4dfe96a435304e650b2c65f2b022cbc67da0ad3a39752",
+      "t": 580
+    },
+    "help": {
+      "result": "0536f1b361d3bd6245b7c2395d438054e6c84a3f08c84442584a71e4b72a115c",
+      "scene": "clean",
+      "seed": 2210000,
+      "sha256": "3335a1fade17e2d6c86b2d70e3fe18c33ea7aaf17cbc32c434fc0cbcf33a7741",
+      "t": 714
+    },
+    "reverse": {
+      "result": "8ddfdd5f816721160fa4111b0010bb4fd20e2778e0ffb4587ffe357a79a15642",
+      "scene": "switch",
+      "seed": 2210000,
+      "sha256": "0e192a5441e5a753ad26f552131747f7a83f84bdfaac876c3e5d0647c93cdf33",
+      "t": 898
+    },
+    "tradeoff": {
+      "result": "72b1140b02399ee98bfb5d0643202533108f5ee682edc8fc1b02ac5998dcbbc9",
+      "scene": "burst",
+      "seed": 2210000,
+      "sha256": "71032a30ecc4a8ac2edee90dac7fc80159cb9b3ca0e8c513eb9183f8cf70d265",
+      "t": 744
+    },
+    "wait": {
+      "result": "d39a5e3bd7e68868ecb106dd4bcd55674c3f07fac7e6f51ab92cdcd5eb0a0808",
+      "scene": "switch",
+      "seed": 2202000,
+      "sha256": "fc32193c1b9d06ab28c4dfe96a435304e650b2c65f2b022cbc67da0ad3a39752",
+      "t": 221
+    }
+  },
+  "comparison": {
+    "scene": "patch",
+    "seed": 2201000,
+    "sha256": "5a947e24f25bc69c99e83d863aacc3ea678ddfe7b3c12c8b78af7699b18a7cc6"
+  },
+  "scope": {
+    "cycle": "99cc6aa489eb1cf3f6fa8b66bc04fc599476a187866fd5f7b83623b3f2635187",
+    "exchange": "22968c0525099639c9fdca6e7789f561a03b9770339a5cdd01beadd74c3079d7",
+    "isolated": "8d748f63d2dadc34ea98a129dc23276942234358ecb2e099e0f7cc07a9a45d20",
+    "mixed": "512ccdc37af28c51f4c938826c751b60fb785efe142b31e8341d74f9f1e9b5ac",
+    "patch": "274177ff498162efc157517386e58664a90c51d2d8f32296e673ee6ad22736a4",
+    "stable": "2591787dcb34d4b582cba225c8fe36ee8fff8c3c2b8442809550d051e8a7352d"
+  },
+  "sources": {
+    "confirm220.jsonl.gz": "b7974ef48eede92ddc42c9aff64c7f121dba805cb53331afba0f39953ad21520",
+    "conflict220.jsonl.gz": "28780d465483ad7f8443876d7edccf5a229cd399fa66d818746e97248b55af60",
+    "main220.jsonl.gz": "384a7b6299b349cd8bd0f4850d0d3e9803ea8ddcbfdeaca0248da66e551c945c",
+    "reopen220.jsonl.gz": "793c98fb020b5dbc5a328b0a95fbd4ccaa9455728c0a7ed00f33050ab2f8a3f6"
+  }
+}

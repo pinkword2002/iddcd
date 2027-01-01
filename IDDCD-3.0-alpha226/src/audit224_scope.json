@@ -1,0 +1,3311 @@
+{
+  "algebra": {
+    "retained_mass": "1/2",
+    "selective_joint_unscaled": "1/5",
+    "selective_team_unscaled": "1/10",
+    "unconditional_joint": "1/5",
+    "unconditional_team": "-1/5"
+  },
+  "lock": "ba32992484259d67a2e0038171372650cd5148c0862f3ac04f88a8978891bed6",
+  "observations": [
+    {
+      "S_steps": -1,
+      "command": 1149,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 113.67,
+        "keep": 182.0,
+        "observed": 114.77,
+        "stop": 161.21,
+        "strictly_better": true
+      },
+      "n": 343,
+      "physical": 1149,
+      "scene": "hold",
+      "seed": 42400000,
+      "vote": 1025
+    },
+    {
+      "S_steps": -68,
+      "command": 1116,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 112.86,
+        "keep": 198.0,
+        "observed": 124.35,
+        "stop": 163.56,
+        "strictly_better": true
+      },
+      "n": 348,
+      "physical": 1116,
+      "scene": "flip",
+      "seed": 42400000,
+      "vote": 1025
+    },
+    {
+      "S_steps": -47,
+      "command": 1134,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 106.92466666666667,
+        "keep": 222.0,
+        "observed": 163.75766666666667,
+        "stop": 212.44,
+        "strictly_better": true
+      },
+      "n": 452,
+      "physical": 1134,
+      "scene": "hold",
+      "seed": 42400001,
+      "vote": 1026
+    },
+    {
+      "S_steps": -7,
+      "command": 1114,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 96.432,
+        "keep": 229.0,
+        "observed": 164.984,
+        "stop": 197.4,
+        "strictly_better": true
+      },
+      "n": 420,
+      "physical": 1114,
+      "scene": "flip",
+      "seed": 42400001,
+      "vote": 1026
+    },
+    {
+      "S_steps": 28,
+      "command": 1100,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 114.45666666666666,
+        "keep": 240.0,
+        "observed": 176.04166666666666,
+        "stop": 226.54,
+        "strictly_better": true
+      },
+      "n": 482,
+      "physical": 1100,
+      "scene": "hold",
+      "seed": 42400002,
+      "vote": 1025
+    },
+    {
+      "S_steps": 17,
+      "command": 1090,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 116.32,
+        "keep": 281.0,
+        "observed": 199.84,
+        "stop": 235.0,
+        "strictly_better": true
+      },
+      "n": 500,
+      "physical": 1090,
+      "scene": "flip",
+      "seed": 42400002,
+      "vote": 1025
+    },
+    {
+      "S_steps": 10,
+      "command": 1210,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 60.596666666666664,
+        "keep": 244.0,
+        "observed": 208.26166666666666,
+        "stop": 233.12,
+        "strictly_better": true
+      },
+      "n": 496,
+      "physical": 1210,
+      "scene": "hold",
+      "seed": 42400003,
+      "vote": 1025
+    },
+    {
+      "S_steps": 52,
+      "command": 1139,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 76.74133333333333,
+        "keep": 262.0,
+        "observed": 206.13433333333333,
+        "stop": 227.01,
+        "strictly_better": true
+      },
+      "n": 483,
+      "physical": 1139,
+      "scene": "flip",
+      "seed": 42400003,
+      "vote": 1025
+    },
+    {
+      "S_steps": 10,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 103.91666666666667,
+        "keep": 243.0,
+        "observed": 183.51666666666668,
+        "stop": 227.95,
+        "strictly_better": true
+      },
+      "n": 485,
+      "physical": 1027,
+      "scene": "hold",
+      "seed": 42400004,
+      "vote": 1025
+    },
+    {
+      "S_steps": 6,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 89.3,
+        "keep": 253.0,
+        "observed": 195.825,
+        "stop": 227.95,
+        "strictly_better": true
+      },
+      "n": 485,
+      "physical": 1027,
+      "scene": "flip",
+      "seed": 42400004,
+      "vote": 1025
+    },
+    {
+      "S_steps": -20,
+      "command": 1086,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 80.536,
+        "keep": 247.0,
+        "observed": 199.087,
+        "stop": 231.71,
+        "strictly_better": true
+      },
+      "n": 493,
+      "physical": 1086,
+      "scene": "hold",
+      "seed": 42400005,
+      "vote": 1070
+    },
+    {
+      "S_steps": 30,
+      "command": 1308,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 101.841,
+        "keep": 264.0,
+        "observed": 197.8745,
+        "stop": 233.59,
+        "strictly_better": true
+      },
+      "n": 497,
+      "physical": 1308,
+      "scene": "flip",
+      "seed": 42400005,
+      "vote": 1072
+    },
+    {
+      "S_steps": -18,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 96.25666666666666,
+        "keep": 235.0,
+        "observed": 168.30666666666667,
+        "stop": 197.87,
+        "strictly_better": true
+      },
+      "n": 421,
+      "physical": 1027,
+      "scene": "hold",
+      "seed": 42400006,
+      "vote": 1025
+    },
+    {
+      "S_steps": -14,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 97.73333333333333,
+        "keep": 243.0,
+        "observed": 171.56833333333333,
+        "stop": 197.87,
+        "strictly_better": true
+      },
+      "n": 421,
+      "physical": 1027,
+      "scene": "flip",
+      "seed": 42400006,
+      "vote": 1025
+    },
+    {
+      "S_steps": -26,
+      "command": 1246,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 69.43,
+        "keep": 205.0,
+        "observed": 148.39,
+        "stop": 161.21,
+        "strictly_better": true
+      },
+      "n": 343,
+      "physical": 1246,
+      "scene": "hold",
+      "seed": 42400007,
+      "vote": 1227
+    },
+    {
+      "S_steps": -19,
+      "command": 1351,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 71.15,
+        "keep": 219.0,
+        "observed": 152.415,
+        "stop": 156.98,
+        "strictly_better": true
+      },
+      "n": 334,
+      "physical": 1351,
+      "scene": "flip",
+      "seed": 42400007,
+      "vote": 1351
+    },
+    {
+      "S_steps": 11,
+      "command": 1203,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 0.67,
+        "keep": 207.0,
+        "observed": 206.33,
+        "stop": 206.33,
+        "strictly_better": false
+      },
+      "n": 439,
+      "physical": 1203,
+      "scene": "hold",
+      "seed": 42400008,
+      "vote": 1258
+    },
+    {
+      "S_steps": -18,
+      "command": 1191,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 48.26,
+        "keep": 256.0,
+        "observed": 207.74,
+        "stop": 207.74,
+        "strictly_better": false
+      },
+      "n": 442,
+      "physical": 1191,
+      "scene": "flip",
+      "seed": 42400008,
+      "vote": 1183
+    },
+    {
+      "S_steps": -30,
+      "command": 1147,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.26633333333334,
+        "keep": 249.0,
+        "observed": 178.26683333333332,
+        "stop": 206.8,
+        "strictly_better": true
+      },
+      "n": 440,
+      "physical": 1147,
+      "scene": "hold",
+      "seed": 42400009,
+      "vote": 1050
+    },
+    {
+      "S_steps": -80,
+      "command": 1079,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 90.308,
+        "keep": 254.0,
+        "observed": 187.361,
+        "stop": 211.03,
+        "strictly_better": true
+      },
+      "n": 449,
+      "physical": 1079,
+      "scene": "flip",
+      "seed": 42400009,
+      "vote": 1050
+    },
+    {
+      "S_steps": 49,
+      "command": 1199,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 103.31,
+        "keep": 210.0,
+        "observed": 154.865,
+        "stop": 203.04,
+        "strictly_better": true
+      },
+      "n": 432,
+      "physical": 1199,
+      "scene": "hold",
+      "seed": 42400010,
+      "vote": 1044
+    },
+    {
+      "S_steps": -25,
+      "command": 1240,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 119.66,
+        "keep": 230.0,
+        "observed": 159.745,
+        "stop": 209.15,
+        "strictly_better": true
+      },
+      "n": 445,
+      "physical": 1240,
+      "scene": "flip",
+      "seed": 42400010,
+      "vote": 1044
+    },
+    {
+      "S_steps": -41,
+      "command": 1104,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 42.88,
+        "keep": 53.0,
+        "observed": 53.0,
+        "stop": 95.88,
+        "strictly_better": false
+      },
+      "n": 204,
+      "physical": 1104,
+      "scene": "hold",
+      "seed": 42400011,
+      "vote": 1104
+    },
+    {
+      "S_steps": -27,
+      "command": 1239,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 41.69,
+        "keep": 65.0,
+        "observed": 65.0,
+        "stop": 106.69,
+        "strictly_better": false
+      },
+      "n": 227,
+      "physical": 1239,
+      "scene": "flip",
+      "seed": 42400011,
+      "vote": 1129
+    },
+    {
+      "S_steps": 10,
+      "command": 1116,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 48.66,
+        "keep": 82.0,
+        "observed": 82.0,
+        "stop": 130.66,
+        "strictly_better": false
+      },
+      "n": 278,
+      "physical": 1116,
+      "scene": "hold",
+      "seed": 42400012,
+      "vote": 1025
+    },
+    {
+      "S_steps": 59,
+      "command": 1078,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 18.53,
+        "keep": 122.0,
+        "observed": 122.0,
+        "stop": 140.53,
+        "strictly_better": false
+      },
+      "n": 299,
+      "physical": 1078,
+      "scene": "flip",
+      "seed": 42400012,
+      "vote": 1025
+    },
+    {
+      "S_steps": 11,
+      "command": 1334,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 85.53,
+        "keep": 218.0,
+        "observed": 170.81,
+        "stop": 209.15,
+        "strictly_better": true
+      },
+      "n": 445,
+      "physical": 1334,
+      "scene": "hold",
+      "seed": 42400013,
+      "vote": 1029
+    },
+    {
+      "S_steps": 12,
+      "command": 1147,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.0,
+        "keep": 243.0,
+        "observed": 181.395,
+        "stop": 214.79,
+        "strictly_better": true
+      },
+      "n": 457,
+      "physical": 1147,
+      "scene": "flip",
+      "seed": 42400013,
+      "vote": 1029
+    },
+    {
+      "S_steps": -22,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 84.54733333333333,
+        "keep": 219.0,
+        "observed": 176.97133333333332,
+        "stop": 219.49,
+        "strictly_better": true
+      },
+      "n": 467,
+      "physical": 1044,
+      "scene": "hold",
+      "seed": 42400014,
+      "vote": 1037
+    },
+    {
+      "S_steps": -6,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 127.42433333333334,
+        "keep": 265.0,
+        "observed": 181.82283333333334,
+        "stop": 226.07,
+        "strictly_better": true
+      },
+      "n": 481,
+      "physical": 1044,
+      "scene": "flip",
+      "seed": 42400014,
+      "vote": 1037
+    },
+    {
+      "S_steps": -16,
+      "command": 1045,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 116.52333333333333,
+        "keep": 254.0,
+        "observed": 185.53333333333333,
+        "stop": 233.59,
+        "strictly_better": true
+      },
+      "n": 497,
+      "physical": 1045,
+      "scene": "hold",
+      "seed": 42400015,
+      "vote": 1045
+    },
+    {
+      "S_steps": 9,
+      "command": 1045,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 113.21333333333334,
+        "keep": 267.0,
+        "observed": 191.80833333333334,
+        "stop": 229.83,
+        "strictly_better": true
+      },
+      "n": 489,
+      "physical": 1045,
+      "scene": "flip",
+      "seed": 42400015,
+      "vote": 1045
+    },
+    {
+      "S_steps": 29,
+      "command": 1430,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 47.9,
+        "keep": 79.0,
+        "observed": 79.0,
+        "stop": 126.9,
+        "strictly_better": false
+      },
+      "n": 270,
+      "physical": 1430,
+      "scene": "hold",
+      "seed": 42400016,
+      "vote": 1198
+    },
+    {
+      "S_steps": -65,
+      "command": 1382,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 34.42,
+        "keep": 100.0,
+        "observed": 100.0,
+        "stop": 134.42,
+        "strictly_better": false
+      },
+      "n": 286,
+      "physical": 1382,
+      "scene": "flip",
+      "seed": 42400016,
+      "vote": 1212
+    },
+    {
+      "S_steps": -2,
+      "command": 1038,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 109.63666666666667,
+        "keep": 247.0,
+        "observed": 180.54166666666666,
+        "stop": 223.72,
+        "strictly_better": true
+      },
+      "n": 476,
+      "physical": 1038,
+      "scene": "hold",
+      "seed": 42400017,
+      "vote": 1025
+    },
+    {
+      "S_steps": 12,
+      "command": 1038,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 108.72,
+        "keep": 254.0,
+        "observed": 183.09,
+        "stop": 220.9,
+        "strictly_better": true
+      },
+      "n": 470,
+      "physical": 1038,
+      "scene": "flip",
+      "seed": 42400017,
+      "vote": 1025
+    },
+    {
+      "S_steps": 2,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 105.57666666666667,
+        "keep": 246.0,
+        "observed": 179.01666666666668,
+        "stop": 217.61,
+        "strictly_better": true
+      },
+      "n": 463,
+      "physical": 1029,
+      "scene": "hold",
+      "seed": 42400018,
+      "vote": 1029
+    },
+    {
+      "S_steps": 8,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 96.28333333333333,
+        "keep": 253.0,
+        "observed": 191.39333333333335,
+        "stop": 226.07,
+        "strictly_better": true
+      },
+      "n": 481,
+      "physical": 1029,
+      "scene": "flip",
+      "seed": 42400018,
+      "vote": 1029
+    },
+    {
+      "S_steps": -43,
+      "command": 1123,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 88.49,
+        "keep": 231.0,
+        "observed": 181.705,
+        "stop": 220.9,
+        "strictly_better": true
+      },
+      "n": 470,
+      "physical": 1123,
+      "scene": "hold",
+      "seed": 42400019,
+      "vote": 1037
+    },
+    {
+      "S_steps": -36,
+      "command": 1108,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 108.15,
+        "keep": 269.0,
+        "observed": 192.52,
+        "stop": 224.19,
+        "strictly_better": true
+      },
+      "n": 477,
+      "physical": 1108,
+      "scene": "flip",
+      "seed": 42400019,
+      "vote": 1037
+    },
+    {
+      "S_steps": 2,
+      "command": 1157,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 104.35333333333334,
+        "keep": 246.0,
+        "observed": 182.91833333333332,
+        "stop": 224.19,
+        "strictly_better": true
+      },
+      "n": 477,
+      "physical": 1157,
+      "scene": "hold",
+      "seed": 42400020,
+      "vote": 1124
+    },
+    {
+      "S_steps": 16,
+      "command": 1111,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.36666666666666,
+        "keep": 247.0,
+        "observed": 187.32166666666666,
+        "stop": 227.01,
+        "strictly_better": true
+      },
+      "n": 483,
+      "physical": 1111,
+      "scene": "flip",
+      "seed": 42400020,
+      "vote": 1101
+    },
+    {
+      "S_steps": 6,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 70.053,
+        "keep": 237.0,
+        "observed": 193.2185,
+        "stop": 219.49,
+        "strictly_better": true
+      },
+      "n": 467,
+      "physical": 1026,
+      "scene": "hold",
+      "seed": 42400021,
+      "vote": 1025
+    },
+    {
+      "S_steps": 7,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 87.026,
+        "keep": 265.0,
+        "observed": 203.432,
+        "stop": 228.89,
+        "strictly_better": true
+      },
+      "n": 487,
+      "physical": 1026,
+      "scene": "flip",
+      "seed": 42400021,
+      "vote": 1025
+    },
+    {
+      "S_steps": -40,
+      "command": 1032,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.45,
+        "keep": 237.0,
+        "observed": 174.765,
+        "stop": 203.98,
+        "strictly_better": true
+      },
+      "n": 434,
+      "physical": 1032,
+      "scene": "hold",
+      "seed": 42400022,
+      "vote": 1025
+    },
+    {
+      "S_steps": 50,
+      "command": 1032,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 102.60666666666667,
+        "keep": 240.0,
+        "observed": 170.21666666666667,
+        "stop": 203.04,
+        "strictly_better": true
+      },
+      "n": 432,
+      "physical": 1032,
+      "scene": "flip",
+      "seed": 42400022,
+      "vote": 1025
+    },
+    {
+      "S_steps": -63,
+      "command": 1042,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.87,
+        "keep": 248.0,
+        "observed": 180.05,
+        "stop": 211.97,
+        "strictly_better": true
+      },
+      "n": 451,
+      "physical": 1042,
+      "scene": "hold",
+      "seed": 42400023,
+      "vote": 1037
+    },
+    {
+      "S_steps": 39,
+      "command": 1042,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 83.78,
+        "keep": 227.0,
+        "observed": 167.49,
+        "stop": 191.76,
+        "strictly_better": true
+      },
+      "n": 408,
+      "physical": 1042,
+      "scene": "flip",
+      "seed": 42400023,
+      "vote": 1037
+    },
+    {
+      "S_steps": 2,
+      "command": 1890,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 30.16,
+        "keep": 77.0,
+        "observed": 77.0,
+        "stop": 107.16,
+        "strictly_better": false
+      },
+      "n": 228,
+      "physical": 1890,
+      "scene": "hold",
+      "seed": 42400024,
+      "vote": 1312
+    },
+    {
+      "S_steps": 6,
+      "command": 1363,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 18.76,
+        "keep": 79.0,
+        "observed": 79.0,
+        "stop": 97.76,
+        "strictly_better": false
+      },
+      "n": 208,
+      "physical": 1363,
+      "scene": "flip",
+      "seed": 42400024,
+      "vote": 1222
+    },
+    {
+      "S_steps": 55,
+      "command": 1245,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 82.35166666666667,
+        "keep": 231.0,
+        "observed": 175.37416666666667,
+        "stop": 202.1,
+        "strictly_better": true
+      },
+      "n": 430,
+      "physical": 1245,
+      "scene": "hold",
+      "seed": 42400025,
+      "vote": 1214
+    },
+    {
+      "S_steps": 47,
+      "command": 1266,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.22333333333333,
+        "keep": 233.0,
+        "observed": 169.11833333333334,
+        "stop": 196.46,
+        "strictly_better": true
+      },
+      "n": 418,
+      "physical": 1266,
+      "scene": "flip",
+      "seed": 42400025,
+      "vote": 1214
+    },
+    {
+      "S_steps": 7,
+      "command": 1239,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 113.14166666666667,
+        "keep": 237.0,
+        "observed": 171.90916666666666,
+        "stop": 219.96,
+        "strictly_better": true
+      },
+      "n": 468,
+      "physical": 1239,
+      "scene": "hold",
+      "seed": 42400026,
+      "vote": 1037
+    },
+    {
+      "S_steps": 55,
+      "command": 1142,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 94.55,
+        "keep": 255.0,
+        "observed": 189.265,
+        "stop": 218.08,
+        "strictly_better": true
+      },
+      "n": 464,
+      "physical": 1142,
+      "scene": "flip",
+      "seed": 42400026,
+      "vote": 1037
+    },
+    {
+      "S_steps": 35,
+      "command": 1096,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 98.4,
+        "keep": 225.0,
+        "observed": 154.715,
+        "stop": 182.83,
+        "strictly_better": true
+      },
+      "n": 389,
+      "physical": 1096,
+      "scene": "hold",
+      "seed": 42400027,
+      "vote": 1025
+    },
+    {
+      "S_steps": 57,
+      "command": 1094,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 108.92,
+        "keep": 224.0,
+        "observed": 142.14,
+        "stop": 169.2,
+        "strictly_better": true
+      },
+      "n": 360,
+      "physical": 1094,
+      "scene": "flip",
+      "seed": 42400027,
+      "vote": 1025
+    },
+    {
+      "S_steps": -44,
+      "command": 1147,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 79.22647619047619,
+        "keep": 225.0,
+        "observed": 180.7517619047619,
+        "stop": 215.73,
+        "strictly_better": true
+      },
+      "n": 459,
+      "physical": 1147,
+      "scene": "hold",
+      "seed": 42400028,
+      "vote": 1064
+    },
+    {
+      "S_steps": 5,
+      "command": 1074,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.438,
+        "keep": 258.0,
+        "observed": 194.876,
+        "stop": 224.19,
+        "strictly_better": true
+      },
+      "n": 477,
+      "physical": 1074,
+      "scene": "flip",
+      "seed": 42400028,
+      "vote": 1074
+    },
+    {
+      "S_steps": 13,
+      "command": 1069,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 75.25733333333334,
+        "keep": 209.0,
+        "observed": 158.05133333333333,
+        "stop": 182.36,
+        "strictly_better": true
+      },
+      "n": 388,
+      "physical": 1069,
+      "scene": "hold",
+      "seed": 42400029,
+      "vote": 1025
+    },
+    {
+      "S_steps": 23,
+      "command": 1199,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.02033333333334,
+        "keep": 209.0,
+        "observed": 145.43983333333333,
+        "stop": 173.9,
+        "strictly_better": true
+      },
+      "n": 370,
+      "physical": 1199,
+      "scene": "flip",
+      "seed": 42400029,
+      "vote": 1025
+    },
+    {
+      "S_steps": -29,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 29.33,
+        "keep": 36.0,
+        "observed": 36.0,
+        "stop": 65.33,
+        "strictly_better": false
+      },
+      "n": 139,
+      "physical": 1044,
+      "scene": "hold",
+      "seed": 42400030,
+      "vote": 1044
+    },
+    {
+      "S_steps": 3,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 26.69,
+        "keep": 33.0,
+        "observed": 33.0,
+        "stop": 59.69,
+        "strictly_better": false
+      },
+      "n": 127,
+      "physical": 1044,
+      "scene": "flip",
+      "seed": 42400030,
+      "vote": 1044
+    },
+    {
+      "S_steps": 10,
+      "command": 1134,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 75.41766666666666,
+        "keep": 245.0,
+        "observed": 195.24116666666666,
+        "stop": 220.9,
+        "strictly_better": true
+      },
+      "n": 470,
+      "physical": 1134,
+      "scene": "hold",
+      "seed": 42400031,
+      "vote": 1026
+    },
+    {
+      "S_steps": -16,
+      "command": 1083,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.407,
+        "keep": 268.0,
+        "observed": 203.0915,
+        "stop": 233.59,
+        "strictly_better": true
+      },
+      "n": 497,
+      "physical": 1083,
+      "scene": "flip",
+      "seed": 42400031,
+      "vote": 1026
+    },
+    {
+      "S_steps": 60,
+      "command": 1195,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 90.733,
+        "keep": 242.0,
+        "observed": 185.1435,
+        "stop": 219.02,
+        "strictly_better": true
+      },
+      "n": 466,
+      "physical": 1195,
+      "scene": "hold",
+      "seed": 42400032,
+      "vote": 1025
+    },
+    {
+      "S_steps": 18,
+      "command": 1144,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.81833333333333,
+        "keep": 241.0,
+        "observed": 183.60083333333333,
+        "stop": 219.02,
+        "strictly_better": true
+      },
+      "n": 466,
+      "physical": 1144,
+      "scene": "flip",
+      "seed": 42400032,
+      "vote": 1025
+    },
+    {
+      "S_steps": 2,
+      "command": 1028,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 74.0,
+        "keep": 242.0,
+        "observed": 196.33,
+        "stop": 224.66,
+        "strictly_better": true
+      },
+      "n": 478,
+      "physical": 1028,
+      "scene": "hold",
+      "seed": 42400033,
+      "vote": 1025
+    },
+    {
+      "S_steps": -69,
+      "command": 1028,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 97.72,
+        "keep": 265.0,
+        "observed": 197.85,
+        "stop": 228.42,
+        "strictly_better": true
+      },
+      "n": 486,
+      "physical": 1028,
+      "scene": "flip",
+      "seed": 42400033,
+      "vote": 1025
+    },
+    {
+      "S_steps": 3,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 101.16666666666667,
+        "keep": 235.0,
+        "observed": 176.42666666666668,
+        "stop": 219.02,
+        "strictly_better": true
+      },
+      "n": 466,
+      "physical": 1044,
+      "scene": "hold",
+      "seed": 42400034,
+      "vote": 1029
+    },
+    {
+      "S_steps": -9,
+      "command": 1044,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 87.41333333333333,
+        "keep": 250.0,
+        "observed": 191.97833333333332,
+        "stop": 221.37,
+        "strictly_better": true
+      },
+      "n": 471,
+      "physical": 1044,
+      "scene": "flip",
+      "seed": 42400034,
+      "vote": 1029
+    },
+    {
+      "S_steps": -20,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 85.74,
+        "keep": 163.0,
+        "observed": 112.89,
+        "stop": 148.52,
+        "strictly_better": true
+      },
+      "n": 316,
+      "physical": 1026,
+      "scene": "hold",
+      "seed": 42400035,
+      "vote": 1025
+    },
+    {
+      "S_steps": -25,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.14,
+        "keep": 175.0,
+        "observed": 117.245,
+        "stop": 154.63,
+        "strictly_better": true
+      },
+      "n": 329,
+      "physical": 1026,
+      "scene": "flip",
+      "seed": 42400035,
+      "vote": 1025
+    },
+    {
+      "S_steps": -41,
+      "command": 1220,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.62871428571428,
+        "keep": 234.0,
+        "observed": 184.45564285714286,
+        "stop": 226.54,
+        "strictly_better": true
+      },
+      "n": 482,
+      "physical": 1220,
+      "scene": "hold",
+      "seed": 42400036,
+      "vote": 1065
+    },
+    {
+      "S_steps": -69,
+      "command": 1099,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 89.82904761904761,
+        "keep": 261.0,
+        "observed": 201.4404761904762,
+        "stop": 231.71,
+        "strictly_better": true
+      },
+      "n": 493,
+      "physical": 1099,
+      "scene": "flip",
+      "seed": 42400036,
+      "vote": 1065
+    },
+    {
+      "S_steps": -36,
+      "command": 1148,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 87.01966666666667,
+        "keep": 245.0,
+        "observed": 194.37516666666667,
+        "stop": 230.77,
+        "strictly_better": true
+      },
+      "n": 491,
+      "physical": 1148,
+      "scene": "hold",
+      "seed": 42400037,
+      "vote": 1034
+    },
+    {
+      "S_steps": -11,
+      "command": 1172,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.94666666666667,
+        "keep": 264.0,
+        "observed": 195.29666666666665,
+        "stop": 226.54,
+        "strictly_better": true
+      },
+      "n": 482,
+      "physical": 1172,
+      "scene": "flip",
+      "seed": 42400037,
+      "vote": 1034
+    },
+    {
+      "S_steps": 4,
+      "command": 1133,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 73.714,
+        "keep": 201.0,
+        "observed": 152.238,
+        "stop": 177.19,
+        "strictly_better": true
+      },
+      "n": 377,
+      "physical": 1133,
+      "scene": "hold",
+      "seed": 42400038,
+      "vote": 1045
+    },
+    {
+      "S_steps": -4,
+      "command": 1303,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 80.88166666666666,
+        "keep": 241.0,
+        "observed": 170.53416666666666,
+        "stop": 180.95,
+        "strictly_better": true
+      },
+      "n": 385,
+      "physical": 1303,
+      "scene": "flip",
+      "seed": 42400038,
+      "vote": 1045
+    },
+    {
+      "S_steps": -37,
+      "command": 1072,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 77.86666666666666,
+        "keep": 251.0,
+        "observed": 199.36666666666667,
+        "stop": 225.6,
+        "strictly_better": true
+      },
+      "n": 480,
+      "physical": 1072,
+      "scene": "hold",
+      "seed": 42400039,
+      "vote": 1025
+    },
+    {
+      "S_steps": 36,
+      "command": 1074,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 81.96333333333334,
+        "keep": 260.0,
+        "observed": 203.22833333333332,
+        "stop": 228.42,
+        "strictly_better": true
+      },
+      "n": 486,
+      "physical": 1074,
+      "scene": "flip",
+      "seed": 42400039,
+      "vote": 1025
+    },
+    {
+      "S_steps": 76,
+      "command": 1049,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 93.12233333333333,
+        "keep": 251.0,
+        "observed": 190.32883333333334,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1049,
+      "scene": "hold",
+      "seed": 42400040,
+      "vote": 1041
+    },
+    {
+      "S_steps": 56,
+      "command": 1049,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 102.99480952380952,
+        "keep": 254.0,
+        "observed": 184.30759523809525,
+        "stop": 217.61,
+        "strictly_better": true
+      },
+      "n": 463,
+      "physical": 1049,
+      "scene": "flip",
+      "seed": 42400040,
+      "vote": 1041
+    },
+    {
+      "S_steps": 38,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 101.241,
+        "keep": 241.0,
+        "observed": 181.5045,
+        "stop": 223.25,
+        "strictly_better": true
+      },
+      "n": 475,
+      "physical": 1027,
+      "scene": "hold",
+      "seed": 42400041,
+      "vote": 1025
+    },
+    {
+      "S_steps": 48,
+      "command": 1027,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 109.16466666666666,
+        "keep": 254.0,
+        "observed": 183.33766666666668,
+        "stop": 221.84,
+        "strictly_better": true
+      },
+      "n": 472,
+      "physical": 1027,
+      "scene": "flip",
+      "seed": 42400041,
+      "vote": 1025
+    },
+    {
+      "S_steps": 3,
+      "command": 1174,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 85.32,
+        "keep": 251.0,
+        "observed": 194.23,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1174,
+      "scene": "hold",
+      "seed": 42400042,
+      "vote": 1037
+    },
+    {
+      "S_steps": -5,
+      "command": 1092,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 71.28,
+        "keep": 250.0,
+        "observed": 198.4,
+        "stop": 218.08,
+        "strictly_better": true
+      },
+      "n": 464,
+      "physical": 1092,
+      "scene": "flip",
+      "seed": 42400042,
+      "vote": 1037
+    },
+    {
+      "S_steps": -8,
+      "command": 1098,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 98.46,
+        "keep": 237.0,
+        "observed": 180.19,
+        "stop": 221.84,
+        "strictly_better": true
+      },
+      "n": 472,
+      "physical": 1098,
+      "scene": "hold",
+      "seed": 42400043,
+      "vote": 1091
+    },
+    {
+      "S_steps": -34,
+      "command": 1342,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.12,
+        "keep": 254.0,
+        "observed": 192.33,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1342,
+      "scene": "flip",
+      "seed": 42400043,
+      "vote": 1088
+    },
+    {
+      "S_steps": 7,
+      "command": 1153,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 51.37,
+        "keep": 206.0,
+        "observed": 154.63,
+        "stop": 154.63,
+        "strictly_better": false
+      },
+      "n": 329,
+      "physical": 1153,
+      "scene": "hold",
+      "seed": 42400044,
+      "vote": 1194
+    },
+    {
+      "S_steps": 37,
+      "command": 1078,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 59.9,
+        "keep": 215.0,
+        "observed": 155.1,
+        "stop": 155.1,
+        "strictly_better": false
+      },
+      "n": 330,
+      "physical": 1078,
+      "scene": "flip",
+      "seed": 42400044,
+      "vote": 1071
+    },
+    {
+      "S_steps": 5,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 73.13433333333333,
+        "keep": 235.0,
+        "observed": 192.32283333333334,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1029,
+      "scene": "hold",
+      "seed": 42400045,
+      "vote": 1025
+    },
+    {
+      "S_steps": 4,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 70.08933333333333,
+        "keep": 274.0,
+        "observed": 214.75533333333334,
+        "stop": 225.6,
+        "strictly_better": true
+      },
+      "n": 480,
+      "physical": 1029,
+      "scene": "flip",
+      "seed": 42400045,
+      "vote": 1025
+    },
+    {
+      "S_steps": 37,
+      "command": 1115,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 74.61666666666666,
+        "keep": 240.0,
+        "observed": 191.26166666666666,
+        "stop": 217.14,
+        "strictly_better": true
+      },
+      "n": 462,
+      "physical": 1115,
+      "scene": "hold",
+      "seed": 42400046,
+      "vote": 1078
+    },
+    {
+      "S_steps": 4,
+      "command": 1131,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 75.19,
+        "keep": 254.0,
+        "observed": 200.325,
+        "stop": 221.84,
+        "strictly_better": true
+      },
+      "n": 472,
+      "physical": 1131,
+      "scene": "flip",
+      "seed": 42400046,
+      "vote": 1093
+    },
+    {
+      "S_steps": 8,
+      "command": 1043,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.67,
+        "keep": 255.0,
+        "observed": 191.645,
+        "stop": 219.96,
+        "strictly_better": true
+      },
+      "n": 468,
+      "physical": 1043,
+      "scene": "hold",
+      "seed": 42400047,
+      "vote": 1041
+    },
+    {
+      "S_steps": 25,
+      "command": 1043,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.86,
+        "keep": 267.0,
+        "observed": 197.9,
+        "stop": 224.66,
+        "strictly_better": true
+      },
+      "n": 478,
+      "physical": 1043,
+      "scene": "flip",
+      "seed": 42400047,
+      "vote": 1041
+    },
+    {
+      "S_steps": 2,
+      "command": 1216,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 100.16666666666667,
+        "keep": 236.0,
+        "observed": 180.95166666666665,
+        "stop": 226.07,
+        "strictly_better": true
+      },
+      "n": 481,
+      "physical": 1216,
+      "scene": "hold",
+      "seed": 42400048,
+      "vote": 1072
+    },
+    {
+      "S_steps": -18,
+      "command": 1201,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 110.99,
+        "keep": 241.0,
+        "observed": 177.335,
+        "stop": 224.66,
+        "strictly_better": true
+      },
+      "n": 478,
+      "physical": 1201,
+      "scene": "flip",
+      "seed": 42400048,
+      "vote": 1072
+    },
+    {
+      "S_steps": -27,
+      "command": 1025,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 79.35833333333333,
+        "keep": 233.0,
+        "observed": 188.91583333333332,
+        "stop": 224.19,
+        "strictly_better": true
+      },
+      "n": 477,
+      "physical": 1025,
+      "scene": "hold",
+      "seed": 42400049,
+      "vote": 1025
+    },
+    {
+      "S_steps": -43,
+      "command": 1025,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 94.60166666666667,
+        "keep": 256.0,
+        "observed": 189.03416666666666,
+        "stop": 216.67,
+        "strictly_better": true
+      },
+      "n": 461,
+      "physical": 1025,
+      "scene": "flip",
+      "seed": 42400049,
+      "vote": 1025
+    },
+    {
+      "S_steps": 36,
+      "command": 1255,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 85.41566666666667,
+        "keep": 249.0,
+        "observed": 196.94216666666668,
+        "stop": 230.3,
+        "strictly_better": true
+      },
+      "n": 490,
+      "physical": 1255,
+      "scene": "hold",
+      "seed": 42400050,
+      "vote": 1039
+    },
+    {
+      "S_steps": 3,
+      "command": 1099,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.49966666666667,
+        "keep": 255.0,
+        "observed": 196.19516666666667,
+        "stop": 228.89,
+        "strictly_better": true
+      },
+      "n": 487,
+      "physical": 1099,
+      "scene": "flip",
+      "seed": 42400050,
+      "vote": 1039
+    },
+    {
+      "S_steps": 19,
+      "command": 1146,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 55.97,
+        "keep": 62.0,
+        "observed": 62.0,
+        "stop": 117.97,
+        "strictly_better": false
+      },
+      "n": 251,
+      "physical": 1146,
+      "scene": "hold",
+      "seed": 42400051,
+      "vote": 1041
+    },
+    {
+      "S_steps": -11,
+      "command": 1133,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 38.98,
+        "keep": 71.0,
+        "observed": 71.0,
+        "stop": 109.98,
+        "strictly_better": false
+      },
+      "n": 234,
+      "physical": 1133,
+      "scene": "flip",
+      "seed": 42400051,
+      "vote": 1041
+    },
+    {
+      "S_steps": -14,
+      "command": 1105,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 43.58,
+        "keep": 57.0,
+        "observed": 57.0,
+        "stop": 100.58,
+        "strictly_better": false
+      },
+      "n": 214,
+      "physical": 1105,
+      "scene": "hold",
+      "seed": 42400052,
+      "vote": 1025
+    },
+    {
+      "S_steps": 67,
+      "command": 1069,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 41.29,
+        "keep": 56.0,
+        "observed": 56.0,
+        "stop": 97.29,
+        "strictly_better": false
+      },
+      "n": 207,
+      "physical": 1069,
+      "scene": "flip",
+      "seed": 42400052,
+      "vote": 1025
+    },
+    {
+      "S_steps": 23,
+      "command": 1096,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 69.68,
+        "keep": 244.0,
+        "observed": 198.08,
+        "stop": 221.84,
+        "strictly_better": true
+      },
+      "n": 472,
+      "physical": 1096,
+      "scene": "hold",
+      "seed": 42400053,
+      "vote": 1029
+    },
+    {
+      "S_steps": -19,
+      "command": 1078,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 86.40666666666667,
+        "keep": 262.0,
+        "observed": 199.42166666666665,
+        "stop": 223.25,
+        "strictly_better": true
+      },
+      "n": 475,
+      "physical": 1078,
+      "scene": "flip",
+      "seed": 42400053,
+      "vote": 1029
+    },
+    {
+      "S_steps": 16,
+      "command": 1106,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 86.97633333333333,
+        "keep": 248.0,
+        "observed": 196.36683333333335,
+        "stop": 231.71,
+        "strictly_better": true
+      },
+      "n": 493,
+      "physical": 1106,
+      "scene": "hold",
+      "seed": 42400054,
+      "vote": 1037
+    },
+    {
+      "S_steps": -85,
+      "command": 1142,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 89.16966666666667,
+        "keep": 246.0,
+        "observed": 190.98016666666666,
+        "stop": 225.13,
+        "strictly_better": true
+      },
+      "n": 479,
+      "physical": 1142,
+      "scene": "flip",
+      "seed": 42400054,
+      "vote": 1037
+    },
+    {
+      "S_steps": 33,
+      "command": 1219,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 47.73,
+        "keep": 208.0,
+        "observed": 160.27,
+        "stop": 160.27,
+        "strictly_better": false
+      },
+      "n": 341,
+      "physical": 1219,
+      "scene": "hold",
+      "seed": 42400055,
+      "vote": 1095
+    },
+    {
+      "S_steps": 12,
+      "command": 1176,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 57.85,
+        "keep": 220.0,
+        "observed": 162.15,
+        "stop": 162.15,
+        "strictly_better": false
+      },
+      "n": 345,
+      "physical": 1176,
+      "scene": "flip",
+      "seed": 42400055,
+      "vote": 1097
+    },
+    {
+      "S_steps": -22,
+      "command": 1245,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 105.40533333333333,
+        "keep": 248.0,
+        "observed": 187.15233333333333,
+        "stop": 231.71,
+        "strictly_better": true
+      },
+      "n": 493,
+      "physical": 1245,
+      "scene": "hold",
+      "seed": 42400056,
+      "vote": 1032
+    },
+    {
+      "S_steps": -65,
+      "command": 1147,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 103.168,
+        "keep": 257.0,
+        "observed": 191.361,
+        "stop": 228.89,
+        "strictly_better": true
+      },
+      "n": 487,
+      "physical": 1147,
+      "scene": "flip",
+      "seed": 42400056,
+      "vote": 1032
+    },
+    {
+      "S_steps": -8,
+      "command": 1142,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 121.29333333333334,
+        "keep": 246.0,
+        "observed": 174.21333333333334,
+        "stop": 223.72,
+        "strictly_better": true
+      },
+      "n": 476,
+      "physical": 1142,
+      "scene": "hold",
+      "seed": 42400057,
+      "vote": 1127
+    },
+    {
+      "S_steps": -57,
+      "command": 1185,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 119.68333333333334,
+        "keep": 231.0,
+        "observed": 165.87333333333333,
+        "stop": 220.43,
+        "strictly_better": true
+      },
+      "n": 469,
+      "physical": 1185,
+      "scene": "flip",
+      "seed": 42400057,
+      "vote": 1093
+    },
+    {
+      "S_steps": -11,
+      "command": 1030,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.457,
+        "keep": 248.0,
+        "observed": 189.7765,
+        "stop": 227.01,
+        "strictly_better": true
+      },
+      "n": 483,
+      "physical": 1030,
+      "scene": "hold",
+      "seed": 42400058,
+      "vote": 1025
+    },
+    {
+      "S_steps": -75,
+      "command": 1030,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.537,
+        "keep": 263.0,
+        "observed": 194.7665,
+        "stop": 226.07,
+        "strictly_better": true
+      },
+      "n": 481,
+      "physical": 1030,
+      "scene": "flip",
+      "seed": 42400058,
+      "vote": 1025
+    },
+    {
+      "S_steps": 29,
+      "command": 1240,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 85.95333333333333,
+        "keep": 234.0,
+        "observed": 184.70833333333334,
+        "stop": 221.37,
+        "strictly_better": true
+      },
+      "n": 471,
+      "physical": 1240,
+      "scene": "hold",
+      "seed": 42400059,
+      "vote": 1035
+    },
+    {
+      "S_steps": -10,
+      "command": 1125,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 105.67333333333333,
+        "keep": 268.0,
+        "observed": 197.01833333333335,
+        "stop": 231.71,
+        "strictly_better": true
+      },
+      "n": 493,
+      "physical": 1125,
+      "scene": "flip",
+      "seed": 42400059,
+      "vote": 1035
+    },
+    {
+      "S_steps": 20,
+      "command": 1326,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 62.06,
+        "keep": 204.0,
+        "observed": 141.94,
+        "stop": 141.94,
+        "strictly_better": false
+      },
+      "n": 302,
+      "physical": 1326,
+      "scene": "hold",
+      "seed": 42400060,
+      "vote": 1025
+    },
+    {
+      "S_steps": -23,
+      "command": 1309,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 86.94,
+        "keep": 227.0,
+        "observed": 140.06,
+        "stop": 140.06,
+        "strictly_better": false
+      },
+      "n": 298,
+      "physical": 1309,
+      "scene": "flip",
+      "seed": 42400060,
+      "vote": 1025
+    },
+    {
+      "S_steps": -21,
+      "command": 1467,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 74.45,
+        "keep": 247.0,
+        "observed": 196.96,
+        "stop": 221.37,
+        "strictly_better": true
+      },
+      "n": 471,
+      "physical": 1467,
+      "scene": "hold",
+      "seed": 42400061,
+      "vote": 1443
+    },
+    {
+      "S_steps": 1,
+      "command": 1188,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 93.78,
+        "keep": 254.0,
+        "observed": 191.5,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1188,
+      "scene": "flip",
+      "seed": 42400061,
+      "vote": 1186
+    },
+    {
+      "S_steps": 4,
+      "command": 1466,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.71,
+        "keep": 169.0,
+        "observed": 115.37,
+        "stop": 157.45,
+        "strictly_better": true
+      },
+      "n": 335,
+      "physical": 1466,
+      "scene": "hold",
+      "seed": 42400062,
+      "vote": 1027
+    },
+    {
+      "S_steps": 11,
+      "command": 1067,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 88.2,
+        "keep": 183.0,
+        "observed": 125.42,
+        "stop": 156.04,
+        "strictly_better": true
+      },
+      "n": 332,
+      "physical": 1067,
+      "scene": "flip",
+      "seed": 42400062,
+      "vote": 1027
+    },
+    {
+      "S_steps": 52,
+      "command": 1121,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 53.64,
+        "keep": 46.0,
+        "observed": 46.0,
+        "stop": 99.64,
+        "strictly_better": false
+      },
+      "n": 212,
+      "physical": 1121,
+      "scene": "hold",
+      "seed": 42400063,
+      "vote": 1112
+    },
+    {
+      "S_steps": 96,
+      "command": 1088,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 42.57,
+        "keep": 66.0,
+        "observed": 66.0,
+        "stop": 108.57,
+        "strictly_better": false
+      },
+      "n": 231,
+      "physical": 1088,
+      "scene": "flip",
+      "seed": 42400063,
+      "vote": 1102
+    },
+    {
+      "S_steps": -29,
+      "command": 1129,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 102.82333333333334,
+        "keep": 217.0,
+        "observed": 165.18833333333333,
+        "stop": 216.2,
+        "strictly_better": true
+      },
+      "n": 460,
+      "physical": 1129,
+      "scene": "hold",
+      "seed": 42400064,
+      "vote": 1068
+    },
+    {
+      "S_steps": 30,
+      "command": 1306,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 109.70666666666666,
+        "keep": 222.0,
+        "observed": 159.54666666666665,
+        "stop": 206.8,
+        "strictly_better": true
+      },
+      "n": 440,
+      "physical": 1306,
+      "scene": "flip",
+      "seed": 42400064,
+      "vote": 1068
+    },
+    {
+      "S_steps": -14,
+      "command": 1074,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 66.55333333333333,
+        "keep": 229.0,
+        "observed": 169.34833333333333,
+        "stop": 176.25,
+        "strictly_better": true
+      },
+      "n": 375,
+      "physical": 1074,
+      "scene": "hold",
+      "seed": 42400065,
+      "vote": 1066
+    },
+    {
+      "S_steps": -27,
+      "command": 1077,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 68.46333333333334,
+        "keep": 234.0,
+        "observed": 169.95333333333335,
+        "stop": 174.37,
+        "strictly_better": true
+      },
+      "n": 371,
+      "physical": 1077,
+      "scene": "flip",
+      "seed": 42400065,
+      "vote": 1066
+    },
+    {
+      "S_steps": 5,
+      "command": 1177,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 88.47666666666667,
+        "keep": 230.0,
+        "observed": 180.74166666666667,
+        "stop": 219.96,
+        "strictly_better": true
+      },
+      "n": 468,
+      "physical": 1177,
+      "scene": "hold",
+      "seed": 42400066,
+      "vote": 1037
+    },
+    {
+      "S_steps": 17,
+      "command": 1155,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 97.99666666666667,
+        "keep": 250.0,
+        "observed": 187.62666666666667,
+        "stop": 223.25,
+        "strictly_better": true
+      },
+      "n": 475,
+      "physical": 1155,
+      "scene": "flip",
+      "seed": 42400066,
+      "vote": 1037
+    },
+    {
+      "S_steps": 24,
+      "command": 1213,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 51.75,
+        "keep": 228.0,
+        "observed": 176.25,
+        "stop": 176.25,
+        "strictly_better": false
+      },
+      "n": 375,
+      "physical": 1213,
+      "scene": "hold",
+      "seed": 42400067,
+      "vote": 1033
+    },
+    {
+      "S_steps": -77,
+      "command": 1092,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 59.03,
+        "keep": 224.0,
+        "observed": 164.97,
+        "stop": 164.97,
+        "strictly_better": false
+      },
+      "n": 351,
+      "physical": 1092,
+      "scene": "flip",
+      "seed": 42400067,
+      "vote": 1033
+    },
+    {
+      "S_steps": 52,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 104.40833333333333,
+        "keep": 221.0,
+        "observed": 171.56583333333333,
+        "stop": 226.54,
+        "strictly_better": true
+      },
+      "n": 482,
+      "physical": 1029,
+      "scene": "hold",
+      "seed": 42400068,
+      "vote": 1025
+    },
+    {
+      "S_steps": -9,
+      "command": 1029,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.755,
+        "keep": 243.0,
+        "observed": 186.0425,
+        "stop": 221.84,
+        "strictly_better": true
+      },
+      "n": 472,
+      "physical": 1029,
+      "scene": "flip",
+      "seed": 42400068,
+      "vote": 1025
+    },
+    {
+      "S_steps": -31,
+      "command": 1359,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 91.75333333333333,
+        "keep": 229.0,
+        "observed": 155.80833333333334,
+        "stop": 174.37,
+        "strictly_better": true
+      },
+      "n": 371,
+      "physical": 1359,
+      "scene": "hold",
+      "seed": 42400069,
+      "vote": 1036
+    },
+    {
+      "S_steps": -6,
+      "command": 1077,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 72.37,
+        "keep": 237.0,
+        "observed": 171.38,
+        "stop": 178.13,
+        "strictly_better": true
+      },
+      "n": 379,
+      "physical": 1077,
+      "scene": "flip",
+      "seed": 42400069,
+      "vote": 1036
+    },
+    {
+      "S_steps": 43,
+      "command": 1248,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 97.07833333333333,
+        "keep": 227.0,
+        "observed": 173.76583333333335,
+        "stop": 217.61,
+        "strictly_better": true
+      },
+      "n": 463,
+      "physical": 1248,
+      "scene": "hold",
+      "seed": 42400070,
+      "vote": 1052
+    },
+    {
+      "S_steps": -7,
+      "command": 1140,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 100.75,
+        "keep": 260.0,
+        "observed": 191.015,
+        "stop": 222.78,
+        "strictly_better": true
+      },
+      "n": 474,
+      "physical": 1140,
+      "scene": "flip",
+      "seed": 42400070,
+      "vote": 1052
+    },
+    {
+      "S_steps": -2,
+      "command": 1040,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 86.28361904761904,
+        "keep": 241.0,
+        "observed": 192.50819047619046,
+        "stop": 230.3,
+        "strictly_better": true
+      },
+      "n": 490,
+      "physical": 1040,
+      "scene": "hold",
+      "seed": 42400071,
+      "vote": 1039
+    },
+    {
+      "S_steps": -55,
+      "command": 1040,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.28195238095238,
+        "keep": 268.0,
+        "observed": 199.2740238095238,
+        "stop": 229.83,
+        "strictly_better": true
+      },
+      "n": 489,
+      "physical": 1040,
+      "scene": "flip",
+      "seed": 42400071,
+      "vote": 1039
+    },
+    {
+      "S_steps": -25,
+      "command": 1244,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 99.816,
+        "keep": 245.0,
+        "observed": 184.452,
+        "stop": 223.72,
+        "strictly_better": true
+      },
+      "n": 476,
+      "physical": 1244,
+      "scene": "hold",
+      "seed": 42400072,
+      "vote": 1025
+    },
+    {
+      "S_steps": 3,
+      "command": 1182,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 77.98466666666667,
+        "keep": 253.0,
+        "observed": 200.07266666666666,
+        "stop": 225.13,
+        "strictly_better": true
+      },
+      "n": 479,
+      "physical": 1182,
+      "scene": "flip",
+      "seed": 42400072,
+      "vote": 1025
+    },
+    {
+      "S_steps": 13,
+      "command": 1031,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 131.38,
+        "keep": 247.0,
+        "observed": 172.725,
+        "stop": 229.83,
+        "strictly_better": true
+      },
+      "n": 489,
+      "physical": 1031,
+      "scene": "hold",
+      "seed": 42400073,
+      "vote": 1025
+    },
+    {
+      "S_steps": 56,
+      "command": 1031,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 106.95166666666667,
+        "keep": 261.0,
+        "observed": 192.64416666666668,
+        "stop": 231.24,
+        "strictly_better": true
+      },
+      "n": 492,
+      "physical": 1031,
+      "scene": "flip",
+      "seed": 42400073,
+      "vote": 1025
+    },
+    {
+      "S_steps": -38,
+      "command": 1062,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 30.49,
+        "keep": 93.0,
+        "observed": 62.51,
+        "stop": 62.51,
+        "strictly_better": false
+      },
+      "n": 133,
+      "physical": 1062,
+      "scene": "hold",
+      "seed": 42400074,
+      "vote": 1062
+    },
+    {
+      "S_steps": 0,
+      "command": null,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 32.32,
+        "keep": 100.0,
+        "observed": 67.68,
+        "stop": 67.68,
+        "strictly_better": false
+      },
+      "n": 144,
+      "physical": null,
+      "scene": "flip",
+      "seed": 42400074,
+      "vote": null
+    },
+    {
+      "S_steps": -10,
+      "command": 1208,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 96.48533333333333,
+        "keep": 249.0,
+        "observed": 189.52733333333333,
+        "stop": 226.54,
+        "strictly_better": true
+      },
+      "n": 482,
+      "physical": 1208,
+      "scene": "hold",
+      "seed": 42400075,
+      "vote": 1075
+    },
+    {
+      "S_steps": 2,
+      "command": 1086,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 103.116,
+        "keep": 267.0,
+        "observed": 193.802,
+        "stop": 223.72,
+        "strictly_better": true
+      },
+      "n": 476,
+      "physical": 1086,
+      "scene": "flip",
+      "seed": 42400075,
+      "vote": 1064
+    },
+    {
+      "S_steps": -10,
+      "command": 1131,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.32,
+        "keep": 188.0,
+        "observed": 128.59,
+        "stop": 164.5,
+        "strictly_better": true
+      },
+      "n": 350,
+      "physical": 1131,
+      "scene": "hold",
+      "seed": 42400076,
+      "vote": 1025
+    },
+    {
+      "S_steps": 7,
+      "command": 1074,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 112.29,
+        "keep": 220.0,
+        "observed": 141.51,
+        "stop": 175.31,
+        "strictly_better": true
+      },
+      "n": 373,
+      "physical": 1074,
+      "scene": "flip",
+      "seed": 42400076,
+      "vote": 1025
+    },
+    {
+      "S_steps": -42,
+      "command": 1152,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 95.575,
+        "keep": 224.0,
+        "observed": 170.4325,
+        "stop": 212.44,
+        "strictly_better": true
+      },
+      "n": 452,
+      "physical": 1152,
+      "scene": "hold",
+      "seed": 42400077,
+      "vote": 1070
+    },
+    {
+      "S_steps": 114,
+      "command": 1102,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 97.46333333333334,
+        "keep": 246.0,
+        "observed": 182.13333333333333,
+        "stop": 215.73,
+        "strictly_better": true
+      },
+      "n": 459,
+      "physical": 1102,
+      "scene": "flip",
+      "seed": 42400077,
+      "vote": 1086
+    },
+    {
+      "S_steps": 0,
+      "command": null,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 0.0,
+        "keep": 0.0,
+        "observed": 0.0,
+        "stop": 0.0,
+        "strictly_better": false
+      },
+      "n": 0,
+      "physical": null,
+      "scene": "hold",
+      "seed": 42400078,
+      "vote": null
+    },
+    {
+      "S_steps": 0,
+      "command": null,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 0.0,
+        "keep": 0.0,
+        "observed": 0.0,
+        "stop": 0.0,
+        "strictly_better": false
+      },
+      "n": 0,
+      "physical": null,
+      "scene": "flip",
+      "seed": 42400078,
+      "vote": null
+    },
+    {
+      "S_steps": -7,
+      "command": 1319,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 84.07,
+        "keep": 227.0,
+        "observed": 177.685,
+        "stop": 212.44,
+        "strictly_better": true
+      },
+      "n": 452,
+      "physical": 1319,
+      "scene": "hold",
+      "seed": 42400079,
+      "vote": 1051
+    },
+    {
+      "S_steps": 44,
+      "command": 1178,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 98.47,
+        "keep": 254.0,
+        "observed": 188.215,
+        "stop": 220.9,
+        "strictly_better": true
+      },
+      "n": 470,
+      "physical": 1178,
+      "scene": "flip",
+      "seed": 42400079,
+      "vote": 1051
+    },
+    {
+      "S_steps": -23,
+      "command": 1182,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 28.69,
+        "keep": 125.0,
+        "observed": 125.0,
+        "stop": 153.69,
+        "strictly_better": false
+      },
+      "n": 327,
+      "physical": 1182,
+      "scene": "hold",
+      "seed": 42400080,
+      "vote": 1062
+    },
+    {
+      "S_steps": -33,
+      "command": 1149,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 15.45,
+        "keep": 142.0,
+        "observed": 142.0,
+        "stop": 157.45,
+        "strictly_better": false
+      },
+      "n": 335,
+      "physical": 1149,
+      "scene": "flip",
+      "seed": 42400080,
+      "vote": 1062
+    },
+    {
+      "S_steps": -25,
+      "command": 1119,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 32.02,
+        "keep": 46.0,
+        "observed": 46.0,
+        "stop": 78.02,
+        "strictly_better": false
+      },
+      "n": 166,
+      "physical": 1119,
+      "scene": "hold",
+      "seed": 42400081,
+      "vote": 1095
+    },
+    {
+      "S_steps": 29,
+      "command": 1102,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 37.03,
+        "keep": 33.0,
+        "observed": 33.0,
+        "stop": 70.03,
+        "strictly_better": false
+      },
+      "n": 149,
+      "physical": 1102,
+      "scene": "flip",
+      "seed": 42400081,
+      "vote": 1094
+    },
+    {
+      "S_steps": -17,
+      "command": 1256,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 111.27,
+        "keep": 236.0,
+        "observed": 154.015,
+        "stop": 183.3,
+        "strictly_better": true
+      },
+      "n": 390,
+      "physical": 1256,
+      "scene": "hold",
+      "seed": 42400082,
+      "vote": 1200
+    },
+    {
+      "S_steps": 10,
+      "command": 1139,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 100.45,
+        "keep": 247.0,
+        "observed": 167.98,
+        "stop": 189.41,
+        "strictly_better": true
+      },
+      "n": 403,
+      "physical": 1139,
+      "scene": "flip",
+      "seed": 42400082,
+      "vote": 1086
+    },
+    {
+      "S_steps": -9,
+      "command": 1136,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 132.34,
+        "keep": 257.0,
+        "observed": 177.715,
+        "stop": 230.77,
+        "strictly_better": true
+      },
+      "n": 491,
+      "physical": 1136,
+      "scene": "hold",
+      "seed": 42400083,
+      "vote": 1136
+    },
+    {
+      "S_steps": -21,
+      "command": 1136,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 120.9,
+        "keep": 255.0,
+        "observed": 181.26,
+        "stop": 228.42,
+        "strictly_better": true
+      },
+      "n": 486,
+      "physical": 1136,
+      "scene": "flip",
+      "seed": 42400083,
+      "vote": 1222
+    },
+    {
+      "S_steps": -35,
+      "command": 1094,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 69.29866666666666,
+        "keep": 171.0,
+        "observed": 127.93066666666667,
+        "stop": 154.16,
+        "strictly_better": true
+      },
+      "n": 328,
+      "physical": 1094,
+      "scene": "hold",
+      "seed": 42400084,
+      "vote": 1088
+    },
+    {
+      "S_steps": 25,
+      "command": 1197,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 73.80966666666667,
+        "keep": 168.0,
+        "observed": 116.65516666666667,
+        "stop": 139.12,
+        "strictly_better": true
+      },
+      "n": 296,
+      "physical": 1197,
+      "scene": "flip",
+      "seed": 42400084,
+      "vote": 1099
+    },
+    {
+      "S_steps": 9,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 119.61333333333333,
+        "keep": 245.0,
+        "observed": 179.72333333333333,
+        "stop": 234.06,
+        "strictly_better": true
+      },
+      "n": 498,
+      "physical": 1026,
+      "scene": "hold",
+      "seed": 42400085,
+      "vote": 1025
+    },
+    {
+      "S_steps": 33,
+      "command": 1026,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 112.26,
+        "keep": 252.0,
+        "observed": 181.73,
+        "stop": 223.72,
+        "strictly_better": true
+      },
+      "n": 476,
+      "physical": 1026,
+      "scene": "flip",
+      "seed": 42400085,
+      "vote": 1025
+    },
+    {
+      "S_steps": 35,
+      "command": 1242,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 92.91,
+        "keep": 224.0,
+        "observed": 162.13,
+        "stop": 193.17,
+        "strictly_better": true
+      },
+      "n": 411,
+      "physical": 1242,
+      "scene": "hold",
+      "seed": 42400086,
+      "vote": 1108
+    },
+    {
+      "S_steps": 23,
+      "command": 1226,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 94.61,
+        "keep": 225.0,
+        "observed": 158.49,
+        "stop": 186.59,
+        "strictly_better": true
+      },
+      "n": 397,
+      "physical": 1226,
+      "scene": "flip",
+      "seed": 42400086,
+      "vote": 1100
+    },
+    {
+      "S_steps": 70,
+      "command": 1063,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 43.14,
+        "keep": 202.0,
+        "observed": 158.86,
+        "stop": 158.86,
+        "strictly_better": false
+      },
+      "n": 338,
+      "physical": 1063,
+      "scene": "hold",
+      "seed": 42400087,
+      "vote": 1060
+    },
+    {
+      "S_steps": -58,
+      "command": 1063,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 58.33,
+        "keep": 228.0,
+        "observed": 169.67,
+        "stop": 169.67,
+        "strictly_better": false
+      },
+      "n": 361,
+      "physical": 1063,
+      "scene": "flip",
+      "seed": 42400087,
+      "vote": 1060
+    },
+    {
+      "S_steps": -2,
+      "command": 1099,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 31.35,
+        "keep": 109.0,
+        "observed": 110.735,
+        "stop": 143.82,
+        "strictly_better": false
+      },
+      "n": 306,
+      "physical": 1099,
+      "scene": "hold",
+      "seed": 42400088,
+      "vote": 1029
+    },
+    {
+      "S_steps": 5,
+      "command": 1074,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 21.98,
+        "keep": 113.0,
+        "observed": 114.6,
+        "stop": 138.18,
+        "strictly_better": false
+      },
+      "n": 294,
+      "physical": 1074,
+      "scene": "flip",
+      "seed": 42400088,
+      "vote": 1029
+    },
+    {
+      "S_steps": -3,
+      "command": 1327,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 81.08,
+        "keep": 228.0,
+        "observed": 158.765,
+        "stop": 170.61,
+        "strictly_better": true
+      },
+      "n": 363,
+      "physical": 1327,
+      "scene": "hold",
+      "seed": 42400089,
+      "vote": 1083
+    },
+    {
+      "S_steps": 38,
+      "command": 1190,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 63.07,
+        "keep": 218.0,
+        "observed": 159.245,
+        "stop": 163.56,
+        "strictly_better": true
+      },
+      "n": 348,
+      "physical": 1190,
+      "scene": "flip",
+      "seed": 42400089,
+      "vote": 1256
+    },
+    {
+      "S_steps": 16,
+      "command": 1231,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 104.65766666666667,
+        "keep": 250.0,
+        "observed": 188.05616666666666,
+        "stop": 230.77,
+        "strictly_better": true
+      },
+      "n": 491,
+      "physical": 1231,
+      "scene": "hold",
+      "seed": 42400090,
+      "vote": 1056
+    },
+    {
+      "S_steps": 15,
+      "command": 1195,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 115.01666666666667,
+        "keep": 250.0,
+        "observed": 173.47666666666666,
+        "stop": 211.97,
+        "strictly_better": true
+      },
+      "n": 451,
+      "physical": 1195,
+      "scene": "flip",
+      "seed": 42400090,
+      "vote": 1056
+    },
+    {
+      "S_steps": 81,
+      "command": 1107,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 139.0,
+        "keep": 221.0,
+        "observed": 150.98,
+        "stop": 219.96,
+        "strictly_better": true
+      },
+      "n": 468,
+      "physical": 1107,
+      "scene": "hold",
+      "seed": 42400091,
+      "vote": 1025
+    },
+    {
+      "S_steps": -6,
+      "command": 1120,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 129.1,
+        "keep": 242.0,
+        "observed": 162.67,
+        "stop": 212.44,
+        "strictly_better": true
+      },
+      "n": 452,
+      "physical": 1120,
+      "scene": "flip",
+      "seed": 42400091,
+      "vote": 1025
+    },
+    {
+      "S_steps": -27,
+      "command": 1108,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 84.54666666666667,
+        "keep": 234.0,
+        "observed": 180.47666666666666,
+        "stop": 211.5,
+        "strictly_better": true
+      },
+      "n": 450,
+      "physical": 1108,
+      "scene": "hold",
+      "seed": 42400092,
+      "vote": 1134
+    },
+    {
+      "S_steps": -30,
+      "command": 1303,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 100.13,
+        "keep": 257.0,
+        "observed": 184.185,
+        "stop": 211.5,
+        "strictly_better": true
+      },
+      "n": 450,
+      "physical": 1303,
+      "scene": "flip",
+      "seed": 42400092,
+      "vote": 1227
+    },
+    {
+      "S_steps": -7,
+      "command": 1122,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 64.99509523809523,
+        "keep": 245.0,
+        "observed": 203.50745238095237,
+        "stop": 227.01,
+        "strictly_better": true
+      },
+      "n": 483,
+      "physical": 1122,
+      "scene": "hold",
+      "seed": 42400093,
+      "vote": 1070
+    },
+    {
+      "S_steps": 6,
+      "command": 1080,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 86.95952380952382,
+        "keep": 241.0,
+        "observed": 189.3502380952381,
+        "stop": 224.66,
+        "strictly_better": true
+      },
+      "n": 478,
+      "physical": 1080,
+      "scene": "flip",
+      "seed": 42400093,
+      "vote": 1070
+    },
+    {
+      "S_steps": -7,
+      "command": 1138,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 80.28,
+        "keep": 207.0,
+        "observed": 158.77,
+        "stop": 190.82,
+        "strictly_better": true
+      },
+      "n": 406,
+      "physical": 1138,
+      "scene": "hold",
+      "seed": 42400094,
+      "vote": 1106
+    },
+    {
+      "S_steps": -26,
+      "command": 1538,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 108.17,
+        "keep": 219.0,
+        "observed": 148.71,
+        "stop": 186.59,
+        "strictly_better": true
+      },
+      "n": 397,
+      "physical": 1538,
+      "scene": "flip",
+      "seed": 42400094,
+      "vote": 1076
+    },
+    {
+      "S_steps": -58,
+      "command": 1104,
+      "command_before_vote": true,
+      "loss": {
+        "gain": 50.46,
+        "keep": 52.0,
+        "observed": 52.0,
+        "stop": 102.46,
+        "strictly_better": false
+      },
+      "n": 218,
+      "physical": 1104,
+      "scene": "hold",
+      "seed": 42400095,
+      "vote": 1154
+    },
+    {
+      "S_steps": -69,
+      "command": 1135,
+      "command_before_vote": false,
+      "loss": {
+        "gain": 38.04,
+        "keep": 71.0,
+        "observed": 71.0,
+        "stop": 109.04,
+        "strictly_better": false
+      },
+      "n": 232,
+      "physical": 1135,
+      "scene": "flip",
+      "seed": 42400095,
+      "vote": 1069
+    }
+  ],
+  "source": "d78cc5ea096831c8c404b24e668506695822e7479ad4e2292789a067adce35ad",
+  "summary": {
+    "flip": {
+      "beats": 76,
+      "commands": 94,
+      "coverage": 39233,
+      "earlier_or_only_token_change": 0,
+      "early": 3,
+      "equal": 0,
+      "higher": 42,
+      "lower": 34,
+      "n": 96,
+      "pooled_loss": {
+        "keep": 0.5378125557566334,
+        "observed": 0.4005018691747593,
+        "stop": 0.47
+      }
+    },
+    "hold": {
+      "beats": 76,
+      "commands": 95,
+      "coverage": 39294,
+      "earlier_or_only_token_change": 0,
+      "early": 4,
+      "equal": 0,
+      "higher": 37,
+      "lower": 39,
+      "n": 96,
+      "pooled_loss": {
+        "keep": 0.5044281569705299,
+        "observed": 0.38758878491081883,
+        "stop": 0.47000000000000003
+      }
+    }
+  }
+}

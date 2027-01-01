@@ -1,0 +1,157 @@
+{
+  "abs_tol": 2e-12,
+  "archive": "78e80b4d8b31146ce5bea4b4bec240de8207cb744297983f3d9892cf6c2c1352",
+  "checked_predictions": 1655340,
+  "counts": {
+    "archived": 110356,
+    "moved": 78,
+    "multi": 16732,
+    "reordered_times": 37,
+    "replayed": 110356,
+    "times": 92195,
+    "worlds": 192
+  },
+  "examples": [
+    {
+      "chronological": [
+        [
+          6,
+          3095
+        ],
+        [
+          7,
+          3119
+        ]
+      ],
+      "original_verifier": [
+        [
+          7,
+          3119
+        ],
+        [
+          6,
+          3095
+        ]
+      ],
+      "seed": 32630009,
+      "t": 3119
+    },
+    {
+      "chronological": [
+        [
+          6,
+          3095
+        ],
+        [
+          7,
+          3119
+        ]
+      ],
+      "original_verifier": [
+        [
+          7,
+          3119
+        ],
+        [
+          6,
+          3095
+        ]
+      ],
+      "seed": 32630009,
+      "t": 3143
+    },
+    {
+      "chronological": [
+        [
+          0,
+          1088
+        ],
+        [
+          10,
+          1112
+        ],
+        [
+          3,
+          1136
+        ]
+      ],
+      "original_verifier": [
+        [
+          3,
+          1136
+        ],
+        [
+          0,
+          1088
+        ],
+        [
+          10,
+          1112
+        ]
+      ],
+      "seed": 32630010,
+      "t": 1136
+    },
+    {
+      "chronological": [
+        [
+          15,
+          1096
+        ],
+        [
+          3,
+          1136
+        ],
+        [
+          17,
+          1144
+        ]
+      ],
+      "original_verifier": [
+        [
+          3,
+          1136
+        ],
+        [
+          15,
+          1096
+        ],
+        [
+          17,
+          1144
+        ]
+      ],
+      "seed": 32630010,
+      "t": 1144
+    },
+    {
+      "chronological": [
+        [
+          10,
+          1112
+        ],
+        [
+          3,
+          1136
+        ]
+      ],
+      "original_verifier": [
+        [
+          3,
+          1136
+        ],
+        [
+          10,
+          1112
+        ]
+      ],
+      "seed": 32630010,
+      "t": 1160
+    }
+  ],
+  "key_digest": "b1ae452888ecaca1da00906f8e7c5f7fac6067937d46d2066794306cf328cbec",
+  "lock": "df714fed42278a8d76cb18b09dbde99aa9db436a23f327792d80447ef05a7145",
+  "reconstructed_digest": "b1ae452888ecaca1da00906f8e7c5f7fac6067937d46d2066794306cf328cbec",
+  "source": "a259e01d2795a2de678be4187af093ffce73b79c00ebb26948df0c7b9aa92369",
+  "worlds_reordered": 22
+}

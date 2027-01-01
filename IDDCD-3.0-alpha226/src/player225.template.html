@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>一次授权能改变多少 · IDDCD 3.0 Alpha 225</title>
+<style>
+:root{--paper:#f4f5f2;--card:#fff;--ink:#142e31;--gray:#52676a;--rule:#d8e0de;--teal:#006e67;--pale:#e7f4f1;--burn:#b24a1d;--warm:#fff2e7;--blue:#325991;--band:#f9eee570}
+@media(prefers-color-scheme:dark){:root{--paper:#101a1c;--card:#172428;--ink:#e3f1ef;--gray:#adbfc2;--rule:#36494d;--teal:#55d9c8;--pale:#173a39;--burn:#ffac74;--warm:#3d2b24;--blue:#a5c8ff;--band:#b6653314}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(1144px,100%);padding:28px clamp(12px,3.4vw,48px) 40px}
+button,select,input{font:inherit;color:var(--ink);background:var(--card);max-width:100%;min-width:0}
+select,button{cursor:pointer;border:1px solid var(--rule);border-radius:8px;min-height:39px;padding:5px 10px}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--card);font-weight:650}
+button:disabled,select:disabled{opacity:.55;cursor:default}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,3.8vw,38px);font-weight:740;line-height:1.25;letter-spacing:-.05em;margin:8px 0}
+h2{font-size:18px;line-height:1.5}
+p,small,.muted,.caption,footer,label{color:var(--gray)}
+.caption,small,footer,label{font-size:13px}
+header,.row,.labels,.kpi,.actions,.head,.legend,.nav,.period,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{align-items:flex-end;margin-bottom:24px}
+.brand{justify-content:flex-start;color:var(--teal);font:700 12px ui-monospace,monospace;letter-spacing:.065em}
+.brand svg{width:32px}
+.tag{font:600 12px ui-monospace,monospace;letter-spacing:.04em}
+#count{font-size:14px;background:var(--pale);padding:6px 13px;border-radius:22px;color:var(--teal)}
+section{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:clamp(14px,2.5vw,26px);margin:14px 0}
+.grid{display:grid;gap:14px;grid-template-columns:minmax(138px,.7fr) minmax(270px,1.7fr) minmax(96px,.6fr) minmax(114px,.7fr)}
+label{display:block;min-width:0}
+label select,.nav{margin-top:6px;width:100%;color:var(--ink);font-size:14px}
+.nav{flex-wrap:nowrap;gap:6px}
+.nav select{width:100%;margin:0}
+.nav button{flex-shrink:0;width:36px;padding:4px}
+#hint{margin-top:10px}
+.kpi{align-items:stretch;margin:20px 0 0;border-top:1px solid var(--rule);padding-top:18px;gap:15px}
+.kpi>div{flex:1 1 180px}
+.number{font-size:clamp(22px,3.8vw,33px);font-weight:680;letter-spacing:-.03em;line-height:1.5;white-space:nowrap}
+.number span{font-size:13px;font-weight:500;margin-left:5px}
+#forecast{color:var(--blue)}
+#truth{color:var(--teal)}
+#outcome{color:var(--ink)}
+hr{border:0;border-bottom:1px solid var(--rule);margin:18px 0}
+.period{gap:6px}
+.period button{padding:4px 14px;font-size:14px;min-height:34px}
+.legend{justify-content:flex-start;font-size:13px;gap:17px}
+.yes{color:var(--teal)} .no{color:var(--burn)}
+.key{display:inline-block;width:23px;margin:0 6px 3px 0;border-bottom:3px solid currentColor}
+.no .key{border-bottom-style:dashed}
+#chart{height:232px;width:100%;touch-action:pan-y;cursor:crosshair;display:block;margin:8px 0}
+#chart text{fill:var(--gray);font-family:inherit;font-size:11px}
+#chart .zone{fill:var(--band)}
+#chart .gridline{stroke:var(--rule)}
+#chart .threshold{stroke:var(--burn);stroke-dasharray:2 4}
+#chart .cursor{stroke:var(--ink);stroke-width:1}
+#chart polyline{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+#chart .pos{stroke:var(--teal)}
+#chart .neg{stroke:var(--burn);stroke-dasharray:6 4}
+#chart .point{stroke:var(--card);stroke-width:2}
+#pos{width:100%;margin:4px 0 12px;accent-color:var(--teal);cursor:ew-resize}
+#counter{display:inline-block;min-width:80px;text-align:center}
+#note{margin-top:12px}
+.pair{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0}
+.track{padding:14px 18px;border-radius:12px;border-top:3px solid currentColor;min-width:0}
+.track.yes{background:var(--pale)} .track.no{background:var(--warm)}
+.track b{font-weight:750}
+.track strong{font-size:23px;letter-spacing:-.02em}
+.track small,.track p{color:var(--ink)}
+.track .need{display:grid;grid-template-columns:4.3em minmax(0,1fr) 4em;align-items:center;gap:10px;margin:5px 0}
+.need span:last-child{text-align:right}
+.need i{height:6px;border-radius:9px;background:var(--card);position:relative}
+.need i::after{content:"";position:absolute;left:75%;top:-2px;height:10px;width:1px;background:var(--gray)}
+.need i b{display:block;position:absolute;inset:0 auto 0 0;border-radius:10px;background:currentColor}
+.gaps{font-size:13px;margin:13px 0}
+#diff{font-size:15px;font-weight:600}
+footer{margin:20px 0}
+footer p+p{margin-top:6px}
+a{color:var(--teal)}
+#source{overflow-wrap:anywhere}
+details{margin-top:14px;font-size:14px}
+summary{cursor:pointer;color:var(--teal)}
+details p{margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:818px){.grid{grid-template-columns:minmax(112px,.72fr) minmax(185px,1.23fr)}.kpi>div{flex-basis:130px}#chart{height:202px}.track{padding:14px}.head{gap:8px}}
+@media(max-width:580px){main{padding-top:18px}.grid{grid-template-columns:1fr 1fr;gap:9px 10px}.grid label:nth-child(-n+2){grid-column:1/-1}.kpi{gap:12px}.kpi>div{flex:1 1 100%;display:grid;grid-template-columns:1fr auto;column-gap:6px;align-items:baseline}.kpi small{grid-column:1/-1}.period button{padding:2px 10px}.pair{grid-template-columns:1fr}.actions{gap:5px}.row{gap:7px}#chart{height:192px}.legend{gap:10px}.number{font-size:23px}#count{padding:4px 10px}.caption{font-size:13px}select{padding:4px 6px}.grid label{font-size:13px}}
+@media print{header{margin-bottom:8px}body{font-size:12px;background:#fff}main{padding:0}section{break-inside:avoid;padding:12px}button,#pos{display:none}#chart{height:150px}.pair{grid-template-columns:1fr 1fr}}
+</style>
+<main>
+<header>
+<div><div class="brand"><svg viewBox="0 0 34 23" aria-hidden="true"><path d="M2 17H9L16 4L23 17H32M2 6H9L16 19L23 6H32" stroke="currentColor" fill="none" stroke-width="2.4"/></svg> IDDCD 3.0　/　ALPHA 225</div>
+<h1>一次授权能改变多少？</h1>
+<p>从同一段经历出发，对比一条心理结构获准投票与未获准投票的后果。</p></div>
+<div id="count"></div>
+</header>
+<section aria-label="选择实验窗口">
+<div class="grid">
+<label>筛选窗口<select id="filter" aria-label="筛选窗口"></select></label>
+<label>模拟世界与起点<div class="nav"><button type="button" id="back" aria-label="上一窗口">←</button><select id="window" aria-label="模拟世界与起点"></select><button type="button" id="next" aria-label="下一窗口">→</button></div></label>
+<label>目标结构<select id="slot"></select></label>
+<label>另一条结构<select id="peer"></select></label>
+</div>
+<p id="hint" class="caption"></p>
+<div class="kpi">
+<div><b>192 步减负预测</b><div class="number" id="forecast"></div><small>只用当时已收到的反馈</small></div>
+<div><b>192 步边际减负</b><div class="number" id="truth"></div><small>另一条许可按原概率加权</small></div>
+<div><b>当前路径的 192 步减负</b><div class="number" id="outcome"></div><small id="condition"></small></div>
+</div>
+<details><summary>为什么三个数字可能不同？</summary>
+<p>三项都看 192 步内出现严重需要缺口的时间占比 S。减负按“未授权的 S 减获授权的 S”计算，正值代表改善。预测来自抽签前已有的经历。边际减负由离线评估器重跑所有组合，再按另一条结构原本的获准概率加权。图中则固定另一条许可，逐步比较两条真实模拟路径。</p>
+<p id="credit"></p>
+</details>
+</section>
+<section aria-label="回放决策">
+<div class="head"><div><h2>五类需要中的最大缺口</h2><p class="caption">实线与虚线重叠时，两条路径的最大缺口相同。</p></div>
+<div class="period" id="periods" aria-label="查看时间段"><button>12 步</button><button>48 步</button><button>192 步</button></div></div>
+<div class="row" style="margin-top:12px"><div class="legend"><span class="yes"><i class="key"></i>获准投票</span><span class="no"><i class="key"></i>未获准投票</span></div><small>缺口达到 0.75 计为严重</small></div>
+<svg id="chart" role="img" aria-label="两条路径的缺口随时间变化"></svg>
+<input id="pos" type="range" min="1" max="192" value="1" aria-label="查看行动步数">
+<div class="row"><span id="diff"></span><div class="actions"><button id="prev" aria-label="上一步">−</button><b id="counter"></b><button id="forward" aria-label="下一步">＋</button></div></div>
+<div class="pair"><div class="track yes" id="on"></div><div class="track no" id="off"></div></div>
+<p id="note"></p>
+</section>
+<footer>
+<p id="size"></p>
+<p>首轮投票权持续 12 步，执行前仍须通过紧迫性与可靠性筛查。后续行为、反馈和学习由各路径独立产生。单个窗口只用于解释机制，统计检验以世界为独立单位。</p>
+<p>本页使用离线合成实验记录。缺口按四位小数显示，阈值判断直接取原始标记。<span id="source"></span></p>
+</footer>
+</main>
+<script type="application/json" id="data225">__DATA_225__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), payload=JSON.parse($("data225").textContent);
+const worlds=payload.windows,lookup=new Map(),spans=[12,48,192];
+const labels={pair:"配对",relay:"接力",cycle:"循环",split:"分化"}, needs=["生理","安全","认可","尊重","满足他人"];
+const actions=["等待","移动 1","移动 2","移动 3","按键 1","按键 2","核验"];
+const fmt=(x,m=2)=>Math.abs(x)<.5*(10**-m)?(0).toFixed(m):(x>0?"+":"−")+Math.abs(x).toFixed(m);
+const pct=x=>(100*x).toFixed(2)+"%";
+let limit=192,windows=[],current=null,slot=0,yes,no,all=[];
+function unpack(id){
+  if(lookup.has(id))return lookup.get(id);
+  const bytes=Uint8Array.from(atob(payload.paths[id]),q=>q.charCodeAt(0));
+  const v=new DataView(bytes.buffer),ret=[];
+  for(let t=0;t<192;t++){
+    const i=t*17,mark=v.getUint16(i,true),flag=v.getUint8(i+2);
+    const gaps=needs.map((q,k)=>v.getUint16(i+7+2*k,true)/65535);
+    ret.push({cmd:mark&7,units:(mark>>3)&511,high:!!(flag&16),hit:!!(flag&32),gaps,top:Math.max(...gaps),mask:v.getUint32(i+3,true)});
+  }
+  lookup.set(id,ret);return ret;
+}
+function edge(item,i,other){
+  const fixed=x=>item.ids.map((_,j)=>i===j?x:String(other)).join("");
+  return [unpack(item.branches[fixed("1")][0]),unpack(item.branches[fixed("0")][0])];
+}
+function amount(arr,h=limit){return arr.slice(0,h).reduce((n,x)=>n+Number(x.high),0)}
+function firstDiff(a,b,fn=x=>x.cmd,h=192){
+  for(let k=0;k<h;k++){if(fn(a[k])!==fn(b[k]))return k+1}
+  return 0;
+}
+function diff(a,b,h){return amount(b,h)-amount(a,h)}
+const sign=x=>Math.abs(x)<1e-12?0:Math.sign(x);
+function classify(w){
+  let action=false,flip=false,late=false,positive=false,negative=false;
+  const examples=[];
+  w.ids.forEach((id,i)=>{
+    const [short,early,long]=w.target[i];
+    const reversed=sign(early)*sign(long)<0;
+    flip=flip||reversed;
+    late=late||(!sign(early)&&!!sign(long));
+    positive=positive||sign(long)>0;negative=negative||sign(long)<0;
+    for(let p=0;p<w.ids.length;p++){
+      const [a,b]=edge(w,i,p),n=firstDiff(a,b);
+      if(n)action=true;
+      examples.push({i,p,n,reversed,early,long,points:diff(a,b,192)});
+    }
+  });
+  return {action,flip,late,positive,negative,examples};
+}
+all=worlds.map((w,i)=>({i,...classify(w)}));
+const filterList=[["all","全部窗口",x=>true],["flip","短期与长期相反",x=>x.flip],
+ ["delay","延后出现",x=>x.late],["less","授权后减负",x=>x.positive],
+ ["more","授权后加重",x=>x.negative],["act","有行动改变",x=>x.action],
+ ["zero","没有行动改变",x=>!x.action]];
+for(const [key,label,filter] of filterList){
+  const n=all.filter(filter).length;
+  const option=new Option(label+" · "+n,key);option.disabled=!n;$("filter").add(option);
+}
+$("size").textContent="共 "+payload.samples+" 个独立预测世界，"+worlds.length+" 个预先规定的抽签窗口，"+payload.histories+" 条原概率许可分支。每个窗口可按目标结构切换，筛选条件可重叠。";
+$("source").textContent="数据摘要 "+payload.origin.slice(0,16)+(payload.origin.length>16?"…":"");
+$("count").textContent=payload.origin.length<30?"开发预览":payload.samples+" 个模拟世界 · "+worlds.length+" 个窗口";
+function number(id,value){
+  $(id).innerHTML=fmt(100*value,3)+"<span>个百分点</span>";
+}
+function populate(init=false){
+  const type=$("filter").value;
+  windows=all.filter(filterList.find(x=>x[0]===type)[2]);
+  const el=$("window");el.length=0;
+  windows.forEach((r,j)=>{
+    const w=worlds[r.i];
+    el.add(new Option((j+1)+". "+w.seed+" · "+labels[w.scene]+" · 第 "+w.step+" 步",r.i));
+  });
+  if(init){
+    const pick=windows.find(x=>x.flip)||windows.find(x=>x.action)||windows[0];
+    el.value=pick.i;
+  }
+  choose();
+}
+function choose(){
+  const idx=Number($("window").value),w=worlds[idx];
+  current=w;
+  const type=$("filter").value;
+  const list=all[idx].examples;
+  const picks=list.filter(e=>type==="flip"?e.reversed:type==="delay"?!sign(e.early)&&sign(e.long):
+     type==="less"?sign(e.long)>0:type==="more"?sign(e.long)<0:true);
+  const best=picks.find(e=>e.reversed&&e.points)||picks.find(e=>e.points)||picks.find(e=>e.n)||picks[0];
+  $("slot").length=0;
+  w.ids.forEach((id,j)=>$("slot").add(new Option("结构 "+id,j)));
+  $("slot").value=best.i;
+  $("back").disabled=windows.length<2;$("next").disabled=windows.length<2;
+  peer(best.p);
+}
+function peer(bit=null){
+  slot=Number($("slot").value);
+  const el=$("peer");el.length=0;
+  el.disabled=current.ids.length===1;
+  if(el.disabled) el.add(new Option("单候选","0"));
+  else{
+    const id=current.ids[1-slot];
+    el.add(new Option(id+" 未获准","0"));el.add(new Option(id+" 获准","1"));
+    el.value=bit===null?current.factual[1-slot]:String(bit);
+  }
+  select();
+}
+function select(){
+  [yes,no]=edge(current,slot,$("peer").value);
+  const w=current,t=w.target[slot],q=w.ids.length>1;
+  number("forecast",w.pred[slot]);number("truth",t[2]);number("outcome",diff(yes,no,192)/192);
+  $("condition").textContent=q?"另一条结构固定为"+($("peer").value==="1"?"获准":"未获准"):"本次只有一个候选，等于边际减负";
+  const original=w.ids.map((id,i)=>id+(w.factual[i]==="1"?" 获准":" 未获准")).join("，");
+  $("hint").textContent="原始抽签中，结构 "+original+"。目标结构事前获准概率为 "+pct(w.p[slot])+"。";
+  $("credit").textContent="原始路径在第 192 步给该结构的信用为 "+fmt(100*w.credit[slot],3)+" 个百分点。它只依据实际回执计分，可能偏离离线枚举结果。仅撤去本次长期预测的概率调整时，期望 S 为 "+pct(w.base)+"，保留调整时为 "+pct(w.learn)+"。";
+  setLimit(limit);
+}
+function setLimit(end){
+  limit=end;
+  [...$("periods").children].forEach((x,i)=>x.setAttribute("aria-pressed",String(spans[i]===end)));
+  const first=firstDiff(yes,no,x=>x.cmd,limit);
+  $("pos").max=limit;
+  $("pos").value=first||limit;
+  const delta=diff(yes,no,limit),m=firstDiff(yes,no,x=>x.mask,limit);
+  $("diff").textContent=first?"第 "+first+" 步首次改变行动":"这 "+end+" 步的行动相同";
+  const val=current.target[slot][spans.indexOf(limit)];
+  $("note").textContent=(m?"第 "+m+" 步起出现不同的规划屏蔽。":"这段时间内规划屏蔽相同。")+
+     (delta?"获准路径比未获准路径"+(delta>0?"少":"多")+Math.abs(delta)+" 步严重缺口。":"两条路径的严重缺口步数相同。")+
+     "当前结构在该窗口的"+limit+" 步边际减负为 "+fmt(100*val,3)+" 个百分点。";
+  draw();show(Number($("pos").value));
+}
+let cx=()=>0,cy=()=>0,screenWidth=0;
+function draw(){
+  const svg=$("chart"),w=svg.clientWidth,h=svg.clientHeight;
+  if(!w||!yes)return;
+  screenWidth=w;
+  const x0=34,y0=10,r=w-12,b=h-26;
+  cx=k=>x0+(r-x0)*k/(limit-1);cy=y=>b-(b-y0)*y;
+  svg.setAttribute("viewBox","0 0 "+w+" "+h);
+  const shapes=['<rect class="zone" x="'+x0+'" y="'+y0+'" width="'+(r-x0)+'" height="'+(cy(.75)-y0)+'"/>'];
+  for(const y of [0,.25,.5,.75,1]){
+    shapes.push('<line class="'+(y===.75?'threshold':'gridline')+'" x1="'+x0+'" x2="'+r+'" y1="'+cy(y)+'" y2="'+cy(y)+'"/>');
+    shapes.push('<text text-anchor="end" x="28" y="'+(cy(y)+4)+'">'+y.toFixed(2)+'</text>');
+  }
+  const xticks=limit===12?[1,3,6,9,12]:[1,limit/4,limit/2,3*limit/4,limit];
+  xticks.forEach(n=>shapes.push('<text x="'+cx(n-1)+'" y="'+(h-5)+'" text-anchor="middle">'+n+'</text>'));
+  for (const [a,color] of [[yes,"pos"],[no,"neg"]]){
+    const path=a.slice(0,limit).map((e,k)=>cx(k).toFixed(2)+","+cy(e.top).toFixed(2)).join(" ");
+    shapes.push('<polyline class="'+color+'" points="'+path+'"/>');
+  }
+  shapes.push('<line id="cursor" class="cursor" y1="'+y0+'" y2="'+b+'"/>',
+              '<circle id="yp" r="5.4" class="point" fill="var(--teal)"/>',
+              '<circle id="np" r="3.4" class="point" fill="var(--burn)"/>');
+  svg.innerHTML=shapes.join("");
+}
+function bits(n){let c=0;while(n){n&=n-1;c++}return c}
+function fill(key,a,n){
+  const y=a[n-1],s=amount(a);
+  const gaps=y.gaps.map((d,i)=>'<div class="need"><span>'+needs[i]+'</span><i><b style="width:'+100*d+'%"></b></i><span>'+d.toFixed(4)+'</span></div>').join("");
+  $(key).innerHTML='<div class="row"><b>'+(key==="on"?"获准投票":"未获准投票")+'</b><strong>'+pct(s/limit)+'</strong></div>'+
+    '<p>区间内严重 '+s+' / '+limit+' 步</p><div class="gaps">'+gaps+'</div><small>第 '+n+' 步 · '+actions[y.cmd]+(y.hit?"，补给成功":"")+' · '+(y.high?"严重":"未达严重")+'</small><br><small>规划屏蔽 '+bits(y.mask)+' 站 · 计算计量 '+y.units+'</small>';
+}
+function show(n){
+  n=Math.max(1,Math.min(limit,n));$("pos").value=n;
+  $("counter").textContent="第 "+n+" 步";
+  $("prev").disabled=n===1;$("forward").disabled=n===limit;
+  if($("cursor")){
+    ["x1","x2"].forEach(k=>$("cursor").setAttribute(k,cx(n-1)));
+    for(const [id,path] of [["yp",yes],["np",no]]){
+      $(id).setAttribute("cx",cx(n-1));$(id).setAttribute("cy",cy(path[n-1].top));
+    }
+  }
+  fill("on",yes,n);fill("off",no,n);
+}
+function inspect(e){
+  const x=e.clientX-$("chart").getBoundingClientRect().left;
+  show(1+Math.round((x-34)*(limit-1)/(screenWidth-46)));
+}
+function jump(step){
+  const sel=$("window");sel.selectedIndex=(sel.selectedIndex+step+sel.length)%sel.length;choose();
+}
+$("back").onclick=()=>jump(-1);$("next").onclick=()=>jump(1);
+$("window").onchange=choose;$("filter").onchange=()=>populate();
+$("slot").onchange=()=>peer();$("peer").onchange=select;
+$("pos").oninput=e=>show(Number(e.target.value));
+$("prev").onclick=()=>show(Number($("pos").value)-1);
+$("forward").onclick=()=>show(Number($("pos").value)+1);
+$("chart").onpointerdown=inspect;
+$("chart").onpointermove=e=>{if(e.buttons===1)inspect(e)};
+[...$("periods").children].forEach((b,i)=>b.onclick=()=>setLimit(spans[i]));
+new ResizeObserver(()=>{if(yes){draw();show(Number($("pos").value))}}).observe($("chart"));
+populate(true);
+</script>
+</html>

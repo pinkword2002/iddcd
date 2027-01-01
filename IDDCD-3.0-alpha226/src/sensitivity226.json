@@ -1,0 +1,826 @@
+{
+  "code": "0ec65f4dc5468b39fc9174d8c0cc9f5fd58a0e81cda9ac7ce5df925dfc57a88f",
+  "comparisons": {
+    "longterm/adaptive225": {
+      "initial": true,
+      "interval": [
+        -0.011540129399649502,
+        -0.003952314268867925
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "longterm/anchor": {
+      "initial": false,
+      "interval": [
+        0.0016634255335265986,
+        0.009450852496069183
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 499954
+    },
+    "longterm/mute226": {
+      "initial": true,
+      "interval": [
+        -0.012347789580467112,
+        -0.004259409394654088
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "longterm/noopen226": {
+      "initial": false,
+      "interval": [
+        -0.00343639445754717,
+        0.004889984450750131
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 333394
+    },
+    "longterm/prior226": {
+      "initial": false,
+      "interval": [
+        -0.00285444919418239,
+        0.0036406127161949684
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 316381
+    },
+    "longterm/timer": {
+      "initial": false,
+      "interval": [
+        -0.004314686517295598,
+        0.0040536556603773585
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 236827
+    },
+    "mechanism/mute226": {
+      "initial": true,
+      "interval": [
+        -0.01263053291722348,
+        -0.0051681752790484516
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "mechanism/nocue226": {
+      "initial": false,
+      "interval": [
+        -0.0017068427905701754,
+        0.003531472724780702
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 417873
+    },
+    "mechanism/nonempty226": {
+      "initial": false,
+      "interval": [
+        -0.003617674844306812,
+        0.0032509251644736842
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 221805
+    },
+    "mechanism/noopen226": {
+      "initial": false,
+      "interval": [
+        -0.0016431340000085664,
+        0.00362463164747807
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 425720
+    },
+    "mechanism/prior226": {
+      "initial": false,
+      "interval": [
+        -0.0011950041118421052,
+        0.0008405718887061404
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 162282
+    },
+    "mechanism/sham226": {
+      "initial": true,
+      "interval": [
+        -0.014834223295512951,
+        -0.007287811814692982
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "mechanism/ungraded226": {
+      "initial": false,
+      "interval": [
+        -0.0006210594846491228,
+        0.001156455592105263
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 389024
+    },
+    "mechanism/unrated226": {
+      "initial": false,
+      "interval": [
+        -0.0011992872807017544,
+        0.00022593715734649123
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 19277
+    },
+    "primary/adaptive224": {
+      "initial": true,
+      "interval": [
+        -0.01071358587508811,
+        -0.003726356907894737
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "primary/adaptive225": {
+      "initial": true,
+      "interval": [
+        -0.012785259046052632,
+        -0.00540857147752193
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "primary/anchor": {
+      "initial": false,
+      "interval": [
+        0.001759311609100877,
+        0.00864878871984649
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 499988
+    },
+    "primary/local": {
+      "initial": true,
+      "interval": [
+        -0.010044030975877192,
+        -0.00266198944627193
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 3
+    },
+    "primary/native226": {
+      "initial": true,
+      "interval": [
+        -0.013667901596031094,
+        -0.006349797834429825
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "primary/plain": {
+      "initial": true,
+      "interval": [
+        -0.10848838404605263,
+        -0.0961560701069079
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "primary/timer": {
+      "initial": false,
+      "interval": [
+        -0.0015033922697368421,
+        0.003891258908991228
+      ],
+      "replicated": false,
+      "status": "above",
+      "tail_count": 441875
+    },
+    "protection/adaptive225.long.C": {
+      "initial": true,
+      "interval": [
+        -0.008313065055031446,
+        -0.0005627776298779413
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.long.D": {
+      "initial": true,
+      "interval": [
+        -0.003641565862173001,
+        -0.0008587331092638118
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.long.L": {
+      "initial": true,
+      "interval": [
+        -7.429424838362069,
+        6.59375
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.long.S": {
+      "initial": true,
+      "interval": [
+        -0.01253631333678127,
+        -0.0029911065251572327
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.long.Y": {
+      "initial": true,
+      "interval": [
+        -6.640625,
+        7.351299838362069
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.main.C": {
+      "initial": true,
+      "interval": [
+        -0.007914189259643925,
+        -0.0006960509404657252
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.main.D": {
+      "initial": true,
+      "interval": [
+        -0.002896986826195204,
+        -0.000287533990727306
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.main.L": {
+      "initial": true,
+      "interval": [
+        -1.7486979166666667,
+        1.7532333198635057
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.main.Y": {
+      "initial": true,
+      "interval": [
+        -1.44921875,
+        1.8841145833333333
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.pulses.C": {
+      "initial": true,
+      "interval": [
+        -0.0018520315734989648,
+        0.005030408902691511
+      ],
+      "replicated": false,
+      "status": "near",
+      "tail_count": 252
+    },
+    "protection/adaptive225.pulses.D": {
+      "initial": true,
+      "interval": [
+        -0.0011741986630009796,
+        0.0029214604361694173
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.pulses.L": {
+      "initial": true,
+      "interval": [
+        -3.2291666666666665,
+        5.6875
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.pulses.S": {
+      "initial": true,
+      "interval": [
+        -0.0024343297101449275,
+        0.007974249482401656
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.pulses.Y": {
+      "initial": true,
+      "interval": [
+        -3.3433997844827585,
+        5.375
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.single12.C": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.00033967391304347825
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.single12.D": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.00011473960464891166
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.single12.L": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.375
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.single12.S": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.00019409937888198756
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.single12.Y": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.375
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.stable.C": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.stable.D": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.stable.L": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.stable.S": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.stable.Y": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.wide48.C": {
+      "initial": true,
+      "interval": [
+        -0.002596079192546584,
+        0.0022564052795031055
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.wide48.D": {
+      "initial": true,
+      "interval": [
+        -0.0007582951285536097,
+        0.0018342701865840022
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.wide48.L": {
+      "initial": true,
+      "interval": [
+        -1.8333333333333333,
+        2.8541666666666665
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.wide48.S": {
+      "initial": true,
+      "interval": [
+        -0.003158022690663597,
+        0.0030408902691511385
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/adaptive225.wide48.Y": {
+      "initial": true,
+      "interval": [
+        -1.8125,
+        2.8958333333333335
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.long.C": {
+      "initial": true,
+      "interval": [
+        -0.0033127112337938487,
+        0.004194919418238994
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 15
+    },
+    "protection/timer.long.D": {
+      "initial": true,
+      "interval": [
+        -0.0015289774170986188,
+        0.0017533710793668654
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.long.L": {
+      "initial": true,
+      "interval": [
+        -9.15625,
+        5.991924838362069
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.long.S": {
+      "initial": true,
+      "interval": [
+        -0.005418538623248075,
+        0.005134578879395061
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.long.Y": {
+      "initial": true,
+      "interval": [
+        -8.234375,
+        6.75
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.main.C": {
+      "initial": true,
+      "interval": [
+        -0.001651161595394737,
+        0.0032487835800438596
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.main.D": {
+      "initial": true,
+      "interval": [
+        -0.0010584694969187256,
+        0.0008641699634091356
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.main.L": {
+      "initial": true,
+      "interval": [
+        -0.7799479166666666,
+        1.801410403196839
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.main.Y": {
+      "initial": true,
+      "interval": [
+        -0.8255208333333334,
+        1.757768723060345
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.pulses.C": {
+      "initial": true,
+      "interval": [
+        -0.004254011387163561,
+        0.002191705486542443
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.pulses.D": {
+      "initial": true,
+      "interval": [
+        -0.002090198367703191,
+        0.001771109534577805
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.pulses.L": {
+      "initial": true,
+      "interval": [
+        -5.416666666666667,
+        4.114233117816092
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.pulses.S": {
+      "initial": true,
+      "interval": [
+        -0.006372929606625259,
+        0.004124611801242236
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.pulses.Y": {
+      "initial": true,
+      "interval": [
+        -5.333333333333333,
+        4.145833333333333
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.single12.C": {
+      "initial": true,
+      "interval": [
+        -0.0014638328157349897,
+        0.00019409937888198756
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.single12.D": {
+      "initial": true,
+      "interval": [
+        -0.0007760667091282567,
+        0.00020062133133067592
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.single12.L": {
+      "initial": true,
+      "interval": [
+        -3.1666666666666665,
+        0.3333333333333333
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.single12.S": {
+      "initial": true,
+      "interval": [
+        -0.0011969461697722567,
+        0.0002587991718426501
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.single12.Y": {
+      "initial": true,
+      "interval": [
+        -3.1875,
+        0.2916666666666667
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.stable.C": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.stable.D": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.stable.L": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.stable.S": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.stable.Y": {
+      "initial": true,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.wide48.C": {
+      "initial": true,
+      "interval": [
+        -0.0006550854037267081,
+        0.0020946557971014495
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.wide48.D": {
+      "initial": true,
+      "interval": [
+        -0.0005972379775985313,
+        0.001202725582953235
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.wide48.L": {
+      "initial": true,
+      "interval": [
+        -0.5,
+        1.8125
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.wide48.S": {
+      "initial": true,
+      "interval": [
+        -0.001229296066252588,
+        0.002280667701863354
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    },
+    "protection/timer.wide48.Y": {
+      "initial": true,
+      "interval": [
+        -0.5,
+        1.8125
+      ],
+      "replicated": true,
+      "status": "below",
+      "tail_count": 0
+    }
+  },
+  "critical": {
+    "longterm": [
+      1928,
+      2242
+    ],
+    "mechanism": [
+      1428,
+      1700
+    ],
+    "primary": [
+      1642,
+      1933
+    ],
+    "protection": [
+      166,
+      268
+    ]
+  },
+  "data": "f5b13b2d1abb8422ef62842784b4277aa5a97c579adc1cf37c4f0e0284e58421",
+  "flip": [
+    "protection/adaptive225.pulses.C"
+  ],
+  "reps": 500000,
+  "review": [
+    "protection/adaptive225.pulses.C"
+  ],
+  "seeds": {
+    "guard": 32629732,
+    "long": 32629733,
+    "main": 32629731
+  }
+}

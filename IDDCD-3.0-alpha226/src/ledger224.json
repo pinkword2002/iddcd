@@ -1,0 +1,33 @@
+{
+  "archive": "aea03a95d87c2f0a19843175642bf7e0032d4a8a4bf81ebda79f1d6d982f7a3d",
+  "metrics": {
+    "added": 74289,
+    "added_by_pair": 1,
+    "context_rescued": 685,
+    "cooling": 34659,
+    "danger": 575074,
+    "development_checks": 1818426,
+    "development_stops": 1114,
+    "duplicates": 97157,
+    "growth_action": 6780,
+    "growth_records": 33294,
+    "lag_holds": 2177,
+    "matches": 5418198,
+    "meta_updates": 3840,
+    "no_increment": 5223789,
+    "no_settled_window": 1262,
+    "pair_grades": 1875,
+    "pairs": 19169,
+    "paths": 1176,
+    "proposal_checks": 6735249,
+    "proposal_wins": 4597947,
+    "screens": 5934921,
+    "selected": 5604,
+    "starts": 72396,
+    "steps": 2979840,
+    "veto_available": 6439,
+    "veto_chosen": 1927,
+    "veto_considered": 3841,
+    "without_active_credit": 1262
+  }
+}

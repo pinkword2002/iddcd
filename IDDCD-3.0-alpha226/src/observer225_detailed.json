@@ -1,0 +1,20 @@
+{
+  "archive": "a9e973e3a5ddfc509ad33ee8c2f6a0b4cf00170f2570761ebef76036f263db20",
+  "counts": {
+    "ballots": 17183,
+    "episodes": 119,
+    "grade_bad": 177003,
+    "graded_risk": 588704,
+    "high_stops": 11267,
+    "high_votes": 7443,
+    "risk_stops": 25242,
+    "settled12": 17182,
+    "settled192": 16746,
+    "settled48": 17179,
+    "slots": 21212,
+    "steps": 645360
+  },
+  "group": "detailed",
+  "lock": "7591223e8576e3fe78e7543bb9674dc1f373850f1d5cbee8d4ccca40c6850487",
+  "observer": "6dbece01a9c424078391c95b7dc2e737b4808e78ef48d7c9adf94a1b2d53691b"
+}

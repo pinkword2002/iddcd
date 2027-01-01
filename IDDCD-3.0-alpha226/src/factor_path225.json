@@ -1,0 +1,526 @@
+{
+  "edges": {
+    "admitted": {
+      "numeric": {
+        "H1-H0": {},
+        "R1-R0": {}
+      },
+      "original": {
+        "H0-R0": {
+          "absolute_S_steps": 61,
+          "common_action": 13,
+          "common_mask": 3,
+          "different_S": 3,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 3,
+          "same_package_and_learning": 3,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -57,
+          "worlds": 16
+        },
+        "H1-H0": {
+          "absolute_S_steps": 78,
+          "common_action": 12,
+          "common_mask": 7,
+          "different_S": 4,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 7,
+          "same_package_and_learning": 7,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -4,
+          "worlds": 16
+        },
+        "H1-R1": {
+          "absolute_S_steps": 12,
+          "common_action": 15,
+          "common_mask": 6,
+          "different_S": 2,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 6,
+          "same_package_and_learning": 4,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 2,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 1,
+          "same_package_different_numeric": 2,
+          "same_package_different_support": 2,
+          "signed_S_steps": -12,
+          "worlds": 16
+        },
+        "R1-R0": {
+          "absolute_S_steps": 151,
+          "common_action": 9,
+          "common_mask": 0,
+          "different_S": 7,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 0,
+          "same_package_and_learning": 0,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -49,
+          "worlds": 16
+        }
+      },
+      "pin": {
+        "H0-R0": {
+          "absolute_S_steps": 61,
+          "common_action": 13,
+          "common_mask": 3,
+          "different_S": 3,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 3,
+          "same_package_and_learning": 3,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -57,
+          "worlds": 16
+        },
+        "H1-H0": {
+          "absolute_S_steps": 82,
+          "common_action": 12,
+          "common_mask": 7,
+          "different_S": 4,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 7,
+          "same_package_and_learning": 7,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": 0,
+          "worlds": 16
+        },
+        "H1-R1": {
+          "absolute_S_steps": 6,
+          "common_action": 15,
+          "common_mask": 6,
+          "different_S": 1,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 6,
+          "same_package_and_learning": 6,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -6,
+          "worlds": 16
+        },
+        "R1-R0": {
+          "absolute_S_steps": 149,
+          "common_action": 9,
+          "common_mask": 0,
+          "different_S": 7,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 0,
+          "same_package_and_learning": 0,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -51,
+          "worlds": 16
+        }
+      }
+    },
+    "rejected": {
+      "numeric": {
+        "H1-H0": {
+          "absolute_S_steps": 0,
+          "common_action": 7,
+          "common_mask": 7,
+          "different_S": 0,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 7,
+          "same_package_and_learning": 0,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 7,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": 0,
+          "worlds": 7
+        },
+        "R1-R0": {
+          "absolute_S_steps": 1,
+          "common_action": 11,
+          "common_mask": 11,
+          "different_S": 1,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 11,
+          "same_package_and_learning": 0,
+          "same_package_different_S": 1,
+          "same_package_different_labels": 11,
+          "same_package_different_later_command": 1,
+          "same_package_different_later_trajectory": 1,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -1,
+          "worlds": 11
+        }
+      },
+      "original": {
+        "H0-R0": {
+          "absolute_S_steps": 419,
+          "common_action": 105,
+          "common_mask": 20,
+          "different_S": 27,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 20,
+          "same_package_and_learning": 20,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -185,
+          "worlds": 132
+        },
+        "H1-H0": {
+          "absolute_S_steps": 15,
+          "common_action": 132,
+          "common_mask": 132,
+          "different_S": 7,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 132,
+          "same_package_and_learning": 71,
+          "same_package_different_S": 7,
+          "same_package_different_labels": 61,
+          "same_package_different_later_command": 7,
+          "same_package_different_later_trajectory": 10,
+          "same_package_different_numeric": 56,
+          "same_package_different_support": 56,
+          "signed_S_steps": 7,
+          "worlds": 132
+        },
+        "H1-R1": {
+          "absolute_S_steps": 430,
+          "common_action": 105,
+          "common_mask": 20,
+          "different_S": 28,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 20,
+          "same_package_and_learning": 17,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 3,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 3,
+          "same_package_different_support": 3,
+          "signed_S_steps": -172,
+          "worlds": 132
+        },
+        "R1-R0": {
+          "absolute_S_steps": 30,
+          "common_action": 132,
+          "common_mask": 132,
+          "different_S": 11,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 132,
+          "same_package_and_learning": 33,
+          "same_package_different_S": 11,
+          "same_package_different_labels": 99,
+          "same_package_different_later_command": 11,
+          "same_package_different_later_trajectory": 20,
+          "same_package_different_numeric": 95,
+          "same_package_different_support": 95,
+          "signed_S_steps": -6,
+          "worlds": 132
+        }
+      },
+      "pin": {
+        "H0-R0": {
+          "absolute_S_steps": 426,
+          "common_action": 105,
+          "common_mask": 20,
+          "different_S": 27,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 20,
+          "same_package_and_learning": 20,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -170,
+          "worlds": 132
+        },
+        "H1-H0": {
+          "absolute_S_steps": 0,
+          "common_action": 132,
+          "common_mask": 132,
+          "different_S": 0,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 132,
+          "same_package_and_learning": 132,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": 0,
+          "worlds": 132
+        },
+        "H1-R1": {
+          "absolute_S_steps": 426,
+          "common_action": 105,
+          "common_mask": 20,
+          "different_S": 27,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 20,
+          "same_package_and_learning": 20,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": -170,
+          "worlds": 132
+        },
+        "R1-R0": {
+          "absolute_S_steps": 0,
+          "common_action": 132,
+          "common_mask": 132,
+          "different_S": 0,
+          "same_learning_different_S": 0,
+          "same_learning_different_later_command": 0,
+          "same_learning_different_later_trajectory": 0,
+          "same_package": 132,
+          "same_package_and_learning": 132,
+          "same_package_different_S": 0,
+          "same_package_different_labels": 0,
+          "same_package_different_later_command": 0,
+          "same_package_different_later_trajectory": 0,
+          "same_package_different_numeric": 0,
+          "same_package_different_support": 0,
+          "signed_S_steps": 0,
+          "worlds": 132
+        }
+      }
+    }
+  },
+  "late_command_cases": {
+    "numeric": [
+      [
+        32511229,
+        "rejected",
+        "R1-R0",
+        156,
+        -1
+      ]
+    ],
+    "original": [
+      [
+        32511069,
+        "rejected",
+        "H1-H0",
+        141,
+        1
+      ],
+      [
+        32511069,
+        "rejected",
+        "R1-R0",
+        141,
+        1
+      ],
+      [
+        32511100,
+        "rejected",
+        "H1-H0",
+        143,
+        -1
+      ],
+      [
+        32511100,
+        "rejected",
+        "R1-R0",
+        143,
+        -1
+      ],
+      [
+        32511107,
+        "rejected",
+        "R1-R0",
+        28,
+        -9
+      ],
+      [
+        32511108,
+        "rejected",
+        "H1-H0",
+        49,
+        2
+      ],
+      [
+        32511169,
+        "rejected",
+        "H1-H0",
+        19,
+        7
+      ],
+      [
+        32511169,
+        "rejected",
+        "R1-R0",
+        19,
+        7
+      ],
+      [
+        32511180,
+        "rejected",
+        "H1-H0",
+        166,
+        -2
+      ],
+      [
+        32511180,
+        "rejected",
+        "R1-R0",
+        166,
+        -2
+      ],
+      [
+        32511197,
+        "rejected",
+        "H1-H0",
+        111,
+        -1
+      ],
+      [
+        32511197,
+        "rejected",
+        "R1-R0",
+        111,
+        -1
+      ],
+      [
+        32511202,
+        "rejected",
+        "R1-R0",
+        129,
+        -2
+      ],
+      [
+        32511203,
+        "rejected",
+        "R1-R0",
+        100,
+        3
+      ],
+      [
+        32511204,
+        "rejected",
+        "R1-R0",
+        74,
+        -2
+      ],
+      [
+        32511229,
+        "rejected",
+        "R1-R0",
+        156,
+        -1
+      ],
+      [
+        32511242,
+        "rejected",
+        "H1-H0",
+        83,
+        1
+      ],
+      [
+        32511242,
+        "rejected",
+        "R1-R0",
+        83,
+        1
+      ]
+    ],
+    "pin": []
+  },
+  "physical_steps": {
+    "numeric": 6912,
+    "original": 113664,
+    "pin": 113664,
+    "prefix": 169653
+  },
+  "rows": "62feee1471387397feb175ad1ce4e182c79d36f2fb2c5a43ddbbab163c310f06",
+  "seal": "0c69d4b8d8754db8d158547ec9cabb0509680f5ded17e645f7e915a566c0e0f5",
+  "worlds": {
+    "admitted": {
+      "cycle": 4,
+      "pair": 4,
+      "relay": 4,
+      "split": 4
+    },
+    "rejected": {
+      "cycle": 29,
+      "pair": 30,
+      "relay": 37,
+      "split": 36
+    }
+  }
+}

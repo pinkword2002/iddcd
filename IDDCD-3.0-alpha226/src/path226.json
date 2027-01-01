@@ -1,0 +1,7902 @@
+{
+  "archive": "80c83c4d40788377338703648b7c0ad9c29568f9e727f7b1cdc13fe0eae0cee6",
+  "lock": "57ec4da8efbcc6db2b4fefc9d3dc99e1925097a667d662695fe4016493d172ee",
+  "main": "cfada47f72a7a211594923a2f629e99ea97fce1ea977858e3c535a5af50b3124",
+  "records": [
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 14
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 38,
+          "fee": 32,
+          "hit": 5,
+          "mask": 1,
+          "read": 37,
+          "route": 28,
+          "severe": 29
+        },
+        "F-T": {
+          "mask": 14
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 38,
+          "fee": 32,
+          "hit": 5,
+          "mask": 1,
+          "read": 37,
+          "route": 28,
+          "severe": 29
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 38,
+          "fee": 32,
+          "hit": 5,
+          "mask": 1,
+          "read": 37,
+          "route": 28,
+          "severe": 29
+        },
+        "X-T": {}
+      },
+      "seed": 32660000
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 98,
+          "cross": 106,
+          "fee": 140,
+          "hit": 129,
+          "mask": 13,
+          "read": 139,
+          "route": 106,
+          "severe": 146
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 3,
+          "fee": 3,
+          "hit": 16,
+          "mask": 1,
+          "read": 36,
+          "route": 3,
+          "severe": 5
+        },
+        "F-T": {
+          "command": 98,
+          "cross": 106,
+          "fee": 140,
+          "hit": 129,
+          "mask": 13,
+          "read": 139,
+          "route": 106,
+          "severe": 146
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 3,
+          "fee": 3,
+          "hit": 16,
+          "mask": 1,
+          "read": 36,
+          "route": 3,
+          "severe": 5
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 3,
+          "fee": 3,
+          "hit": 16,
+          "mask": 1,
+          "read": 36,
+          "route": 3,
+          "severe": 5
+        },
+        "X-T": {}
+      },
+      "seed": 32660001
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 200,
+          "cross": 267,
+          "fee": 229,
+          "hit": 203,
+          "mask": 115,
+          "read": 231,
+          "route": 220,
+          "severe": 230
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 8,
+          "fee": 9,
+          "hit": 5,
+          "mask": 1,
+          "read": 42,
+          "route": 8,
+          "severe": 43
+        },
+        "F-T": {
+          "command": 200,
+          "cross": 267,
+          "fee": 229,
+          "hit": 203,
+          "mask": 115,
+          "read": 231,
+          "route": 220,
+          "severe": 230
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 8,
+          "fee": 9,
+          "hit": 5,
+          "mask": 1,
+          "read": 42,
+          "route": 8,
+          "severe": 43
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 8,
+          "fee": 9,
+          "hit": 5,
+          "mask": 1,
+          "read": 42,
+          "route": 8,
+          "severe": 43
+        },
+        "X-T": {}
+      },
+      "seed": 32660002
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 595,
+          "cross": 601,
+          "fee": 596,
+          "hit": 600,
+          "mask": 309,
+          "read": 729,
+          "route": 601,
+          "severe": 643
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 15,
+          "fee": 18,
+          "hit": 2,
+          "mask": 1,
+          "read": 11,
+          "route": 11,
+          "severe": 39
+        },
+        "F-T": {
+          "command": 595,
+          "cross": 601,
+          "fee": 596,
+          "hit": 600,
+          "mask": 309,
+          "read": 729,
+          "route": 601,
+          "severe": 643
+        },
+        "G-X": {},
+        "N-G": {
+          "mask": 923
+        },
+        "T-P": {
+          "command": 1,
+          "cross": 15,
+          "fee": 18,
+          "hit": 2,
+          "mask": 1,
+          "read": 11,
+          "route": 11,
+          "severe": 39
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 15,
+          "fee": 18,
+          "hit": 2,
+          "mask": 1,
+          "read": 11,
+          "route": 11,
+          "severe": 39
+        },
+        "X-T": {}
+      },
+      "seed": 32660003
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 312,
+          "cross": 316,
+          "fee": 313,
+          "hit": 319,
+          "mask": 7,
+          "route": 316,
+          "severe": 336
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 19,
+          "fee": 10,
+          "hit": 16,
+          "mask": 1,
+          "read": 428,
+          "route": 19,
+          "severe": 45
+        },
+        "F-T": {
+          "command": 312,
+          "cross": 316,
+          "fee": 313,
+          "hit": 319,
+          "mask": 7,
+          "route": 316,
+          "severe": 336
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 19,
+          "fee": 10,
+          "hit": 16,
+          "mask": 1,
+          "read": 428,
+          "route": 19,
+          "severe": 45
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 19,
+          "fee": 10,
+          "hit": 16,
+          "mask": 1,
+          "read": 428,
+          "route": 19,
+          "severe": 45
+        },
+        "X-T": {}
+      },
+      "seed": 32660004
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 211,
+          "cross": 359,
+          "fee": 212,
+          "hit": 229,
+          "mask": 9,
+          "read": 458,
+          "route": 235,
+          "severe": 240
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 67,
+          "fee": 13,
+          "hit": 10,
+          "mask": 1,
+          "read": 50,
+          "route": 35,
+          "severe": 59
+        },
+        "F-T": {
+          "command": 211,
+          "cross": 359,
+          "fee": 212,
+          "hit": 229,
+          "mask": 9,
+          "read": 458,
+          "route": 235,
+          "severe": 240
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 67,
+          "fee": 13,
+          "hit": 10,
+          "mask": 1,
+          "read": 50,
+          "route": 35,
+          "severe": 59
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 67,
+          "fee": 13,
+          "hit": 10,
+          "mask": 1,
+          "read": 50,
+          "route": 35,
+          "severe": 59
+        },
+        "X-T": {}
+      },
+      "seed": 32660005
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 204,
+          "cross": 238,
+          "fee": 221,
+          "hit": 229,
+          "mask": 103,
+          "read": 427,
+          "route": 231,
+          "severe": 239
+        },
+        "F-P": {
+          "command": 6,
+          "cross": 57,
+          "fee": 61,
+          "hit": 13,
+          "mask": 4,
+          "read": 13,
+          "route": 13,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 204,
+          "cross": 238,
+          "fee": 221,
+          "hit": 229,
+          "mask": 103,
+          "read": 427,
+          "route": 231,
+          "severe": 239
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 6,
+          "cross": 57,
+          "fee": 61,
+          "hit": 13,
+          "mask": 4,
+          "read": 13,
+          "route": 13,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 6,
+          "cross": 57,
+          "fee": 61,
+          "hit": 13,
+          "mask": 4,
+          "read": 13,
+          "route": 13,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660006
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 12,
+          "cross": 65,
+          "fee": 41,
+          "hit": 17,
+          "mask": 6,
+          "read": 56,
+          "route": 37,
+          "severe": 47
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 46,
+          "fee": 45,
+          "hit": 13,
+          "mask": 1,
+          "read": 56,
+          "route": 4,
+          "severe": 46
+        },
+        "F-T": {
+          "command": 12,
+          "cross": 65,
+          "fee": 41,
+          "hit": 17,
+          "mask": 6,
+          "read": 56,
+          "route": 37,
+          "severe": 47
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 46,
+          "fee": 41,
+          "hit": 13,
+          "mask": 1,
+          "read": 59,
+          "route": 4,
+          "severe": 46
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 46,
+          "fee": 41,
+          "hit": 13,
+          "mask": 1,
+          "read": 59,
+          "route": 4,
+          "severe": 46
+        },
+        "X-T": {}
+      },
+      "seed": 32660007
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 799,
+          "cross": 827,
+          "fee": 802,
+          "hit": 804,
+          "mask": 4,
+          "read": 1024,
+          "route": 806,
+          "severe": 824
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 42,
+          "fee": 19,
+          "hit": 15,
+          "mask": 1,
+          "read": 355,
+          "route": 3,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 799,
+          "cross": 827,
+          "fee": 802,
+          "hit": 804,
+          "mask": 4,
+          "read": 1024,
+          "route": 806,
+          "severe": 824
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 42,
+          "fee": 19,
+          "hit": 15,
+          "mask": 1,
+          "read": 355,
+          "route": 3,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 42,
+          "fee": 19,
+          "hit": 15,
+          "mask": 1,
+          "read": 355,
+          "route": 3,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660008
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 103,
+          "cross": 201,
+          "fee": 104,
+          "hit": 120,
+          "mask": 9,
+          "read": 227,
+          "route": 111,
+          "severe": 149
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 1,
+          "fee": 14,
+          "hit": 1,
+          "mask": 1,
+          "read": 78,
+          "route": 1,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 103,
+          "cross": 201,
+          "fee": 104,
+          "hit": 120,
+          "mask": 9,
+          "read": 227,
+          "route": 111,
+          "severe": 149
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 1,
+          "fee": 14,
+          "hit": 1,
+          "mask": 1,
+          "read": 78,
+          "route": 1,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 1,
+          "fee": 14,
+          "hit": 1,
+          "mask": 1,
+          "read": 78,
+          "route": 1,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660009
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 8
+        },
+        "F-P": {
+          "command": 6,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 321,
+          "route": 35,
+          "severe": 67
+        },
+        "F-T": {
+          "mask": 8
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 6,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 321,
+          "route": 35,
+          "severe": 67
+        },
+        "X-P": {
+          "command": 6,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 321,
+          "route": 35,
+          "severe": 67
+        },
+        "X-T": {}
+      },
+      "seed": 32660010
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 586,
+          "cross": 619,
+          "fee": 595,
+          "hit": 587,
+          "mask": 122,
+          "route": 603,
+          "severe": 625
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 61,
+          "fee": 31,
+          "hit": 6,
+          "mask": 1,
+          "read": 92,
+          "route": 5,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 586,
+          "cross": 619,
+          "fee": 595,
+          "hit": 587,
+          "mask": 122,
+          "route": 603,
+          "severe": 625
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 61,
+          "fee": 31,
+          "hit": 6,
+          "mask": 1,
+          "read": 92,
+          "route": 5,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 61,
+          "fee": 31,
+          "hit": 6,
+          "mask": 1,
+          "read": 92,
+          "route": 5,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660011
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 23,
+          "cross": 70,
+          "fee": 53,
+          "hit": 36,
+          "mask": 21,
+          "read": 240,
+          "route": 38,
+          "severe": 60
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 37,
+          "fee": 2,
+          "hit": 30,
+          "mask": 1,
+          "read": 150,
+          "route": 37,
+          "severe": 58
+        },
+        "F-T": {
+          "command": 23,
+          "cross": 70,
+          "fee": 53,
+          "hit": 36,
+          "mask": 21,
+          "read": 240,
+          "route": 38,
+          "severe": 60
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 37,
+          "fee": 2,
+          "hit": 30,
+          "mask": 1,
+          "read": 150,
+          "route": 37,
+          "severe": 58
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 37,
+          "fee": 2,
+          "hit": 30,
+          "mask": 1,
+          "read": 150,
+          "route": 37,
+          "severe": 58
+        },
+        "X-T": {}
+      },
+      "seed": 32660012
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 10,
+          "cross": 178,
+          "fee": 29,
+          "hit": 21,
+          "mask": 4,
+          "read": 132,
+          "route": 14,
+          "severe": 49
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 66,
+          "fee": 29,
+          "hit": 5,
+          "mask": 1,
+          "read": 132,
+          "route": 9,
+          "severe": 55
+        },
+        "F-T": {
+          "command": 10,
+          "cross": 178,
+          "fee": 29,
+          "hit": 21,
+          "mask": 4,
+          "read": 132,
+          "route": 14,
+          "severe": 49
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 66,
+          "fee": 36,
+          "hit": 5,
+          "mask": 1,
+          "read": 170,
+          "route": 9,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 66,
+          "fee": 36,
+          "hit": 5,
+          "mask": 1,
+          "read": 170,
+          "route": 9,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660013
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 294,
+          "cross": 308,
+          "fee": 297,
+          "hit": 322,
+          "mask": 13,
+          "read": 342,
+          "route": 308,
+          "severe": 336
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 2,
+          "mask": 1,
+          "read": 27,
+          "route": 7,
+          "severe": 23
+        },
+        "F-T": {
+          "command": 294,
+          "cross": 308,
+          "fee": 297,
+          "hit": 322,
+          "mask": 13,
+          "read": 342,
+          "route": 308,
+          "severe": 336
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 2,
+          "mask": 1,
+          "read": 27,
+          "route": 7,
+          "severe": 23
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 2,
+          "mask": 1,
+          "read": 27,
+          "route": 7,
+          "severe": 23
+        },
+        "X-T": {}
+      },
+      "seed": 32660014
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 785,
+          "cross": 825,
+          "fee": 786,
+          "hit": 786,
+          "mask": 197,
+          "read": 1167,
+          "route": 792,
+          "severe": 812
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 48,
+          "fee": 3,
+          "hit": 4,
+          "mask": 1,
+          "read": 48,
+          "route": 27,
+          "severe": 54
+        },
+        "F-T": {
+          "command": 785,
+          "cross": 825,
+          "fee": 786,
+          "hit": 786,
+          "mask": 197,
+          "read": 1167,
+          "route": 792,
+          "severe": 812
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 48,
+          "fee": 3,
+          "hit": 4,
+          "mask": 1,
+          "read": 48,
+          "route": 27,
+          "severe": 54
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 48,
+          "fee": 3,
+          "hit": 4,
+          "mask": 1,
+          "read": 48,
+          "route": 27,
+          "severe": 54
+        },
+        "X-T": {}
+      },
+      "seed": 32660015
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 21,
+          "cross": 26,
+          "fee": 38,
+          "hit": 21,
+          "mask": 10,
+          "read": 45,
+          "route": 25,
+          "severe": 66
+        },
+        "F-P": {
+          "command": 6,
+          "cross": 51,
+          "fee": 72,
+          "hit": 21,
+          "mask": 1,
+          "read": 97,
+          "route": 12,
+          "severe": 63
+        },
+        "F-T": {
+          "command": 21,
+          "cross": 26,
+          "fee": 38,
+          "hit": 21,
+          "mask": 10,
+          "read": 45,
+          "route": 25,
+          "severe": 66
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 6,
+          "cross": 26,
+          "fee": 38,
+          "hit": 23,
+          "mask": 1,
+          "read": 45,
+          "route": 12,
+          "severe": 63
+        },
+        "X-P": {
+          "command": 6,
+          "cross": 26,
+          "fee": 38,
+          "hit": 23,
+          "mask": 1,
+          "read": 45,
+          "route": 12,
+          "severe": 63
+        },
+        "X-T": {}
+      },
+      "seed": 32660016
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 1072,
+          "fee": 1075,
+          "hit": 1087,
+          "mask": 99,
+          "route": 1130
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 23,
+          "fee": 4,
+          "hit": 28,
+          "mask": 1,
+          "read": 461,
+          "route": 5,
+          "severe": 60
+        },
+        "F-T": {
+          "command": 533,
+          "cross": 544,
+          "fee": 556,
+          "hit": 534,
+          "mask": 63,
+          "read": 960,
+          "route": 536,
+          "severe": 543
+        },
+        "G-X": {
+          "command": 63,
+          "cross": 67,
+          "fee": 151,
+          "hit": 64,
+          "mask": 63,
+          "route": 67,
+          "severe": 64
+        },
+        "N-G": {
+          "command": 63,
+          "cross": 67,
+          "fee": 151,
+          "hit": 64,
+          "mask": 63,
+          "read": 960,
+          "route": 67,
+          "severe": 64
+        },
+        "T-P": {
+          "command": 1,
+          "cross": 23,
+          "fee": 4,
+          "hit": 28,
+          "mask": 1,
+          "read": 461,
+          "route": 5,
+          "severe": 60
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 23,
+          "fee": 4,
+          "hit": 28,
+          "mask": 1,
+          "read": 461,
+          "route": 5,
+          "severe": 60
+        },
+        "X-T": {}
+      },
+      "seed": 32660017
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 199,
+          "cross": 244,
+          "fee": 246,
+          "hit": 226,
+          "mask": 199,
+          "read": 433,
+          "route": 228,
+          "severe": 245
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 17,
+          "hit": 4,
+          "mask": 1,
+          "read": 50,
+          "route": 3,
+          "severe": 58
+        },
+        "F-T": {
+          "command": 199,
+          "cross": 244,
+          "fee": 246,
+          "hit": 226,
+          "mask": 199,
+          "read": 433,
+          "route": 228,
+          "severe": 245
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 17,
+          "hit": 4,
+          "mask": 1,
+          "read": 50,
+          "route": 3,
+          "severe": 58
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 17,
+          "hit": 4,
+          "mask": 1,
+          "read": 50,
+          "route": 3,
+          "severe": 58
+        },
+        "X-T": {}
+      },
+      "seed": 32660018
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 784,
+          "cross": 820,
+          "fee": 795,
+          "hit": 801,
+          "mask": 203,
+          "read": 1206,
+          "route": 805,
+          "severe": 823
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 13,
+          "fee": 2,
+          "hit": 8,
+          "mask": 1,
+          "read": 76,
+          "route": 4,
+          "severe": 20
+        },
+        "F-T": {
+          "command": 784,
+          "cross": 820,
+          "fee": 795,
+          "hit": 801,
+          "mask": 203,
+          "read": 1206,
+          "route": 805,
+          "severe": 823
+        },
+        "G-X": {
+          "command": 347,
+          "cross": 375,
+          "fee": 367,
+          "hit": 348,
+          "mask": 347,
+          "read": 564,
+          "route": 352,
+          "severe": 442
+        },
+        "N-G": {
+          "command": 347,
+          "cross": 375,
+          "fee": 367,
+          "hit": 348,
+          "mask": 347,
+          "read": 564,
+          "route": 352,
+          "severe": 442
+        },
+        "T-P": {
+          "command": 1,
+          "cross": 13,
+          "fee": 2,
+          "hit": 8,
+          "mask": 1,
+          "read": 76,
+          "route": 4,
+          "severe": 20
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 13,
+          "fee": 2,
+          "hit": 8,
+          "mask": 1,
+          "read": 76,
+          "route": 4,
+          "severe": 20
+        },
+        "X-T": {}
+      },
+      "seed": 32660019
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 301,
+          "cross": 307,
+          "fee": 326,
+          "hit": 304,
+          "mask": 113,
+          "read": 860,
+          "route": 303,
+          "severe": 343
+        },
+        "F-P": {
+          "command": 12,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 31,
+          "route": 18,
+          "severe": 23
+        },
+        "F-T": {
+          "command": 301,
+          "cross": 307,
+          "fee": 326,
+          "hit": 304,
+          "mask": 113,
+          "read": 860,
+          "route": 303,
+          "severe": 343
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 12,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 31,
+          "route": 18,
+          "severe": 23
+        },
+        "X-P": {
+          "command": 12,
+          "cross": 35,
+          "fee": 13,
+          "hit": 15,
+          "mask": 1,
+          "read": 31,
+          "route": 18,
+          "severe": 23
+        },
+        "X-T": {}
+      },
+      "seed": 32660020
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 103,
+          "cross": 168,
+          "fee": 104,
+          "hit": 104,
+          "mask": 13,
+          "route": 116,
+          "severe": 143
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 3,
+          "hit": 11,
+          "mask": 1,
+          "read": 236,
+          "route": 19,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 103,
+          "cross": 168,
+          "fee": 104,
+          "hit": 104,
+          "mask": 13,
+          "route": 116,
+          "severe": 143
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 3,
+          "hit": 11,
+          "mask": 1,
+          "read": 236,
+          "route": 19,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 3,
+          "hit": 11,
+          "mask": 1,
+          "read": 236,
+          "route": 19,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660021
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 908,
+          "cross": 892,
+          "fee": 920,
+          "hit": 909,
+          "mask": 6,
+          "read": 926,
+          "route": 892,
+          "severe": 927
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 69,
+          "fee": 17,
+          "hit": 19,
+          "mask": 1,
+          "read": 45,
+          "route": 35,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 908,
+          "cross": 892,
+          "fee": 920,
+          "hit": 909,
+          "mask": 6,
+          "read": 926,
+          "route": 892,
+          "severe": 927
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 69,
+          "fee": 17,
+          "hit": 19,
+          "mask": 1,
+          "read": 45,
+          "route": 35,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 69,
+          "fee": 17,
+          "hit": 19,
+          "mask": 1,
+          "read": 45,
+          "route": 35,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660022
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 47,
+          "cross": 84,
+          "fee": 71,
+          "hit": 48,
+          "mask": 17,
+          "read": 52,
+          "route": 51,
+          "severe": 69
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 125,
+          "fee": 19,
+          "hit": 2,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 58
+        },
+        "F-T": {
+          "command": 47,
+          "cross": 84,
+          "fee": 71,
+          "hit": 48,
+          "mask": 17,
+          "read": 52,
+          "route": 51,
+          "severe": 69
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 84,
+          "fee": 19,
+          "hit": 2,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 58
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 84,
+          "fee": 19,
+          "hit": 2,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 58
+        },
+        "X-T": {}
+      },
+      "seed": 32660023
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 594,
+          "cross": 606,
+          "fee": 634,
+          "hit": 599,
+          "mask": 103,
+          "read": 632,
+          "route": 606,
+          "severe": 633
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 43,
+          "fee": 22,
+          "hit": 9,
+          "mask": 1,
+          "read": 13,
+          "route": 13,
+          "severe": 14
+        },
+        "F-T": {
+          "command": 594,
+          "cross": 606,
+          "fee": 634,
+          "hit": 599,
+          "mask": 103,
+          "read": 632,
+          "route": 606,
+          "severe": 633
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 43,
+          "fee": 22,
+          "hit": 9,
+          "mask": 1,
+          "read": 13,
+          "route": 13,
+          "severe": 14
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 43,
+          "fee": 22,
+          "hit": 9,
+          "mask": 1,
+          "read": 13,
+          "route": 13,
+          "severe": 14
+        },
+        "X-T": {}
+      },
+      "seed": 32660024
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 13,
+          "cross": 61,
+          "fee": 47,
+          "hit": 22,
+          "mask": 4,
+          "read": 531,
+          "route": 41,
+          "severe": 154
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 57,
+          "fee": 47,
+          "hit": 7,
+          "mask": 1,
+          "read": 120,
+          "route": 9,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 13,
+          "cross": 61,
+          "fee": 47,
+          "hit": 22,
+          "mask": 4,
+          "read": 531,
+          "route": 41,
+          "severe": 154
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 57,
+          "fee": 58,
+          "hit": 7,
+          "mask": 1,
+          "read": 120,
+          "route": 9,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 57,
+          "fee": 58,
+          "hit": 7,
+          "mask": 1,
+          "read": 120,
+          "route": 9,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660025
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 294,
+          "cross": 315,
+          "fee": 352,
+          "hit": 294,
+          "mask": 293,
+          "read": 359,
+          "route": 309,
+          "severe": 337
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 182,
+          "fee": 4,
+          "hit": 4,
+          "mask": 1,
+          "read": 8,
+          "route": 8,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 294,
+          "cross": 315,
+          "fee": 352,
+          "hit": 294,
+          "mask": 293,
+          "read": 359,
+          "route": 309,
+          "severe": 337
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 182,
+          "fee": 4,
+          "hit": 4,
+          "mask": 1,
+          "read": 8,
+          "route": 8,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 182,
+          "fee": 4,
+          "hit": 4,
+          "mask": 1,
+          "read": 8,
+          "route": 8,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660026
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 206,
+          "cross": 235,
+          "fee": 211,
+          "hit": 211,
+          "mask": 14,
+          "read": 286,
+          "route": 231,
+          "severe": 209
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 4,
+          "fee": 5,
+          "hit": 11,
+          "mask": 1,
+          "read": 56,
+          "route": 4,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 206,
+          "cross": 235,
+          "fee": 211,
+          "hit": 211,
+          "mask": 14,
+          "read": 286,
+          "route": 231,
+          "severe": 209
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 4,
+          "fee": 5,
+          "hit": 11,
+          "mask": 1,
+          "read": 56,
+          "route": 4,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 4,
+          "fee": 5,
+          "hit": 11,
+          "mask": 1,
+          "read": 56,
+          "route": 4,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660027
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 389,
+          "cross": 432,
+          "fee": 398,
+          "hit": 400,
+          "mask": 10,
+          "read": 445,
+          "route": 425,
+          "severe": 432
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 23,
+          "fee": 19,
+          "hit": 13,
+          "mask": 5,
+          "read": 21,
+          "route": 7,
+          "severe": 9
+        },
+        "F-T": {
+          "command": 389,
+          "cross": 432,
+          "fee": 398,
+          "hit": 400,
+          "mask": 10,
+          "read": 445,
+          "route": 425,
+          "severe": 432
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 23,
+          "fee": 19,
+          "hit": 13,
+          "mask": 5,
+          "read": 21,
+          "route": 7,
+          "severe": 9
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 23,
+          "fee": 19,
+          "hit": 13,
+          "mask": 5,
+          "read": 21,
+          "route": 7,
+          "severe": 9
+        },
+        "X-T": {}
+      },
+      "seed": 32660028
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 588,
+          "cross": 597,
+          "fee": 612,
+          "hit": 588,
+          "mask": 13,
+          "read": 607,
+          "route": 593,
+          "severe": 593
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 8,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 584,
+          "route": 1,
+          "severe": 2
+        },
+        "F-T": {
+          "command": 588,
+          "cross": 597,
+          "fee": 612,
+          "hit": 588,
+          "mask": 13,
+          "read": 607,
+          "route": 593,
+          "severe": 593
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 8,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 584,
+          "route": 1,
+          "severe": 2
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 8,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 584,
+          "route": 1,
+          "severe": 2
+        },
+        "X-T": {}
+      },
+      "seed": 32660029
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 110,
+          "cross": 276,
+          "fee": 111,
+          "hit": 127,
+          "mask": 15,
+          "read": 161,
+          "route": 133,
+          "severe": 148
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 174,
+          "fee": 32,
+          "hit": 4,
+          "mask": 1,
+          "read": 30,
+          "route": 20,
+          "severe": 8
+        },
+        "F-T": {
+          "command": 110,
+          "cross": 276,
+          "fee": 111,
+          "hit": 127,
+          "mask": 15,
+          "read": 161,
+          "route": 133,
+          "severe": 148
+        },
+        "G-X": {
+          "command": 310,
+          "cross": 331,
+          "fee": 324,
+          "hit": 310,
+          "mask": 293,
+          "read": 371,
+          "route": 323,
+          "severe": 360
+        },
+        "N-G": {
+          "command": 293,
+          "cross": 331,
+          "fee": 302,
+          "hit": 296,
+          "mask": 293,
+          "read": 371,
+          "route": 300,
+          "severe": 294
+        },
+        "T-P": {
+          "command": 4,
+          "cross": 174,
+          "fee": 32,
+          "hit": 4,
+          "mask": 1,
+          "read": 30,
+          "route": 20,
+          "severe": 8
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 174,
+          "fee": 32,
+          "hit": 4,
+          "mask": 1,
+          "read": 30,
+          "route": 20,
+          "severe": 8
+        },
+        "X-T": {}
+      },
+      "seed": 32660030
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 214,
+          "cross": 261,
+          "fee": 219,
+          "hit": 238,
+          "mask": 28,
+          "read": 499,
+          "route": 233,
+          "severe": 236
+        },
+        "F-P": {
+          "command": 22,
+          "cross": 51,
+          "fee": 50,
+          "hit": 25,
+          "mask": 1,
+          "read": 73,
+          "route": 35,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 214,
+          "cross": 261,
+          "fee": 219,
+          "hit": 238,
+          "mask": 28,
+          "read": 499,
+          "route": 233,
+          "severe": 236
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 22,
+          "cross": 51,
+          "fee": 50,
+          "hit": 25,
+          "mask": 1,
+          "read": 73,
+          "route": 35,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 22,
+          "cross": 51,
+          "fee": 50,
+          "hit": 25,
+          "mask": 1,
+          "read": 73,
+          "route": 35,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660031
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 399,
+          "cross": 441,
+          "fee": 444,
+          "hit": 418,
+          "mask": 103,
+          "read": 453,
+          "route": 403,
+          "severe": 428
+        },
+        "F-P": {
+          "command": 7,
+          "cross": 22,
+          "fee": 13,
+          "hit": 12,
+          "mask": 1,
+          "read": 22,
+          "route": 11,
+          "severe": 54
+        },
+        "F-T": {
+          "command": 399,
+          "cross": 441,
+          "fee": 444,
+          "hit": 418,
+          "mask": 103,
+          "read": 453,
+          "route": 403,
+          "severe": 428
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 7,
+          "cross": 22,
+          "fee": 13,
+          "hit": 12,
+          "mask": 1,
+          "read": 22,
+          "route": 11,
+          "severe": 54
+        },
+        "X-P": {
+          "command": 7,
+          "cross": 22,
+          "fee": 13,
+          "hit": 12,
+          "mask": 1,
+          "read": 22,
+          "route": 11,
+          "severe": 54
+        },
+        "X-T": {}
+      },
+      "seed": 32660032
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 685,
+          "cross": 731,
+          "fee": 721,
+          "hit": 698,
+          "mask": 5,
+          "read": 863,
+          "route": 708,
+          "severe": 826
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 17,
+          "hit": 10,
+          "mask": 1,
+          "read": 51,
+          "route": 17,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 685,
+          "cross": 731,
+          "fee": 721,
+          "hit": 698,
+          "mask": 5,
+          "read": 863,
+          "route": 708,
+          "severe": 826
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 17,
+          "hit": 10,
+          "mask": 1,
+          "read": 51,
+          "route": 17,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 17,
+          "hit": 10,
+          "mask": 1,
+          "read": 51,
+          "route": 17,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660033
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 17,
+          "cross": 107,
+          "fee": 91,
+          "hit": 20,
+          "mask": 7,
+          "read": 242,
+          "route": 26,
+          "severe": 49
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 107,
+          "fee": 40,
+          "hit": 20,
+          "mask": 1,
+          "read": 242,
+          "route": 5,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 17,
+          "cross": 107,
+          "fee": 91,
+          "hit": 20,
+          "mask": 7,
+          "read": 242,
+          "route": 26,
+          "severe": 49
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 154,
+          "fee": 40,
+          "hit": 34,
+          "mask": 1,
+          "read": 290,
+          "route": 5,
+          "severe": 51
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 154,
+          "fee": 40,
+          "hit": 34,
+          "mask": 1,
+          "read": 290,
+          "route": 5,
+          "severe": 51
+        },
+        "X-T": {}
+      },
+      "seed": 32660034
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 777,
+          "cross": 797,
+          "fee": 784,
+          "hit": 802,
+          "mask": 198,
+          "read": 847,
+          "route": 790,
+          "severe": 813
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 45,
+          "fee": 54,
+          "hit": 10,
+          "mask": 1,
+          "read": 16,
+          "route": 16,
+          "severe": 22
+        },
+        "F-T": {
+          "command": 777,
+          "cross": 797,
+          "fee": 784,
+          "hit": 802,
+          "mask": 198,
+          "read": 847,
+          "route": 790,
+          "severe": 813
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 9,
+          "cross": 45,
+          "fee": 54,
+          "hit": 10,
+          "mask": 1,
+          "read": 16,
+          "route": 16,
+          "severe": 22
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 45,
+          "fee": 54,
+          "hit": 10,
+          "mask": 1,
+          "read": 16,
+          "route": 16,
+          "severe": 22
+        },
+        "X-T": {}
+      },
+      "seed": 32660035
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 972,
+          "cross": 995,
+          "fee": 987,
+          "hit": 977,
+          "mask": 106,
+          "read": 1164,
+          "route": 986,
+          "severe": 1009
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 48,
+          "fee": 11,
+          "hit": 25,
+          "mask": 1,
+          "read": 53,
+          "route": 36,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 972,
+          "cross": 995,
+          "fee": 987,
+          "hit": 977,
+          "mask": 106,
+          "read": 1164,
+          "route": 986,
+          "severe": 1009
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 48,
+          "fee": 11,
+          "hit": 25,
+          "mask": 1,
+          "read": 53,
+          "route": 36,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 48,
+          "fee": 11,
+          "hit": 25,
+          "mask": 1,
+          "read": 53,
+          "route": 36,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660036
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 103,
+          "cross": 134,
+          "fee": 120,
+          "hit": 133,
+          "mask": 99,
+          "read": 201,
+          "route": 134,
+          "severe": 144
+        },
+        "F-P": {
+          "command": 24,
+          "cross": 35,
+          "fee": 29,
+          "hit": 38,
+          "mask": 2,
+          "read": 86,
+          "route": 28,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 103,
+          "cross": 134,
+          "fee": 120,
+          "hit": 133,
+          "mask": 99,
+          "read": 201,
+          "route": 134,
+          "severe": 144
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 24,
+          "cross": 35,
+          "fee": 29,
+          "hit": 38,
+          "mask": 2,
+          "read": 86,
+          "route": 28,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 24,
+          "cross": 35,
+          "fee": 29,
+          "hit": 38,
+          "mask": 2,
+          "read": 86,
+          "route": 28,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660037
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 20,
+          "cross": 42,
+          "fee": 25,
+          "hit": 53,
+          "mask": 10,
+          "read": 811,
+          "route": 35,
+          "severe": 44
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 5,
+          "hit": 5,
+          "mask": 1,
+          "read": 9,
+          "route": 3,
+          "severe": 15
+        },
+        "F-T": {
+          "command": 20,
+          "cross": 42,
+          "fee": 25,
+          "hit": 53,
+          "mask": 10,
+          "read": 811,
+          "route": 35,
+          "severe": 44
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 5,
+          "hit": 5,
+          "mask": 1,
+          "read": 9,
+          "route": 3,
+          "severe": 15
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 25,
+          "fee": 5,
+          "hit": 5,
+          "mask": 1,
+          "read": 9,
+          "route": 3,
+          "severe": 15
+        },
+        "X-T": {}
+      },
+      "seed": 32660038
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 303,
+          "cross": 324,
+          "fee": 322,
+          "hit": 322,
+          "mask": 15,
+          "read": 524,
+          "route": 311,
+          "severe": 343
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 323,
+          "fee": 52,
+          "hit": 11,
+          "mask": 1,
+          "read": 428,
+          "route": 4,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 303,
+          "cross": 324,
+          "fee": 322,
+          "hit": 322,
+          "mask": 15,
+          "read": 524,
+          "route": 311,
+          "severe": 343
+        },
+        "G-X": {
+          "mask": 1211
+        },
+        "N-G": {
+          "mask": 1211
+        },
+        "T-P": {
+          "command": 4,
+          "cross": 323,
+          "fee": 52,
+          "hit": 11,
+          "mask": 1,
+          "read": 428,
+          "route": 4,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 323,
+          "fee": 52,
+          "hit": 11,
+          "mask": 1,
+          "read": 428,
+          "route": 4,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660039
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 203,
+          "cross": 233,
+          "fee": 206,
+          "hit": 212,
+          "mask": 8,
+          "read": 237,
+          "route": 203,
+          "severe": 243
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 18,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 50,
+          "route": 18,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 203,
+          "cross": 233,
+          "fee": 206,
+          "hit": 212,
+          "mask": 8,
+          "read": 237,
+          "route": 203,
+          "severe": 243
+        },
+        "G-X": {
+          "mask": 1142
+        },
+        "N-G": {
+          "command": 1153,
+          "hit": 1196,
+          "mask": 1142
+        },
+        "T-P": {
+          "command": 8,
+          "cross": 18,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 50,
+          "route": 18,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 18,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 50,
+          "route": 18,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660040
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 201,
+          "cross": 248,
+          "fee": 202,
+          "hit": 226,
+          "mask": 113,
+          "route": 206,
+          "severe": 239
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 66,
+          "fee": 7,
+          "hit": 4,
+          "mask": 1,
+          "read": 506,
+          "route": 14,
+          "severe": 11
+        },
+        "F-T": {
+          "command": 201,
+          "cross": 248,
+          "fee": 202,
+          "hit": 226,
+          "mask": 113,
+          "route": 206,
+          "severe": 239
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 66,
+          "fee": 7,
+          "hit": 4,
+          "mask": 1,
+          "read": 506,
+          "route": 14,
+          "severe": 11
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 66,
+          "fee": 7,
+          "hit": 4,
+          "mask": 1,
+          "read": 506,
+          "route": 14,
+          "severe": 11
+        },
+        "X-T": {}
+      },
+      "seed": 32660041
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 105
+        },
+        "F-P": {
+          "command": 19,
+          "cross": 61,
+          "fee": 26,
+          "hit": 47,
+          "mask": 1,
+          "read": 6,
+          "route": 2,
+          "severe": 45
+        },
+        "F-T": {
+          "mask": 105
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 19,
+          "cross": 61,
+          "fee": 26,
+          "hit": 47,
+          "mask": 1,
+          "read": 6,
+          "route": 2,
+          "severe": 45
+        },
+        "X-P": {
+          "command": 19,
+          "cross": 61,
+          "fee": 26,
+          "hit": 47,
+          "mask": 1,
+          "read": 6,
+          "route": 2,
+          "severe": 45
+        },
+        "X-T": {}
+      },
+      "seed": 32660042
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 208,
+          "cross": 230,
+          "fee": 209,
+          "hit": 219,
+          "mask": 106,
+          "read": 588,
+          "route": 228,
+          "severe": 240
+        },
+        "F-P": {
+          "command": 10,
+          "cross": 44,
+          "fee": 15,
+          "hit": 13,
+          "mask": 1,
+          "read": 169,
+          "route": 12,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 208,
+          "cross": 230,
+          "fee": 209,
+          "hit": 219,
+          "mask": 106,
+          "read": 588,
+          "route": 228,
+          "severe": 240
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 10,
+          "cross": 44,
+          "fee": 15,
+          "hit": 13,
+          "mask": 1,
+          "read": 169,
+          "route": 12,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 10,
+          "cross": 44,
+          "fee": 15,
+          "hit": 13,
+          "mask": 1,
+          "read": 169,
+          "route": 12,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660043
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 400,
+          "cross": 419,
+          "fee": 415,
+          "hit": 417,
+          "mask": 185,
+          "read": 569,
+          "route": 412,
+          "severe": 436
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 42,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 35,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 400,
+          "cross": 419,
+          "fee": 415,
+          "hit": 417,
+          "mask": 185,
+          "read": 569,
+          "route": 412,
+          "severe": 436
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 42,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 35,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 42,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 35,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660044
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 493,
+          "cross": 516,
+          "fee": 506,
+          "hit": 510,
+          "mask": 8,
+          "read": 519,
+          "route": 516,
+          "severe": 527
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 43,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 58,
+          "route": 37,
+          "severe": 51
+        },
+        "F-T": {
+          "command": 493,
+          "cross": 516,
+          "fee": 506,
+          "hit": 510,
+          "mask": 8,
+          "read": 519,
+          "route": 516,
+          "severe": 527
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 43,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 58,
+          "route": 37,
+          "severe": 51
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 43,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 58,
+          "route": 37,
+          "severe": 51
+        },
+        "X-T": {}
+      },
+      "seed": 32660045
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 214,
+          "cross": 231,
+          "fee": 221,
+          "hit": 225,
+          "mask": 208,
+          "read": 572,
+          "route": 216,
+          "severe": 235
+        },
+        "F-P": {
+          "command": 7,
+          "cross": 52,
+          "fee": 46,
+          "hit": 34,
+          "mask": 1,
+          "read": 66,
+          "route": 5,
+          "severe": 55
+        },
+        "F-T": {
+          "command": 214,
+          "cross": 231,
+          "fee": 221,
+          "hit": 225,
+          "mask": 208,
+          "read": 572,
+          "route": 216,
+          "severe": 235
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 7,
+          "cross": 52,
+          "fee": 46,
+          "hit": 34,
+          "mask": 1,
+          "read": 66,
+          "route": 5,
+          "severe": 55
+        },
+        "X-P": {
+          "command": 7,
+          "cross": 52,
+          "fee": 46,
+          "hit": 34,
+          "mask": 1,
+          "read": 66,
+          "route": 5,
+          "severe": 55
+        },
+        "X-T": {}
+      },
+      "seed": 32660046
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 103,
+          "cross": 103,
+          "fee": 124,
+          "hit": 133,
+          "mask": 9,
+          "read": 157,
+          "route": 103,
+          "severe": 148
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 73,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 30,
+          "route": 30,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 103,
+          "cross": 103,
+          "fee": 124,
+          "hit": 133,
+          "mask": 9,
+          "read": 157,
+          "route": 103,
+          "severe": 148
+        },
+        "G-X": {
+          "command": 1015,
+          "cross": 1019,
+          "fee": 1035,
+          "hit": 1015,
+          "mask": 1014,
+          "route": 1019,
+          "severe": 1026
+        },
+        "N-G": {
+          "command": 1015,
+          "cross": 1019,
+          "fee": 1035,
+          "hit": 1015,
+          "mask": 1014,
+          "route": 1019,
+          "severe": 1026
+        },
+        "T-P": {
+          "command": 9,
+          "cross": 73,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 30,
+          "route": 30,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 73,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 30,
+          "route": 30,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660047
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 9
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 14,
+          "hit": 6,
+          "mask": 3,
+          "read": 48,
+          "route": 12,
+          "severe": 47
+        },
+        "F-T": {
+          "mask": 9
+        },
+        "G-X": {
+          "command": 1011,
+          "cross": 1019,
+          "fee": 1012,
+          "hit": 1016,
+          "mask": 1009,
+          "read": 1056,
+          "route": 1019,
+          "severe": 1037
+        },
+        "N-G": {
+          "command": 1011,
+          "cross": 1019,
+          "fee": 1012,
+          "hit": 1016,
+          "mask": 1009,
+          "read": 1056,
+          "route": 1019,
+          "severe": 1037
+        },
+        "T-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 14,
+          "hit": 6,
+          "mask": 3,
+          "read": 48,
+          "route": 12,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 14,
+          "hit": 6,
+          "mask": 3,
+          "read": 48,
+          "route": 12,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660048
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 497,
+          "cross": 505,
+          "fee": 498,
+          "hit": 512,
+          "mask": 108,
+          "read": 717,
+          "route": 505,
+          "severe": 529
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 5,
+          "fee": 12,
+          "hit": 12,
+          "mask": 1,
+          "read": 81,
+          "route": 5,
+          "severe": 73
+        },
+        "F-T": {
+          "command": 497,
+          "cross": 505,
+          "fee": 498,
+          "hit": 512,
+          "mask": 108,
+          "read": 717,
+          "route": 505,
+          "severe": 529
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 5,
+          "fee": 12,
+          "hit": 12,
+          "mask": 1,
+          "read": 81,
+          "route": 5,
+          "severe": 73
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 5,
+          "fee": 12,
+          "hit": 12,
+          "mask": 1,
+          "read": 81,
+          "route": 5,
+          "severe": 73
+        },
+        "X-T": {}
+      },
+      "seed": 32660049
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 297,
+          "cross": 300,
+          "fee": 311,
+          "hit": 298,
+          "mask": 112,
+          "read": 339,
+          "route": 300,
+          "severe": 345
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 70,
+          "fee": 10,
+          "hit": 4,
+          "mask": 1,
+          "read": 17,
+          "route": 17,
+          "severe": 17
+        },
+        "F-T": {
+          "command": 297,
+          "cross": 300,
+          "fee": 311,
+          "hit": 298,
+          "mask": 112,
+          "read": 339,
+          "route": 300,
+          "severe": 345
+        },
+        "G-X": {
+          "command": 360,
+          "cross": 372,
+          "fee": 361,
+          "hit": 378,
+          "mask": 360,
+          "read": 507,
+          "route": 360,
+          "severe": 361
+        },
+        "N-G": {
+          "command": 360,
+          "cross": 372,
+          "fee": 361,
+          "hit": 378,
+          "mask": 360,
+          "read": 507,
+          "route": 360,
+          "severe": 361
+        },
+        "T-P": {
+          "command": 3,
+          "cross": 70,
+          "fee": 10,
+          "hit": 4,
+          "mask": 1,
+          "read": 17,
+          "route": 17,
+          "severe": 17
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 70,
+          "fee": 10,
+          "hit": 4,
+          "mask": 1,
+          "read": 17,
+          "route": 17,
+          "severe": 17
+        },
+        "X-T": {}
+      },
+      "seed": 32660050
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 306
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 65,
+          "fee": 55,
+          "hit": 6,
+          "mask": 1,
+          "read": 70,
+          "route": 3,
+          "severe": 4
+        },
+        "F-T": {
+          "mask": 306
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 65,
+          "fee": 55,
+          "hit": 6,
+          "mask": 1,
+          "read": 70,
+          "route": 3,
+          "severe": 4
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 65,
+          "fee": 55,
+          "hit": 6,
+          "mask": 1,
+          "read": 70,
+          "route": 3,
+          "severe": 4
+        },
+        "X-T": {}
+      },
+      "seed": 32660051
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 206,
+          "cross": 217,
+          "fee": 218,
+          "hit": 207,
+          "mask": 21,
+          "read": 282,
+          "route": 217,
+          "severe": 241
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 12,
+          "fee": 3,
+          "hit": 9,
+          "mask": 1,
+          "read": 84,
+          "route": 12,
+          "severe": 51
+        },
+        "F-T": {
+          "command": 206,
+          "cross": 217,
+          "fee": 218,
+          "hit": 207,
+          "mask": 21,
+          "read": 282,
+          "route": 217,
+          "severe": 241
+        },
+        "G-X": {
+          "command": 453,
+          "cross": 460,
+          "fee": 491,
+          "hit": 454,
+          "mask": 453,
+          "read": 456,
+          "route": 456,
+          "severe": 459
+        },
+        "N-G": {
+          "command": 453,
+          "cross": 460,
+          "fee": 491,
+          "hit": 454,
+          "mask": 453,
+          "read": 456,
+          "route": 456,
+          "severe": 459
+        },
+        "T-P": {
+          "command": 2,
+          "cross": 12,
+          "fee": 3,
+          "hit": 9,
+          "mask": 1,
+          "read": 84,
+          "route": 12,
+          "severe": 51
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 12,
+          "fee": 3,
+          "hit": 9,
+          "mask": 1,
+          "read": 84,
+          "route": 12,
+          "severe": 51
+        },
+        "X-T": {}
+      },
+      "seed": 32660052
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 976,
+          "cross": 1019,
+          "fee": 979,
+          "hit": 983,
+          "mask": 6,
+          "read": 1189,
+          "route": 997,
+          "severe": 977
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 32,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 22,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 976,
+          "cross": 1019,
+          "fee": 979,
+          "hit": 983,
+          "mask": 6,
+          "read": 1189,
+          "route": 997,
+          "severe": 977
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 32,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 22,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 32,
+          "fee": 9,
+          "hit": 33,
+          "mask": 1,
+          "read": 105,
+          "route": 22,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660053
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 591,
+          "cross": 622,
+          "fee": 592,
+          "hit": 610,
+          "mask": 102,
+          "route": 612,
+          "severe": 622
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 71,
+          "fee": 20,
+          "hit": 11,
+          "mask": 1,
+          "read": 177,
+          "route": 35,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 591,
+          "cross": 622,
+          "fee": 592,
+          "hit": 610,
+          "mask": 102,
+          "route": 612,
+          "severe": 622
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 71,
+          "fee": 20,
+          "hit": 11,
+          "mask": 1,
+          "read": 177,
+          "route": 35,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 71,
+          "fee": 20,
+          "hit": 11,
+          "mask": 1,
+          "read": 177,
+          "route": 35,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660054
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 23,
+          "cross": 45,
+          "fee": 107,
+          "hit": 24,
+          "mask": 8,
+          "read": 24,
+          "route": 24,
+          "severe": 25
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 45,
+          "fee": 77,
+          "hit": 5,
+          "mask": 1,
+          "read": 23,
+          "route": 23,
+          "severe": 3
+        },
+        "F-T": {
+          "command": 23,
+          "cross": 45,
+          "fee": 107,
+          "hit": 24,
+          "mask": 8,
+          "read": 24,
+          "route": 24,
+          "severe": 25
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 53,
+          "fee": 77,
+          "hit": 5,
+          "mask": 1,
+          "read": 23,
+          "route": 23,
+          "severe": 3
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 53,
+          "fee": 77,
+          "hit": 5,
+          "mask": 1,
+          "read": 23,
+          "route": 23,
+          "severe": 3
+        },
+        "X-T": {}
+      },
+      "seed": 32660055
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 406,
+          "cross": 406,
+          "fee": 447,
+          "hit": 409,
+          "mask": 104,
+          "read": 1037,
+          "route": 391,
+          "severe": 432
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 11,
+          "fee": 17,
+          "hit": 5,
+          "mask": 1,
+          "read": 12,
+          "route": 11,
+          "severe": 16
+        },
+        "F-T": {
+          "command": 406,
+          "cross": 406,
+          "fee": 447,
+          "hit": 409,
+          "mask": 104,
+          "read": 1037,
+          "route": 391,
+          "severe": 432
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 11,
+          "fee": 17,
+          "hit": 5,
+          "mask": 1,
+          "read": 12,
+          "route": 11,
+          "severe": 16
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 11,
+          "fee": 17,
+          "hit": 5,
+          "mask": 1,
+          "read": 12,
+          "route": 11,
+          "severe": 16
+        },
+        "X-T": {}
+      },
+      "seed": 32660056
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 486,
+          "cross": 525,
+          "fee": 487,
+          "hit": 499,
+          "mask": 8,
+          "read": 766,
+          "route": 494,
+          "severe": 541
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 19,
+          "fee": 23,
+          "hit": 19,
+          "mask": 1,
+          "read": 71,
+          "route": 19,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 486,
+          "cross": 525,
+          "fee": 487,
+          "hit": 499,
+          "mask": 8,
+          "read": 766,
+          "route": 494,
+          "severe": 541
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 19,
+          "fee": 23,
+          "hit": 19,
+          "mask": 1,
+          "read": 71,
+          "route": 19,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 19,
+          "fee": 23,
+          "hit": 19,
+          "mask": 1,
+          "read": 71,
+          "route": 19,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660057
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 115,
+          "cross": 180,
+          "fee": 133,
+          "hit": 139,
+          "mask": 107,
+          "read": 212,
+          "route": 153,
+          "severe": 159
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 68,
+          "fee": 9,
+          "hit": 36,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 115,
+          "cross": 180,
+          "fee": 133,
+          "hit": 139,
+          "mask": 107,
+          "read": 212,
+          "route": 153,
+          "severe": 159
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 9,
+          "cross": 68,
+          "fee": 9,
+          "hit": 36,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 68,
+          "fee": 9,
+          "hit": 36,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660058
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 9,
+          "cross": 21,
+          "fee": 35,
+          "hit": 34,
+          "mask": 5,
+          "read": 478,
+          "route": 21,
+          "severe": 52
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 21,
+          "fee": 39,
+          "hit": 2,
+          "mask": 1,
+          "read": 345,
+          "route": 21,
+          "severe": 46
+        },
+        "F-T": {
+          "command": 9,
+          "cross": 21,
+          "fee": 35,
+          "hit": 34,
+          "mask": 5,
+          "read": 478,
+          "route": 21,
+          "severe": 52
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 35,
+          "fee": 35,
+          "hit": 2,
+          "mask": 1,
+          "read": 345,
+          "route": 35,
+          "severe": 46
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 35,
+          "fee": 35,
+          "hit": 2,
+          "mask": 1,
+          "read": 345,
+          "route": 35,
+          "severe": 46
+        },
+        "X-T": {}
+      },
+      "seed": 32660059
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 781,
+          "cross": 840,
+          "fee": 798,
+          "hit": 802,
+          "mask": 7,
+          "route": 789,
+          "severe": 822
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 4,
+          "hit": 12,
+          "mask": 1,
+          "read": 360,
+          "route": 9,
+          "severe": 60
+        },
+        "F-T": {
+          "command": 388,
+          "cross": 510,
+          "fee": 459,
+          "hit": 405,
+          "mask": 7,
+          "read": 801,
+          "route": 404,
+          "severe": 389
+        },
+        "G-X": {
+          "mask": 388
+        },
+        "N-G": {
+          "command": 388,
+          "cross": 510,
+          "fee": 459,
+          "hit": 405,
+          "mask": 388,
+          "read": 801,
+          "route": 404,
+          "severe": 389
+        },
+        "T-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 4,
+          "hit": 12,
+          "mask": 1,
+          "read": 360,
+          "route": 9,
+          "severe": 60
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 37,
+          "fee": 4,
+          "hit": 12,
+          "mask": 1,
+          "read": 360,
+          "route": 9,
+          "severe": 60
+        },
+        "X-T": {}
+      },
+      "seed": 32660060
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 24,
+          "cross": 35,
+          "fee": 25,
+          "hit": 33,
+          "mask": 8,
+          "read": 240,
+          "route": 35,
+          "severe": 66
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 18,
+          "hit": 4,
+          "mask": 1,
+          "read": 148,
+          "route": 26,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 24,
+          "cross": 35,
+          "fee": 25,
+          "hit": 33,
+          "mask": 8,
+          "read": 240,
+          "route": 35,
+          "severe": 66
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 18,
+          "hit": 4,
+          "mask": 1,
+          "read": 148,
+          "route": 26,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 26,
+          "fee": 18,
+          "hit": 4,
+          "mask": 1,
+          "read": 148,
+          "route": 26,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660061
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 309,
+          "cross": 330,
+          "fee": 310,
+          "hit": 310,
+          "mask": 11,
+          "read": 353,
+          "route": 316,
+          "severe": 343
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 13,
+          "fee": 28,
+          "hit": 39,
+          "mask": 1,
+          "read": 45,
+          "route": 13,
+          "severe": 56
+        },
+        "F-T": {
+          "command": 309,
+          "cross": 330,
+          "fee": 310,
+          "hit": 310,
+          "mask": 11,
+          "read": 353,
+          "route": 316,
+          "severe": 343
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 13,
+          "fee": 28,
+          "hit": 39,
+          "mask": 1,
+          "read": 45,
+          "route": 13,
+          "severe": 56
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 13,
+          "fee": 28,
+          "hit": 39,
+          "mask": 1,
+          "read": 45,
+          "route": 13,
+          "severe": 56
+        },
+        "X-T": {}
+      },
+      "seed": 32660062
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 18
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 22,
+          "fee": 22,
+          "hit": 8,
+          "mask": 1,
+          "read": 82,
+          "route": 22,
+          "severe": 59
+        },
+        "F-T": {
+          "mask": 18
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 22,
+          "fee": 22,
+          "hit": 8,
+          "mask": 1,
+          "read": 82,
+          "route": 22,
+          "severe": 59
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 22,
+          "fee": 22,
+          "hit": 8,
+          "mask": 1,
+          "read": 82,
+          "route": 22,
+          "severe": 59
+        },
+        "X-T": {}
+      },
+      "seed": 32660063
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 312,
+          "cross": 323,
+          "fee": 317,
+          "hit": 321,
+          "mask": 5,
+          "read": 875,
+          "route": 323,
+          "severe": 352
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 1,
+          "fee": 8,
+          "hit": 8,
+          "mask": 1,
+          "read": 160,
+          "route": 1,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 312,
+          "cross": 323,
+          "fee": 317,
+          "hit": 321,
+          "mask": 5,
+          "read": 875,
+          "route": 323,
+          "severe": 352
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 1,
+          "fee": 8,
+          "hit": 8,
+          "mask": 1,
+          "read": 160,
+          "route": 1,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 1,
+          "fee": 8,
+          "hit": 8,
+          "mask": 1,
+          "read": 160,
+          "route": 1,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660064
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 295,
+          "cross": 330,
+          "fee": 296,
+          "hit": 296,
+          "mask": 107,
+          "read": 314,
+          "route": 314,
+          "severe": 344
+        },
+        "F-P": {
+          "command": 12,
+          "cross": 74,
+          "fee": 19,
+          "hit": 19,
+          "mask": 1,
+          "read": 52,
+          "route": 22,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 295,
+          "cross": 330,
+          "fee": 296,
+          "hit": 296,
+          "mask": 107,
+          "read": 314,
+          "route": 314,
+          "severe": 344
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 12,
+          "cross": 74,
+          "fee": 19,
+          "hit": 19,
+          "mask": 1,
+          "read": 52,
+          "route": 22,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 12,
+          "cross": 74,
+          "fee": 19,
+          "hit": 19,
+          "mask": 1,
+          "read": 52,
+          "route": 22,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660065
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 217,
+          "cross": 227,
+          "fee": 255,
+          "hit": 217,
+          "mask": 199,
+          "read": 383,
+          "route": 216,
+          "severe": 239
+        },
+        "F-P": {
+          "command": 20,
+          "cross": 128,
+          "fee": 23,
+          "hit": 20,
+          "mask": 1,
+          "read": 27,
+          "route": 27,
+          "severe": 21
+        },
+        "F-T": {
+          "command": 217,
+          "cross": 227,
+          "fee": 255,
+          "hit": 217,
+          "mask": 199,
+          "read": 383,
+          "route": 216,
+          "severe": 239
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 20,
+          "cross": 128,
+          "fee": 23,
+          "hit": 20,
+          "mask": 1,
+          "read": 27,
+          "route": 27,
+          "severe": 21
+        },
+        "X-P": {
+          "command": 20,
+          "cross": 128,
+          "fee": 23,
+          "hit": 20,
+          "mask": 1,
+          "read": 27,
+          "route": 27,
+          "severe": 21
+        },
+        "X-T": {}
+      },
+      "seed": 32660066
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 28,
+          "cross": 161,
+          "fee": 29,
+          "hit": 33,
+          "mask": 11,
+          "read": 135,
+          "route": 30,
+          "severe": 65
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 75,
+          "fee": 25,
+          "hit": 6,
+          "mask": 1,
+          "read": 154,
+          "route": 30,
+          "severe": 54
+        },
+        "F-T": {
+          "command": 28,
+          "cross": 161,
+          "fee": 29,
+          "hit": 33,
+          "mask": 11,
+          "read": 135,
+          "route": 30,
+          "severe": 65
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 75,
+          "fee": 25,
+          "hit": 6,
+          "mask": 1,
+          "read": 135,
+          "route": 35,
+          "severe": 54
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 75,
+          "fee": 25,
+          "hit": 6,
+          "mask": 1,
+          "read": 135,
+          "route": 35,
+          "severe": 54
+        },
+        "X-T": {}
+      },
+      "seed": 32660067
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 196,
+          "cross": 420,
+          "fee": 219,
+          "hit": 227,
+          "mask": 32,
+          "read": 274,
+          "route": 204,
+          "severe": 256
+        },
+        "F-P": {
+          "command": 10,
+          "cross": 162,
+          "fee": 29,
+          "hit": 33,
+          "mask": 1,
+          "read": 177,
+          "route": 16,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 196,
+          "cross": 420,
+          "fee": 219,
+          "hit": 227,
+          "mask": 32,
+          "read": 274,
+          "route": 204,
+          "severe": 256
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 10,
+          "cross": 162,
+          "fee": 29,
+          "hit": 33,
+          "mask": 1,
+          "read": 177,
+          "route": 16,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 10,
+          "cross": 162,
+          "fee": 29,
+          "hit": 33,
+          "mask": 1,
+          "read": 177,
+          "route": 16,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660068
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 98,
+          "cross": 165,
+          "fee": 177,
+          "hit": 99,
+          "mask": 98,
+          "read": 430,
+          "route": 132,
+          "severe": 148
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 62,
+          "fee": 21,
+          "hit": 6,
+          "mask": 1,
+          "read": 375,
+          "route": 8,
+          "severe": 6
+        },
+        "F-T": {
+          "command": 98,
+          "cross": 165,
+          "fee": 177,
+          "hit": 99,
+          "mask": 98,
+          "read": 430,
+          "route": 132,
+          "severe": 148
+        },
+        "G-X": {
+          "command": 1019,
+          "cross": 1113,
+          "fee": 1037,
+          "hit": 1020,
+          "mask": 1016,
+          "route": 1039
+        },
+        "N-G": {
+          "command": 1019,
+          "cross": 1113,
+          "fee": 1037,
+          "hit": 1020,
+          "mask": 1016,
+          "route": 1039
+        },
+        "T-P": {
+          "command": 5,
+          "cross": 62,
+          "fee": 21,
+          "hit": 6,
+          "mask": 1,
+          "read": 375,
+          "route": 8,
+          "severe": 6
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 62,
+          "fee": 21,
+          "hit": 6,
+          "mask": 1,
+          "read": 375,
+          "route": 8,
+          "severe": 6
+        },
+        "X-T": {}
+      },
+      "seed": 32660069
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 877,
+          "cross": 946,
+          "fee": 880,
+          "hit": 878,
+          "mask": 9,
+          "route": 902,
+          "severe": 916
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 42,
+          "fee": 17,
+          "hit": 3,
+          "mask": 1,
+          "read": 45,
+          "route": 2,
+          "severe": 63
+        },
+        "F-T": {
+          "command": 877,
+          "cross": 946,
+          "fee": 880,
+          "hit": 878,
+          "mask": 9,
+          "route": 902,
+          "severe": 916
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 42,
+          "fee": 17,
+          "hit": 3,
+          "mask": 1,
+          "read": 45,
+          "route": 2,
+          "severe": 63
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 42,
+          "fee": 17,
+          "hit": 3,
+          "mask": 1,
+          "read": 45,
+          "route": 2,
+          "severe": 63
+        },
+        "X-T": {}
+      },
+      "seed": 32660070
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 298,
+          "cross": 353,
+          "fee": 326,
+          "hit": 321,
+          "mask": 200,
+          "read": 1004,
+          "route": 323,
+          "severe": 337
+        },
+        "F-P": {
+          "command": 21,
+          "cross": 72,
+          "fee": 49,
+          "hit": 40,
+          "mask": 1,
+          "read": 205,
+          "route": 43,
+          "severe": 52
+        },
+        "F-T": {
+          "command": 62,
+          "cross": 87,
+          "fee": 84,
+          "hit": 62,
+          "mask": 57,
+          "read": 1004,
+          "route": 66,
+          "severe": 65
+        },
+        "G-X": {
+          "mask": 64
+        },
+        "N-G": {
+          "command": 62,
+          "cross": 87,
+          "fee": 84,
+          "hit": 62,
+          "mask": 57,
+          "read": 1035,
+          "route": 66,
+          "severe": 65
+        },
+        "T-P": {
+          "command": 21,
+          "cross": 72,
+          "fee": 49,
+          "hit": 40,
+          "mask": 1,
+          "read": 205,
+          "route": 43,
+          "severe": 52
+        },
+        "X-P": {
+          "command": 21,
+          "cross": 72,
+          "fee": 49,
+          "hit": 40,
+          "mask": 1,
+          "read": 205,
+          "route": 43,
+          "severe": 52
+        },
+        "X-T": {}
+      },
+      "seed": 32660071
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 305,
+          "cross": 332,
+          "fee": 334,
+          "hit": 324,
+          "mask": 106,
+          "read": 623,
+          "route": 326,
+          "severe": 339
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 50,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 20
+        },
+        "F-T": {
+          "command": 305,
+          "cross": 332,
+          "fee": 334,
+          "hit": 324,
+          "mask": 106,
+          "read": 623,
+          "route": 326,
+          "severe": 339
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 50,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 20
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 50,
+          "fee": 3,
+          "hit": 1,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 20
+        },
+        "X-T": {}
+      },
+      "seed": 32660072
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 700,
+          "cross": 739,
+          "fee": 710,
+          "hit": 710,
+          "mask": 306,
+          "read": 1023,
+          "route": 706,
+          "severe": 727
+        },
+        "F-P": {
+          "command": 16,
+          "cross": 71,
+          "fee": 39,
+          "hit": 33,
+          "mask": 1,
+          "read": 289,
+          "route": 35,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 700,
+          "cross": 739,
+          "fee": 710,
+          "hit": 710,
+          "mask": 306,
+          "read": 1023,
+          "route": 706,
+          "severe": 727
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 16,
+          "cross": 71,
+          "fee": 39,
+          "hit": 33,
+          "mask": 1,
+          "read": 289,
+          "route": 35,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 16,
+          "cross": 71,
+          "fee": 39,
+          "hit": 33,
+          "mask": 1,
+          "read": 289,
+          "route": 35,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660073
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 472,
+          "cross": 472,
+          "fee": 497,
+          "hit": 473,
+          "mask": 7,
+          "read": 555,
+          "route": 472,
+          "severe": 531
+        },
+        "F-P": {
+          "command": 7,
+          "cross": 10,
+          "fee": 13,
+          "hit": 10,
+          "mask": 3,
+          "read": 120,
+          "route": 10,
+          "severe": 78
+        },
+        "F-T": {
+          "command": 472,
+          "cross": 472,
+          "fee": 497,
+          "hit": 473,
+          "mask": 7,
+          "read": 555,
+          "route": 472,
+          "severe": 531
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 7,
+          "cross": 10,
+          "fee": 13,
+          "hit": 10,
+          "mask": 3,
+          "read": 120,
+          "route": 10,
+          "severe": 78
+        },
+        "X-P": {
+          "command": 7,
+          "cross": 10,
+          "fee": 13,
+          "hit": 10,
+          "mask": 3,
+          "read": 120,
+          "route": 10,
+          "severe": 78
+        },
+        "X-T": {}
+      },
+      "seed": 32660074
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 681,
+          "cross": 699,
+          "fee": 689,
+          "hit": 686,
+          "mask": 22,
+          "read": 836,
+          "route": 699,
+          "severe": 720
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 59,
+          "fee": 15,
+          "hit": 17,
+          "mask": 1,
+          "read": 252,
+          "route": 28,
+          "severe": 64
+        },
+        "F-T": {
+          "command": 681,
+          "cross": 699,
+          "fee": 689,
+          "hit": 686,
+          "mask": 22,
+          "read": 836,
+          "route": 699,
+          "severe": 720
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 59,
+          "fee": 15,
+          "hit": 17,
+          "mask": 1,
+          "read": 252,
+          "route": 28,
+          "severe": 64
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 59,
+          "fee": 15,
+          "hit": 17,
+          "mask": 1,
+          "read": 252,
+          "route": 28,
+          "severe": 64
+        },
+        "X-T": {}
+      },
+      "seed": 32660075
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 114,
+          "cross": 135,
+          "fee": 115,
+          "hit": 121,
+          "mask": 10,
+          "read": 113,
+          "route": 113,
+          "severe": 146
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 3,
+          "fee": 7,
+          "hit": 7,
+          "mask": 1,
+          "read": 38,
+          "route": 3,
+          "severe": 11
+        },
+        "F-T": {
+          "command": 114,
+          "cross": 135,
+          "fee": 115,
+          "hit": 121,
+          "mask": 10,
+          "read": 113,
+          "route": 113,
+          "severe": 146
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 3,
+          "fee": 7,
+          "hit": 7,
+          "mask": 1,
+          "read": 38,
+          "route": 3,
+          "severe": 11
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 3,
+          "fee": 7,
+          "hit": 7,
+          "mask": 1,
+          "read": 38,
+          "route": 3,
+          "severe": 11
+        },
+        "X-T": {}
+      },
+      "seed": 32660076
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 485,
+          "cross": 525,
+          "fee": 488,
+          "hit": 496,
+          "mask": 5,
+          "read": 508,
+          "route": 508,
+          "severe": 536
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 53,
+          "fee": 6,
+          "hit": 6,
+          "mask": 1,
+          "read": 122,
+          "route": 15,
+          "severe": 56
+        },
+        "F-T": {
+          "command": 485,
+          "cross": 525,
+          "fee": 488,
+          "hit": 496,
+          "mask": 5,
+          "read": 508,
+          "route": 508,
+          "severe": 536
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 53,
+          "fee": 6,
+          "hit": 6,
+          "mask": 1,
+          "read": 122,
+          "route": 15,
+          "severe": 56
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 53,
+          "fee": 6,
+          "hit": 6,
+          "mask": 1,
+          "read": 122,
+          "route": 15,
+          "severe": 56
+        },
+        "X-T": {}
+      },
+      "seed": 32660077
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 882,
+          "cross": 890,
+          "fee": 909,
+          "hit": 899,
+          "mask": 105,
+          "read": 1057,
+          "route": 890,
+          "severe": 918
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 9,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 108,
+          "route": 9,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 68,
+          "cross": 96,
+          "fee": 76,
+          "hit": 71,
+          "mask": 68,
+          "read": 129,
+          "route": 76,
+          "severe": 75
+        },
+        "G-X": {
+          "command": 71,
+          "cross": 96,
+          "fee": 76,
+          "hit": 71,
+          "mask": 68,
+          "read": 140,
+          "route": 76,
+          "severe": 80
+        },
+        "N-G": {
+          "command": 68,
+          "cross": 100,
+          "fee": 76,
+          "hit": 73,
+          "mask": 68,
+          "read": 129,
+          "route": 89,
+          "severe": 75
+        },
+        "T-P": {
+          "command": 2,
+          "cross": 9,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 108,
+          "route": 9,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 9,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 108,
+          "route": 9,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660078
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 387,
+          "cross": 393,
+          "fee": 390,
+          "hit": 394,
+          "mask": 202,
+          "read": 424,
+          "route": 393,
+          "severe": 441
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 5,
+          "mask": 1,
+          "read": 84,
+          "route": 2,
+          "severe": 44
+        },
+        "F-T": {
+          "command": 387,
+          "cross": 393,
+          "fee": 390,
+          "hit": 394,
+          "mask": 202,
+          "read": 424,
+          "route": 393,
+          "severe": 441
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 5,
+          "mask": 1,
+          "read": 84,
+          "route": 2,
+          "severe": 44
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 59,
+          "fee": 11,
+          "hit": 5,
+          "mask": 1,
+          "read": 84,
+          "route": 2,
+          "severe": 44
+        },
+        "X-T": {}
+      },
+      "seed": 32660079
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 588,
+          "cross": 604,
+          "fee": 599,
+          "hit": 605,
+          "mask": 6,
+          "route": 604,
+          "severe": 631
+        },
+        "F-P": {
+          "command": 6,
+          "cross": 132,
+          "fee": 29,
+          "hit": 35,
+          "mask": 1,
+          "read": 163,
+          "route": 29,
+          "severe": 53
+        },
+        "F-T": {
+          "command": 588,
+          "cross": 604,
+          "fee": 599,
+          "hit": 605,
+          "mask": 6,
+          "route": 604,
+          "severe": 631
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 6,
+          "cross": 132,
+          "fee": 29,
+          "hit": 35,
+          "mask": 1,
+          "read": 163,
+          "route": 29,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 6,
+          "cross": 132,
+          "fee": 29,
+          "hit": 35,
+          "mask": 1,
+          "read": 163,
+          "route": 29,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660080
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 402,
+          "cross": 419,
+          "fee": 483,
+          "hit": 417,
+          "mask": 106,
+          "read": 926,
+          "route": 416,
+          "severe": 437
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 35,
+          "hit": 9,
+          "mask": 1,
+          "read": 46,
+          "route": 23,
+          "severe": 41
+        },
+        "F-T": {
+          "command": 402,
+          "cross": 419,
+          "fee": 483,
+          "hit": 417,
+          "mask": 1,
+          "read": 926,
+          "route": 416,
+          "severe": 437
+        },
+        "G-X": {
+          "mask": 1
+        },
+        "N-G": {
+          "mask": 1
+        },
+        "T-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 35,
+          "hit": 9,
+          "mask": 1,
+          "read": 46,
+          "route": 23,
+          "severe": 41
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 35,
+          "hit": 9,
+          "mask": 1,
+          "read": 46,
+          "route": 23,
+          "severe": 41
+        },
+        "X-T": {}
+      },
+      "seed": 32660081
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 206,
+          "cross": 210,
+          "fee": 217,
+          "hit": 221,
+          "mask": 6,
+          "read": 333,
+          "route": 208,
+          "severe": 247
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 66,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 141,
+          "route": 1,
+          "severe": 5
+        },
+        "F-T": {
+          "command": 206,
+          "cross": 210,
+          "fee": 217,
+          "hit": 221,
+          "mask": 6,
+          "read": 333,
+          "route": 208,
+          "severe": 247
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 66,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 141,
+          "route": 1,
+          "severe": 5
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 66,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 141,
+          "route": 1,
+          "severe": 5
+        },
+        "X-T": {}
+      },
+      "seed": 32660082
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 399,
+          "cross": 419,
+          "fee": 411,
+          "hit": 402,
+          "mask": 104,
+          "read": 646,
+          "route": 419,
+          "severe": 434
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 59,
+          "fee": 19,
+          "hit": 33,
+          "mask": 1,
+          "read": 7,
+          "route": 7,
+          "severe": 71
+        },
+        "F-T": {
+          "command": 399,
+          "cross": 419,
+          "fee": 411,
+          "hit": 402,
+          "mask": 104,
+          "read": 646,
+          "route": 419,
+          "severe": 434
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 59,
+          "fee": 19,
+          "hit": 33,
+          "mask": 1,
+          "read": 7,
+          "route": 7,
+          "severe": 71
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 59,
+          "fee": 19,
+          "hit": 33,
+          "mask": 1,
+          "read": 7,
+          "route": 7,
+          "severe": 71
+        },
+        "X-T": {}
+      },
+      "seed": 32660083
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 26
+        },
+        "F-P": {
+          "command": 22,
+          "cross": 54,
+          "fee": 32,
+          "hit": 27,
+          "mask": 1,
+          "read": 58,
+          "route": 36,
+          "severe": 48
+        },
+        "F-T": {
+          "mask": 26
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 22,
+          "cross": 54,
+          "fee": 32,
+          "hit": 27,
+          "mask": 1,
+          "read": 58,
+          "route": 36,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 22,
+          "cross": 54,
+          "fee": 32,
+          "hit": 27,
+          "mask": 1,
+          "read": 58,
+          "route": 36,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660084
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 218,
+          "cross": 266,
+          "fee": 262,
+          "hit": 225,
+          "mask": 110,
+          "read": 245,
+          "route": 227,
+          "severe": 249
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 7,
+          "fee": 10,
+          "hit": 8,
+          "mask": 3,
+          "read": 42,
+          "route": 7,
+          "severe": 74
+        },
+        "F-T": {
+          "command": 218,
+          "cross": 266,
+          "fee": 262,
+          "hit": 225,
+          "mask": 110,
+          "read": 245,
+          "route": 227,
+          "severe": 249
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 7,
+          "fee": 10,
+          "hit": 8,
+          "mask": 3,
+          "read": 42,
+          "route": 7,
+          "severe": 74
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 7,
+          "fee": 10,
+          "hit": 8,
+          "mask": 3,
+          "read": 42,
+          "route": 7,
+          "severe": 74
+        },
+        "X-T": {}
+      },
+      "seed": 32660085
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 105,
+          "cross": 171,
+          "fee": 112,
+          "hit": 106,
+          "mask": 8,
+          "read": 231,
+          "route": 132,
+          "severe": 145
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 47,
+          "fee": 35,
+          "hit": 6,
+          "mask": 1,
+          "read": 42,
+          "route": 10,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 105,
+          "cross": 171,
+          "fee": 112,
+          "hit": 106,
+          "mask": 8,
+          "read": 231,
+          "route": 132,
+          "severe": 145
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 47,
+          "fee": 35,
+          "hit": 6,
+          "mask": 1,
+          "read": 42,
+          "route": 10,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 47,
+          "fee": 35,
+          "hit": 6,
+          "mask": 1,
+          "read": 42,
+          "route": 10,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660086
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 113,
+          "cross": 170,
+          "fee": 130,
+          "hit": 124,
+          "mask": 109,
+          "read": 125,
+          "route": 125,
+          "severe": 151
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 75,
+          "fee": 9,
+          "hit": 11,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 13
+        },
+        "F-T": {
+          "command": 113,
+          "cross": 170,
+          "fee": 130,
+          "hit": 124,
+          "mask": 109,
+          "read": 125,
+          "route": 125,
+          "severe": 151
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 75,
+          "fee": 9,
+          "hit": 11,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 13
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 75,
+          "fee": 9,
+          "hit": 11,
+          "mask": 1,
+          "read": 9,
+          "route": 9,
+          "severe": 13
+        },
+        "X-T": {}
+      },
+      "seed": 32660087
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 498,
+          "cross": 539,
+          "fee": 505,
+          "hit": 499,
+          "mask": 210,
+          "read": 548,
+          "route": 521,
+          "severe": 527
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 16,
+          "fee": 21,
+          "hit": 33,
+          "mask": 1,
+          "read": 95,
+          "route": 16,
+          "severe": 61
+        },
+        "F-T": {
+          "command": 498,
+          "cross": 539,
+          "fee": 505,
+          "hit": 499,
+          "mask": 210,
+          "read": 548,
+          "route": 521,
+          "severe": 527
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 9,
+          "cross": 16,
+          "fee": 21,
+          "hit": 33,
+          "mask": 1,
+          "read": 95,
+          "route": 16,
+          "severe": 61
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 16,
+          "fee": 21,
+          "hit": 33,
+          "mask": 1,
+          "read": 95,
+          "route": 16,
+          "severe": 61
+        },
+        "X-T": {}
+      },
+      "seed": 32660088
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 13,
+          "cross": 45,
+          "fee": 14,
+          "hit": 16,
+          "mask": 5,
+          "read": 20,
+          "route": 20,
+          "severe": 59
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 45,
+          "fee": 14,
+          "hit": 16,
+          "mask": 1,
+          "read": 55,
+          "route": 35,
+          "severe": 59
+        },
+        "F-T": {
+          "command": 13,
+          "cross": 45,
+          "fee": 14,
+          "hit": 16,
+          "mask": 5,
+          "read": 20,
+          "route": 20,
+          "severe": 59
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 9,
+          "cross": 60,
+          "fee": 61,
+          "hit": 28,
+          "mask": 1,
+          "read": 20,
+          "route": 20,
+          "severe": 66
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 60,
+          "fee": 61,
+          "hit": 28,
+          "mask": 1,
+          "read": 20,
+          "route": 20,
+          "severe": 66
+        },
+        "X-T": {}
+      },
+      "seed": 32660089
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 681,
+          "cross": 701,
+          "fee": 774,
+          "hit": 715,
+          "mask": 8,
+          "read": 910,
+          "route": 683,
+          "severe": 722
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 146,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 87,
+          "route": 16,
+          "severe": 25
+        },
+        "F-T": {
+          "command": 681,
+          "cross": 701,
+          "fee": 774,
+          "hit": 715,
+          "mask": 8,
+          "read": 910,
+          "route": 683,
+          "severe": 722
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 146,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 87,
+          "route": 16,
+          "severe": 25
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 146,
+          "fee": 5,
+          "hit": 7,
+          "mask": 1,
+          "read": 87,
+          "route": 16,
+          "severe": 25
+        },
+        "X-T": {}
+      },
+      "seed": 32660090
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 200,
+          "cross": 234,
+          "fee": 216,
+          "hit": 213,
+          "mask": 10,
+          "read": 435,
+          "route": 215,
+          "severe": 234
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 14,
+          "fee": 11,
+          "hit": 17,
+          "mask": 1,
+          "read": 27,
+          "route": 9,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 200,
+          "cross": 234,
+          "fee": 216,
+          "hit": 213,
+          "mask": 10,
+          "read": 435,
+          "route": 215,
+          "severe": 234
+        },
+        "G-X": {
+          "mask": 1011
+        },
+        "N-G": {
+          "mask": 1011
+        },
+        "T-P": {
+          "command": 2,
+          "cross": 14,
+          "fee": 11,
+          "hit": 17,
+          "mask": 1,
+          "read": 27,
+          "route": 9,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 14,
+          "fee": 11,
+          "hit": 17,
+          "mask": 1,
+          "read": 27,
+          "route": 9,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660091
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 211,
+          "cross": 254,
+          "fee": 212,
+          "hit": 218,
+          "mask": 199,
+          "read": 536,
+          "route": 230,
+          "severe": 241
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 20,
+          "fee": 72,
+          "hit": 4,
+          "mask": 1,
+          "read": 452,
+          "route": 20,
+          "severe": 31
+        },
+        "F-T": {
+          "command": 211,
+          "cross": 254,
+          "fee": 212,
+          "hit": 218,
+          "mask": 199,
+          "read": 536,
+          "route": 230,
+          "severe": 241
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 20,
+          "fee": 72,
+          "hit": 4,
+          "mask": 1,
+          "read": 452,
+          "route": 20,
+          "severe": 31
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 20,
+          "fee": 72,
+          "hit": 4,
+          "mask": 1,
+          "read": 452,
+          "route": 20,
+          "severe": 31
+        },
+        "X-T": {}
+      },
+      "seed": 32660092
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 4,
+          "cross": 37,
+          "fee": 5,
+          "hit": 11,
+          "mask": 4,
+          "read": 438,
+          "route": 37,
+          "severe": 53
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 37,
+          "fee": 5,
+          "hit": 9,
+          "mask": 1,
+          "read": 49,
+          "route": 37,
+          "severe": 57
+        },
+        "F-T": {
+          "command": 4,
+          "cross": 37,
+          "fee": 5,
+          "hit": 11,
+          "mask": 4,
+          "read": 438,
+          "route": 37,
+          "severe": 53
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 62,
+          "fee": 9,
+          "hit": 9,
+          "mask": 1,
+          "read": 49,
+          "route": 49,
+          "severe": 53
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 62,
+          "fee": 9,
+          "hit": 9,
+          "mask": 1,
+          "read": 49,
+          "route": 49,
+          "severe": 53
+        },
+        "X-T": {}
+      },
+      "seed": 32660093
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 131,
+          "cross": 131,
+          "fee": 132,
+          "hit": 132,
+          "mask": 11,
+          "read": 151,
+          "route": 131,
+          "severe": 162
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 66,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 16,
+          "route": 15,
+          "severe": 12
+        },
+        "F-T": {
+          "command": 131,
+          "cross": 131,
+          "fee": 132,
+          "hit": 132,
+          "mask": 11,
+          "read": 151,
+          "route": 131,
+          "severe": 162
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 66,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 16,
+          "route": 15,
+          "severe": 12
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 66,
+          "fee": 3,
+          "hit": 5,
+          "mask": 1,
+          "read": 16,
+          "route": 15,
+          "severe": 12
+        },
+        "X-T": {}
+      },
+      "seed": 32660094
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 13,
+          "cross": 56,
+          "fee": 22,
+          "hit": 20,
+          "mask": 11,
+          "read": 143,
+          "route": 39,
+          "severe": 57
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 46,
+          "fee": 2,
+          "hit": 6,
+          "mask": 1,
+          "read": 44,
+          "route": 5,
+          "severe": 4
+        },
+        "F-T": {
+          "command": 13,
+          "cross": 56,
+          "fee": 22,
+          "hit": 20,
+          "mask": 11,
+          "read": 143,
+          "route": 39,
+          "severe": 57
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 46,
+          "fee": 2,
+          "hit": 6,
+          "mask": 1,
+          "read": 44,
+          "route": 5,
+          "severe": 4
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 46,
+          "fee": 2,
+          "hit": 6,
+          "mask": 1,
+          "read": 44,
+          "route": 5,
+          "severe": 4
+        },
+        "X-T": {}
+      },
+      "seed": 32660095
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 391,
+          "cross": 495,
+          "fee": 429,
+          "hit": 418,
+          "mask": 111,
+          "read": 412,
+          "route": 397,
+          "severe": 442
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 156,
+          "fee": 16,
+          "hit": 8,
+          "mask": 1,
+          "read": 163,
+          "route": 36,
+          "severe": 47
+        },
+        "F-T": {
+          "command": 391,
+          "cross": 495,
+          "fee": 429,
+          "hit": 418,
+          "mask": 111,
+          "read": 412,
+          "route": 397,
+          "severe": 442
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 156,
+          "fee": 16,
+          "hit": 8,
+          "mask": 1,
+          "read": 163,
+          "route": 36,
+          "severe": 47
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 156,
+          "fee": 16,
+          "hit": 8,
+          "mask": 1,
+          "read": 163,
+          "route": 36,
+          "severe": 47
+        },
+        "X-T": {}
+      },
+      "seed": 32660096
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 780,
+          "cross": 803,
+          "fee": 782,
+          "hit": 781,
+          "mask": 10,
+          "read": 783,
+          "route": 783,
+          "severe": 828
+        },
+        "F-P": {
+          "command": 10,
+          "cross": 84,
+          "fee": 24,
+          "hit": 19,
+          "mask": 1,
+          "read": 811,
+          "route": 13,
+          "severe": 17
+        },
+        "F-T": {
+          "command": 780,
+          "cross": 803,
+          "fee": 782,
+          "hit": 781,
+          "mask": 10,
+          "read": 783,
+          "route": 783,
+          "severe": 828
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 10,
+          "cross": 84,
+          "fee": 24,
+          "hit": 19,
+          "mask": 1,
+          "read": 783,
+          "route": 13,
+          "severe": 17
+        },
+        "X-P": {
+          "command": 10,
+          "cross": 84,
+          "fee": 24,
+          "hit": 19,
+          "mask": 1,
+          "read": 783,
+          "route": 13,
+          "severe": 17
+        },
+        "X-T": {}
+      },
+      "seed": 32660097
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 597,
+          "cross": 639,
+          "fee": 598,
+          "hit": 626,
+          "mask": 208,
+          "read": 644,
+          "route": 622,
+          "severe": 627
+        },
+        "F-P": {
+          "command": 25,
+          "cross": 62,
+          "fee": 61,
+          "hit": 26,
+          "mask": 1,
+          "read": 4,
+          "route": 1,
+          "severe": 26
+        },
+        "F-T": {
+          "command": 597,
+          "cross": 639,
+          "fee": 598,
+          "hit": 626,
+          "mask": 208,
+          "read": 644,
+          "route": 622,
+          "severe": 627
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 25,
+          "cross": 62,
+          "fee": 61,
+          "hit": 26,
+          "mask": 1,
+          "read": 4,
+          "route": 1,
+          "severe": 26
+        },
+        "X-P": {
+          "command": 25,
+          "cross": 62,
+          "fee": 61,
+          "hit": 26,
+          "mask": 1,
+          "read": 4,
+          "route": 1,
+          "severe": 26
+        },
+        "X-T": {}
+      },
+      "seed": 32660098
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 104
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 22,
+          "fee": 13,
+          "hit": 2,
+          "mask": 1,
+          "read": 29,
+          "route": 19,
+          "severe": 52
+        },
+        "F-T": {
+          "mask": 104
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 22,
+          "fee": 13,
+          "hit": 2,
+          "mask": 1,
+          "read": 29,
+          "route": 19,
+          "severe": 52
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 22,
+          "fee": 13,
+          "hit": 2,
+          "mask": 1,
+          "read": 29,
+          "route": 19,
+          "severe": 52
+        },
+        "X-T": {}
+      },
+      "seed": 32660099
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 203,
+          "cross": 273,
+          "fee": 218,
+          "hit": 224,
+          "mask": 102,
+          "read": 430,
+          "route": 232,
+          "severe": 252
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 18,
+          "fee": 58,
+          "hit": 4,
+          "mask": 1,
+          "read": 4,
+          "route": 4,
+          "severe": 19
+        },
+        "F-T": {
+          "command": 203,
+          "cross": 273,
+          "fee": 218,
+          "hit": 224,
+          "mask": 102,
+          "read": 430,
+          "route": 232,
+          "severe": 252
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 18,
+          "fee": 58,
+          "hit": 4,
+          "mask": 1,
+          "read": 4,
+          "route": 4,
+          "severe": 19
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 18,
+          "fee": 58,
+          "hit": 4,
+          "mask": 1,
+          "read": 4,
+          "route": 4,
+          "severe": 19
+        },
+        "X-T": {}
+      },
+      "seed": 32660100
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 103,
+          "cross": 134,
+          "fee": 104,
+          "hit": 130,
+          "mask": 99,
+          "read": 374,
+          "route": 118,
+          "severe": 152
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 54,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 146,
+          "route": 11,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 103,
+          "cross": 134,
+          "fee": 104,
+          "hit": 130,
+          "mask": 99,
+          "read": 374,
+          "route": 118,
+          "severe": 152
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 54,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 146,
+          "route": 11,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 54,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 146,
+          "route": 11,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660101
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 210,
+          "cross": 340,
+          "fee": 302,
+          "hit": 306,
+          "mask": 202,
+          "read": 553,
+          "route": 301,
+          "severe": 340
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 10,
+          "fee": 17,
+          "hit": 1,
+          "mask": 1,
+          "read": 773,
+          "route": 6,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 210,
+          "cross": 340,
+          "fee": 302,
+          "hit": 306,
+          "mask": 202,
+          "read": 553,
+          "route": 301,
+          "severe": 340
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 10,
+          "fee": 17,
+          "hit": 1,
+          "mask": 1,
+          "read": 553,
+          "route": 6,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 10,
+          "fee": 17,
+          "hit": 1,
+          "mask": 1,
+          "read": 553,
+          "route": 6,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660102
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 7
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 20,
+          "fee": 22,
+          "hit": 2,
+          "mask": 1,
+          "read": 142,
+          "route": 9,
+          "severe": 54
+        },
+        "F-T": {
+          "mask": 7
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 20,
+          "fee": 22,
+          "hit": 2,
+          "mask": 1,
+          "read": 142,
+          "route": 9,
+          "severe": 54
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 20,
+          "fee": 22,
+          "hit": 2,
+          "mask": 1,
+          "read": 142,
+          "route": 9,
+          "severe": 54
+        },
+        "X-T": {}
+      },
+      "seed": 32660103
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 215,
+          "cross": 236,
+          "fee": 251,
+          "hit": 226,
+          "mask": 205,
+          "read": 331,
+          "route": 220,
+          "severe": 240
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 2,
+          "hit": 10,
+          "mask": 1,
+          "read": 354,
+          "route": 3,
+          "severe": 57
+        },
+        "F-T": {
+          "command": 215,
+          "cross": 236,
+          "fee": 251,
+          "hit": 226,
+          "mask": 205,
+          "read": 331,
+          "route": 220,
+          "severe": 240
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 2,
+          "hit": 10,
+          "mask": 1,
+          "read": 331,
+          "route": 3,
+          "severe": 57
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 3,
+          "fee": 2,
+          "hit": 10,
+          "mask": 1,
+          "read": 331,
+          "route": 3,
+          "severe": 57
+        },
+        "X-T": {}
+      },
+      "seed": 32660104
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 113,
+          "cross": 148,
+          "fee": 114,
+          "hit": 130,
+          "mask": 9,
+          "read": 291,
+          "route": 132,
+          "severe": 150
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 56,
+          "fee": 10,
+          "hit": 37,
+          "mask": 1,
+          "read": 49,
+          "route": 44,
+          "severe": 52
+        },
+        "F-T": {
+          "command": 113,
+          "cross": 148,
+          "fee": 114,
+          "hit": 130,
+          "mask": 9,
+          "read": 291,
+          "route": 132,
+          "severe": 150
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 56,
+          "fee": 10,
+          "hit": 37,
+          "mask": 1,
+          "read": 49,
+          "route": 44,
+          "severe": 52
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 56,
+          "fee": 10,
+          "hit": 37,
+          "mask": 1,
+          "read": 49,
+          "route": 44,
+          "severe": 52
+        },
+        "X-T": {}
+      },
+      "seed": 32660105
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 971,
+          "cross": 996,
+          "fee": 976,
+          "hit": 997,
+          "mask": 400,
+          "read": 1035,
+          "route": 973,
+          "severe": 1014
+        },
+        "F-P": {
+          "command": 13,
+          "cross": 11,
+          "fee": 16,
+          "hit": 14,
+          "mask": 1,
+          "read": 92,
+          "route": 11,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 142,
+          "cross": 151,
+          "fee": 176,
+          "hit": 143,
+          "mask": 142,
+          "read": 295,
+          "route": 145,
+          "severe": 256
+        },
+        "G-X": {
+          "command": 131,
+          "cross": 150,
+          "fee": 176,
+          "hit": 134,
+          "mask": 130,
+          "read": 295,
+          "route": 133,
+          "severe": 241
+        },
+        "N-G": {
+          "command": 131,
+          "cross": 150,
+          "fee": 196,
+          "hit": 134,
+          "mask": 130,
+          "read": 665,
+          "route": 133,
+          "severe": 241
+        },
+        "T-P": {
+          "command": 13,
+          "cross": 11,
+          "fee": 16,
+          "hit": 14,
+          "mask": 1,
+          "read": 92,
+          "route": 11,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 13,
+          "cross": 11,
+          "fee": 16,
+          "hit": 14,
+          "mask": 1,
+          "read": 92,
+          "route": 11,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660106
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 680,
+          "cross": 743,
+          "fee": 738,
+          "hit": 683,
+          "mask": 102,
+          "read": 945,
+          "route": 695,
+          "severe": 725
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 13,
+          "fee": 31,
+          "hit": 5,
+          "mask": 1,
+          "read": 53,
+          "route": 13,
+          "severe": 48
+        },
+        "F-T": {
+          "command": 680,
+          "cross": 743,
+          "fee": 738,
+          "hit": 683,
+          "mask": 102,
+          "read": 945,
+          "route": 695,
+          "severe": 725
+        },
+        "G-X": {
+          "command": 983,
+          "cross": 983,
+          "fee": 989,
+          "hit": 986,
+          "mask": 961,
+          "read": 962,
+          "route": 962,
+          "severe": 989
+        },
+        "N-G": {
+          "command": 963,
+          "cross": 983,
+          "fee": 966,
+          "hit": 968,
+          "mask": 961,
+          "read": 962,
+          "route": 962,
+          "severe": 978
+        },
+        "T-P": {
+          "command": 2,
+          "cross": 13,
+          "fee": 31,
+          "hit": 5,
+          "mask": 1,
+          "read": 53,
+          "route": 13,
+          "severe": 48
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 13,
+          "fee": 31,
+          "hit": 5,
+          "mask": 1,
+          "read": 53,
+          "route": 13,
+          "severe": 48
+        },
+        "X-T": {}
+      },
+      "seed": 32660107
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 594,
+          "cross": 616,
+          "fee": 628,
+          "hit": 599,
+          "mask": 10,
+          "read": 650,
+          "route": 602,
+          "severe": 619
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 32,
+          "fee": 35,
+          "hit": 17,
+          "mask": 4,
+          "read": 38,
+          "route": 32,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 594,
+          "cross": 616,
+          "fee": 628,
+          "hit": 599,
+          "mask": 10,
+          "read": 650,
+          "route": 602,
+          "severe": 619
+        },
+        "G-X": {
+          "command": 821,
+          "cross": 832,
+          "fee": 836,
+          "hit": 826,
+          "mask": 820,
+          "read": 1035,
+          "route": 823,
+          "severe": 831
+        },
+        "N-G": {
+          "command": 821,
+          "cross": 832,
+          "fee": 843,
+          "hit": 826,
+          "mask": 817,
+          "read": 942,
+          "route": 823,
+          "severe": 831
+        },
+        "T-P": {
+          "command": 4,
+          "cross": 32,
+          "fee": 35,
+          "hit": 17,
+          "mask": 4,
+          "read": 38,
+          "route": 32,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 32,
+          "fee": 35,
+          "hit": 17,
+          "mask": 4,
+          "read": 38,
+          "route": 32,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660108
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 10,
+          "cross": 47,
+          "fee": 13,
+          "hit": 21,
+          "mask": 4,
+          "read": 602,
+          "route": 37,
+          "severe": 50
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 40,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 222,
+          "route": 11,
+          "severe": 56
+        },
+        "F-T": {
+          "command": 10,
+          "cross": 47,
+          "fee": 13,
+          "hit": 21,
+          "mask": 4,
+          "read": 602,
+          "route": 37,
+          "severe": 50
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 40,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 222,
+          "route": 11,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 40,
+          "fee": 3,
+          "hit": 3,
+          "mask": 1,
+          "read": 222,
+          "route": 11,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660109
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 584,
+          "cross": 598,
+          "fee": 587,
+          "hit": 597,
+          "mask": 8,
+          "read": 732,
+          "route": 598,
+          "severe": 622
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 7,
+          "fee": 19,
+          "hit": 7,
+          "mask": 1,
+          "read": 42,
+          "route": 6,
+          "severe": 57
+        },
+        "F-T": {
+          "command": 584,
+          "cross": 598,
+          "fee": 587,
+          "hit": 597,
+          "mask": 8,
+          "read": 732,
+          "route": 598,
+          "severe": 622
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 7,
+          "fee": 19,
+          "hit": 7,
+          "mask": 1,
+          "read": 42,
+          "route": 6,
+          "severe": 57
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 7,
+          "fee": 19,
+          "hit": 7,
+          "mask": 1,
+          "read": 42,
+          "route": 6,
+          "severe": 57
+        },
+        "X-T": {}
+      },
+      "seed": 32660110
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 203,
+          "cross": 242,
+          "fee": 216,
+          "hit": 216,
+          "mask": 9,
+          "read": 930,
+          "route": 228,
+          "severe": 243
+        },
+        "F-P": {
+          "command": 10,
+          "cross": 58,
+          "fee": 22,
+          "hit": 10,
+          "mask": 1,
+          "read": 622,
+          "route": 13,
+          "severe": 49
+        },
+        "F-T": {
+          "command": 203,
+          "cross": 242,
+          "fee": 216,
+          "hit": 216,
+          "mask": 9,
+          "read": 930,
+          "route": 228,
+          "severe": 243
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 10,
+          "cross": 58,
+          "fee": 22,
+          "hit": 10,
+          "mask": 1,
+          "read": 622,
+          "route": 13,
+          "severe": 49
+        },
+        "X-P": {
+          "command": 10,
+          "cross": 58,
+          "fee": 22,
+          "hit": 10,
+          "mask": 1,
+          "read": 622,
+          "route": 13,
+          "severe": 49
+        },
+        "X-T": {}
+      },
+      "seed": 32660111
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 114,
+          "cross": 134,
+          "fee": 125,
+          "hit": 125,
+          "mask": 32,
+          "read": 158,
+          "route": 132,
+          "severe": 144
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 134,
+          "fee": 10,
+          "hit": 14,
+          "mask": 1,
+          "read": 141,
+          "route": 17,
+          "severe": 16
+        },
+        "F-T": {
+          "command": 114,
+          "cross": 134,
+          "fee": 125,
+          "hit": 125,
+          "mask": 32,
+          "read": 158,
+          "route": 132,
+          "severe": 144
+        },
+        "G-X": {
+          "command": 66,
+          "cross": 120,
+          "fee": 69,
+          "hit": 66,
+          "mask": 65,
+          "read": 164,
+          "route": 68,
+          "severe": 71
+        },
+        "N-G": {
+          "command": 66,
+          "cross": 120,
+          "fee": 69,
+          "hit": 66,
+          "mask": 65,
+          "read": 164,
+          "route": 68,
+          "severe": 71
+        },
+        "T-P": {
+          "command": 9,
+          "cross": 138,
+          "fee": 10,
+          "hit": 14,
+          "mask": 1,
+          "read": 141,
+          "route": 17,
+          "severe": 16
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 138,
+          "fee": 10,
+          "hit": 14,
+          "mask": 1,
+          "read": 141,
+          "route": 17,
+          "severe": 16
+        },
+        "X-T": {}
+      },
+      "seed": 32660112
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 398,
+          "cross": 463,
+          "fee": 409,
+          "hit": 417,
+          "mask": 117,
+          "read": 533,
+          "route": 419,
+          "severe": 439
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 153,
+          "fee": 14,
+          "hit": 30,
+          "mask": 1,
+          "read": 88,
+          "route": 35,
+          "severe": 50
+        },
+        "F-T": {
+          "command": 398,
+          "cross": 463,
+          "fee": 409,
+          "hit": 417,
+          "mask": 117,
+          "read": 533,
+          "route": 419,
+          "severe": 439
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 153,
+          "fee": 14,
+          "hit": 30,
+          "mask": 1,
+          "read": 88,
+          "route": 35,
+          "severe": 50
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 153,
+          "fee": 14,
+          "hit": 30,
+          "mask": 1,
+          "read": 88,
+          "route": 35,
+          "severe": 50
+        },
+        "X-T": {}
+      },
+      "seed": 32660113
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 222,
+          "cross": 243,
+          "fee": 229,
+          "hit": 230,
+          "mask": 202,
+          "read": 1065,
+          "route": 231,
+          "severe": 270
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 76,
+          "hit": 44,
+          "mask": 1,
+          "read": 79,
+          "route": 43,
+          "severe": 55
+        },
+        "F-T": {
+          "command": 222,
+          "cross": 243,
+          "fee": 229,
+          "hit": 230,
+          "mask": 202,
+          "read": 1065,
+          "route": 231,
+          "severe": 270
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 76,
+          "hit": 44,
+          "mask": 1,
+          "read": 79,
+          "route": 43,
+          "severe": 55
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 43,
+          "fee": 76,
+          "hit": 44,
+          "mask": 1,
+          "read": 79,
+          "route": 43,
+          "severe": 55
+        },
+        "X-T": {}
+      },
+      "seed": 32660114
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 592,
+          "cross": 738,
+          "fee": 593,
+          "hit": 595,
+          "mask": 103,
+          "read": 811,
+          "route": 595,
+          "severe": 601
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 59,
+          "fee": 42,
+          "hit": 34,
+          "mask": 1,
+          "read": 56,
+          "route": 36,
+          "severe": 46
+        },
+        "F-T": {
+          "command": 592,
+          "cross": 738,
+          "fee": 593,
+          "hit": 595,
+          "mask": 103,
+          "read": 811,
+          "route": 595,
+          "severe": 601
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 59,
+          "fee": 42,
+          "hit": 34,
+          "mask": 1,
+          "read": 56,
+          "route": 36,
+          "severe": 46
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 59,
+          "fee": 42,
+          "hit": 34,
+          "mask": 1,
+          "read": 56,
+          "route": 36,
+          "severe": 46
+        },
+        "X-T": {}
+      },
+      "seed": 32660115
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 313,
+          "cross": 444,
+          "fee": 314,
+          "hit": 326,
+          "mask": 117,
+          "read": 338,
+          "route": 331,
+          "severe": 340
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 25,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 292,
+          "route": 19,
+          "severe": 32
+        },
+        "F-T": {
+          "command": 313,
+          "cross": 444,
+          "fee": 314,
+          "hit": 326,
+          "mask": 117,
+          "read": 338,
+          "route": 331,
+          "severe": 340
+        },
+        "G-X": {
+          "mask": 451
+        },
+        "N-G": {
+          "mask": 451
+        },
+        "T-P": {
+          "command": 3,
+          "cross": 25,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 292,
+          "route": 19,
+          "severe": 32
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 25,
+          "fee": 6,
+          "hit": 5,
+          "mask": 1,
+          "read": 292,
+          "route": 19,
+          "severe": 32
+        },
+        "X-T": {}
+      },
+      "seed": 32660116
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 387,
+          "cross": 460,
+          "fee": 412,
+          "hit": 388,
+          "mask": 12,
+          "read": 822,
+          "route": 401,
+          "severe": 452
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 69,
+          "fee": 28,
+          "hit": 7,
+          "mask": 1,
+          "read": 822,
+          "route": 17,
+          "severe": 38
+        },
+        "F-T": {
+          "command": 387,
+          "cross": 460,
+          "fee": 412,
+          "hit": 388,
+          "mask": 12,
+          "read": 822,
+          "route": 401,
+          "severe": 452
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 69,
+          "fee": 28,
+          "hit": 7,
+          "mask": 1,
+          "read": 863,
+          "route": 17,
+          "severe": 38
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 69,
+          "fee": 28,
+          "hit": 7,
+          "mask": 1,
+          "read": 863,
+          "route": 17,
+          "severe": 38
+        },
+        "X-T": {}
+      },
+      "seed": 32660117
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 206,
+          "cross": 249,
+          "fee": 236,
+          "hit": 215,
+          "mask": 47,
+          "read": 279,
+          "route": 219,
+          "severe": 237
+        },
+        "F-P": {
+          "command": 5,
+          "cross": 17,
+          "fee": 30,
+          "hit": 20,
+          "mask": 1,
+          "read": 61,
+          "route": 17,
+          "severe": 55
+        },
+        "F-T": {
+          "command": 206,
+          "cross": 249,
+          "fee": 236,
+          "hit": 215,
+          "mask": 47,
+          "read": 279,
+          "route": 219,
+          "severe": 237
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 5,
+          "cross": 17,
+          "fee": 30,
+          "hit": 20,
+          "mask": 1,
+          "read": 61,
+          "route": 17,
+          "severe": 55
+        },
+        "X-P": {
+          "command": 5,
+          "cross": 17,
+          "fee": 30,
+          "hit": 20,
+          "mask": 1,
+          "read": 61,
+          "route": 17,
+          "severe": 55
+        },
+        "X-T": {}
+      },
+      "seed": 32660118
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "mask": 99
+        },
+        "F-P": {
+          "command": 31,
+          "cross": 53,
+          "fee": 34,
+          "hit": 34,
+          "mask": 1,
+          "read": 78,
+          "route": 37,
+          "severe": 82
+        },
+        "F-T": {
+          "mask": 99
+        },
+        "G-X": {
+          "command": 1017,
+          "cross": 1019,
+          "fee": 1055,
+          "hit": 1018,
+          "mask": 1017,
+          "route": 1019,
+          "severe": 1025
+        },
+        "N-G": {
+          "command": 1017,
+          "cross": 1019,
+          "fee": 1055,
+          "hit": 1018,
+          "mask": 1017,
+          "route": 1019,
+          "severe": 1025
+        },
+        "T-P": {
+          "command": 31,
+          "cross": 53,
+          "fee": 34,
+          "hit": 34,
+          "mask": 1,
+          "read": 78,
+          "route": 37,
+          "severe": 82
+        },
+        "X-P": {
+          "command": 31,
+          "cross": 53,
+          "fee": 34,
+          "hit": 34,
+          "mask": 1,
+          "read": 78,
+          "route": 37,
+          "severe": 82
+        },
+        "X-T": {}
+      },
+      "seed": 32660119
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 14,
+          "cross": 35,
+          "fee": 19,
+          "hit": 17,
+          "mask": 6,
+          "read": 66,
+          "route": 16,
+          "severe": 52
+        },
+        "F-P": {
+          "command": 11,
+          "cross": 35,
+          "fee": 29,
+          "hit": 11,
+          "mask": 1,
+          "read": 25,
+          "route": 12,
+          "severe": 25
+        },
+        "F-T": {
+          "command": 14,
+          "cross": 35,
+          "fee": 19,
+          "hit": 17,
+          "mask": 6,
+          "read": 66,
+          "route": 16,
+          "severe": 52
+        },
+        "G-X": {
+          "command": 530,
+          "cross": 631,
+          "fee": 561,
+          "hit": 532,
+          "mask": 529,
+          "read": 792,
+          "route": 533,
+          "severe": 634
+        },
+        "N-G": {
+          "command": 530,
+          "cross": 631,
+          "fee": 561,
+          "hit": 532,
+          "mask": 529,
+          "read": 792,
+          "route": 533,
+          "severe": 634
+        },
+        "T-P": {
+          "command": 11,
+          "cross": 42,
+          "fee": 19,
+          "hit": 11,
+          "mask": 1,
+          "read": 25,
+          "route": 12,
+          "severe": 25
+        },
+        "X-P": {
+          "command": 11,
+          "cross": 42,
+          "fee": 19,
+          "hit": 11,
+          "mask": 1,
+          "read": 25,
+          "route": 12,
+          "severe": 25
+        },
+        "X-T": {}
+      },
+      "seed": 32660120
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 716,
+          "cross": 727,
+          "fee": 718,
+          "hit": 732,
+          "mask": 105,
+          "read": 804,
+          "route": 720,
+          "severe": 737
+        },
+        "F-P": {
+          "command": 4,
+          "cross": 62,
+          "fee": 13,
+          "hit": 11,
+          "mask": 1,
+          "read": 202,
+          "route": 18,
+          "severe": 57
+        },
+        "F-T": {
+          "command": 716,
+          "cross": 727,
+          "fee": 718,
+          "hit": 732,
+          "mask": 105,
+          "read": 804,
+          "route": 720,
+          "severe": 737
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 4,
+          "cross": 62,
+          "fee": 13,
+          "hit": 11,
+          "mask": 1,
+          "read": 202,
+          "route": 18,
+          "severe": 57
+        },
+        "X-P": {
+          "command": 4,
+          "cross": 62,
+          "fee": 13,
+          "hit": 11,
+          "mask": 1,
+          "read": 202,
+          "route": 18,
+          "severe": 57
+        },
+        "X-T": {}
+      },
+      "seed": 32660121
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 595,
+          "cross": 620,
+          "fee": 605,
+          "hit": 604,
+          "mask": 6,
+          "route": 612,
+          "severe": 645
+        },
+        "F-P": {
+          "command": 8,
+          "cross": 51,
+          "fee": 9,
+          "hit": 38,
+          "mask": 1,
+          "read": 214,
+          "route": 43,
+          "severe": 63
+        },
+        "F-T": {
+          "command": 595,
+          "cross": 620,
+          "fee": 605,
+          "hit": 604,
+          "mask": 6,
+          "route": 612,
+          "severe": 645
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 8,
+          "cross": 51,
+          "fee": 9,
+          "hit": 38,
+          "mask": 1,
+          "read": 214,
+          "route": 43,
+          "severe": 63
+        },
+        "X-P": {
+          "command": 8,
+          "cross": 51,
+          "fee": 9,
+          "hit": 38,
+          "mask": 1,
+          "read": 214,
+          "route": 43,
+          "severe": 63
+        },
+        "X-T": {}
+      },
+      "seed": 32660122
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 588,
+          "cross": 599,
+          "fee": 591,
+          "hit": 597,
+          "mask": 394,
+          "read": 955,
+          "route": 599,
+          "severe": 632
+        },
+        "F-P": {
+          "command": 1,
+          "cross": 38,
+          "fee": 12,
+          "hit": 18,
+          "mask": 1,
+          "read": 167,
+          "route": 5,
+          "severe": 52
+        },
+        "F-T": {
+          "command": 588,
+          "cross": 599,
+          "fee": 591,
+          "hit": 597,
+          "mask": 394,
+          "read": 955,
+          "route": 599,
+          "severe": 632
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 1,
+          "cross": 38,
+          "fee": 12,
+          "hit": 18,
+          "mask": 1,
+          "read": 167,
+          "route": 5,
+          "severe": 52
+        },
+        "X-P": {
+          "command": 1,
+          "cross": 38,
+          "fee": 12,
+          "hit": 18,
+          "mask": 1,
+          "read": 167,
+          "route": 5,
+          "severe": 52
+        },
+        "X-T": {}
+      },
+      "seed": 32660123
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 109,
+          "cross": 172,
+          "fee": 110,
+          "hit": 116,
+          "mask": 107,
+          "read": 177,
+          "route": 131,
+          "severe": 150
+        },
+        "F-P": {
+          "command": 3,
+          "cross": 16,
+          "fee": 6,
+          "hit": 3,
+          "mask": 1,
+          "read": 65,
+          "route": 16,
+          "severe": 46
+        },
+        "F-T": {
+          "command": 109,
+          "cross": 172,
+          "fee": 110,
+          "hit": 116,
+          "mask": 107,
+          "read": 177,
+          "route": 131,
+          "severe": 150
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 3,
+          "cross": 16,
+          "fee": 6,
+          "hit": 3,
+          "mask": 1,
+          "read": 65,
+          "route": 16,
+          "severe": 46
+        },
+        "X-P": {
+          "command": 3,
+          "cross": 16,
+          "fee": 6,
+          "hit": 3,
+          "mask": 1,
+          "read": 65,
+          "route": 16,
+          "severe": 46
+        },
+        "X-T": {}
+      },
+      "seed": 32660124
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 402,
+          "cross": 422,
+          "fee": 420,
+          "hit": 417,
+          "mask": 108,
+          "read": 444,
+          "route": 403,
+          "severe": 449
+        },
+        "F-P": {
+          "command": 9,
+          "cross": 36,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 11,
+          "route": 4,
+          "severe": 21
+        },
+        "F-T": {
+          "command": 402,
+          "cross": 422,
+          "fee": 420,
+          "hit": 417,
+          "mask": 108,
+          "read": 444,
+          "route": 403,
+          "severe": 449
+        },
+        "G-X": {},
+        "N-G": {
+          "command": 917,
+          "cross": 924,
+          "fee": 958,
+          "hit": 918,
+          "mask": 914,
+          "read": 1089,
+          "route": 924,
+          "severe": 935
+        },
+        "T-P": {
+          "command": 9,
+          "cross": 36,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 11,
+          "route": 4,
+          "severe": 21
+        },
+        "X-P": {
+          "command": 9,
+          "cross": 36,
+          "fee": 11,
+          "hit": 10,
+          "mask": 1,
+          "read": 11,
+          "route": 4,
+          "severe": 21
+        },
+        "X-T": {}
+      },
+      "seed": 32660125
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 115,
+          "cross": 605,
+          "fee": 128,
+          "hit": 115,
+          "mask": 112,
+          "read": 819,
+          "route": 605,
+          "severe": 146
+        },
+        "F-P": {
+          "command": 7,
+          "cross": 13,
+          "fee": 31,
+          "hit": 14,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 46
+        },
+        "F-T": {
+          "command": 115,
+          "cross": 605,
+          "fee": 128,
+          "hit": 115,
+          "mask": 112,
+          "read": 819,
+          "route": 605,
+          "severe": 146
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 7,
+          "cross": 13,
+          "fee": 31,
+          "hit": 14,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 46
+        },
+        "X-P": {
+          "command": 7,
+          "cross": 13,
+          "fee": 31,
+          "hit": 14,
+          "mask": 1,
+          "read": 2,
+          "route": 2,
+          "severe": 46
+        },
+        "X-T": {}
+      },
+      "seed": 32660126
+    },
+    {
+      "pairs": {
+        "F-N": {
+          "command": 310,
+          "cross": 336,
+          "fee": 331,
+          "hit": 311,
+          "mask": 202,
+          "read": 894,
+          "route": 334,
+          "severe": 312
+        },
+        "F-P": {
+          "command": 2,
+          "cross": 35,
+          "fee": 74,
+          "hit": 2,
+          "mask": 1,
+          "read": 380,
+          "route": 7,
+          "severe": 7
+        },
+        "F-T": {
+          "command": 310,
+          "cross": 336,
+          "fee": 331,
+          "hit": 311,
+          "mask": 202,
+          "read": 894,
+          "route": 334,
+          "severe": 312
+        },
+        "G-X": {},
+        "N-G": {},
+        "T-P": {
+          "command": 2,
+          "cross": 35,
+          "fee": 74,
+          "hit": 2,
+          "mask": 1,
+          "read": 380,
+          "route": 7,
+          "severe": 7
+        },
+        "X-P": {
+          "command": 2,
+          "cross": 35,
+          "fee": 74,
+          "hit": 2,
+          "mask": 1,
+          "read": 380,
+          "route": 7,
+          "severe": 7
+        },
+        "X-T": {}
+      },
+      "seed": 32660127
+    }
+  ],
+  "source": "c3ccbaaa4c19200b5ba95e8d76fe3bd271bdf87de2e931565d8cbac0d6013164",
+  "summary": {
+    "F-N": {
+      "earlier_price_or_lookup": 2,
+      "example": 32660022,
+      "identical": 0,
+      "times": {
+        "command": {
+          "median": 294.5,
+          "n": 118
+        },
+        "cross": {
+          "median": 323,
+          "n": 117
+        },
+        "fee": {
+          "median": 306.0,
+          "n": 118
+        },
+        "hit": {
+          "median": 301.0,
+          "n": 118
+        },
+        "mask": {
+          "median": 27.0,
+          "n": 128
+        },
+        "read": {
+          "median": 468.0,
+          "n": 108
+        },
+        "route": {
+          "median": 308.5,
+          "n": 118
+        },
+        "severe": {
+          "median": 336,
+          "n": 117
+        }
+      }
+    },
+    "F-P": {
+      "earlier_price_or_lookup": 6,
+      "example": 32660042,
+      "identical": 0,
+      "times": {
+        "command": {
+          "median": 3.5,
+          "n": 128
+        },
+        "cross": {
+          "median": 43.0,
+          "n": 128
+        },
+        "fee": {
+          "median": 16.5,
+          "n": 128
+        },
+        "hit": {
+          "median": 10.0,
+          "n": 128
+        },
+        "mask": {
+          "median": 1.0,
+          "n": 128
+        },
+        "read": {
+          "median": 70.5,
+          "n": 128
+        },
+        "route": {
+          "median": 13.0,
+          "n": 128
+        },
+        "severe": {
+          "median": 49.0,
+          "n": 128
+        }
+      }
+    },
+    "F-T": {
+      "earlier_price_or_lookup": 2,
+      "example": 32660022,
+      "identical": 0,
+      "times": {
+        "command": {
+          "median": 220.0,
+          "n": 118
+        },
+        "cross": {
+          "median": 311.5,
+          "n": 118
+        },
+        "fee": {
+          "median": 279.0,
+          "n": 118
+        },
+        "hit": {
+          "median": 266.0,
+          "n": 118
+        },
+        "mask": {
+          "median": 24.0,
+          "n": 128
+        },
+        "read": {
+          "median": 455.5,
+          "n": 110
+        },
+        "route": {
+          "median": 300.5,
+          "n": 118
+        },
+        "severe": {
+          "median": 291.0,
+          "n": 118
+        }
+      }
+    },
+    "G-X": {
+      "earlier_price_or_lookup": 1,
+      "example": 32660107,
+      "identical": 106,
+      "times": {
+        "command": {
+          "median": 453,
+          "n": 15
+        },
+        "cross": {
+          "median": 460,
+          "n": 15
+        },
+        "fee": {
+          "median": 491,
+          "n": 15
+        },
+        "hit": {
+          "median": 454,
+          "n": 15
+        },
+        "mask": {
+          "median": 452.0,
+          "n": 22
+        },
+        "read": {
+          "median": 507,
+          "n": 11
+        },
+        "route": {
+          "median": 456,
+          "n": 15
+        },
+        "severe": {
+          "median": 450.5,
+          "n": 14
+        }
+      }
+    },
+    "N-G": {
+      "earlier_price_or_lookup": 1,
+      "example": 32660107,
+      "identical": 104,
+      "times": {
+        "command": {
+          "median": 453,
+          "n": 19
+        },
+        "cross": {
+          "median": 485.0,
+          "n": 18
+        },
+        "fee": {
+          "median": 475.0,
+          "n": 18
+        },
+        "hit": {
+          "median": 454,
+          "n": 19
+        },
+        "mask": {
+          "median": 491.0,
+          "n": 24
+        },
+        "read": {
+          "median": 792,
+          "n": 15
+        },
+        "route": {
+          "median": 430.0,
+          "n": 18
+        },
+        "severe": {
+          "median": 442,
+          "n": 17
+        }
+      }
+    },
+    "T-P": {
+      "earlier_price_or_lookup": 6,
+      "example": 32660042,
+      "identical": 0,
+      "times": {
+        "command": {
+          "median": 3.5,
+          "n": 128
+        },
+        "cross": {
+          "median": 43.0,
+          "n": 128
+        },
+        "fee": {
+          "median": 17.0,
+          "n": 128
+        },
+        "hit": {
+          "median": 10.0,
+          "n": 128
+        },
+        "mask": {
+          "median": 1.0,
+          "n": 128
+        },
+        "read": {
+          "median": 68.0,
+          "n": 128
+        },
+        "route": {
+          "median": 13.0,
+          "n": 128
+        },
+        "severe": {
+          "median": 49.0,
+          "n": 128
+        }
+      }
+    },
+    "X-P": {
+      "earlier_price_or_lookup": 6,
+      "example": 32660042,
+      "identical": 0,
+      "times": {
+        "command": {
+          "median": 3.5,
+          "n": 128
+        },
+        "cross": {
+          "median": 43.0,
+          "n": 128
+        },
+        "fee": {
+          "median": 17.0,
+          "n": 128
+        },
+        "hit": {
+          "median": 10.0,
+          "n": 128
+        },
+        "mask": {
+          "median": 1.0,
+          "n": 128
+        },
+        "read": {
+          "median": 68.0,
+          "n": 128
+        },
+        "route": {
+          "median": 13.0,
+          "n": 128
+        },
+        "severe": {
+          "median": 49.0,
+          "n": 128
+        }
+      }
+    },
+    "X-T": {
+      "earlier_price_or_lookup": 0,
+      "example": null,
+      "identical": 128,
+      "times": {
+        "command": {
+          "median": null,
+          "n": 0
+        },
+        "cross": {
+          "median": null,
+          "n": 0
+        },
+        "fee": {
+          "median": null,
+          "n": 0
+        },
+        "hit": {
+          "median": null,
+          "n": 0
+        },
+        "mask": {
+          "median": null,
+          "n": 0
+        },
+        "read": {
+          "median": null,
+          "n": 0
+        },
+        "route": {
+          "median": null,
+          "n": 0
+        },
+        "severe": {
+          "median": null,
+          "n": 0
+        }
+      }
+    }
+  }
+}

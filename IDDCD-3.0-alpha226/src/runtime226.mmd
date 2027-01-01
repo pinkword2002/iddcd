@@ -1,0 +1,62 @@
+flowchart TB
+    world["外部环境与其他主体"] --> obs["刺激与已执行行动的真实回执"]
+    tutor["限时示范<br/>只给旧记录是否可用的建议"]
+    subgraph mind["IDDCD 3.0 Alpha 226 · 广义意识容器"]
+        direction TB
+        subgraph U["潜意识"]
+            direction TB
+            motive["生理调节与需要层次<br/>生理、安全、认可、尊重、满足他人"]
+            memory["事实记忆与隐式世界模型<br/>地点、用途、版本与亲验时间"]
+            clock["冲突时钟与变化持续时间分布<br/>仍异、回归、缺测、复发"]
+            graph["动态心理结构网络<br/>存在、分化、竞争、协同、融合、淘汰"]
+            motive <--> memory
+            memory --> clock
+            memory <--> graph
+        end
+        subgraph P["前意识"]
+            direction TB
+            codec["双向编译与来源核对"]
+            select["注意竞争与资源调度<br/>激活与提案"]
+            learn["从有限规则中归纳隔离方式<br/>按时间分段拟合与验证"]
+            clue["恢复线索与反证<br/>同站复验、跨站去重、来源时效"]
+            codec <--> select
+            select <--> learn
+            select <--> clue
+        end
+        subgraph C["可察觉意识"]
+            direction TB
+            situation["情境整合与六元交互分析<br/>A、环境与 B 各两个视角"]
+            model["显式世界模型与自主规划<br/>内在目标、模拟与行动代价"]
+            doubt["确信、怀疑与元认知核验<br/>个人记录决定授予、撤销与再获权"]
+            gate["额外隔离与本步选择性放行<br/>不直接改写个人事实"]
+            choice["决策与行动选择<br/>自主调用、整合、反思"]
+            growth["发展与结构修正<br/>保留自我实现与自我超越定义"]
+            situation <--> model
+            situation <--> doubt
+            doubt --> gate
+            gate --> model
+            model --> choice
+            choice --> growth
+        end
+        memory <--> codec
+        graph <--> learn
+        clock --> clue
+        select <--> situation
+        learn --> doubt
+        clue --> gate
+        motive --> model
+        growth --> graph
+        memory <-.-> situation
+    end
+    obs --> situation
+    obs --> codec
+    tutor -.-> learn
+    choice --> act["行为执行"]
+    select -.-> act
+    act --> world
+    style mind fill:#f7f9fa,stroke:#475569,color:#152434
+    style U fill:#e9f6ee,stroke:#198965,color:#14532d
+    style P fill:#fff6e2,stroke:#be862d,color:#78350f
+    style C fill:#f1effd,stroke:#7769aa,color:#312e81
+    classDef temporal fill:#dceafc,stroke:#3466a8,color:#162f5a
+    class clock,learn,clue,gate temporal

@@ -1,0 +1,149 @@
+{
+  "ablate": [
+    "raw224",
+    "short224",
+    "nopair224",
+    "noveto224",
+    "fixed224",
+    "norisk224",
+    "nograde224",
+    "predict224",
+    "quiet224",
+    "fixedprob224",
+    "oldmap224"
+  ],
+  "calendar": {
+    "duration": [
+      32425000,
+      24,
+      11200,
+      [
+        "pair",
+        "cycle",
+        "split",
+        "relay"
+      ],
+      [
+        "adaptive224",
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival224",
+        "fixed224",
+        "noveto224"
+      ]
+    ],
+    "guard": [
+      32420000,
+      32,
+      3600,
+      [
+        "single12",
+        "wide48",
+        "stable"
+      ],
+      [
+        "adaptive224",
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival224"
+      ]
+    ],
+    "relation": [
+      32410000,
+      96,
+      2240,
+      [
+        "pair",
+        "cycle",
+        "split",
+        "relay"
+      ],
+      [
+        "adaptive224",
+        "adaptive223",
+        "adaptive222",
+        "native222",
+        "rival224",
+        "rival223",
+        "rival222",
+        "native224",
+        "sham224"
+      ]
+    ],
+    "transfer": [
+      32430000,
+      96,
+      2240,
+      [
+        "cycle",
+        "relay"
+      ],
+      [
+        "joint",
+        "positive",
+        "legacy",
+        "all",
+        "sample",
+        "blank",
+        "equal",
+        "shuffle",
+        "unsafe"
+      ]
+    ]
+  },
+  "controller": "6a2b2ac383a8f00ad9c3dc03459f2ad479b9d0f45fde6f88b9247da2b5366348",
+  "cutoff": 1024,
+  "expected": {
+    "duration": {
+      "rows": 24,
+      "runs": 168,
+      "steps": 1881600
+    },
+    "guard": {
+      "rows": 96,
+      "runs": 480,
+      "steps": 1728000
+    },
+    "relation": {
+      "rows": 384,
+      "runs": 6272,
+      "steps": 14049280
+    },
+    "transfer": {
+      "rows": 192,
+      "runs": 1728,
+      "steps": 3870720
+    }
+  },
+  "files": {
+    "audit_check221.py": "72f665b27b024afd8cb68d526775b440e025bf908627273e9898533528ce1af9",
+    "bench224.py": "540a1b29306304169e304bca0cdcf99c0305209479a6f4ab9bc2e8517dcfcc13",
+    "check223.py": "ef83002c43f54eca7ac900098da041a402ccb48ccdc9dc570cadc9a248d594aa",
+    "definitions/IDDCD-core-designs.md": "69e5eeade12b96c3bb8119a891deea935f598765df7ba571f7cc6c1c07722c10",
+    "definitions/IDDCD-six-way-interaction.md": "c5c32946e7012f62a068ed666c04111d187ab935bbe447b092cc9f85960b8a5d",
+    "duration223.py": "6bfaf1a5748bec38fdf5df8552e98a51bdbdda849a3bb6177cf012bd025d7200",
+    "kernel224.py": "bc04c4fdd0189d4651957e01cfe0c4f9e1d38bcdabf60a8c22ea43f4e5f94397",
+    "mind224.py": "066dc844a07caf906ef6fa590da6695765033ca29b3f2129214bd9384b649214",
+    "plan224.md": "fa26c26d9cdce770e62cd61cca7f8dd5a1f9cb6bdde1ac09e66b5e63a5211466",
+    "policy224.md": "71126ba1d826c3a8cbb694897922c506b40f5d70a4d03241832919c768c85925",
+    "rights224.py": "f6f629cb858f769bb4e2fa43f17917cf4bc11e8cbe5084300a48bdeeb0db3bb3",
+    "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e",
+    "rival223.py": "2474869ce549a615ab9c730d93cd365d143f89ee544e1fd1d7edfcda30c91fee",
+    "rival224.py": "45b0d0fd914389b02f51028f21d255d6fb05e5990130533f68e7dfe92147e1ea",
+    "routes224.py": "b503fc1790b82830bdc58bee2d6d09732f150eb71dd07d119378269e46185db6",
+    "stats223.py": "53d89247c1475640b3b9eaf365b286eff4be8a8c8c6bc15d6343209c348169b6",
+    "value224.py": "a6ee0cba741d0860c724d01a497fbcd95468618e5b54d5a7c8e6b9318c3f12fe"
+  },
+  "horizons": [
+    12,
+    48
+  ],
+  "nested": 64,
+  "previous": "6ada6d38897fba62904cc0e68bc26d908acb80c3b28432c08830dcb46fba63df",
+  "resampling": [
+    32419087,
+    50000
+  ]
+}

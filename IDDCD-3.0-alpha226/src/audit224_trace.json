@@ -1,0 +1,811 @@
+{
+  "controller": "afacf0139febe31211e193dfb9d9d1aefbcb969ed0461cd40681c399d1821d2f",
+  "records": [
+    {
+      "differences": {
+        "action": [
+          1203,
+          1,
+          5
+        ],
+        "mask": [
+          1090,
+          [
+            1,
+            2,
+            4,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          [
+            1,
+            2,
+            8,
+            9,
+            10,
+            12
+          ]
+        ],
+        "menu": [
+          1025,
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              55
+            ],
+            "start": 1025,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1090,
+          [
+            49
+          ],
+          []
+        ]
+      },
+      "first_effective": 1258,
+      "full": {
+        "action": 1,
+        "mask": [],
+        "menu": {
+          "enabled": [
+            true
+          ],
+          "ids": [
+            12
+          ],
+          "start": 1203,
+          "veto": false
+        },
+        "step": 1203,
+        "voters": [
+          12
+        ]
+      },
+      "mute_request": [
+        5,
+        5
+      ],
+      "restricted": {
+        "action": 5,
+        "mask": [
+          2,
+          8,
+          16
+        ],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            12
+          ],
+          "start": 1203,
+          "veto": false
+        },
+        "step": 1203,
+        "voters": []
+      },
+      "scene": "hold",
+      "seed": 42400008,
+      "settled_in_replay": 1382,
+      "strong": [
+        23,
+        35,
+        43,
+        54,
+        55,
+        57,
+        58
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1153,
+          1,
+          2
+        ],
+        "mask": [
+          1096,
+          [],
+          [
+            1,
+            10,
+            13,
+            17
+          ]
+        ],
+        "menu": [
+          1025,
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              42
+            ],
+            "start": 1025,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1096,
+          [
+            52
+          ],
+          []
+        ]
+      },
+      "first_effective": 1194,
+      "full": {
+        "action": 1,
+        "mask": [],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            43
+          ],
+          "start": 1146,
+          "veto": false
+        },
+        "step": 1153,
+        "voters": []
+      },
+      "mute_request": [
+        1,
+        1
+      ],
+      "restricted": {
+        "action": 2,
+        "mask": [
+          1,
+          3,
+          4,
+          8,
+          10,
+          17
+        ],
+        "menu": {
+          "enabled": [
+            true
+          ],
+          "ids": [
+            58
+          ],
+          "start": 1149,
+          "veto": false
+        },
+        "step": 1153,
+        "voters": [
+          58
+        ]
+      },
+      "scene": "hold",
+      "seed": 42400044,
+      "settled_in_replay": 1282,
+      "strong": [
+        8,
+        24,
+        29,
+        34,
+        42,
+        43,
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1088,
+          2,
+          1
+        ],
+        "mask": [
+          1078,
+          [
+            1,
+            6,
+            9,
+            11,
+            15,
+            19
+          ],
+          [
+            0,
+            1,
+            4,
+            6,
+            8,
+            9,
+            11,
+            13,
+            15,
+            19
+          ]
+        ],
+        "menu": [
+          1034,
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              10
+            ],
+            "start": 1034,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1078,
+          [],
+          [
+            9
+          ]
+        ]
+      },
+      "first_effective": 1102,
+      "full": {
+        "action": 2,
+        "mask": [
+          1,
+          2,
+          6,
+          11,
+          15,
+          17,
+          18
+        ],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            9
+          ],
+          "start": 1078,
+          "veto": false
+        },
+        "step": 1088,
+        "voters": []
+      },
+      "mute_request": [
+        2,
+        2
+      ],
+      "restricted": {
+        "action": 1,
+        "mask": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "menu": {
+          "enabled": [
+            true
+          ],
+          "ids": [
+            9
+          ],
+          "start": 1078,
+          "veto": false
+        },
+        "step": 1088,
+        "voters": [
+          9
+        ]
+      },
+      "scene": "flip",
+      "seed": 42400063,
+      "settled_in_replay": 1152,
+      "strong": [
+        1,
+        6,
+        10,
+        24
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1136,
+          1,
+          2
+        ],
+        "mask": [
+          1134,
+          [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            15,
+            17,
+            19
+          ],
+          [
+            3,
+            7,
+            8,
+            12,
+            13,
+            17
+          ]
+        ],
+        "menu": [
+          1025,
+          {
+            "enabled": [
+              false,
+              false
+            ],
+            "ids": [
+              8,
+              2
+            ],
+            "start": 1025,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1134,
+          [
+            52,
+            55
+          ],
+          []
+        ]
+      },
+      "first_effective": 1222,
+      "full": {
+        "action": 1,
+        "mask": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          19
+        ],
+        "menu": {
+          "enabled": [
+            true,
+            true
+          ],
+          "ids": [
+            52,
+            55
+          ],
+          "start": 1134,
+          "veto": false
+        },
+        "step": 1136,
+        "voters": [
+          52,
+          55
+        ]
+      },
+      "mute_request": [
+        2,
+        2
+      ],
+      "restricted": {
+        "action": 2,
+        "mask": [
+          7,
+          8,
+          12,
+          13,
+          17
+        ],
+        "menu": {
+          "enabled": [
+            false,
+            false
+          ],
+          "ids": [
+            52,
+            55
+          ],
+          "start": 1134,
+          "veto": false
+        },
+        "step": 1136,
+        "voters": []
+      },
+      "scene": "flip",
+      "seed": 42400083,
+      "settled_in_replay": 1248,
+      "strong": [
+        2,
+        4,
+        8,
+        12,
+        17,
+        18
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1190,
+          3,
+          1
+        ],
+        "mask": [
+          1172,
+          [
+            4,
+            7,
+            9,
+            15
+          ],
+          [
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            12,
+            15
+          ]
+        ],
+        "menu": [
+          1120,
+          {
+            "enabled": [
+              false,
+              false
+            ],
+            "ids": [
+              33,
+              4
+            ],
+            "start": 1120,
+            "veto": false
+          },
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              4
+            ],
+            "start": 1120,
+            "veto": false
+          }
+        ],
+        "voters": [
+          1172,
+          [
+            4
+          ],
+          []
+        ]
+      },
+      "first_effective": 1256,
+      "full": {
+        "action": 3,
+        "mask": [
+          3,
+          8,
+          12,
+          19
+        ],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            42
+          ],
+          "start": 1186,
+          "veto": false
+        },
+        "step": 1190,
+        "voters": []
+      },
+      "mute_request": [
+        3,
+        3
+      ],
+      "restricted": {
+        "action": 1,
+        "mask": [
+          3,
+          7,
+          8,
+          9,
+          12,
+          19
+        ],
+        "menu": {
+          "enabled": [
+            true
+          ],
+          "ids": [
+            42
+          ],
+          "start": 1186,
+          "veto": false
+        },
+        "step": 1190,
+        "voters": [
+          42
+        ]
+      },
+      "scene": "flip",
+      "seed": 42400089,
+      "settled_in_replay": 1356,
+      "strong": [
+        33,
+        35,
+        36,
+        40
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1108,
+          4,
+          2
+        ],
+        "mask": [
+          1105,
+          [
+            3,
+            4,
+            8,
+            9,
+            11,
+            19
+          ],
+          [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11,
+            19
+          ]
+        ],
+        "menu": [
+          1037,
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              7
+            ],
+            "start": 1037,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1105,
+          [
+            4
+          ],
+          []
+        ]
+      },
+      "first_effective": 1134,
+      "full": {
+        "action": 4,
+        "mask": [
+          9,
+          11
+        ],
+        "menu": {
+          "enabled": [
+            true
+          ],
+          "ids": [
+            4
+          ],
+          "start": 1105,
+          "veto": false
+        },
+        "step": 1108,
+        "voters": [
+          4
+        ]
+      },
+      "mute_request": [
+        4,
+        2
+      ],
+      "restricted": {
+        "action": 2,
+        "mask": [
+          5,
+          7,
+          9,
+          11
+        ],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            4
+          ],
+          "start": 1105,
+          "veto": false
+        },
+        "step": 1108,
+        "voters": []
+      },
+      "scene": "hold",
+      "seed": 42400092,
+      "settled_in_replay": 1192,
+      "strong": [
+        7,
+        11,
+        12,
+        15,
+        16,
+        25,
+        27
+      ]
+    },
+    {
+      "differences": {
+        "action": [
+          1104,
+          1,
+          3
+        ],
+        "mask": [
+          1102,
+          [
+            0,
+            4,
+            19
+          ],
+          [
+            0,
+            4,
+            8,
+            13,
+            19
+          ]
+        ],
+        "menu": [
+          1027,
+          {
+            "enabled": [
+              false
+            ],
+            "ids": [
+              38
+            ],
+            "start": 1027,
+            "veto": false
+          },
+          null
+        ],
+        "voters": [
+          1102,
+          [],
+          [
+            37
+          ]
+        ]
+      },
+      "first_effective": 1154,
+      "full": {
+        "action": 1,
+        "mask": [],
+        "menu": {
+          "enabled": [
+            false
+          ],
+          "ids": [
+            38
+          ],
+          "start": 1094,
+          "veto": false
+        },
+        "step": 1104,
+        "voters": []
+      },
+      "mute_request": [
+        1,
+        1
+      ],
+      "restricted": {
+        "action": 3,
+        "mask": [
+          8,
+          13
+        ],
+        "menu": {
+          "enabled": [
+            false,
+            true
+          ],
+          "ids": [
+            28,
+            37
+          ],
+          "start": 1102,
+          "veto": false
+        },
+        "step": 1104,
+        "voters": [
+          37
+        ]
+      },
+      "scene": "hold",
+      "seed": 42400095,
+      "settled_in_replay": 1184,
+      "strong": [
+        9,
+        23,
+        33,
+        38
+      ]
+    }
+  ],
+  "scope": "f77c9c7500c518a200c5f553be83ec09e1bc5019516953a97ae503dfba6f17c0",
+  "script": "5f8ffbd56e870552a1be7ed8f5957d5cbcd6885812c32a81f98d3265c4a8fa03",
+  "totals": {
+    "cases": 7,
+    "muted_equal": 6,
+    "plans": 14,
+    "replay": 8796
+  }
+}

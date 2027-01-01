@@ -1,0 +1,409 @@
+{
+  "cases": [
+    {
+      "actions": "f09de82f84030357cc43b2b5d57d55d886c38a1655a17492b7a2785aadd1ab1c",
+      "backend": "sdk",
+      "checkpoints": [
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 2,
+          "step": 512
+        },
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 5,
+          "step": 1024
+        },
+        {
+          "long": 0,
+          "open": true,
+          "pending": 1,
+          "queries": 5,
+          "step": 1041
+        },
+        {
+          "long": 4,
+          "open": false,
+          "pending": 9,
+          "queries": 5,
+          "step": 1281
+        }
+      ],
+      "contexts": 41,
+      "copied": 0,
+      "entries_checked": 528,
+      "progress": {
+        "added_hold": 1359,
+        "adjusted": 0,
+        "canceled192": 0,
+        "cells192": 6,
+        "changed_pair": 0,
+        "coincide": 0,
+        "errors192": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expiry": {
+          "added": 514,
+          "confirmed": 91,
+          "conflicts": 207,
+          "extended": 684,
+          "replaced": 155,
+          "shorten": 82,
+          "timeout": 255
+        },
+        "exposure": 0,
+        "grade_bad": 549,
+        "graded_risk": 1389,
+        "guarded": 212,
+        "held": 1359,
+        "high_opportunities": 0,
+        "high_pass": 0,
+        "high_stops": 0,
+        "high_votes": 0,
+        "imported_pairs": 0,
+        "joined": 0,
+        "links": 0,
+        "peak192": 10,
+        "pending192": 9,
+        "planned": 257,
+        "projected": 6,
+        "reduced192": 4,
+        "risk": {
+          "coverage": 20,
+          "exposed": 10,
+          "flag": true,
+          "risk": 0.6506039282809313
+        },
+        "risk_cells": 20,
+        "risk_stops": 0,
+        "tested_pairs": 4,
+        "urgent_held": 41,
+        "watch": 13,
+        "windows192": 4
+      },
+      "replayed": 1,
+      "restored": 1280,
+      "rotations": 0,
+      "searches": 5,
+      "state": "f6bf559b85961d235f0531caf6ae521d7c856c49203e6b2ac746b16e454019ad",
+      "steps": 1281,
+      "timing": {
+        "duration": {
+          "active": 6,
+          "censored": 1,
+          "returned": 0,
+          "strong": [
+            0.2608005950146455,
+            0.40752255926651143,
+            0.2380520247436143,
+            0.06145736350502579,
+            0.02282006338379447,
+            0.009347394086408436
+          ],
+          "tally": {
+            "error": 0,
+            "returns": 71,
+            "reversal": 1,
+            "right": 24,
+            "same": 183,
+            "silent": 3,
+            "starts": 104,
+            "strong": 43,
+            "tested": 0,
+            "third": 24,
+            "updates": 72
+          },
+          "unobserved": 5,
+          "weak": [
+            0.2569289596871641,
+            0.3764189649315132,
+            0.23680638936213513,
+            0.07625095176211479,
+            0.03639529867509969,
+            0.017199435581972962
+          ]
+        },
+        "program": {
+          "candidates": 0,
+          "cap": 31,
+          "checked": 126,
+          "confidence": 0.8397219994485771,
+          "confirm": 798,
+          "correct": 101,
+          "counts": {
+            "held": 1373,
+            "opposed": 208,
+            "present": 257,
+            "proposals": 257,
+            "proposed": 1373,
+            "qualified": 257,
+            "suppressed": 0,
+            "used": 257
+          },
+          "expr": [
+            2,
+            0,
+            24,
+            6
+          ],
+          "grants": 1,
+          "labels": 4059,
+          "live": true,
+          "positive": 807,
+          "revoked": 0,
+          "rights": 31,
+          "sealed": true,
+          "ties": 1,
+          "train": 1.0,
+          "valid": 1.0
+        },
+        "release": {
+          "before": 1373,
+          "different": 12,
+          "empty_takeover": 45,
+          "opportunities": 212,
+          "released": 14,
+          "right_count": 257,
+          "urgent": 0,
+          "visible": 14
+        },
+        "selected": 0,
+        "sources": [
+          [
+            0,
+            [
+              2,
+              0,
+              24,
+              6
+            ],
+            64,
+            50,
+            2.3808953897941123,
+            true
+          ]
+        ]
+      },
+      "visits": 3843
+    },
+    {
+      "actions": "f09de82f84030357cc43b2b5d57d55d886c38a1655a17492b7a2785aadd1ab1c",
+      "backend": "rolling",
+      "checkpoints": [
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 2,
+          "step": 512
+        },
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 5,
+          "step": 1024
+        },
+        {
+          "long": 0,
+          "open": true,
+          "pending": 1,
+          "queries": 5,
+          "step": 1041
+        },
+        {
+          "long": 4,
+          "open": false,
+          "pending": 9,
+          "queries": 5,
+          "step": 1281
+        }
+      ],
+      "contexts": 41,
+      "copied": 73,
+      "entries_checked": 601,
+      "progress": {
+        "added_hold": 1359,
+        "adjusted": 0,
+        "canceled192": 0,
+        "cells192": 6,
+        "changed_pair": 0,
+        "coincide": 0,
+        "errors192": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expiry": {
+          "added": 514,
+          "confirmed": 91,
+          "conflicts": 207,
+          "extended": 684,
+          "replaced": 155,
+          "shorten": 82,
+          "timeout": 255
+        },
+        "exposure": 0,
+        "grade_bad": 549,
+        "graded_risk": 1389,
+        "guarded": 212,
+        "held": 1359,
+        "high_opportunities": 0,
+        "high_pass": 0,
+        "high_stops": 0,
+        "high_votes": 0,
+        "imported_pairs": 0,
+        "joined": 0,
+        "links": 0,
+        "peak192": 10,
+        "pending192": 9,
+        "planned": 257,
+        "projected": 6,
+        "reduced192": 4,
+        "risk": {
+          "coverage": 20,
+          "exposed": 10,
+          "flag": true,
+          "risk": 0.6506039282809313
+        },
+        "risk_cells": 20,
+        "risk_stops": 0,
+        "tested_pairs": 4,
+        "urgent_held": 41,
+        "watch": 13,
+        "windows192": 4
+      },
+      "replayed": 1,
+      "restored": 1280,
+      "rotations": 2,
+      "searches": 5,
+      "state": "f6bf559b85961d235f0531caf6ae521d7c856c49203e6b2ac746b16e454019ad",
+      "steps": 1281,
+      "timing": {
+        "duration": {
+          "active": 6,
+          "censored": 1,
+          "returned": 0,
+          "strong": [
+            0.2608005950146455,
+            0.40752255926651143,
+            0.2380520247436143,
+            0.06145736350502579,
+            0.02282006338379447,
+            0.009347394086408436
+          ],
+          "tally": {
+            "error": 0,
+            "returns": 71,
+            "reversal": 1,
+            "right": 24,
+            "same": 183,
+            "silent": 3,
+            "starts": 104,
+            "strong": 43,
+            "tested": 0,
+            "third": 24,
+            "updates": 72
+          },
+          "unobserved": 5,
+          "weak": [
+            0.2569289596871641,
+            0.3764189649315132,
+            0.23680638936213513,
+            0.07625095176211479,
+            0.03639529867509969,
+            0.017199435581972962
+          ]
+        },
+        "program": {
+          "candidates": 0,
+          "cap": 31,
+          "checked": 126,
+          "confidence": 0.8397219994485771,
+          "confirm": 798,
+          "correct": 101,
+          "counts": {
+            "held": 1373,
+            "opposed": 208,
+            "present": 257,
+            "proposals": 257,
+            "proposed": 1373,
+            "qualified": 257,
+            "suppressed": 0,
+            "used": 257
+          },
+          "expr": [
+            2,
+            0,
+            24,
+            6
+          ],
+          "grants": 1,
+          "labels": 4059,
+          "live": true,
+          "positive": 807,
+          "revoked": 0,
+          "rights": 31,
+          "sealed": true,
+          "ties": 1,
+          "train": 1.0,
+          "valid": 1.0
+        },
+        "release": {
+          "before": 1373,
+          "different": 12,
+          "empty_takeover": 45,
+          "opportunities": 212,
+          "released": 14,
+          "right_count": 257,
+          "urgent": 0,
+          "visible": 14
+        },
+        "selected": 0,
+        "sources": [
+          [
+            0,
+            [
+              2,
+              0,
+              24,
+              6
+            ],
+            64,
+            50,
+            2.3808953897941123,
+            true
+          ]
+        ]
+      },
+      "visits": 3843
+    }
+  ],
+  "inputs": {
+    "external215.py": "cf00df0f5b990b645c9cede84146ef84169397c485a55f0261a733268640eba6",
+    "graph215.py": "25123437c4e98492bd8e595c6c1b1e2cf4c6055cb0bfdfe44fd67611e9f99192",
+    "journal226.json": "f26e0f7d88d4f42215920743261daeb1dfe47655e2c24a334c28489a3b310660",
+    "letta215.py": "2a30e024cfbf61b3ea3f1b07f264867925355ffb694824bc9b0cc97ed8470173",
+    "letta_check215.mjs": "33df57de3db93e2a0354a578bafcf7f7203e447e11a9fc51b3fb3f68d1c7a778",
+    "memory215.py": "ca272c202db21f6c4b8ec6f0558725bf8f5445371efb2c7cec4ac59486e4a3a0",
+    "plugins215.py": "f532de111c123c913904ef500f016d0db85983c704566ad0a3afd77faa7e4d65",
+    "sdk/lock-py312.txt": "52d0ac68f8f2831e551a2dfc213cdc4c88918339d016cdaa29202608d6a8da51",
+    "sdk/package-lock.json": "911800f78fe769af649577591a5d553e337c47186b156ca7346ce8cfe61a973e",
+    "sdk226.py": "17503f0b9cb78a4ddfd3470a09fc4450c1f66ef4a54817e6178080bac1f06438"
+  },
+  "study": "4c236738d1fc598e6c0ec5541239007d22bba21dc796d67e9850cd5cbcca62cc",
+  "versions": {
+    "langgraph": "1.3.6",
+    "langgraph-checkpoint-sqlite": "3.2.0",
+    "letta-code": "0.34.128",
+    "mem0ai": "2.2.1",
+    "node": "v24.22.3",
+    "qdrant-client": "1.21.0"
+  }
+}

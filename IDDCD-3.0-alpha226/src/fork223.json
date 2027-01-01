@@ -1,0 +1,213 @@
+{
+  "archive": "0a6285aaa9e056a8a6b149e34adc3dd554742c2dedc3cbf234609ade45da629c",
+  "branch_steps": 27240,
+  "census": {
+    "copy": 1451,
+    "veto": 247
+  },
+  "checker": "41e545fa58ecf025fb5a7367dc0c91b85514375317873cc8fcfb27c60e27821c",
+  "completed": 3181,
+  "extra": {
+    "copy": {
+      "actions_changed": 9,
+      "examples": [
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": 0.003896338122612031,
+          "kind": "copy",
+          "scene": "relay",
+          "seed": 32340002,
+          "start": 1638
+        },
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": -0.0057097319648607425,
+          "kind": "copy",
+          "scene": "pair",
+          "seed": 32340008,
+          "start": 1639
+        },
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": -0.010095035755125159,
+          "kind": "copy",
+          "scene": "pair",
+          "seed": 32340010,
+          "start": 1720
+        }
+      ],
+      "helped": 3,
+      "hurt": 5,
+      "masks_changed": 54,
+      "mean_delta": 0.00030392486341136336,
+      "n": 124,
+      "worlds": 32
+    },
+    "veto": {
+      "actions_changed": 17,
+      "examples": [
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": 0.009389477165619414,
+          "kind": "veto",
+          "scene": "pair",
+          "seed": 32340000,
+          "start": 1104
+        },
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": -0.003119305577960585,
+          "kind": "veto",
+          "scene": "relay",
+          "seed": 32340001,
+          "start": 1591
+        },
+        {
+          "changes_action": true,
+          "changes_mask": true,
+          "delta": 2.821462064656055e-05,
+          "kind": "veto",
+          "scene": "relay",
+          "seed": 32340001,
+          "start": 1638
+        }
+      ],
+      "helped": 10,
+      "hurt": 7,
+      "masks_changed": 69,
+      "mean_delta": -0.0009117994090483605,
+      "n": 69,
+      "worlds": 27
+    }
+  },
+  "factual_steps": 143360,
+  "first": {
+    "actions_changed": 179,
+    "burden_changed": 169,
+    "interaction": {
+      "empirical_rmse": 0.41825039527649094,
+      "expected_rmse": 0.42679294082089464,
+      "max_expectation_error": 1.1102230246251565e-16,
+      "mean_estimate": -0.009888680299075036,
+      "mean_truth": -0.001797882692352134,
+      "n": 75,
+      "negative": 6,
+      "nonzero_on_null": 57,
+      "positive": 12,
+      "truth_rms": 0.0201079272257698,
+      "unchanged": 57
+    },
+    "marginal": {
+      "empirical_rmse": 0.20646083671116686,
+      "expected_rmse": 0.19734935847712326,
+      "max_expectation_error": 5.724587470723463e-17,
+      "mean_estimate": -0.013994880533735278,
+      "mean_truth": 0.0009032734533287308,
+      "n": 574,
+      "negative": 104,
+      "nonzero_on_null": 387,
+      "positive": 83,
+      "truth_rms": 0.02410684966594028,
+      "unchanged": 387
+    },
+    "masks_changed": 499,
+    "mean_burden": 0.20413084536128054,
+    "mean_perfect_information_gap": 0.003918807924153904,
+    "n": 499,
+    "paths": 64,
+    "worlds": 32
+  },
+  "forks": 2270,
+  "lock": "0f5aef563a46c3ac533ace1dffdcadd88c2c8c755645512c3ad88e4cc39392f6",
+  "pairs": {
+    "actions_changed": 152,
+    "burden_changed": 144,
+    "interaction": {
+      "empirical_rmse": 0.4126081990214634,
+      "expected_rmse": 0.45611595365731267,
+      "max_expectation_error": 1.1102230246251565e-16,
+      "mean_estimate": -0.010971175452828849,
+      "mean_truth": 0.0015849467970127258,
+      "n": 283,
+      "negative": 31,
+      "nonzero_on_null": 203,
+      "positive": 49,
+      "truth_rms": 0.032607181477049794,
+      "unchanged": 203
+    },
+    "marginal": {
+      "empirical_rmse": 0.20627413834529057,
+      "expected_rmse": 0.21774075691299588,
+      "max_expectation_error": 5.724587470723463e-17,
+      "mean_estimate": 0.0015090131355493474,
+      "mean_truth": -1.771466688097413e-05,
+      "n": 566,
+      "negative": 129,
+      "nonzero_on_null": 342,
+      "positive": 95,
+      "truth_rms": 0.02471695759433124,
+      "unchanged": 342
+    },
+    "masks_changed": 283,
+    "mean_burden": 0.20728097107505342,
+    "mean_perfect_information_gap": 0.006432232682496865,
+    "n": 283,
+    "paths": 62,
+    "worlds": 32
+  },
+  "trajectories": 64,
+  "unique_probed_starts": 707,
+  "vs": {
+    "allow": {
+      "equal": 0,
+      "higher": 17,
+      "improved": false,
+      "interval": [
+        -0.001172566321309007,
+        0.0021262487549425727
+      ],
+      "lower": 15,
+      "margin": 0.0,
+      "mean": 0.0004829337956491115,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    },
+    "deny": {
+      "equal": 0,
+      "higher": 16,
+      "improved": false,
+      "interval": [
+        -0.0017422842623251414,
+        0.0006607723367554607
+      ],
+      "lower": 16,
+      "margin": 0.0,
+      "mean": -0.0005017262417753391,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    },
+    "flat": {
+      "equal": 0,
+      "higher": 14,
+      "improved": false,
+      "interval": [
+        -0.0004844395023715116,
+        0.00018650415856674867
+      ],
+      "lower": 18,
+      "margin": 0.0,
+      "mean": -0.00013186486536695104,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    }
+  },
+  "worlds": 32
+}

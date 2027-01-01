@@ -1,0 +1,229 @@
+{
+  "archive": "5e9f04b53983c23f8a7fcfdb8344263e957cc1f759a346891111813d3e999fff",
+  "changed": {
+    "adaptive222": 56,
+    "native222": 56
+  },
+  "guards": {
+    "adaptive222": {
+      "C": {
+        "equal": 0,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -0.0047579887218045114,
+          0.008822149979440724
+        ],
+        "lower": 6,
+        "margin": 0.005,
+        "mean": 0.0021587171052631577,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "D": {
+        "equal": 0,
+        "higher": 6,
+        "improved": false,
+        "interval": [
+          -0.0037468652785999793,
+          0.0014852899994385062
+        ],
+        "lower": 8,
+        "margin": 0.005,
+        "mean": -0.0009156924382346388,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "L": {
+        "equal": 0,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -3.7142857142857144,
+          2.5
+        ],
+        "lower": 6,
+        "margin": 25,
+        "mean": -0.23214285714285715,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "Y": {
+        "equal": 0,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -3.9107142857142856,
+          2.625
+        ],
+        "lower": 6,
+        "margin": 12,
+        "mean": -0.25,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      }
+    },
+    "native222": {
+      "C": {
+        "equal": 0,
+        "higher": 5,
+        "improved": false,
+        "interval": [
+          -0.011234140037593985,
+          0.006002601107260274
+        ],
+        "lower": 9,
+        "margin": 0.005,
+        "mean": -0.003157307330827068,
+        "passed": false,
+        "strict": false,
+        "worse": false
+      },
+      "D": {
+        "equal": 0,
+        "higher": 8,
+        "improved": false,
+        "interval": [
+          -0.001422661089947143,
+          0.0035436276271365594
+        ],
+        "lower": 6,
+        "margin": 0.005,
+        "mean": 0.0008788212619471385,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "L": {
+        "equal": 1,
+        "higher": 4,
+        "improved": false,
+        "interval": [
+          -7.178571428571429,
+          0.26785714285714285
+        ],
+        "lower": 9,
+        "margin": 25,
+        "mean": -3.2142857142857144,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      },
+      "Y": {
+        "equal": 1,
+        "higher": 4,
+        "improved": true,
+        "interval": [
+          -7.513448660714285,
+          -0.07142857142857142
+        ],
+        "lower": 9,
+        "margin": 12,
+        "mean": -3.517857142857143,
+        "passed": true,
+        "strict": false,
+        "worse": false
+      }
+    }
+  },
+  "lock": "253def8f99a8d97eaa8fa7908ee718745309acab03e6e2808db0b9655c90f013",
+  "means": {
+    "adaptive222": {
+      "C": 0.0485344219924812,
+      "D": 0.18704496106827717,
+      "L": 31.857142857142858,
+      "S": 0.1704358552631579,
+      "Y": 31.285714285714285,
+      "fees": 2.673758214285735,
+      "hits": 483.8392857142857,
+      "paid": 0.4107142857142857
+    },
+    "native222": {
+      "C": 0.05385044642857143,
+      "D": 0.1852504473680954,
+      "L": 34.839285714285715,
+      "S": 0.17566376879699247,
+      "Y": 34.55357142857143,
+      "fees": 2.669123714285735,
+      "hits": 489.17857142857144,
+      "paid": 0.375
+    },
+    "rival223": {
+      "C": 0.05069313909774436,
+      "D": 0.18612926863004256,
+      "L": 31.625,
+      "S": 0.17162535244360902,
+      "Y": 31.035714285714285,
+      "fees": 2.6701406428571635,
+      "hits": 487.5357142857143,
+      "paid": 0.4642857142857143
+    }
+  },
+  "meter": {
+    "accepted": 76495,
+    "contests": 116491,
+    "external_wins": 2138,
+    "opportunities": 3978
+  },
+  "passes": false,
+  "primary": {
+    "adaptive222": {
+      "equal": 0,
+      "higher": 8,
+      "improved": false,
+      "interval": [
+        -0.00792998120300752,
+        0.010485197368421054
+      ],
+      "lower": 6,
+      "margin": 0.0,
+      "mean": 0.0011894971804511276,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    },
+    "native222": {
+      "equal": 0,
+      "higher": 5,
+      "improved": false,
+      "interval": [
+        -0.0135984492481203,
+        0.005360079887218045
+      ],
+      "lower": 9,
+      "margin": 0.0,
+      "mean": -0.004038416353383458,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    }
+  },
+  "scenes": {
+    "cycle": {
+      "adaptive222": 0.17786654135338348,
+      "native222": 0.17240366541353383,
+      "rival223": 0.17933505639097744
+    },
+    "pair": {
+      "adaptive222": 0.15155075187969924,
+      "native222": 0.1725798872180451,
+      "rival223": 0.1565437030075188
+    },
+    "relay": {
+      "adaptive222": 0.1788063909774436,
+      "native222": 0.18391682330827067,
+      "rival223": 0.17763157894736842
+    },
+    "split": {
+      "adaptive222": 0.17351973684210525,
+      "native222": 0.1737546992481203,
+      "rival223": 0.17299107142857142
+    }
+  },
+  "steps": 376320,
+  "worlds": 14
+}

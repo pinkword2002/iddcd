@@ -1,0 +1,313 @@
+{
+  "archive": "f728a6d6624082741e195222b3f5a174966d12885ad3fe5a5ad1c56b1ba843eb",
+  "groups": {
+    "broad": {
+      "S": {
+        "H0": {
+          "12": 0.7088541666666667,
+          "192": 0.23206380208333333,
+          "48": 0.308203125,
+          "severe_steps": 7129,
+          "tail": 0.20668402777777778
+        },
+        "H1": {
+          "12": 0.7119791666666667,
+          "192": 0.233984375,
+          "48": 0.309375,
+          "severe_steps": 7188,
+          "tail": 0.20885416666666667
+        },
+        "R0": {
+          "12": 0.7041666666666667,
+          "192": 0.22718098958333333,
+          "48": 0.301171875,
+          "severe_steps": 6979,
+          "tail": 0.2025173611111111
+        },
+        "R1": {
+          "12": 0.7098958333333333,
+          "192": 0.22822265625,
+          "48": 0.30299479166666665,
+          "severe_steps": 7011,
+          "tail": 0.2032986111111111
+        }
+      },
+      "comparisons": {
+        "H0-R0": {
+          "paired_delta_pp": 0.48828125,
+          "steps": 150
+        },
+        "H1-H0": {
+          "paired_delta_pp": 0.19205729166666666,
+          "steps": 59
+        },
+        "H1-R1": {
+          "paired_delta_pp": 0.576171875,
+          "steps": 177
+        },
+        "R1-R0": {
+          "paired_delta_pp": 0.10416666666666667,
+          "steps": 32
+        },
+        "interaction": {
+          "paired_delta_pp": 0.087890625,
+          "steps": 27
+        }
+      },
+      "counts": {
+        "additional_blocks": 3279,
+        "all_rejected": 24,
+        "draw_effective": 31,
+        "equal_S_192": 114,
+        "equal_actions_192": 111,
+        "equal_masks_12": 32,
+        "event_confirmed": 302,
+        "event_conflict": 574,
+        "event_repeat": 3649,
+        "event_replaced": 965,
+        "event_shorten": 311,
+        "event_timeout": 1496,
+        "held_on_released_arm_by_vote": 16066,
+        "held_version_steps": 15112,
+        "lens_steps": 4135,
+        "offer": 55,
+        "physical_steps": 295652,
+        "prefix_steps": 172772,
+        "trigger_cycle": 40,
+        "trigger_pair": 40,
+        "trigger_relay": 40,
+        "trigger_split": 40,
+        "triggered": 160,
+        "versions": 1319,
+        "worlds": 160
+      },
+      "edges": {
+        "H0-R0": {
+          "S_losses": 19,
+          "S_ties": 130,
+          "S_wins": 11,
+          "action_12": 30,
+          "action_192": 30,
+          "first_action": 5,
+          "first_ballot_fully_rejected_same_view_later_action": 0,
+          "first_mask": 108,
+          "mask_12": 120,
+          "same_view_12_later_S_change": 0,
+          "same_view_12_later_action_change": 0
+        },
+        "H1-H0": {
+          "S_losses": 9,
+          "S_ties": 144,
+          "S_wins": 7,
+          "action_12": 12,
+          "action_192": 19,
+          "first_action": 4,
+          "first_ballot_fully_rejected_same_view_later_action": 2,
+          "first_mask": 19,
+          "mask_12": 32,
+          "same_view_12_later_S_change": 3,
+          "same_view_12_later_action_change": 5
+        },
+        "H1-R1": {
+          "S_losses": 23,
+          "S_ties": 129,
+          "S_wins": 8,
+          "action_12": 29,
+          "action_192": 31,
+          "first_action": 5,
+          "first_ballot_fully_rejected_same_view_later_action": 0,
+          "first_mask": 107,
+          "mask_12": 118,
+          "same_view_12_later_S_change": 2,
+          "same_view_12_later_action_change": 2
+        },
+        "R1-R0": {
+          "S_losses": 11,
+          "S_ties": 137,
+          "S_wins": 12,
+          "action_12": 17,
+          "action_192": 26,
+          "first_action": 4,
+          "first_ballot_fully_rejected_same_view_later_action": 2,
+          "first_mask": 30,
+          "mask_12": 48,
+          "same_view_12_later_S_change": 3,
+          "same_view_12_later_action_change": 5
+        }
+      },
+      "rates": {
+        "H0-R0_action12": 0.1875,
+        "H0-R0_action192": 0.1875,
+        "H0-R0_mask12": 0.75,
+        "H1-H0_action12": 0.075,
+        "H1-H0_action192": 0.11875,
+        "H1-H0_mask12": 0.2,
+        "H1-R1_action12": 0.18125,
+        "H1-R1_action192": 0.19375,
+        "H1-R1_mask12": 0.7375,
+        "R1-R0_action12": 0.10625,
+        "R1-R0_action192": 0.1625,
+        "R1-R0_mask12": 0.3,
+        "any_permitted_draw": 0.19375,
+        "offer": 0.34375,
+        "trigger": 1.0
+      }
+    },
+    "proposal": {
+      "S": {
+        "H0": {
+          "12": 0.692156862745098,
+          "192": 0.2133578431372549,
+          "48": 0.2830065359477124,
+          "severe_steps": 10446,
+          "tail": 0.19014161220043574
+        },
+        "H1": {
+          "12": 0.6970588235294117,
+          "192": 0.21184640522875817,
+          "48": 0.2763888888888889,
+          "severe_steps": 10372,
+          "tail": 0.1903322440087146
+        },
+        "R0": {
+          "12": 0.699673202614379,
+          "192": 0.22199754901960783,
+          "48": 0.3023692810457516,
+          "severe_steps": 10869,
+          "tail": 0.1952069716775599
+        },
+        "R1": {
+          "12": 0.6990196078431372,
+          "192": 0.2153186274509804,
+          "48": 0.296078431372549,
+          "severe_steps": 10542,
+          "tail": 0.1883986928104575
+        }
+      },
+      "comparisons": {
+        "H0-R0": {
+          "paired_delta_pp": -0.8639705882352942,
+          "steps": -423
+        },
+        "H1-H0": {
+          "paired_delta_pp": -0.1511437908496732,
+          "steps": -74
+        },
+        "H1-R1": {
+          "paired_delta_pp": -0.3472222222222222,
+          "steps": -170
+        },
+        "R1-R0": {
+          "paired_delta_pp": -0.6678921568627451,
+          "steps": -327
+        },
+        "interaction": {
+          "paired_delta_pp": 0.516748366013072,
+          "steps": 253
+        }
+      },
+      "counts": {
+        "additional_blocks": 6548,
+        "all_rejected": 132,
+        "draw_effective": 123,
+        "equal_S_192": 160,
+        "equal_actions_192": 155,
+        "equal_masks_12": 20,
+        "event_confirmed": 410,
+        "event_conflict": 926,
+        "event_repeat": 6741,
+        "event_replaced": 1778,
+        "event_shorten": 335,
+        "event_timeout": 2125,
+        "held_on_released_arm_by_vote": 27020,
+        "held_version_steps": 26574,
+        "lens_steps": 6802,
+        "offer": 255,
+        "physical_steps": 492073,
+        "prefix_steps": 296233,
+        "trigger_cycle": 64,
+        "trigger_pair": 64,
+        "trigger_relay": 63,
+        "trigger_split": 64,
+        "triggered": 255,
+        "versions": 2271,
+        "worlds": 256
+      },
+      "edges": {
+        "H0-R0": {
+          "S_losses": 15,
+          "S_ties": 203,
+          "S_wins": 37,
+          "action_12": 53,
+          "action_192": 53,
+          "first_action": 22,
+          "first_ballot_fully_rejected_same_view_later_action": 0,
+          "first_mask": 199,
+          "mask_12": 212,
+          "same_view_12_later_S_change": 0,
+          "same_view_12_later_action_change": 0
+        },
+        "H1-H0": {
+          "S_losses": 23,
+          "S_ties": 209,
+          "S_wins": 23,
+          "action_12": 35,
+          "action_192": 49,
+          "first_action": 16,
+          "first_ballot_fully_rejected_same_view_later_action": 7,
+          "first_mask": 69,
+          "mask_12": 85,
+          "same_view_12_later_S_change": 7,
+          "same_view_12_later_action_change": 7
+        },
+        "H1-R1": {
+          "S_losses": 23,
+          "S_ties": 197,
+          "S_wins": 35,
+          "action_12": 54,
+          "action_192": 60,
+          "first_action": 18,
+          "first_ballot_fully_rejected_same_view_later_action": 0,
+          "first_mask": 194,
+          "mask_12": 207,
+          "same_view_12_later_S_change": 1,
+          "same_view_12_later_action_change": 1
+        },
+        "R1-R0": {
+          "S_losses": 22,
+          "S_ties": 192,
+          "S_wins": 41,
+          "action_12": 47,
+          "action_192": 67,
+          "first_action": 20,
+          "first_ballot_fully_rejected_same_view_later_action": 11,
+          "first_mask": 121,
+          "mask_12": 121,
+          "same_view_12_later_S_change": 11,
+          "same_view_12_later_action_change": 11
+        }
+      },
+      "rates": {
+        "H0-R0_action12": 0.20784313725490197,
+        "H0-R0_action192": 0.20784313725490197,
+        "H0-R0_mask12": 0.8313725490196079,
+        "H1-H0_action12": 0.13725490196078433,
+        "H1-H0_action192": 0.19215686274509805,
+        "H1-H0_mask12": 0.3333333333333333,
+        "H1-R1_action12": 0.21176470588235294,
+        "H1-R1_action192": 0.23529411764705882,
+        "H1-R1_mask12": 0.8117647058823529,
+        "R1-R0_action12": 0.1843137254901961,
+        "R1-R0_action192": 0.2627450980392157,
+        "R1-R0_mask12": 0.4745098039215686,
+        "any_permitted_draw": 0.4823529411764706,
+        "offer": 1.0,
+        "trigger": 0.99609375
+      }
+    }
+  },
+  "limits": "Prefix grant timing is checked for feasibility, not reconstructed uniquely. Unlogged preselection, ballot merits and later policies are not replayed.",
+  "lock": "61f876969a7bf1e5dca0ab0da54e131dccf1d150955589b6c2cd7c30ea5da2a1",
+  "scope": "Physical receipts, 221 scope, hold timers and archived intervention effects",
+  "verified": true
+}

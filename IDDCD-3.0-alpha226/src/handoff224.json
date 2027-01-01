@@ -1,0 +1,4337 @@
+{
+  "archive": "98e7df387ba13b53a200ba2c9e4d41d008d5e36fd14e8e3c53570bf9792f6667",
+  "by_world": [
+    {
+      "different": {
+        "always-adaptive": 963,
+        "always-guarded": 829,
+        "guarded-adaptive": 1006,
+        "guarded-plain": 942
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 79,
+          "D": 0.1966629544095973,
+          "S": 242,
+          "records": 7055,
+          "stops": 0,
+          "uses": 986
+        },
+        "always": {
+          "C": 66,
+          "D": 0.19156329921389487,
+          "S": 196,
+          "records": 5860,
+          "stops": 0,
+          "uses": 974
+        },
+        "guarded": {
+          "C": 105,
+          "D": 0.20078525368328445,
+          "S": 283,
+          "records": 3568,
+          "stops": 203,
+          "uses": 671
+        },
+        "plain": {
+          "C": 150,
+          "D": 0.21328466279973102,
+          "S": 326,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480000
+    },
+    {
+      "different": {
+        "always-adaptive": 910,
+        "always-guarded": 856,
+        "guarded-adaptive": 886,
+        "guarded-plain": 943
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 56,
+          "D": 0.17730494036799996,
+          "S": 175,
+          "records": 8193,
+          "stops": 0,
+          "uses": 1034
+        },
+        "always": {
+          "C": 56,
+          "D": 0.19130587916597194,
+          "S": 248,
+          "records": 5616,
+          "stops": 0,
+          "uses": 935
+        },
+        "guarded": {
+          "C": 161,
+          "D": 0.20551399546040597,
+          "S": 347,
+          "records": 3859,
+          "stops": 288,
+          "uses": 681
+        },
+        "plain": {
+          "C": 175,
+          "D": 0.20643328090854784,
+          "S": 347,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480001
+    },
+    {
+      "different": {
+        "always-adaptive": 940,
+        "always-guarded": 863,
+        "guarded-adaptive": 907,
+        "guarded-plain": 933
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 62,
+          "D": 0.1880505728249449,
+          "S": 228,
+          "records": 9682,
+          "stops": 0,
+          "uses": 1084
+        },
+        "always": {
+          "C": 59,
+          "D": 0.19228410850145936,
+          "S": 210,
+          "records": 5502,
+          "stops": 0,
+          "uses": 930
+        },
+        "guarded": {
+          "C": 96,
+          "D": 0.19798081446409369,
+          "S": 296,
+          "records": 4005,
+          "stops": 244,
+          "uses": 706
+        },
+        "plain": {
+          "C": 83,
+          "D": 0.20567188089625116,
+          "S": 263,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480002
+    },
+    {
+      "different": {
+        "always-adaptive": 914,
+        "always-guarded": 890,
+        "guarded-adaptive": 928,
+        "guarded-plain": 986
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 67,
+          "D": 0.19128445321361592,
+          "S": 239,
+          "records": 9925,
+          "stops": 0,
+          "uses": 979
+        },
+        "always": {
+          "C": 26,
+          "D": 0.18160382531209282,
+          "S": 152,
+          "records": 5756,
+          "stops": 0,
+          "uses": 1013
+        },
+        "guarded": {
+          "C": 161,
+          "D": 0.21255339011244798,
+          "S": 345,
+          "records": 4458,
+          "stops": 269,
+          "uses": 714
+        },
+        "plain": {
+          "C": 149,
+          "D": 0.21950071867086704,
+          "S": 339,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480003
+    },
+    {
+      "different": {
+        "always-adaptive": 958,
+        "always-guarded": 889,
+        "guarded-adaptive": 978,
+        "guarded-plain": 925
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 73,
+          "D": 0.18571192374811077,
+          "S": 227,
+          "records": 8797,
+          "stops": 0,
+          "uses": 993
+        },
+        "always": {
+          "C": 40,
+          "D": 0.18438623011073832,
+          "S": 194,
+          "records": 5621,
+          "stops": 0,
+          "uses": 935
+        },
+        "guarded": {
+          "C": 178,
+          "D": 0.21716226584020443,
+          "S": 382,
+          "records": 3729,
+          "stops": 274,
+          "uses": 612
+        },
+        "plain": {
+          "C": 223,
+          "D": 0.24056310515017737,
+          "S": 442,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480004
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 978,
+        "guarded-adaptive": 981,
+        "guarded-plain": 953
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 100,
+          "D": 0.2092130990074299,
+          "S": 266,
+          "records": 8746,
+          "stops": 0,
+          "uses": 1080
+        },
+        "always": {
+          "C": 147,
+          "D": 0.23969606074014482,
+          "S": 409,
+          "records": 4488,
+          "stops": 0,
+          "uses": 941
+        },
+        "guarded": {
+          "C": 163,
+          "D": 0.22225238792609225,
+          "S": 323,
+          "records": 3487,
+          "stops": 258,
+          "uses": 646
+        },
+        "plain": {
+          "C": 235,
+          "D": 0.23333300647591726,
+          "S": 410,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480005
+    },
+    {
+      "different": {
+        "always-adaptive": 898,
+        "always-guarded": 866,
+        "guarded-adaptive": 953,
+        "guarded-plain": 970
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 49,
+          "D": 0.15519100495547625,
+          "S": 199,
+          "records": 10539,
+          "stops": 0,
+          "uses": 1025
+        },
+        "always": {
+          "C": 53,
+          "D": 0.15358061202128942,
+          "S": 192,
+          "records": 5931,
+          "stops": 0,
+          "uses": 953
+        },
+        "guarded": {
+          "C": 74,
+          "D": 0.1769759904647381,
+          "S": 243,
+          "records": 4591,
+          "stops": 171,
+          "uses": 820
+        },
+        "plain": {
+          "C": 65,
+          "D": 0.16674695805728088,
+          "S": 198,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480006
+    },
+    {
+      "different": {
+        "always-adaptive": 926,
+        "always-guarded": 962,
+        "guarded-adaptive": 882,
+        "guarded-plain": 931
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 83,
+          "D": 0.19066874288205563,
+          "S": 240,
+          "records": 11940,
+          "stops": 0,
+          "uses": 1014
+        },
+        "always": {
+          "C": 31,
+          "D": 0.17872723903928528,
+          "S": 182,
+          "records": 5709,
+          "stops": 0,
+          "uses": 968
+        },
+        "guarded": {
+          "C": 162,
+          "D": 0.2102678564509407,
+          "S": 325,
+          "records": 4036,
+          "stops": 288,
+          "uses": 717
+        },
+        "plain": {
+          "C": 237,
+          "D": 0.23454579868300224,
+          "S": 455,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480007
+    },
+    {
+      "different": {
+        "always-adaptive": 962,
+        "always-guarded": 915,
+        "guarded-adaptive": 948,
+        "guarded-plain": 945
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 70,
+          "D": 0.18986300956518953,
+          "S": 208,
+          "records": 9555,
+          "stops": 0,
+          "uses": 1022
+        },
+        "always": {
+          "C": 86,
+          "D": 0.17822442315847037,
+          "S": 212,
+          "records": 5215,
+          "stops": 0,
+          "uses": 959
+        },
+        "guarded": {
+          "C": 148,
+          "D": 0.20353267730835037,
+          "S": 287,
+          "records": 4117,
+          "stops": 233,
+          "uses": 721
+        },
+        "plain": {
+          "C": 151,
+          "D": 0.2273550031310136,
+          "S": 334,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480008
+    },
+    {
+      "different": {
+        "always-adaptive": 912,
+        "always-guarded": 886,
+        "guarded-adaptive": 914,
+        "guarded-plain": 1016
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 40,
+          "D": 0.16649865819716234,
+          "S": 150,
+          "records": 9221,
+          "stops": 0,
+          "uses": 1015
+        },
+        "always": {
+          "C": 17,
+          "D": 0.16660246302354934,
+          "S": 126,
+          "records": 5866,
+          "stops": 0,
+          "uses": 1030
+        },
+        "guarded": {
+          "C": 43,
+          "D": 0.1866434034088042,
+          "S": 204,
+          "records": 4642,
+          "stops": 162,
+          "uses": 828
+        },
+        "plain": {
+          "C": 56,
+          "D": 0.19034735182981355,
+          "S": 240,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480009
+    },
+    {
+      "different": {
+        "always-adaptive": 946,
+        "always-guarded": 893,
+        "guarded-adaptive": 975,
+        "guarded-plain": 930
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 65,
+          "D": 0.18585124859130958,
+          "S": 222,
+          "records": 9734,
+          "stops": 0,
+          "uses": 1081
+        },
+        "always": {
+          "C": 55,
+          "D": 0.19903767176025083,
+          "S": 227,
+          "records": 5618,
+          "stops": 0,
+          "uses": 972
+        },
+        "guarded": {
+          "C": 145,
+          "D": 0.21299234370716397,
+          "S": 368,
+          "records": 4087,
+          "stops": 303,
+          "uses": 683
+        },
+        "plain": {
+          "C": 70,
+          "D": 0.21705528700575663,
+          "S": 314,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480010
+    },
+    {
+      "different": {
+        "always-adaptive": 951,
+        "always-guarded": 907,
+        "guarded-adaptive": 944,
+        "guarded-plain": 961
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 57,
+          "D": 0.1978494579905147,
+          "S": 221,
+          "records": 10695,
+          "stops": 0,
+          "uses": 939
+        },
+        "always": {
+          "C": 99,
+          "D": 0.2014423776521424,
+          "S": 259,
+          "records": 5539,
+          "stops": 0,
+          "uses": 919
+        },
+        "guarded": {
+          "C": 118,
+          "D": 0.2189401446327332,
+          "S": 294,
+          "records": 4021,
+          "stops": 199,
+          "uses": 665
+        },
+        "plain": {
+          "C": 185,
+          "D": 0.22389397377713222,
+          "S": 402,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480011
+    },
+    {
+      "different": {
+        "always-adaptive": 940,
+        "always-guarded": 951,
+        "guarded-adaptive": 944,
+        "guarded-plain": 888
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 43,
+          "D": 0.18412077976481475,
+          "S": 180,
+          "records": 7601,
+          "stops": 0,
+          "uses": 1027
+        },
+        "always": {
+          "C": 51,
+          "D": 0.17680717832761192,
+          "S": 162,
+          "records": 5605,
+          "stops": 0,
+          "uses": 954
+        },
+        "guarded": {
+          "C": 87,
+          "D": 0.204173614972844,
+          "S": 249,
+          "records": 3873,
+          "stops": 200,
+          "uses": 761
+        },
+        "plain": {
+          "C": 62,
+          "D": 0.199399310982666,
+          "S": 249,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480012
+    },
+    {
+      "different": {
+        "always-adaptive": 933,
+        "always-guarded": 853,
+        "guarded-adaptive": 990,
+        "guarded-plain": 902
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 75,
+          "D": 0.17770791989999418,
+          "S": 193,
+          "records": 8279,
+          "stops": 0,
+          "uses": 996
+        },
+        "always": {
+          "C": 26,
+          "D": 0.17049312035247524,
+          "S": 136,
+          "records": 6111,
+          "stops": 0,
+          "uses": 963
+        },
+        "guarded": {
+          "C": 138,
+          "D": 0.19476393145950974,
+          "S": 309,
+          "records": 4041,
+          "stops": 244,
+          "uses": 688
+        },
+        "plain": {
+          "C": 80,
+          "D": 0.19244682343566416,
+          "S": 244,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480013
+    },
+    {
+      "different": {
+        "always-adaptive": 885,
+        "always-guarded": 937,
+        "guarded-adaptive": 917,
+        "guarded-plain": 935
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 69,
+          "D": 0.1678434201279316,
+          "S": 199,
+          "records": 7105,
+          "stops": 0,
+          "uses": 982
+        },
+        "always": {
+          "C": 72,
+          "D": 0.1701767029119354,
+          "S": 197,
+          "records": 6483,
+          "stops": 0,
+          "uses": 1048
+        },
+        "guarded": {
+          "C": 49,
+          "D": 0.17433056451176782,
+          "S": 187,
+          "records": 5096,
+          "stops": 118,
+          "uses": 854
+        },
+        "plain": {
+          "C": 116,
+          "D": 0.19675355417111268,
+          "S": 269,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480014
+    },
+    {
+      "different": {
+        "always-adaptive": 864,
+        "always-guarded": 902,
+        "guarded-adaptive": 890,
+        "guarded-plain": 964
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 58,
+          "D": 0.18303152240182763,
+          "S": 236,
+          "records": 11872,
+          "stops": 0,
+          "uses": 1128
+        },
+        "always": {
+          "C": 38,
+          "D": 0.1936017162031002,
+          "S": 196,
+          "records": 5416,
+          "stops": 0,
+          "uses": 934
+        },
+        "guarded": {
+          "C": 77,
+          "D": 0.20820871838830907,
+          "S": 308,
+          "records": 3600,
+          "stops": 217,
+          "uses": 663
+        },
+        "plain": {
+          "C": 121,
+          "D": 0.2042837273897705,
+          "S": 269,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480015
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 880,
+        "guarded-adaptive": 926,
+        "guarded-plain": 977
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 85,
+          "D": 0.18988248851327855,
+          "S": 226,
+          "records": 8450,
+          "stops": 0,
+          "uses": 1037
+        },
+        "always": {
+          "C": 92,
+          "D": 0.2127073735786472,
+          "S": 267,
+          "records": 5622,
+          "stops": 0,
+          "uses": 914
+        },
+        "guarded": {
+          "C": 80,
+          "D": 0.2081995657350669,
+          "S": 303,
+          "records": 3701,
+          "stops": 215,
+          "uses": 685
+        },
+        "plain": {
+          "C": 150,
+          "D": 0.2342611920604226,
+          "S": 366,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480016
+    },
+    {
+      "different": {
+        "always-adaptive": 909,
+        "always-guarded": 868,
+        "guarded-adaptive": 949,
+        "guarded-plain": 976
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 101,
+          "D": 0.19837415245262544,
+          "S": 272,
+          "records": 5964,
+          "stops": 0,
+          "uses": 788
+        },
+        "always": {
+          "C": 72,
+          "D": 0.19412776339673155,
+          "S": 258,
+          "records": 4922,
+          "stops": 0,
+          "uses": 818
+        },
+        "guarded": {
+          "C": 111,
+          "D": 0.19807077672987913,
+          "S": 281,
+          "records": 4279,
+          "stops": 216,
+          "uses": 717
+        },
+        "plain": {
+          "C": 136,
+          "D": 0.2124563549359939,
+          "S": 334,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480017
+    },
+    {
+      "different": {
+        "always-adaptive": 961,
+        "always-guarded": 878,
+        "guarded-adaptive": 949,
+        "guarded-plain": 999
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 78,
+          "D": 0.1816165578335496,
+          "S": 228,
+          "records": 7511,
+          "stops": 0,
+          "uses": 847
+        },
+        "always": {
+          "C": 69,
+          "D": 0.18804596451689318,
+          "S": 244,
+          "records": 6162,
+          "stops": 0,
+          "uses": 990
+        },
+        "guarded": {
+          "C": 77,
+          "D": 0.1898246869939038,
+          "S": 259,
+          "records": 4586,
+          "stops": 210,
+          "uses": 780
+        },
+        "plain": {
+          "C": 218,
+          "D": 0.211968098977257,
+          "S": 399,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480018
+    },
+    {
+      "different": {
+        "always-adaptive": 943,
+        "always-guarded": 908,
+        "guarded-adaptive": 989,
+        "guarded-plain": 957
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 50,
+          "D": 0.18348003817518346,
+          "S": 258,
+          "records": 10580,
+          "stops": 0,
+          "uses": 987
+        },
+        "always": {
+          "C": 77,
+          "D": 0.18128163600526154,
+          "S": 216,
+          "records": 5226,
+          "stops": 0,
+          "uses": 941
+        },
+        "guarded": {
+          "C": 102,
+          "D": 0.1942203552560247,
+          "S": 293,
+          "records": 3850,
+          "stops": 207,
+          "uses": 683
+        },
+        "plain": {
+          "C": 116,
+          "D": 0.19092584719306002,
+          "S": 284,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480019
+    },
+    {
+      "different": {
+        "always-adaptive": 956,
+        "always-guarded": 871,
+        "guarded-adaptive": 959,
+        "guarded-plain": 943
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 57,
+          "D": 0.16937160764416706,
+          "S": 188,
+          "records": 6490,
+          "stops": 0,
+          "uses": 894
+        },
+        "always": {
+          "C": 60,
+          "D": 0.15713112142703684,
+          "S": 161,
+          "records": 5716,
+          "stops": 0,
+          "uses": 996
+        },
+        "guarded": {
+          "C": 162,
+          "D": 0.19694538736272035,
+          "S": 316,
+          "records": 3918,
+          "stops": 256,
+          "uses": 694
+        },
+        "plain": {
+          "C": 114,
+          "D": 0.21517558593035205,
+          "S": 316,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480020
+    },
+    {
+      "different": {
+        "always-adaptive": 973,
+        "always-guarded": 836,
+        "guarded-adaptive": 950,
+        "guarded-plain": 996
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 105,
+          "D": 0.18412072634051127,
+          "S": 231,
+          "records": 7881,
+          "stops": 0,
+          "uses": 1082
+        },
+        "always": {
+          "C": 33,
+          "D": 0.1785105075129795,
+          "S": 167,
+          "records": 6120,
+          "stops": 0,
+          "uses": 981
+        },
+        "guarded": {
+          "C": 151,
+          "D": 0.19195830599852295,
+          "S": 298,
+          "records": 4431,
+          "stops": 247,
+          "uses": 780
+        },
+        "plain": {
+          "C": 185,
+          "D": 0.2085155662246103,
+          "S": 339,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480021
+    },
+    {
+      "different": {
+        "always-adaptive": 951,
+        "always-guarded": 909,
+        "guarded-adaptive": 980,
+        "guarded-plain": 932
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 78,
+          "D": 0.18200323407392813,
+          "S": 205,
+          "records": 11469,
+          "stops": 0,
+          "uses": 1089
+        },
+        "always": {
+          "C": 61,
+          "D": 0.20214682512707038,
+          "S": 243,
+          "records": 5630,
+          "stops": 0,
+          "uses": 972
+        },
+        "guarded": {
+          "C": 302,
+          "D": 0.23332375189746343,
+          "S": 487,
+          "records": 2820,
+          "stops": 399,
+          "uses": 506
+        },
+        "plain": {
+          "C": 140,
+          "D": 0.22574498209510063,
+          "S": 317,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480022
+    },
+    {
+      "different": {
+        "always-adaptive": 986,
+        "always-guarded": 913,
+        "guarded-adaptive": 1002,
+        "guarded-plain": 899
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 52,
+          "D": 0.18001224393061951,
+          "S": 223,
+          "records": 7088,
+          "stops": 0,
+          "uses": 796
+        },
+        "always": {
+          "C": 60,
+          "D": 0.19046134927674205,
+          "S": 234,
+          "records": 5794,
+          "stops": 0,
+          "uses": 967
+        },
+        "guarded": {
+          "C": 95,
+          "D": 0.19401834118441857,
+          "S": 242,
+          "records": 4597,
+          "stops": 215,
+          "uses": 769
+        },
+        "plain": {
+          "C": 152,
+          "D": 0.20989632543909273,
+          "S": 310,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480023
+    },
+    {
+      "different": {
+        "always-adaptive": 981,
+        "always-guarded": 966,
+        "guarded-adaptive": 901,
+        "guarded-plain": 895
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 42,
+          "D": 0.17092380054520304,
+          "S": 186,
+          "records": 8527,
+          "stops": 0,
+          "uses": 1053
+        },
+        "always": {
+          "C": 61,
+          "D": 0.16787957778981402,
+          "S": 201,
+          "records": 5404,
+          "stops": 0,
+          "uses": 960
+        },
+        "guarded": {
+          "C": 125,
+          "D": 0.1950385229197571,
+          "S": 300,
+          "records": 3969,
+          "stops": 247,
+          "uses": 683
+        },
+        "plain": {
+          "C": 141,
+          "D": 0.2051483164630387,
+          "S": 327,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480024
+    },
+    {
+      "different": {
+        "always-adaptive": 919,
+        "always-guarded": 939,
+        "guarded-adaptive": 955,
+        "guarded-plain": 900
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 42,
+          "D": 0.1938625058618914,
+          "S": 209,
+          "records": 8932,
+          "stops": 0,
+          "uses": 1016
+        },
+        "always": {
+          "C": 37,
+          "D": 0.19059951851627888,
+          "S": 210,
+          "records": 5848,
+          "stops": 0,
+          "uses": 960
+        },
+        "guarded": {
+          "C": 199,
+          "D": 0.22452863269986467,
+          "S": 404,
+          "records": 4088,
+          "stops": 322,
+          "uses": 660
+        },
+        "plain": {
+          "C": 119,
+          "D": 0.21621682773886555,
+          "S": 312,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480025
+    },
+    {
+      "different": {
+        "always-adaptive": 933,
+        "always-guarded": 945,
+        "guarded-adaptive": 955,
+        "guarded-plain": 934
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 73,
+          "D": 0.17797685376743208,
+          "S": 223,
+          "records": 8622,
+          "stops": 0,
+          "uses": 959
+        },
+        "always": {
+          "C": 61,
+          "D": 0.18747316491884244,
+          "S": 224,
+          "records": 6033,
+          "stops": 0,
+          "uses": 966
+        },
+        "guarded": {
+          "C": 54,
+          "D": 0.19326494911172595,
+          "S": 249,
+          "records": 4034,
+          "stops": 212,
+          "uses": 738
+        },
+        "plain": {
+          "C": 118,
+          "D": 0.207033289210665,
+          "S": 269,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480026
+    },
+    {
+      "different": {
+        "always-adaptive": 933,
+        "always-guarded": 969,
+        "guarded-adaptive": 968,
+        "guarded-plain": 903
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 73,
+          "D": 0.1856623623143366,
+          "S": 225,
+          "records": 8380,
+          "stops": 0,
+          "uses": 1004
+        },
+        "always": {
+          "C": 129,
+          "D": 0.2047079003929596,
+          "S": 305,
+          "records": 5477,
+          "stops": 0,
+          "uses": 925
+        },
+        "guarded": {
+          "C": 62,
+          "D": 0.1845531427320081,
+          "S": 220,
+          "records": 4733,
+          "stops": 178,
+          "uses": 764
+        },
+        "plain": {
+          "C": 109,
+          "D": 0.20185968117494837,
+          "S": 310,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480027
+    },
+    {
+      "different": {
+        "always-adaptive": 982,
+        "always-guarded": 769,
+        "guarded-adaptive": 941,
+        "guarded-plain": 933
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 95,
+          "D": 0.17372937823848333,
+          "S": 225,
+          "records": 7358,
+          "stops": 0,
+          "uses": 997
+        },
+        "always": {
+          "C": 59,
+          "D": 0.18268494336814917,
+          "S": 216,
+          "records": 5475,
+          "stops": 0,
+          "uses": 976
+        },
+        "guarded": {
+          "C": 144,
+          "D": 0.19306721095393378,
+          "S": 264,
+          "records": 3643,
+          "stops": 188,
+          "uses": 705
+        },
+        "plain": {
+          "C": 127,
+          "D": 0.21961813354126591,
+          "S": 337,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480028
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 895,
+        "guarded-adaptive": 920,
+        "guarded-plain": 946
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 43,
+          "D": 0.18486613311796685,
+          "S": 174,
+          "records": 10525,
+          "stops": 0,
+          "uses": 1112
+        },
+        "always": {
+          "C": 70,
+          "D": 0.20321530953420974,
+          "S": 230,
+          "records": 5841,
+          "stops": 0,
+          "uses": 959
+        },
+        "guarded": {
+          "C": 208,
+          "D": 0.21397530929470382,
+          "S": 359,
+          "records": 4152,
+          "stops": 272,
+          "uses": 680
+        },
+        "plain": {
+          "C": 122,
+          "D": 0.2018514239519224,
+          "S": 299,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480029
+    },
+    {
+      "different": {
+        "always-adaptive": 975,
+        "always-guarded": 957,
+        "guarded-adaptive": 880,
+        "guarded-plain": 956
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 60,
+          "D": 0.16682989462969444,
+          "S": 185,
+          "records": 7710,
+          "stops": 0,
+          "uses": 1073
+        },
+        "always": {
+          "C": 19,
+          "D": 0.17460994471683675,
+          "S": 167,
+          "records": 5227,
+          "stops": 0,
+          "uses": 927
+        },
+        "guarded": {
+          "C": 37,
+          "D": 0.18780590272586695,
+          "S": 232,
+          "records": 4481,
+          "stops": 169,
+          "uses": 788
+        },
+        "plain": {
+          "C": 64,
+          "D": 0.19045587785712062,
+          "S": 253,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480030
+    },
+    {
+      "different": {
+        "always-adaptive": 863,
+        "always-guarded": 934,
+        "guarded-adaptive": 946,
+        "guarded-plain": 1002
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 123,
+          "D": 0.2015198148352575,
+          "S": 268,
+          "records": 8034,
+          "stops": 0,
+          "uses": 802
+        },
+        "always": {
+          "C": 47,
+          "D": 0.19469259543728004,
+          "S": 192,
+          "records": 6379,
+          "stops": 0,
+          "uses": 1012
+        },
+        "guarded": {
+          "C": 119,
+          "D": 0.2178906917394079,
+          "S": 317,
+          "records": 3618,
+          "stops": 207,
+          "uses": 699
+        },
+        "plain": {
+          "C": 259,
+          "D": 0.23515726792333513,
+          "S": 491,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480031
+    },
+    {
+      "different": {
+        "always-adaptive": 901,
+        "always-guarded": 794,
+        "guarded-adaptive": 947,
+        "guarded-plain": 994
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 30,
+          "D": 0.1811966945678723,
+          "S": 172,
+          "records": 9637,
+          "stops": 0,
+          "uses": 1094
+        },
+        "always": {
+          "C": 9,
+          "D": 0.18196541170433236,
+          "S": 155,
+          "records": 5266,
+          "stops": 0,
+          "uses": 952
+        },
+        "guarded": {
+          "C": 37,
+          "D": 0.18834043811513657,
+          "S": 203,
+          "records": 4239,
+          "stops": 121,
+          "uses": 801
+        },
+        "plain": {
+          "C": 105,
+          "D": 0.2036440280322745,
+          "S": 241,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480032
+    },
+    {
+      "different": {
+        "always-adaptive": 938,
+        "always-guarded": 927,
+        "guarded-adaptive": 866,
+        "guarded-plain": 889
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 97,
+          "D": 0.1870685894224061,
+          "S": 233,
+          "records": 8371,
+          "stops": 0,
+          "uses": 925
+        },
+        "always": {
+          "C": 84,
+          "D": 0.20456321469969774,
+          "S": 247,
+          "records": 5825,
+          "stops": 0,
+          "uses": 988
+        },
+        "guarded": {
+          "C": 158,
+          "D": 0.2212733137196439,
+          "S": 362,
+          "records": 3861,
+          "stops": 304,
+          "uses": 657
+        },
+        "plain": {
+          "C": 176,
+          "D": 0.21119360121860614,
+          "S": 361,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480033
+    },
+    {
+      "different": {
+        "always-adaptive": 936,
+        "always-guarded": 891,
+        "guarded-adaptive": 922,
+        "guarded-plain": 921
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 24,
+          "D": 0.18198880239222165,
+          "S": 195,
+          "records": 8210,
+          "stops": 0,
+          "uses": 932
+        },
+        "always": {
+          "C": 29,
+          "D": 0.1676923417611073,
+          "S": 188,
+          "records": 5955,
+          "stops": 0,
+          "uses": 986
+        },
+        "guarded": {
+          "C": 88,
+          "D": 0.18860698717134694,
+          "S": 263,
+          "records": 4538,
+          "stops": 199,
+          "uses": 729
+        },
+        "plain": {
+          "C": 118,
+          "D": 0.22026242826991085,
+          "S": 352,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480034
+    },
+    {
+      "different": {
+        "always-adaptive": 946,
+        "always-guarded": 708,
+        "guarded-adaptive": 961,
+        "guarded-plain": 965
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 98,
+          "D": 0.1931579462475202,
+          "S": 265,
+          "records": 7474,
+          "stops": 0,
+          "uses": 923
+        },
+        "always": {
+          "C": 34,
+          "D": 0.17734277933709036,
+          "S": 154,
+          "records": 5701,
+          "stops": 0,
+          "uses": 999
+        },
+        "guarded": {
+          "C": 128,
+          "D": 0.2043916791800771,
+          "S": 297,
+          "records": 3772,
+          "stops": 225,
+          "uses": 659
+        },
+        "plain": {
+          "C": 209,
+          "D": 0.24663981564727874,
+          "S": 434,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480035
+    },
+    {
+      "different": {
+        "always-adaptive": 931,
+        "always-guarded": 729,
+        "guarded-adaptive": 1004,
+        "guarded-plain": 906
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 17,
+          "D": 0.16223993138911802,
+          "S": 123,
+          "records": 5939,
+          "stops": 0,
+          "uses": 835
+        },
+        "always": {
+          "C": 9,
+          "D": 0.16555665986812987,
+          "S": 126,
+          "records": 5448,
+          "stops": 0,
+          "uses": 932
+        },
+        "guarded": {
+          "C": 59,
+          "D": 0.17496674278777527,
+          "S": 163,
+          "records": 4484,
+          "stops": 115,
+          "uses": 772
+        },
+        "plain": {
+          "C": 72,
+          "D": 0.18520494236049076,
+          "S": 221,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480036
+    },
+    {
+      "different": {
+        "always-adaptive": 946,
+        "always-guarded": 908,
+        "guarded-adaptive": 950,
+        "guarded-plain": 934
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 44,
+          "D": 0.19798229099059517,
+          "S": 199,
+          "records": 8300,
+          "stops": 0,
+          "uses": 963
+        },
+        "always": {
+          "C": 38,
+          "D": 0.18915127889545244,
+          "S": 187,
+          "records": 5142,
+          "stops": 0,
+          "uses": 948
+        },
+        "guarded": {
+          "C": 78,
+          "D": 0.20505469291762576,
+          "S": 241,
+          "records": 4402,
+          "stops": 210,
+          "uses": 837
+        },
+        "plain": {
+          "C": 60,
+          "D": 0.20502562740418714,
+          "S": 259,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480037
+    },
+    {
+      "different": {
+        "always-adaptive": 919,
+        "always-guarded": 926,
+        "guarded-adaptive": 914,
+        "guarded-plain": 930
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 75,
+          "D": 0.18055226458506832,
+          "S": 251,
+          "records": 8571,
+          "stops": 0,
+          "uses": 998
+        },
+        "always": {
+          "C": 34,
+          "D": 0.1790959082872152,
+          "S": 187,
+          "records": 5512,
+          "stops": 0,
+          "uses": 957
+        },
+        "guarded": {
+          "C": 108,
+          "D": 0.1954520100241713,
+          "S": 270,
+          "records": 4194,
+          "stops": 185,
+          "uses": 747
+        },
+        "plain": {
+          "C": 126,
+          "D": 0.20618215855455957,
+          "S": 347,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480038
+    },
+    {
+      "different": {
+        "always-adaptive": 920,
+        "always-guarded": 877,
+        "guarded-adaptive": 876,
+        "guarded-plain": 978
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 52,
+          "D": 0.17039270256285666,
+          "S": 200,
+          "records": 9161,
+          "stops": 0,
+          "uses": 956
+        },
+        "always": {
+          "C": 56,
+          "D": 0.18007446063398566,
+          "S": 207,
+          "records": 6035,
+          "stops": 0,
+          "uses": 997
+        },
+        "guarded": {
+          "C": 163,
+          "D": 0.19560518714281355,
+          "S": 314,
+          "records": 4731,
+          "stops": 261,
+          "uses": 744
+        },
+        "plain": {
+          "C": 145,
+          "D": 0.20110743214701343,
+          "S": 303,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480039
+    },
+    {
+      "different": {
+        "always-adaptive": 926,
+        "always-guarded": 891,
+        "guarded-adaptive": 929,
+        "guarded-plain": 991
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 38,
+          "D": 0.17267082822224236,
+          "S": 190,
+          "records": 6602,
+          "stops": 0,
+          "uses": 946
+        },
+        "always": {
+          "C": 4,
+          "D": 0.16433608525774218,
+          "S": 124,
+          "records": 5234,
+          "stops": 0,
+          "uses": 922
+        },
+        "guarded": {
+          "C": 8,
+          "D": 0.18079988468647312,
+          "S": 188,
+          "records": 4960,
+          "stops": 171,
+          "uses": 824
+        },
+        "plain": {
+          "C": 75,
+          "D": 0.19694604009724,
+          "S": 287,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480040
+    },
+    {
+      "different": {
+        "always-adaptive": 949,
+        "always-guarded": 949,
+        "guarded-adaptive": 970,
+        "guarded-plain": 929
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 38,
+          "D": 0.18177115309571815,
+          "S": 200,
+          "records": 8780,
+          "stops": 0,
+          "uses": 1099
+        },
+        "always": {
+          "C": 76,
+          "D": 0.19756820151228371,
+          "S": 234,
+          "records": 5728,
+          "stops": 0,
+          "uses": 952
+        },
+        "guarded": {
+          "C": 132,
+          "D": 0.20939479149709522,
+          "S": 281,
+          "records": 4070,
+          "stops": 234,
+          "uses": 710
+        },
+        "plain": {
+          "C": 112,
+          "D": 0.20461440547748036,
+          "S": 285,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480041
+    },
+    {
+      "different": {
+        "always-adaptive": 944,
+        "always-guarded": 946,
+        "guarded-adaptive": 940,
+        "guarded-plain": 963
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 83,
+          "D": 0.18365358050839725,
+          "S": 216,
+          "records": 8790,
+          "stops": 0,
+          "uses": 1023
+        },
+        "always": {
+          "C": 71,
+          "D": 0.18707224899922512,
+          "S": 202,
+          "records": 5938,
+          "stops": 0,
+          "uses": 958
+        },
+        "guarded": {
+          "C": 139,
+          "D": 0.20734064491291943,
+          "S": 335,
+          "records": 3692,
+          "stops": 290,
+          "uses": 689
+        },
+        "plain": {
+          "C": 90,
+          "D": 0.19569216121739458,
+          "S": 281,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480042
+    },
+    {
+      "different": {
+        "always-adaptive": 914,
+        "always-guarded": 909,
+        "guarded-adaptive": 895,
+        "guarded-plain": 976
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 61,
+          "D": 0.18450911566792097,
+          "S": 196,
+          "records": 11344,
+          "stops": 0,
+          "uses": 1074
+        },
+        "always": {
+          "C": 42,
+          "D": 0.18553446294130732,
+          "S": 209,
+          "records": 5608,
+          "stops": 0,
+          "uses": 915
+        },
+        "guarded": {
+          "C": 134,
+          "D": 0.2077833537874656,
+          "S": 274,
+          "records": 4334,
+          "stops": 233,
+          "uses": 720
+        },
+        "plain": {
+          "C": 184,
+          "D": 0.2373680884696662,
+          "S": 442,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480043
+    },
+    {
+      "different": {
+        "always-adaptive": 914,
+        "always-guarded": 819,
+        "guarded-adaptive": 953,
+        "guarded-plain": 909
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 51,
+          "D": 0.18472960136517613,
+          "S": 195,
+          "records": 9964,
+          "stops": 0,
+          "uses": 950
+        },
+        "always": {
+          "C": 40,
+          "D": 0.16757261800025972,
+          "S": 148,
+          "records": 5568,
+          "stops": 0,
+          "uses": 931
+        },
+        "guarded": {
+          "C": 91,
+          "D": 0.19102871728192664,
+          "S": 243,
+          "records": 4328,
+          "stops": 179,
+          "uses": 760
+        },
+        "plain": {
+          "C": 83,
+          "D": 0.18724095129968862,
+          "S": 243,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480044
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 904,
+        "guarded-adaptive": 917,
+        "guarded-plain": 927
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 95,
+          "D": 0.18163596199110987,
+          "S": 260,
+          "records": 8255,
+          "stops": 0,
+          "uses": 1008
+        },
+        "always": {
+          "C": 51,
+          "D": 0.16498522587184783,
+          "S": 182,
+          "records": 5831,
+          "stops": 0,
+          "uses": 957
+        },
+        "guarded": {
+          "C": 186,
+          "D": 0.21130111232570456,
+          "S": 386,
+          "records": 3617,
+          "stops": 306,
+          "uses": 656
+        },
+        "plain": {
+          "C": 69,
+          "D": 0.18904962579440004,
+          "S": 229,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480045
+    },
+    {
+      "different": {
+        "always-adaptive": 948,
+        "always-guarded": 950,
+        "guarded-adaptive": 956,
+        "guarded-plain": 945
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 33,
+          "D": 0.18924143958863174,
+          "S": 186,
+          "records": 9351,
+          "stops": 0,
+          "uses": 1056
+        },
+        "always": {
+          "C": 28,
+          "D": 0.18375656578632474,
+          "S": 142,
+          "records": 5791,
+          "stops": 0,
+          "uses": 1018
+        },
+        "guarded": {
+          "C": 162,
+          "D": 0.2070378862103184,
+          "S": 335,
+          "records": 3995,
+          "stops": 292,
+          "uses": 692
+        },
+        "plain": {
+          "C": 109,
+          "D": 0.20779361594756302,
+          "S": 311,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480046
+    },
+    {
+      "different": {
+        "always-adaptive": 955,
+        "always-guarded": 948,
+        "guarded-adaptive": 943,
+        "guarded-plain": 961
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 60,
+          "D": 0.18564673483818095,
+          "S": 230,
+          "records": 11667,
+          "stops": 0,
+          "uses": 1012
+        },
+        "always": {
+          "C": 67,
+          "D": 0.18641251507053694,
+          "S": 231,
+          "records": 5559,
+          "stops": 0,
+          "uses": 977
+        },
+        "guarded": {
+          "C": 129,
+          "D": 0.18766134167369303,
+          "S": 268,
+          "records": 4262,
+          "stops": 214,
+          "uses": 687
+        },
+        "plain": {
+          "C": 131,
+          "D": 0.2179548649805228,
+          "S": 350,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480047
+    },
+    {
+      "different": {
+        "always-adaptive": 917,
+        "always-guarded": 896,
+        "guarded-adaptive": 872,
+        "guarded-plain": 994
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 53,
+          "D": 0.2011497073164916,
+          "S": 190,
+          "records": 7204,
+          "stops": 0,
+          "uses": 967
+        },
+        "always": {
+          "C": 68,
+          "D": 0.19414552909730354,
+          "S": 198,
+          "records": 4950,
+          "stops": 0,
+          "uses": 799
+        },
+        "guarded": {
+          "C": 115,
+          "D": 0.20992661504175034,
+          "S": 273,
+          "records": 3672,
+          "stops": 192,
+          "uses": 705
+        },
+        "plain": {
+          "C": 173,
+          "D": 0.23098563155022583,
+          "S": 385,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480048
+    },
+    {
+      "different": {
+        "always-adaptive": 938,
+        "always-guarded": 903,
+        "guarded-adaptive": 938,
+        "guarded-plain": 917
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 65,
+          "D": 0.175683247771207,
+          "S": 212,
+          "records": 8444,
+          "stops": 0,
+          "uses": 984
+        },
+        "always": {
+          "C": 61,
+          "D": 0.17321634290657578,
+          "S": 214,
+          "records": 5546,
+          "stops": 0,
+          "uses": 916
+        },
+        "guarded": {
+          "C": 190,
+          "D": 0.21481080032369998,
+          "S": 407,
+          "records": 3702,
+          "stops": 329,
+          "uses": 638
+        },
+        "plain": {
+          "C": 138,
+          "D": 0.19873510033766562,
+          "S": 295,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480049
+    },
+    {
+      "different": {
+        "always-adaptive": 979,
+        "always-guarded": 902,
+        "guarded-adaptive": 949,
+        "guarded-plain": 963
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 98,
+          "D": 0.18268180905969117,
+          "S": 248,
+          "records": 6668,
+          "stops": 0,
+          "uses": 972
+        },
+        "always": {
+          "C": 57,
+          "D": 0.1841181665115678,
+          "S": 207,
+          "records": 5639,
+          "stops": 0,
+          "uses": 978
+        },
+        "guarded": {
+          "C": 126,
+          "D": 0.19970051941958375,
+          "S": 294,
+          "records": 4715,
+          "stops": 242,
+          "uses": 805
+        },
+        "plain": {
+          "C": 87,
+          "D": 0.2011485450042343,
+          "S": 259,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480050
+    },
+    {
+      "different": {
+        "always-adaptive": 905,
+        "always-guarded": 956,
+        "guarded-adaptive": 913,
+        "guarded-plain": 930
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 68,
+          "D": 0.18767421956199107,
+          "S": 193,
+          "records": 9977,
+          "stops": 0,
+          "uses": 1008
+        },
+        "always": {
+          "C": 115,
+          "D": 0.19123299551610168,
+          "S": 238,
+          "records": 5742,
+          "stops": 0,
+          "uses": 963
+        },
+        "guarded": {
+          "C": 87,
+          "D": 0.19107694501338274,
+          "S": 239,
+          "records": 4838,
+          "stops": 221,
+          "uses": 792
+        },
+        "plain": {
+          "C": 309,
+          "D": 0.24674563161769344,
+          "S": 571,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480051
+    },
+    {
+      "different": {
+        "always-adaptive": 882,
+        "always-guarded": 892,
+        "guarded-adaptive": 941,
+        "guarded-plain": 956
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 19,
+          "D": 0.17899843519826916,
+          "S": 163,
+          "records": 7313,
+          "stops": 0,
+          "uses": 985
+        },
+        "always": {
+          "C": 44,
+          "D": 0.16873628530208676,
+          "S": 174,
+          "records": 5781,
+          "stops": 0,
+          "uses": 984
+        },
+        "guarded": {
+          "C": 101,
+          "D": 0.18241828250728806,
+          "S": 239,
+          "records": 3668,
+          "stops": 190,
+          "uses": 742
+        },
+        "plain": {
+          "C": 199,
+          "D": 0.22540576890703204,
+          "S": 385,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480052
+    },
+    {
+      "different": {
+        "always-adaptive": 955,
+        "always-guarded": 972,
+        "guarded-adaptive": 954,
+        "guarded-plain": 972
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 80,
+          "D": 0.18158065526679637,
+          "S": 207,
+          "records": 9801,
+          "stops": 0,
+          "uses": 1079
+        },
+        "always": {
+          "C": 86,
+          "D": 0.19420269608355817,
+          "S": 247,
+          "records": 6421,
+          "stops": 0,
+          "uses": 1020
+        },
+        "guarded": {
+          "C": 168,
+          "D": 0.2240732992735145,
+          "S": 384,
+          "records": 3949,
+          "stops": 324,
+          "uses": 699
+        },
+        "plain": {
+          "C": 185,
+          "D": 0.23233387506650627,
+          "S": 394,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480053
+    },
+    {
+      "different": {
+        "always-adaptive": 1000,
+        "always-guarded": 926,
+        "guarded-adaptive": 932,
+        "guarded-plain": 980
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 61,
+          "D": 0.18766582407375934,
+          "S": 244,
+          "records": 7969,
+          "stops": 0,
+          "uses": 890
+        },
+        "always": {
+          "C": 20,
+          "D": 0.18145389495965433,
+          "S": 153,
+          "records": 5826,
+          "stops": 0,
+          "uses": 1018
+        },
+        "guarded": {
+          "C": 82,
+          "D": 0.19361362081910521,
+          "S": 253,
+          "records": 4716,
+          "stops": 218,
+          "uses": 792
+        },
+        "plain": {
+          "C": 113,
+          "D": 0.20287547381749774,
+          "S": 272,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480054
+    },
+    {
+      "different": {
+        "always-adaptive": 958,
+        "always-guarded": 914,
+        "guarded-adaptive": 899,
+        "guarded-plain": 938
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 53,
+          "D": 0.19482787737686919,
+          "S": 254,
+          "records": 10215,
+          "stops": 0,
+          "uses": 1081
+        },
+        "always": {
+          "C": 73,
+          "D": 0.20489931649731527,
+          "S": 264,
+          "records": 4976,
+          "stops": 0,
+          "uses": 911
+        },
+        "guarded": {
+          "C": 173,
+          "D": 0.21549726858863105,
+          "S": 367,
+          "records": 3911,
+          "stops": 260,
+          "uses": 678
+        },
+        "plain": {
+          "C": 119,
+          "D": 0.20575178833290778,
+          "S": 323,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480055
+    },
+    {
+      "different": {
+        "always-adaptive": 979,
+        "always-guarded": 920,
+        "guarded-adaptive": 969,
+        "guarded-plain": 931
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 62,
+          "D": 0.20762364840852923,
+          "S": 193,
+          "records": 6875,
+          "stops": 0,
+          "uses": 972
+        },
+        "always": {
+          "C": 36,
+          "D": 0.1808558851875079,
+          "S": 153,
+          "records": 5753,
+          "stops": 0,
+          "uses": 1024
+        },
+        "guarded": {
+          "C": 92,
+          "D": 0.20540810059648199,
+          "S": 249,
+          "records": 4556,
+          "stops": 190,
+          "uses": 730
+        },
+        "plain": {
+          "C": 53,
+          "D": 0.21002844003810545,
+          "S": 233,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480056
+    },
+    {
+      "different": {
+        "always-adaptive": 931,
+        "always-guarded": 953,
+        "guarded-adaptive": 914,
+        "guarded-plain": 990
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 80,
+          "D": 0.18907167809603875,
+          "S": 211,
+          "records": 9416,
+          "stops": 0,
+          "uses": 1071
+        },
+        "always": {
+          "C": 100,
+          "D": 0.1890676180825006,
+          "S": 218,
+          "records": 5760,
+          "stops": 0,
+          "uses": 989
+        },
+        "guarded": {
+          "C": 95,
+          "D": 0.20199188039539592,
+          "S": 248,
+          "records": 4076,
+          "stops": 201,
+          "uses": 780
+        },
+        "plain": {
+          "C": 225,
+          "D": 0.23718797564701663,
+          "S": 432,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480057
+    },
+    {
+      "different": {
+        "always-adaptive": 942,
+        "always-guarded": 852,
+        "guarded-adaptive": 965,
+        "guarded-plain": 949
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 29,
+          "D": 0.18225211117057985,
+          "S": 189,
+          "records": 6930,
+          "stops": 0,
+          "uses": 1062
+        },
+        "always": {
+          "C": 34,
+          "D": 0.1679590028823242,
+          "S": 176,
+          "records": 5817,
+          "stops": 0,
+          "uses": 981
+        },
+        "guarded": {
+          "C": 41,
+          "D": 0.1841243412771514,
+          "S": 185,
+          "records": 4888,
+          "stops": 129,
+          "uses": 855
+        },
+        "plain": {
+          "C": 47,
+          "D": 0.19286074251974716,
+          "S": 210,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480058
+    },
+    {
+      "different": {
+        "always-adaptive": 906,
+        "always-guarded": 935,
+        "guarded-adaptive": 947,
+        "guarded-plain": 967
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 45,
+          "D": 0.1781281508097217,
+          "S": 164,
+          "records": 10673,
+          "stops": 0,
+          "uses": 1047
+        },
+        "always": {
+          "C": 58,
+          "D": 0.16987411690744514,
+          "S": 171,
+          "records": 5629,
+          "stops": 0,
+          "uses": 962
+        },
+        "guarded": {
+          "C": 170,
+          "D": 0.19633998520457577,
+          "S": 324,
+          "records": 4238,
+          "stops": 279,
+          "uses": 740
+        },
+        "plain": {
+          "C": 195,
+          "D": 0.22979450655472683,
+          "S": 459,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480059
+    },
+    {
+      "different": {
+        "always-adaptive": 970,
+        "always-guarded": 944,
+        "guarded-adaptive": 934,
+        "guarded-plain": 947
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 49,
+          "D": 0.2080844612091648,
+          "S": 274,
+          "records": 7027,
+          "stops": 0,
+          "uses": 955
+        },
+        "always": {
+          "C": 45,
+          "D": 0.18345798838547253,
+          "S": 190,
+          "records": 5613,
+          "stops": 0,
+          "uses": 939
+        },
+        "guarded": {
+          "C": 142,
+          "D": 0.21917789896426326,
+          "S": 327,
+          "records": 3571,
+          "stops": 280,
+          "uses": 663
+        },
+        "plain": {
+          "C": 251,
+          "D": 0.2419411657300675,
+          "S": 461,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480060
+    },
+    {
+      "different": {
+        "always-adaptive": 923,
+        "always-guarded": 865,
+        "guarded-adaptive": 959,
+        "guarded-plain": 981
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 45,
+          "D": 0.1835790662683492,
+          "S": 173,
+          "records": 8277,
+          "stops": 0,
+          "uses": 1085
+        },
+        "always": {
+          "C": 65,
+          "D": 0.19319317323868254,
+          "S": 257,
+          "records": 6017,
+          "stops": 0,
+          "uses": 982
+        },
+        "guarded": {
+          "C": 91,
+          "D": 0.20894478512938525,
+          "S": 290,
+          "records": 4621,
+          "stops": 261,
+          "uses": 757
+        },
+        "plain": {
+          "C": 219,
+          "D": 0.23594151945554523,
+          "S": 422,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480061
+    },
+    {
+      "different": {
+        "always-adaptive": 986,
+        "always-guarded": 914,
+        "guarded-adaptive": 943,
+        "guarded-plain": 971
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 69,
+          "D": 0.20216714317054715,
+          "S": 236,
+          "records": 8537,
+          "stops": 0,
+          "uses": 979
+        },
+        "always": {
+          "C": 79,
+          "D": 0.20165964254395313,
+          "S": 250,
+          "records": 5194,
+          "stops": 0,
+          "uses": 893
+        },
+        "guarded": {
+          "C": 178,
+          "D": 0.2167688546533555,
+          "S": 385,
+          "records": 3981,
+          "stops": 317,
+          "uses": 674
+        },
+        "plain": {
+          "C": 155,
+          "D": 0.21388402522273608,
+          "S": 339,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480062
+    },
+    {
+      "different": {
+        "always-adaptive": 895,
+        "always-guarded": 881,
+        "guarded-adaptive": 915,
+        "guarded-plain": 942
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 65,
+          "D": 0.17001074338886069,
+          "S": 187,
+          "records": 10314,
+          "stops": 0,
+          "uses": 1039
+        },
+        "always": {
+          "C": 37,
+          "D": 0.16608485239314677,
+          "S": 151,
+          "records": 6186,
+          "stops": 0,
+          "uses": 981
+        },
+        "guarded": {
+          "C": 72,
+          "D": 0.17580968896746363,
+          "S": 207,
+          "records": 4834,
+          "stops": 178,
+          "uses": 803
+        },
+        "plain": {
+          "C": 90,
+          "D": 0.20766364753750977,
+          "S": 303,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480063
+    },
+    {
+      "different": {
+        "always-adaptive": 963,
+        "always-guarded": 884,
+        "guarded-adaptive": 905,
+        "guarded-plain": 867
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 38,
+          "D": 0.1710128464555967,
+          "S": 175,
+          "records": 8462,
+          "stops": 0,
+          "uses": 1017
+        },
+        "always": {
+          "C": 46,
+          "D": 0.17131372118649568,
+          "S": 170,
+          "records": 5506,
+          "stops": 0,
+          "uses": 899
+        },
+        "guarded": {
+          "C": 126,
+          "D": 0.19706314769815075,
+          "S": 313,
+          "records": 4004,
+          "stops": 218,
+          "uses": 693
+        },
+        "plain": {
+          "C": 191,
+          "D": 0.21316627256891463,
+          "S": 376,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480064
+    },
+    {
+      "different": {
+        "always-adaptive": 936,
+        "always-guarded": 917,
+        "guarded-adaptive": 958,
+        "guarded-plain": 963
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 67,
+          "D": 0.1753251296222819,
+          "S": 197,
+          "records": 7634,
+          "stops": 0,
+          "uses": 978
+        },
+        "always": {
+          "C": 22,
+          "D": 0.17161703567330094,
+          "S": 159,
+          "records": 5867,
+          "stops": 0,
+          "uses": 958
+        },
+        "guarded": {
+          "C": 165,
+          "D": 0.1973621440489768,
+          "S": 323,
+          "records": 4064,
+          "stops": 266,
+          "uses": 691
+        },
+        "plain": {
+          "C": 79,
+          "D": 0.19073992704615647,
+          "S": 245,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480065
+    },
+    {
+      "different": {
+        "always-adaptive": 1005,
+        "always-guarded": 960,
+        "guarded-adaptive": 907,
+        "guarded-plain": 956
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 54,
+          "D": 0.17493457918140776,
+          "S": 172,
+          "records": 7469,
+          "stops": 0,
+          "uses": 874
+        },
+        "always": {
+          "C": 66,
+          "D": 0.17005707719554958,
+          "S": 176,
+          "records": 5397,
+          "stops": 0,
+          "uses": 949
+        },
+        "guarded": {
+          "C": 100,
+          "D": 0.19693041730630845,
+          "S": 232,
+          "records": 4362,
+          "stops": 194,
+          "uses": 761
+        },
+        "plain": {
+          "C": 31,
+          "D": 0.18282448513388064,
+          "S": 218,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480066
+    },
+    {
+      "different": {
+        "always-adaptive": 937,
+        "always-guarded": 809,
+        "guarded-adaptive": 920,
+        "guarded-plain": 937
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 121,
+          "D": 0.2110094576594434,
+          "S": 303,
+          "records": 11508,
+          "stops": 0,
+          "uses": 1005
+        },
+        "always": {
+          "C": 55,
+          "D": 0.20581593796023148,
+          "S": 240,
+          "records": 5376,
+          "stops": 0,
+          "uses": 955
+        },
+        "guarded": {
+          "C": 84,
+          "D": 0.21390958901969948,
+          "S": 272,
+          "records": 3785,
+          "stops": 207,
+          "uses": 694
+        },
+        "plain": {
+          "C": 82,
+          "D": 0.21524647882510792,
+          "S": 279,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480067
+    },
+    {
+      "different": {
+        "always-adaptive": 949,
+        "always-guarded": 912,
+        "guarded-adaptive": 947,
+        "guarded-plain": 945
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 76,
+          "D": 0.17705599621010484,
+          "S": 237,
+          "records": 7975,
+          "stops": 0,
+          "uses": 983
+        },
+        "always": {
+          "C": 40,
+          "D": 0.18021437553591493,
+          "S": 167,
+          "records": 5010,
+          "stops": 0,
+          "uses": 957
+        },
+        "guarded": {
+          "C": 127,
+          "D": 0.21078670162869978,
+          "S": 294,
+          "records": 3606,
+          "stops": 230,
+          "uses": 669
+        },
+        "plain": {
+          "C": 172,
+          "D": 0.219087687324616,
+          "S": 394,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480068
+    },
+    {
+      "different": {
+        "always-adaptive": 923,
+        "always-guarded": 824,
+        "guarded-adaptive": 933,
+        "guarded-plain": 974
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 53,
+          "D": 0.18976424968825947,
+          "S": 235,
+          "records": 7353,
+          "stops": 0,
+          "uses": 1038
+        },
+        "always": {
+          "C": 34,
+          "D": 0.18974343876828606,
+          "S": 172,
+          "records": 5631,
+          "stops": 0,
+          "uses": 952
+        },
+        "guarded": {
+          "C": 83,
+          "D": 0.20853190168418143,
+          "S": 284,
+          "records": 4775,
+          "stops": 232,
+          "uses": 738
+        },
+        "plain": {
+          "C": 138,
+          "D": 0.22288158374196584,
+          "S": 360,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480069
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 925,
+        "guarded-adaptive": 944,
+        "guarded-plain": 961
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 69,
+          "D": 0.17221591018472898,
+          "S": 186,
+          "records": 7655,
+          "stops": 0,
+          "uses": 883
+        },
+        "always": {
+          "C": 77,
+          "D": 0.18187793172483674,
+          "S": 222,
+          "records": 6221,
+          "stops": 0,
+          "uses": 1030
+        },
+        "guarded": {
+          "C": 184,
+          "D": 0.20678341951846554,
+          "S": 315,
+          "records": 4150,
+          "stops": 193,
+          "uses": 727
+        },
+        "plain": {
+          "C": 202,
+          "D": 0.235759797975929,
+          "S": 421,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480070
+    },
+    {
+      "different": {
+        "always-adaptive": 951,
+        "always-guarded": 1020,
+        "guarded-adaptive": 1004,
+        "guarded-plain": 916
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 50,
+          "D": 0.17492272013346125,
+          "S": 181,
+          "records": 11955,
+          "stops": 0,
+          "uses": 1015
+        },
+        "always": {
+          "C": 65,
+          "D": 0.18960226364272956,
+          "S": 224,
+          "records": 5507,
+          "stops": 0,
+          "uses": 898
+        },
+        "guarded": {
+          "C": 154,
+          "D": 0.22787643818423733,
+          "S": 382,
+          "records": 3441,
+          "stops": 344,
+          "uses": 567
+        },
+        "plain": {
+          "C": 367,
+          "D": 0.24354940949037507,
+          "S": 554,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480071
+    },
+    {
+      "different": {
+        "always-adaptive": 978,
+        "always-guarded": 933,
+        "guarded-adaptive": 899,
+        "guarded-plain": 944
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 48,
+          "D": 0.1797354769342291,
+          "S": 205,
+          "records": 6129,
+          "stops": 0,
+          "uses": 882
+        },
+        "always": {
+          "C": 29,
+          "D": 0.18967135558479423,
+          "S": 190,
+          "records": 5329,
+          "stops": 0,
+          "uses": 973
+        },
+        "guarded": {
+          "C": 20,
+          "D": 0.1983162751304864,
+          "S": 206,
+          "records": 4681,
+          "stops": 166,
+          "uses": 804
+        },
+        "plain": {
+          "C": 240,
+          "D": 0.2577889231038009,
+          "S": 477,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480072
+    },
+    {
+      "different": {
+        "always-adaptive": 927,
+        "always-guarded": 952,
+        "guarded-adaptive": 957,
+        "guarded-plain": 955
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 26,
+          "D": 0.1750854468532709,
+          "S": 200,
+          "records": 8292,
+          "stops": 0,
+          "uses": 1059
+        },
+        "always": {
+          "C": 19,
+          "D": 0.1675561812993682,
+          "S": 147,
+          "records": 5864,
+          "stops": 0,
+          "uses": 915
+        },
+        "guarded": {
+          "C": 134,
+          "D": 0.21459909048709927,
+          "S": 345,
+          "records": 3698,
+          "stops": 284,
+          "uses": 698
+        },
+        "plain": {
+          "C": 123,
+          "D": 0.19928055086832283,
+          "S": 309,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480073
+    },
+    {
+      "different": {
+        "always-adaptive": 927,
+        "always-guarded": 882,
+        "guarded-adaptive": 868,
+        "guarded-plain": 946
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 102,
+          "D": 0.18370867839282445,
+          "S": 226,
+          "records": 9419,
+          "stops": 0,
+          "uses": 1058
+        },
+        "always": {
+          "C": 82,
+          "D": 0.192774754087989,
+          "S": 249,
+          "records": 5692,
+          "stops": 0,
+          "uses": 938
+        },
+        "guarded": {
+          "C": 54,
+          "D": 0.18626236045079173,
+          "S": 205,
+          "records": 4814,
+          "stops": 152,
+          "uses": 839
+        },
+        "plain": {
+          "C": 78,
+          "D": 0.19478074359456454,
+          "S": 225,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480074
+    },
+    {
+      "different": {
+        "always-adaptive": 941,
+        "always-guarded": 881,
+        "guarded-adaptive": 946,
+        "guarded-plain": 950
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 47,
+          "D": 0.17975714235854334,
+          "S": 183,
+          "records": 11477,
+          "stops": 0,
+          "uses": 1033
+        },
+        "always": {
+          "C": 44,
+          "D": 0.18164920928746026,
+          "S": 194,
+          "records": 6264,
+          "stops": 0,
+          "uses": 1059
+        },
+        "guarded": {
+          "C": 50,
+          "D": 0.18703556111051595,
+          "S": 213,
+          "records": 4407,
+          "stops": 186,
+          "uses": 781
+        },
+        "plain": {
+          "C": 108,
+          "D": 0.22611593569222407,
+          "S": 337,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480075
+    },
+    {
+      "different": {
+        "always-adaptive": 1010,
+        "always-guarded": 803,
+        "guarded-adaptive": 977,
+        "guarded-plain": 935
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 84,
+          "D": 0.18092477143112817,
+          "S": 213,
+          "records": 7814,
+          "stops": 0,
+          "uses": 1033
+        },
+        "always": {
+          "C": 68,
+          "D": 0.18135605659141127,
+          "S": 219,
+          "records": 5309,
+          "stops": 0,
+          "uses": 918
+        },
+        "guarded": {
+          "C": 72,
+          "D": 0.19229498271815892,
+          "S": 262,
+          "records": 4383,
+          "stops": 155,
+          "uses": 780
+        },
+        "plain": {
+          "C": 132,
+          "D": 0.21845658283214578,
+          "S": 377,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480076
+    },
+    {
+      "different": {
+        "always-adaptive": 984,
+        "always-guarded": 959,
+        "guarded-adaptive": 919,
+        "guarded-plain": 939
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 78,
+          "D": 0.19279583842692907,
+          "S": 273,
+          "records": 9102,
+          "stops": 0,
+          "uses": 1080
+        },
+        "always": {
+          "C": 90,
+          "D": 0.1912426242008996,
+          "S": 257,
+          "records": 5689,
+          "stops": 0,
+          "uses": 958
+        },
+        "guarded": {
+          "C": 140,
+          "D": 0.20025346185982634,
+          "S": 298,
+          "records": 4244,
+          "stops": 263,
+          "uses": 779
+        },
+        "plain": {
+          "C": 169,
+          "D": 0.21958839243516043,
+          "S": 393,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480077
+    },
+    {
+      "different": {
+        "always-adaptive": 948,
+        "always-guarded": 900,
+        "guarded-adaptive": 915,
+        "guarded-plain": 956
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 79,
+          "D": 0.20344007183769097,
+          "S": 259,
+          "records": 7414,
+          "stops": 0,
+          "uses": 930
+        },
+        "always": {
+          "C": 32,
+          "D": 0.1753654517508172,
+          "S": 169,
+          "records": 5852,
+          "stops": 0,
+          "uses": 980
+        },
+        "guarded": {
+          "C": 57,
+          "D": 0.190026164405252,
+          "S": 206,
+          "records": 5059,
+          "stops": 133,
+          "uses": 843
+        },
+        "plain": {
+          "C": 168,
+          "D": 0.2122539649841845,
+          "S": 329,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480078
+    },
+    {
+      "different": {
+        "always-adaptive": 930,
+        "always-guarded": 893,
+        "guarded-adaptive": 969,
+        "guarded-plain": 921
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 41,
+          "D": 0.17502238022380878,
+          "S": 187,
+          "records": 8991,
+          "stops": 0,
+          "uses": 929
+        },
+        "always": {
+          "C": 36,
+          "D": 0.17828753926754384,
+          "S": 185,
+          "records": 5694,
+          "stops": 0,
+          "uses": 979
+        },
+        "guarded": {
+          "C": 76,
+          "D": 0.20188074936663367,
+          "S": 291,
+          "records": 3810,
+          "stops": 211,
+          "uses": 666
+        },
+        "plain": {
+          "C": 123,
+          "D": 0.2066195291966947,
+          "S": 301,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480079
+    },
+    {
+      "different": {
+        "always-adaptive": 915,
+        "always-guarded": 904,
+        "guarded-adaptive": 955,
+        "guarded-plain": 979
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 51,
+          "D": 0.1876230481589618,
+          "S": 207,
+          "records": 6293,
+          "stops": 0,
+          "uses": 919
+        },
+        "always": {
+          "C": 32,
+          "D": 0.18824729154230954,
+          "S": 186,
+          "records": 5035,
+          "stops": 0,
+          "uses": 892
+        },
+        "guarded": {
+          "C": 35,
+          "D": 0.18513785825062234,
+          "S": 147,
+          "records": 4783,
+          "stops": 80,
+          "uses": 826
+        },
+        "plain": {
+          "C": 142,
+          "D": 0.22982399052612157,
+          "S": 382,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480080
+    },
+    {
+      "different": {
+        "always-adaptive": 970,
+        "always-guarded": 900,
+        "guarded-adaptive": 948,
+        "guarded-plain": 942
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 68,
+          "D": 0.19743853855291169,
+          "S": 235,
+          "records": 8445,
+          "stops": 0,
+          "uses": 1052
+        },
+        "always": {
+          "C": 62,
+          "D": 0.1863879113711061,
+          "S": 180,
+          "records": 5258,
+          "stops": 0,
+          "uses": 968
+        },
+        "guarded": {
+          "C": 193,
+          "D": 0.23051237760197402,
+          "S": 421,
+          "records": 3636,
+          "stops": 377,
+          "uses": 633
+        },
+        "plain": {
+          "C": 218,
+          "D": 0.2334586993348293,
+          "S": 439,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480081
+    },
+    {
+      "different": {
+        "always-adaptive": 989,
+        "always-guarded": 814,
+        "guarded-adaptive": 1030,
+        "guarded-plain": 967
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 68,
+          "D": 0.1759010548658868,
+          "S": 199,
+          "records": 9916,
+          "stops": 0,
+          "uses": 1111
+        },
+        "always": {
+          "C": 68,
+          "D": 0.17626710025748418,
+          "S": 200,
+          "records": 5771,
+          "stops": 0,
+          "uses": 1002
+        },
+        "guarded": {
+          "C": 99,
+          "D": 0.19270700657557263,
+          "S": 261,
+          "records": 4778,
+          "stops": 229,
+          "uses": 789
+        },
+        "plain": {
+          "C": 98,
+          "D": 0.19586744257657307,
+          "S": 262,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480082
+    },
+    {
+      "different": {
+        "always-adaptive": 976,
+        "always-guarded": 794,
+        "guarded-adaptive": 912,
+        "guarded-plain": 905
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 57,
+          "D": 0.16800167097419225,
+          "S": 162,
+          "records": 9554,
+          "stops": 0,
+          "uses": 870
+        },
+        "always": {
+          "C": 98,
+          "D": 0.18526312376533224,
+          "S": 242,
+          "records": 5444,
+          "stops": 0,
+          "uses": 935
+        },
+        "guarded": {
+          "C": 39,
+          "D": 0.18067820502096746,
+          "S": 213,
+          "records": 4594,
+          "stops": 174,
+          "uses": 772
+        },
+        "plain": {
+          "C": 195,
+          "D": 0.23154827882367712,
+          "S": 441,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480083
+    },
+    {
+      "different": {
+        "always-adaptive": 972,
+        "always-guarded": 915,
+        "guarded-adaptive": 987,
+        "guarded-plain": 945
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 56,
+          "D": 0.17765581332442798,
+          "S": 213,
+          "records": 9064,
+          "stops": 0,
+          "uses": 997
+        },
+        "always": {
+          "C": 30,
+          "D": 0.175914992636046,
+          "S": 171,
+          "records": 5314,
+          "stops": 0,
+          "uses": 949
+        },
+        "guarded": {
+          "C": 90,
+          "D": 0.18305901874974415,
+          "S": 234,
+          "records": 4274,
+          "stops": 196,
+          "uses": 751
+        },
+        "plain": {
+          "C": 220,
+          "D": 0.23771451376064848,
+          "S": 461,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480084
+    },
+    {
+      "different": {
+        "always-adaptive": 963,
+        "always-guarded": 864,
+        "guarded-adaptive": 927,
+        "guarded-plain": 936
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 101,
+          "D": 0.1990984515348912,
+          "S": 228,
+          "records": 9579,
+          "stops": 0,
+          "uses": 1086
+        },
+        "always": {
+          "C": 55,
+          "D": 0.1814333517234975,
+          "S": 185,
+          "records": 6098,
+          "stops": 0,
+          "uses": 1005
+        },
+        "guarded": {
+          "C": 159,
+          "D": 0.21052017704882528,
+          "S": 318,
+          "records": 4507,
+          "stops": 273,
+          "uses": 766
+        },
+        "plain": {
+          "C": 168,
+          "D": 0.22377821632264916,
+          "S": 342,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480085
+    },
+    {
+      "different": {
+        "always-adaptive": 972,
+        "always-guarded": 926,
+        "guarded-adaptive": 900,
+        "guarded-plain": 905
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 29,
+          "D": 0.16729346145336474,
+          "S": 144,
+          "records": 9188,
+          "stops": 0,
+          "uses": 1049
+        },
+        "always": {
+          "C": 37,
+          "D": 0.17681515481136878,
+          "S": 167,
+          "records": 6064,
+          "stops": 0,
+          "uses": 983
+        },
+        "guarded": {
+          "C": 54,
+          "D": 0.1929000214736491,
+          "S": 220,
+          "records": 4775,
+          "stops": 194,
+          "uses": 839
+        },
+        "plain": {
+          "C": 66,
+          "D": 0.19018266580390783,
+          "S": 214,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480086
+    },
+    {
+      "different": {
+        "always-adaptive": 999,
+        "always-guarded": 854,
+        "guarded-adaptive": 1009,
+        "guarded-plain": 956
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 64,
+          "D": 0.1960430844341307,
+          "S": 259,
+          "records": 11728,
+          "stops": 0,
+          "uses": 1047
+        },
+        "always": {
+          "C": 78,
+          "D": 0.19848754783696054,
+          "S": 263,
+          "records": 6567,
+          "stops": 0,
+          "uses": 1044
+        },
+        "guarded": {
+          "C": 241,
+          "D": 0.22224665556977655,
+          "S": 440,
+          "records": 3709,
+          "stops": 376,
+          "uses": 587
+        },
+        "plain": {
+          "C": 74,
+          "D": 0.20043918688060006,
+          "S": 241,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480087
+    },
+    {
+      "different": {
+        "always-adaptive": 909,
+        "always-guarded": 947,
+        "guarded-adaptive": 977,
+        "guarded-plain": 915
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 72,
+          "D": 0.1663145986504604,
+          "S": 181,
+          "records": 8330,
+          "stops": 0,
+          "uses": 1017
+        },
+        "always": {
+          "C": 45,
+          "D": 0.16533406769116368,
+          "S": 155,
+          "records": 5647,
+          "stops": 0,
+          "uses": 1019
+        },
+        "guarded": {
+          "C": 225,
+          "D": 0.2277539866201171,
+          "S": 444,
+          "records": 3280,
+          "stops": 333,
+          "uses": 572
+        },
+        "plain": {
+          "C": 43,
+          "D": 0.18292175695103505,
+          "S": 195,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480088
+    },
+    {
+      "different": {
+        "always-adaptive": 977,
+        "always-guarded": 913,
+        "guarded-adaptive": 933,
+        "guarded-plain": 976
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 133,
+          "D": 0.18999868871472678,
+          "S": 268,
+          "records": 11089,
+          "stops": 0,
+          "uses": 1088
+        },
+        "always": {
+          "C": 117,
+          "D": 0.20082381867081453,
+          "S": 252,
+          "records": 5339,
+          "stops": 0,
+          "uses": 944
+        },
+        "guarded": {
+          "C": 264,
+          "D": 0.23883000691105102,
+          "S": 452,
+          "records": 3188,
+          "stops": 370,
+          "uses": 532
+        },
+        "plain": {
+          "C": 312,
+          "D": 0.23094758390864298,
+          "S": 442,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480089
+    },
+    {
+      "different": {
+        "always-adaptive": 878,
+        "always-guarded": 943,
+        "guarded-adaptive": 945,
+        "guarded-plain": 988
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 9,
+          "D": 0.18795196887581272,
+          "S": 141,
+          "records": 9173,
+          "stops": 0,
+          "uses": 1084
+        },
+        "always": {
+          "C": 29,
+          "D": 0.1889747706812619,
+          "S": 193,
+          "records": 5606,
+          "stops": 0,
+          "uses": 932
+        },
+        "guarded": {
+          "C": 143,
+          "D": 0.22197035035121196,
+          "S": 340,
+          "records": 3356,
+          "stops": 217,
+          "uses": 654
+        },
+        "plain": {
+          "C": 98,
+          "D": 0.2164241362492529,
+          "S": 313,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480090
+    },
+    {
+      "different": {
+        "always-adaptive": 948,
+        "always-guarded": 917,
+        "guarded-adaptive": 990,
+        "guarded-plain": 971
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 39,
+          "D": 0.1872631262612101,
+          "S": 206,
+          "records": 14445,
+          "stops": 0,
+          "uses": 1091
+        },
+        "always": {
+          "C": 55,
+          "D": 0.18415845367847727,
+          "S": 204,
+          "records": 5843,
+          "stops": 0,
+          "uses": 1001
+        },
+        "guarded": {
+          "C": 84,
+          "D": 0.18663097761126604,
+          "S": 246,
+          "records": 4912,
+          "stops": 223,
+          "uses": 778
+        },
+        "plain": {
+          "C": 288,
+          "D": 0.23627032701814718,
+          "S": 480,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480091
+    },
+    {
+      "different": {
+        "always-adaptive": 950,
+        "always-guarded": 846,
+        "guarded-adaptive": 992,
+        "guarded-plain": 915
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 61,
+          "D": 0.19106667980796097,
+          "S": 206,
+          "records": 7557,
+          "stops": 0,
+          "uses": 965
+        },
+        "always": {
+          "C": 93,
+          "D": 0.18968756592965874,
+          "S": 209,
+          "records": 5982,
+          "stops": 0,
+          "uses": 978
+        },
+        "guarded": {
+          "C": 238,
+          "D": 0.21671386902641307,
+          "S": 384,
+          "records": 3452,
+          "stops": 292,
+          "uses": 650
+        },
+        "plain": {
+          "C": 109,
+          "D": 0.21438707710573982,
+          "S": 297,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "pair",
+      "seed": 32480092
+    },
+    {
+      "different": {
+        "always-adaptive": 1009,
+        "always-guarded": 977,
+        "guarded-adaptive": 995,
+        "guarded-plain": 946
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 119,
+          "D": 0.20013901921405078,
+          "S": 277,
+          "records": 7223,
+          "stops": 0,
+          "uses": 999
+        },
+        "always": {
+          "C": 97,
+          "D": 0.1986440133011816,
+          "S": 275,
+          "records": 5541,
+          "stops": 0,
+          "uses": 956
+        },
+        "guarded": {
+          "C": 164,
+          "D": 0.2244625845786542,
+          "S": 353,
+          "records": 4004,
+          "stops": 288,
+          "uses": 719
+        },
+        "plain": {
+          "C": 123,
+          "D": 0.22729147123326882,
+          "S": 308,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "cycle",
+      "seed": 32480093
+    },
+    {
+      "different": {
+        "always-adaptive": 942,
+        "always-guarded": 951,
+        "guarded-adaptive": 954,
+        "guarded-plain": 938
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 82,
+          "D": 0.18907118247832874,
+          "S": 238,
+          "records": 7425,
+          "stops": 0,
+          "uses": 1055
+        },
+        "always": {
+          "C": 43,
+          "D": 0.19290665550367841,
+          "S": 239,
+          "records": 5744,
+          "stops": 0,
+          "uses": 984
+        },
+        "guarded": {
+          "C": 59,
+          "D": 0.21018467257034276,
+          "S": 250,
+          "records": 4337,
+          "stops": 172,
+          "uses": 726
+        },
+        "plain": {
+          "C": 77,
+          "D": 0.23008153495250733,
+          "S": 319,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "split",
+      "seed": 32480094
+    },
+    {
+      "different": {
+        "always-adaptive": 940,
+        "always-guarded": 937,
+        "guarded-adaptive": 920,
+        "guarded-plain": 964
+      },
+      "metrics": {
+        "adaptive": {
+          "C": 134,
+          "D": 0.21912743017010844,
+          "S": 312,
+          "records": 8431,
+          "stops": 0,
+          "uses": 791
+        },
+        "always": {
+          "C": 77,
+          "D": 0.1924931312445137,
+          "S": 238,
+          "records": 5916,
+          "stops": 0,
+          "uses": 981
+        },
+        "guarded": {
+          "C": 189,
+          "D": 0.23728429535803128,
+          "S": 408,
+          "records": 3694,
+          "stops": 319,
+          "uses": 658
+        },
+        "plain": {
+          "C": 163,
+          "D": 0.2285156565352726,
+          "S": 382,
+          "records": 0,
+          "stops": 0,
+          "uses": 0
+        }
+      },
+      "scene": "relay",
+      "seed": 32480095
+    }
+  ],
+  "lock": "db11b3e4ad848cedccbfe71d03374aab530ef3b8814451751b77ac47cc8f00aa",
+  "rates": {
+    "adaptive": {
+      "C": 0.053248355263157895,
+      "D": 0.18455625446738688,
+      "S": 0.17567845394736842,
+      "records": 844605,
+      "stops": 0,
+      "uses": 95909
+    },
+    "always": {
+      "C": 0.04625822368421053,
+      "D": 0.18444406033889962,
+      "S": 0.16718064692982457,
+      "records": 543580,
+      "stops": 0,
+      "uses": 92312
+    },
+    "guarded": {
+      "C": 0.09900973135964912,
+      "D": 0.20282280232991537,
+      "S": 0.24191337719298245,
+      "records": 398087,
+      "stops": 22328,
+      "uses": 69280
+    },
+    "plain": {
+      "C": 0.11690481085526316,
+      "D": 0.21411349626183507,
+      "S": 0.27554481907894735,
+      "records": 0,
+      "stops": 0,
+      "uses": 0
+    }
+  },
+  "steps": 565248,
+  "supported": false,
+  "tests": {
+    "always-adaptive": {
+      "changes": 90588,
+      "equal": 0,
+      "higher": 43,
+      "improved": false,
+      "interval": [
+        -0.017398231907894735,
+        0.00043265359443530704
+      ],
+      "lower": 53,
+      "margin": 0.0,
+      "mean": -0.00849780701754386,
+      "passed": false,
+      "strict": true,
+      "unchanged": 0,
+      "worse": false
+    },
+    "always-guarded": {
+      "changes": 86371,
+      "equal": 0,
+      "higher": 6,
+      "improved": true,
+      "interval": [
+        -0.08930840743215461,
+        -0.06015271638569079
+      ],
+      "lower": 90,
+      "margin": 0.0,
+      "mean": -0.0747327302631579,
+      "passed": true,
+      "strict": true,
+      "unchanged": 0,
+      "worse": false
+    },
+    "guarded-adaptive": {
+      "changes": 90442,
+      "equal": 0,
+      "higher": 88,
+      "improved": false,
+      "interval": [
+        0.052948533442982455,
+        0.07986396655701754
+      ],
+      "lower": 8,
+      "margin": 0.0,
+      "mean": 0.06623492324561403,
+      "passed": false,
+      "strict": true,
+      "unchanged": 0,
+      "worse": true
+    },
+    "guarded-plain": {
+      "changes": 90931,
+      "equal": 4,
+      "higher": 31,
+      "improved": true,
+      "interval": [
+        -0.05297433953536184,
+        -0.013971696820175438
+      ],
+      "lower": 61,
+      "margin": 0.0,
+      "mean": -0.03363144188596491,
+      "passed": true,
+      "strict": true,
+      "unchanged": 0,
+      "worse": false
+    }
+  },
+  "worlds": 96
+}

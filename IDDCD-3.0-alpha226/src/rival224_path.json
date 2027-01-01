@@ -1,0 +1,5032 @@
+{
+  "all": {
+    "distinct_commands": 94,
+    "distinct_masks": 119,
+    "follow": {
+      "12": {
+        "better": 0,
+        "n": 119,
+        "tied": 117,
+        "worse": 2
+      },
+      "192": {
+        "better": 32,
+        "n": 119,
+        "tied": 55,
+        "worse": 32
+      },
+      "48": {
+        "better": 10,
+        "n": 119,
+        "tied": 95,
+        "worse": 14
+      }
+    },
+    "instant": 17,
+    "later": 77,
+    "n": 160,
+    "no_command_change": 25,
+    "signs": {
+      "better_better": 28,
+      "better_tied": 18,
+      "better_worse": 38,
+      "worse_better": 14,
+      "worse_tied": 9,
+      "worse_worse": 12
+    }
+  },
+  "archive": "8916c2404e27dc3aef04f24d7e6d1815f03d1680642476ab0c3fef5a30226335",
+  "groups": {
+    "changed": {
+      "distinct_commands": 51,
+      "distinct_masks": 68,
+      "follow": {
+        "12": {
+          "better": 0,
+          "n": 68,
+          "tied": 67,
+          "worse": 1
+        },
+        "192": {
+          "better": 16,
+          "n": 68,
+          "tied": 34,
+          "worse": 18
+        },
+        "48": {
+          "better": 6,
+          "n": 68,
+          "tied": 55,
+          "worse": 7
+        }
+      },
+      "instant": 10,
+      "later": 41,
+      "n": 80,
+      "no_command_change": 17,
+      "signs": {
+        "better_better": 13,
+        "better_tied": 17,
+        "better_worse": 20,
+        "worse_better": 10,
+        "worse_tied": 2,
+        "worse_worse": 6
+      }
+    },
+    "unchanged": {
+      "distinct_commands": 43,
+      "distinct_masks": 51,
+      "follow": {
+        "12": {
+          "better": 0,
+          "n": 51,
+          "tied": 50,
+          "worse": 1
+        },
+        "192": {
+          "better": 16,
+          "n": 51,
+          "tied": 21,
+          "worse": 14
+        },
+        "48": {
+          "better": 4,
+          "n": 51,
+          "tied": 40,
+          "worse": 7
+        }
+      },
+      "instant": 7,
+      "later": 36,
+      "n": 80,
+      "no_command_change": 8,
+      "signs": {
+        "better_better": 15,
+        "better_tied": 1,
+        "better_worse": 18,
+        "worse_better": 4,
+        "worse_tied": 7,
+        "worse_worse": 6
+      }
+    }
+  },
+  "primary": "4f1cd05fbfc4c40c54d199eaec2b9ceb4bc1585e5def22e20966418b8531119b",
+  "rows": [
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410000,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410000,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 5,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 3
+        }
+      ],
+      "duration": 21,
+      "first_action": 1039,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 12,
+        "48": 4
+      },
+      "loss": -65,
+      "seed": 52410000,
+      "severe": -22
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 5,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 3
+        }
+      ],
+      "duration": 21,
+      "first_action": 1039,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 3,
+        "48": 4
+      },
+      "loss": -65,
+      "seed": 52410000,
+      "severe": 49
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410001,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 3
+        }
+      ],
+      "duration": 15,
+      "first_action": 1419,
+      "first_mask": 1397,
+      "follow": {
+        "12": 0,
+        "192": 9,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410001,
+      "severe": -15
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 16,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 2
+        }
+      ],
+      "duration": 14,
+      "first_action": null,
+      "first_mask": 1030,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -112,
+      "seed": 52410001,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 16,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 2
+        }
+      ],
+      "duration": 14,
+      "first_action": 1285,
+      "first_mask": 1030,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -112,
+      "seed": 52410001,
+      "severe": -28
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 20,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410002,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 7,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 9,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 15,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 16,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 17,
+          "truth": 4
+        }
+      ],
+      "duration": 20,
+      "first_action": 1298,
+      "first_mask": 1298,
+      "follow": {
+        "12": 0,
+        "192": -15,
+        "48": 0
+      },
+      "loss": -65,
+      "seed": 52410002,
+      "severe": -14
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 7,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 12,
+          "truth": 0
+        }
+      ],
+      "duration": 21,
+      "first_action": 1060,
+      "first_mask": 1060,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": -8
+      },
+      "loss": 141,
+      "seed": 52410002,
+      "severe": -65
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 7,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 12,
+          "truth": 0
+        }
+      ],
+      "duration": 21,
+      "first_action": 1060,
+      "first_mask": 1060,
+      "follow": {
+        "12": 0,
+        "192": -6,
+        "48": -12
+      },
+      "loss": 141,
+      "seed": 52410002,
+      "severe": 23
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410003,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 10,
+          "truth": 0
+        }
+      ],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": 1906,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410003,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 15,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": null,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410003,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 15,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": 1207,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410003,
+      "severe": -12
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 0,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 1,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 7,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 9,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 15,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 17,
+          "truth": 1
+        }
+      ],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": 1697,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 129,
+      "seed": 52410004,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 3,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 9,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 4
+        }
+      ],
+      "duration": 19,
+      "first_action": 1377,
+      "first_mask": 1303,
+      "follow": {
+        "12": 0,
+        "192": -11,
+        "48": 0
+      },
+      "loss": -65,
+      "seed": 52410004,
+      "severe": -10
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 17,
+          "truth": 1
+        }
+      ],
+      "duration": 12,
+      "first_action": 1262,
+      "first_mask": 1135,
+      "follow": {
+        "12": 0,
+        "192": -7,
+        "48": 0
+      },
+      "loss": -106,
+      "seed": 52410004,
+      "severe": -71
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 14,
+          "truth": 3
+        }
+      ],
+      "duration": 12,
+      "first_action": 1305,
+      "first_mask": 1104,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410004,
+      "severe": 33
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 16,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410005,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 3,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 7,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 8,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 10,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 12,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 13,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 14,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 17,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 19,
+          "truth": 4
+        }
+      ],
+      "duration": 16,
+      "first_action": 1428,
+      "first_mask": 1202,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -183,
+      "seed": 52410005,
+      "severe": 11
+    },
+    {
+      "case": "32-8",
+      "changed_records": [],
+      "duration": 21,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410005,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 5,
+          "truth": 3
+        }
+      ],
+      "duration": 21,
+      "first_action": null,
+      "first_mask": 1258,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410005,
+      "severe": 0
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 16,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410006,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 11,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 12,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 14,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 16,
+      "first_action": 1424,
+      "first_mask": 1138,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -212,
+      "seed": 52410006,
+      "severe": 11
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 17,
+          "truth": 0
+        }
+      ],
+      "duration": 7,
+      "first_action": 1103,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 2,
+        "48": 0
+      },
+      "loss": 106,
+      "seed": 52410006,
+      "severe": -10
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 17,
+          "truth": 0
+        }
+      ],
+      "duration": 7,
+      "first_action": 1208,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 106,
+      "seed": 52410006,
+      "severe": -3
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410007,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 11,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 14,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 16,
+          "truth": 0
+        }
+      ],
+      "duration": 13,
+      "first_action": 1645,
+      "first_mask": 1447,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -12,
+      "seed": 52410007,
+      "severe": 45
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 6,
+          "truth": 1
+        }
+      ],
+      "duration": 12,
+      "first_action": null,
+      "first_mask": 1027,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410007,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 6,
+          "truth": 1
+        }
+      ],
+      "duration": 12,
+      "first_action": 1879,
+      "first_mask": 1027,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410007,
+      "severe": 2
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 11,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 18,
+          "truth": 1
+        }
+      ],
+      "duration": 13,
+      "first_action": 1876,
+      "first_mask": 1864,
+      "follow": {
+        "12": 0,
+        "192": -10,
+        "48": 0
+      },
+      "loss": -6,
+      "seed": 52410008,
+      "severe": -6
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 3,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 9,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 12,
+          "truth": 2
+        }
+      ],
+      "duration": 13,
+      "first_action": 1333,
+      "first_mask": 1306,
+      "follow": {
+        "12": 0,
+        "192": -20,
+        "48": 0
+      },
+      "loss": -159,
+      "seed": 52410008,
+      "severe": -46
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 1
+        }
+      ],
+      "duration": 21,
+      "first_action": 1038,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": -12,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410008,
+      "severe": -24
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 1
+        }
+      ],
+      "duration": 21,
+      "first_action": 1038,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 1,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410008,
+      "severe": 61
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410009,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410009,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        }
+      ],
+      "duration": 9,
+      "first_action": 1048,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": -21,
+        "48": -18
+      },
+      "loss": -47,
+      "seed": 52410009,
+      "severe": -39
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        }
+      ],
+      "duration": 9,
+      "first_action": 1048,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": -41,
+        "48": -18
+      },
+      "loss": -47,
+      "seed": 52410009,
+      "severe": -121
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 21,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410010,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 5,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 6,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 8,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 14,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 4
+        }
+      ],
+      "duration": 21,
+      "first_action": 1453,
+      "first_mask": 1223,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -218,
+      "seed": 52410010,
+      "severe": 16
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 18,
+          "truth": 4
+        }
+      ],
+      "duration": 12,
+      "first_action": null,
+      "first_mask": 1032,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410010,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 18,
+          "truth": 4
+        }
+      ],
+      "duration": 12,
+      "first_action": 1110,
+      "first_mask": 1032,
+      "follow": {
+        "12": 0,
+        "192": -5,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410010,
+      "severe": 22
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 1,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 9,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 10,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 11,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 13,
+          "truth": 3
+        }
+      ],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": 1192,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 135,
+      "seed": 52410011,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410011,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 2
+        }
+      ],
+      "duration": 22,
+      "first_action": null,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -159,
+      "seed": 52410011,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 2
+        }
+      ],
+      "duration": 22,
+      "first_action": 1772,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -159,
+      "seed": 52410011,
+      "severe": -29
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 20,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410012,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 0,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 15,
+          "truth": 1
+        }
+      ],
+      "duration": 20,
+      "first_action": 1238,
+      "first_mask": 1201,
+      "follow": {
+        "12": 0,
+        "192": 23,
+        "48": 0
+      },
+      "loss": 141,
+      "seed": 52410012,
+      "severe": 50
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 8,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 16,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 18,
+          "truth": 1
+        }
+      ],
+      "duration": 15,
+      "first_action": 1086,
+      "first_mask": 1086,
+      "follow": {
+        "12": 9,
+        "192": 18,
+        "48": 21
+      },
+      "loss": -112,
+      "seed": 52410012,
+      "severe": 49
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 8,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 16,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 18,
+          "truth": 1
+        }
+      ],
+      "duration": 15,
+      "first_action": 1086,
+      "first_mask": 1086,
+      "follow": {
+        "12": 6,
+        "192": 6,
+        "48": 6
+      },
+      "loss": -112,
+      "seed": 52410012,
+      "severe": 1
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410013,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410013,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 17,
+          "truth": 2
+        }
+      ],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": 1149,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410013,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 4,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 0,
+          "site": 18,
+          "truth": 0
+        }
+      ],
+      "duration": 13,
+      "first_action": 1173,
+      "first_mask": 1135,
+      "follow": {
+        "12": 0,
+        "192": 4,
+        "48": 0
+      },
+      "loss": 6,
+      "seed": 52410013,
+      "severe": -1
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 16,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410014,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 16,
+          "truth": 4
+        }
+      ],
+      "duration": 16,
+      "first_action": 2107,
+      "first_mask": 1219,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410014,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 16,
+          "truth": 4
+        }
+      ],
+      "duration": 16,
+      "first_action": null,
+      "first_mask": 1033,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410014,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 16,
+          "truth": 4
+        }
+      ],
+      "duration": 16,
+      "first_action": 1225,
+      "first_mask": 1033,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410014,
+      "severe": 22
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 17,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410015,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 8,
+          "truth": 4
+        }
+      ],
+      "duration": 17,
+      "first_action": 1218,
+      "first_mask": 1218,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -106,
+      "seed": 52410015,
+      "severe": 25
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 0,
+          "truth": 3
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 6,
+          "truth": 3
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 16,
+          "truth": 4
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 18,
+          "truth": 3
+        }
+      ],
+      "duration": 13,
+      "first_action": 1135,
+      "first_mask": 1134,
+      "follow": {
+        "12": 0,
+        "192": 22,
+        "48": 1
+      },
+      "loss": -88,
+      "seed": 52410015,
+      "severe": 9
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 17,
+          "truth": 4
+        }
+      ],
+      "duration": 13,
+      "first_action": 1141,
+      "first_mask": 1117,
+      "follow": {
+        "12": 0,
+        "192": 29,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410015,
+      "severe": 59
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 9,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 10,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 15,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 18,
+          "truth": 3
+        }
+      ],
+      "duration": 21,
+      "first_action": null,
+      "first_mask": 2021,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 188,
+      "seed": 52410016,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 2,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 9,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 10,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 11,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 14,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 15,
+          "truth": 1
+        }
+      ],
+      "duration": 21,
+      "first_action": 1449,
+      "first_mask": 1194,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -171,
+      "seed": 52410016,
+      "severe": 33
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 7,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": null,
+      "first_mask": 1033,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -106,
+      "seed": 52410016,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 7,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": 1108,
+      "first_mask": 1033,
+      "follow": {
+        "12": 0,
+        "192": 3,
+        "48": 0
+      },
+      "loss": -106,
+      "seed": 52410016,
+      "severe": -25
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410017,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 16,
+          "truth": 2
+        }
+      ],
+      "duration": 15,
+      "first_action": 1339,
+      "first_mask": 1228,
+      "follow": {
+        "12": 0,
+        "192": 8,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410017,
+      "severe": -15
+    },
+    {
+      "case": "32-8",
+      "changed_records": [],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410017,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 0,
+          "site": 19,
+          "truth": 0
+        }
+      ],
+      "duration": 15,
+      "first_action": 1593,
+      "first_mask": 1161,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410017,
+      "severe": 2
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 23,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410018,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 5,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 14,
+          "truth": 2
+        }
+      ],
+      "duration": 23,
+      "first_action": 1165,
+      "first_mask": 1148,
+      "follow": {
+        "12": 0,
+        "192": -21,
+        "48": 4
+      },
+      "loss": 141,
+      "seed": 52410018,
+      "severe": -21
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 13,
+          "truth": 2
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 14,
+          "truth": 2
+        }
+      ],
+      "duration": 10,
+      "first_action": 1044,
+      "first_mask": 1044,
+      "follow": {
+        "12": 0,
+        "192": 15,
+        "48": 3
+      },
+      "loss": 112,
+      "seed": 52410018,
+      "severe": 21
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 13,
+          "truth": 2
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 14,
+          "truth": 2
+        }
+      ],
+      "duration": 10,
+      "first_action": 1044,
+      "first_mask": 1044,
+      "follow": {
+        "12": 0,
+        "192": -7,
+        "48": 3
+      },
+      "loss": 112,
+      "seed": 52410018,
+      "severe": 29
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 16,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410019,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 5,
+          "truth": 3
+        }
+      ],
+      "duration": 16,
+      "first_action": 1392,
+      "first_mask": 1334,
+      "follow": {
+        "12": 0,
+        "192": 4,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410019,
+      "severe": -10
+    },
+    {
+      "case": "32-8",
+      "changed_records": [],
+      "duration": 18,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410019,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 17,
+          "truth": 4
+        }
+      ],
+      "duration": 18,
+      "first_action": 1228,
+      "first_mask": 1156,
+      "follow": {
+        "12": 0,
+        "192": -3,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410019,
+      "severe": -57
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 3,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 4,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 7,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 10,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 4
+        }
+      ],
+      "duration": 15,
+      "first_action": null,
+      "first_mask": 1195,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 282,
+      "seed": 52410020,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 3,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 5,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 6,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 9,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 1
+        }
+      ],
+      "duration": 15,
+      "first_action": 1812,
+      "first_mask": 1176,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -265,
+      "seed": 52410020,
+      "severe": 31
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 2,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 19,
+      "first_action": 1106,
+      "first_mask": 1042,
+      "follow": {
+        "12": 0,
+        "192": 3,
+        "48": 0
+      },
+      "loss": 88,
+      "seed": 52410020,
+      "severe": 21
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 2,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 19,
+      "first_action": 1110,
+      "first_mask": 1042,
+      "follow": {
+        "12": 0,
+        "192": 14,
+        "48": 0
+      },
+      "loss": 88,
+      "seed": 52410020,
+      "severe": -6
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 18,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410021,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 2,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 5,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 9,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 12,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 16,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": 1249,
+      "first_mask": 1235,
+      "follow": {
+        "12": 0,
+        "192": 21,
+        "48": 0
+      },
+      "loss": -71,
+      "seed": 52410021,
+      "severe": -21
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 10,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": 1047,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 43,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410021,
+      "severe": 42
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 10,
+          "truth": 4
+        }
+      ],
+      "duration": 22,
+      "first_action": 1047,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 29,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410021,
+      "severe": 41
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 14,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410022,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 8,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 14,
+          "truth": 1
+        }
+      ],
+      "duration": 14,
+      "first_action": 1507,
+      "first_mask": 1441,
+      "follow": {
+        "12": 0,
+        "192": -10,
+        "48": 0
+      },
+      "loss": -112,
+      "seed": 52410022,
+      "severe": 10
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 3,
+          "truth": 1
+        }
+      ],
+      "duration": 23,
+      "first_action": 1069,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 5,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410022,
+      "severe": -16
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 3,
+          "truth": 1
+        }
+      ],
+      "duration": 23,
+      "first_action": 1069,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 28,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410022,
+      "severe": 12
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410023,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410023,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 3,
+          "truth": 1
+        }
+      ],
+      "duration": 12,
+      "first_action": 1061,
+      "first_mask": 1061,
+      "follow": {
+        "12": 0,
+        "192": -15,
+        "48": -5
+      },
+      "loss": -47,
+      "seed": 52410023,
+      "severe": 58
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 3,
+          "truth": 1
+        }
+      ],
+      "duration": 12,
+      "first_action": 1061,
+      "first_mask": 1061,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 6
+      },
+      "loss": -47,
+      "seed": 52410023,
+      "severe": 8
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 2,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": 1966,
+      "first_mask": 1740,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 188,
+      "seed": 52410024,
+      "severe": 2
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 3,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 8,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 12,
+          "truth": 4
+        }
+      ],
+      "duration": 18,
+      "first_action": 1240,
+      "first_mask": 1238,
+      "follow": {
+        "12": 0,
+        "192": -13,
+        "48": 1
+      },
+      "loss": 88,
+      "seed": 52410024,
+      "severe": -27
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": 1048,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": -10
+      },
+      "loss": -59,
+      "seed": 52410024,
+      "severe": 37
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 6,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": 1048,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": -18,
+        "48": -10
+      },
+      "loss": -59,
+      "seed": 52410024,
+      "severe": -45
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 23,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410025,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 2,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 4,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 12,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 2
+        }
+      ],
+      "duration": 23,
+      "first_action": 1140,
+      "first_mask": 1118,
+      "follow": {
+        "12": 0,
+        "192": -2,
+        "48": 0
+      },
+      "loss": -112,
+      "seed": 52410025,
+      "severe": 14
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 5,
+          "truth": 1
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        }
+      ],
+      "duration": 10,
+      "first_action": 1218,
+      "first_mask": 1040,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -94,
+      "seed": 52410025,
+      "severe": 74
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 5,
+          "truth": 1
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        }
+      ],
+      "duration": 10,
+      "first_action": 1131,
+      "first_mask": 1040,
+      "follow": {
+        "12": 0,
+        "192": -21,
+        "48": 0
+      },
+      "loss": -94,
+      "seed": 52410025,
+      "severe": -23
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 17,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410026,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        }
+      ],
+      "duration": 17,
+      "first_action": 1342,
+      "first_mask": 1276,
+      "follow": {
+        "12": 0,
+        "192": -8,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410026,
+      "severe": 4
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 6,
+      "first_action": 1064,
+      "first_mask": 1063,
+      "follow": {
+        "12": 0,
+        "192": 31,
+        "48": -2
+      },
+      "loss": -47,
+      "seed": 52410026,
+      "severe": 120
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 6,
+      "first_action": 1064,
+      "first_mask": 1063,
+      "follow": {
+        "12": 0,
+        "192": 7,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410026,
+      "severe": -21
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410027,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 1,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 5,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 11,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": 1226,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -165,
+      "seed": 52410027,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410027,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 5,
+          "truth": 3
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 13,
+      "first_action": 1228,
+      "first_mask": 1164,
+      "follow": {
+        "12": 0,
+        "192": -7,
+        "48": 0
+      },
+      "loss": -94,
+      "seed": 52410027,
+      "severe": 2
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410028,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 0,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 3,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 6,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 13,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 14,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 17,
+          "truth": 3
+        }
+      ],
+      "duration": 19,
+      "first_action": 1226,
+      "first_mask": 1224,
+      "follow": {
+        "12": 0,
+        "192": -3,
+        "48": 1
+      },
+      "loss": -118,
+      "seed": 52410028,
+      "severe": -117
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 0,
+          "site": 2,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 4,
+          "truth": 2
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 5,
+          "truth": 2
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 0,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 19,
+          "truth": 0
+        }
+      ],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": 1145,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -135,
+      "seed": 52410028,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 1,
+          "truth": 2
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 5,
+          "truth": 2
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 12,
+          "truth": 0
+        }
+      ],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": 2028,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 12,
+      "seed": 52410028,
+      "severe": 0
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 12,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 16,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 17,
+          "truth": 1
+        }
+      ],
+      "duration": 14,
+      "first_action": 1127,
+      "first_mask": 1089,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -212,
+      "seed": 52410029,
+      "severe": 9
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 0,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 12,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 16,
+          "truth": 0
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 17,
+          "truth": 1
+        }
+      ],
+      "duration": 14,
+      "first_action": 1107,
+      "first_mask": 1089,
+      "follow": {
+        "12": 0,
+        "192": 8,
+        "48": 0
+      },
+      "loss": -212,
+      "seed": 52410029,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 9,
+          "truth": 2
+        }
+      ],
+      "duration": 13,
+      "first_action": 1127,
+      "first_mask": 1051,
+      "follow": {
+        "12": 0,
+        "192": -7,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410029,
+      "severe": 6
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 2,
+          "site": 9,
+          "truth": 2
+        }
+      ],
+      "duration": 13,
+      "first_action": 1124,
+      "first_mask": 1051,
+      "follow": {
+        "12": 0,
+        "192": 6,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410029,
+      "severe": 64
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410030,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 7,
+          "truth": 3
+        }
+      ],
+      "duration": 10,
+      "first_action": 1302,
+      "first_mask": 1302,
+      "follow": {
+        "12": 0,
+        "192": 26,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410030,
+      "severe": 43
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        }
+      ],
+      "duration": 23,
+      "first_action": null,
+      "first_mask": 1111,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -47,
+      "seed": 52410030,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 4,
+          "truth": 3
+        }
+      ],
+      "duration": 23,
+      "first_action": 1121,
+      "first_mask": 1113,
+      "follow": {
+        "12": 0,
+        "192": -10,
+        "48": 6
+      },
+      "loss": -47,
+      "seed": 52410030,
+      "severe": -17
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410031,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 0,
+          "site": 6,
+          "truth": 1
+        }
+      ],
+      "duration": 10,
+      "first_action": null,
+      "first_mask": 1989,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 53,
+      "seed": 52410031,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410031,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 5,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 6,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 17,
+          "truth": 1
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 19,
+          "truth": 1
+        }
+      ],
+      "duration": 19,
+      "first_action": 1129,
+      "first_mask": 1129,
+      "follow": {
+        "12": 0,
+        "192": 1,
+        "48": 5
+      },
+      "loss": -165,
+      "seed": 52410031,
+      "severe": 20
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 1,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 9,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 2
+        }
+      ],
+      "duration": 21,
+      "first_action": null,
+      "first_mask": 1559,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 141,
+      "seed": 52410032,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 18,
+          "truth": 0
+        }
+      ],
+      "duration": 21,
+      "first_action": 1425,
+      "first_mask": 1214,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410032,
+      "severe": -1
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 0,
+          "truth": 3
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 2,
+          "truth": 3
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 5,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 16,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": null,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -88,
+      "seed": 52410032,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 0,
+          "truth": 3
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 2,
+          "truth": 3
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 5,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 3,
+          "site": 16,
+          "truth": 3
+        }
+      ],
+      "duration": 18,
+      "first_action": 1171,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": -2,
+        "48": 0
+      },
+      "loss": -88,
+      "seed": 52410032,
+      "severe": -56
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410033,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410033,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 4,
+          "truth": 1
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        }
+      ],
+      "duration": 7,
+      "first_action": 1281,
+      "first_mask": 1054,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -94,
+      "seed": 52410033,
+      "severe": 52
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 4,
+          "truth": 1
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 1
+        }
+      ],
+      "duration": 7,
+      "first_action": 1293,
+      "first_mask": 1054,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -94,
+      "seed": 52410033,
+      "severe": -23
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 22,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410034,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 0,
+          "truth": 3
+        }
+      ],
+      "duration": 22,
+      "first_action": 1405,
+      "first_mask": 1216,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410034,
+      "severe": 53
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 3,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 3
+        }
+      ],
+      "duration": 22,
+      "first_action": 1053,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": -18,
+        "48": 0
+      },
+      "loss": 94,
+      "seed": 52410034,
+      "severe": -27
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 3,
+          "truth": 3
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 17,
+          "truth": 3
+        }
+      ],
+      "duration": 22,
+      "first_action": 1053,
+      "first_mask": 1025,
+      "follow": {
+        "12": 0,
+        "192": 16,
+        "48": 0
+      },
+      "loss": 94,
+      "seed": 52410034,
+      "severe": 31
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 12,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410035,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 2,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 4,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 11,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 14,
+          "truth": 4
+        }
+      ],
+      "duration": 12,
+      "first_action": 1195,
+      "first_mask": 1107,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -112,
+      "seed": 52410035,
+      "severe": -20
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 4,
+          "truth": 4
+        }
+      ],
+      "duration": 23,
+      "first_action": 1053,
+      "first_mask": 1045,
+      "follow": {
+        "12": 0,
+        "192": 15,
+        "48": -3
+      },
+      "loss": -47,
+      "seed": 52410035,
+      "severe": 17
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 4,
+          "site": 4,
+          "truth": 4
+        }
+      ],
+      "duration": 23,
+      "first_action": 1053,
+      "first_mask": 1045,
+      "follow": {
+        "12": 0,
+        "192": -17,
+        "48": -3
+      },
+      "loss": -47,
+      "seed": 52410035,
+      "severe": -33
+    },
+    {
+      "case": "8-8",
+      "changed_records": [],
+      "duration": 23,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410036,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 4,
+          "truth": 2
+        }
+      ],
+      "duration": 23,
+      "first_action": 1902,
+      "first_mask": 1305,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410036,
+      "severe": -1
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 9,
+      "first_action": 1060,
+      "first_mask": 1037,
+      "follow": {
+        "12": 0,
+        "192": 21,
+        "48": 0
+      },
+      "loss": 112,
+      "seed": 52410036,
+      "severe": -7
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 7,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 8,
+          "truth": 0
+        },
+        {
+          "delta": 53,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": -47,
+          "hold_a": 0,
+          "hold_b": 1,
+          "previous": 1,
+          "site": 11,
+          "truth": 1
+        }
+      ],
+      "duration": 9,
+      "first_action": 1060,
+      "first_mask": 1037,
+      "follow": {
+        "12": 0,
+        "192": -4,
+        "48": 0
+      },
+      "loss": 112,
+      "seed": 52410036,
+      "severe": 6
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 0,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 2
+        }
+      ],
+      "duration": 21,
+      "first_action": 1572,
+      "first_mask": 1531,
+      "follow": {
+        "12": 0,
+        "192": 6,
+        "48": 4
+      },
+      "loss": 94,
+      "seed": 52410037,
+      "severe": 16
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 0,
+          "truth": 1
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 5,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 10,
+          "truth": 1
+        }
+      ],
+      "duration": 21,
+      "first_action": 1644,
+      "first_mask": 1299,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -159,
+      "seed": 52410037,
+      "severe": 10
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 7,
+          "truth": 4
+        }
+      ],
+      "duration": 19,
+      "first_action": null,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410037,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 4,
+          "site": 7,
+          "truth": 4
+        }
+      ],
+      "duration": 19,
+      "first_action": 1124,
+      "first_mask": 1048,
+      "follow": {
+        "12": 0,
+        "192": -23,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410037,
+      "severe": -38
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 3,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 6,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 8,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 18,
+          "truth": 2
+        }
+      ],
+      "duration": 11,
+      "first_action": 1575,
+      "first_mask": 1477,
+      "follow": {
+        "12": 0,
+        "192": -1,
+        "48": 0
+      },
+      "loss": -212,
+      "seed": 52410038,
+      "severe": -6
+    },
+    {
+      "case": "8-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 4,
+          "truth": 4
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 7,
+          "truth": 0
+        }
+      ],
+      "duration": 11,
+      "first_action": null,
+      "first_mask": 1110,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -6,
+      "seed": 52410038,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 1,
+          "site": 17,
+          "truth": 1
+        }
+      ],
+      "duration": 21,
+      "first_action": 1126,
+      "first_mask": 1126,
+      "follow": {
+        "12": 0,
+        "192": -24,
+        "48": 0
+      },
+      "loss": 47,
+      "seed": 52410038,
+      "severe": -64
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 1,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 2,
+          "truth": 4
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 3,
+          "site": 3,
+          "truth": 2
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 5,
+          "truth": 3
+        },
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 19,
+          "truth": 3
+        }
+      ],
+      "duration": 21,
+      "first_action": 1991,
+      "first_mask": 1214,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -265,
+      "seed": 52410038,
+      "severe": 4
+    },
+    {
+      "case": "8-8",
+      "changed_records": [
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 1,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 2,
+          "truth": 2
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 3,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 10,
+          "truth": 0
+        },
+        {
+          "delta": 47,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 2,
+          "site": 16,
+          "truth": 2
+        }
+      ],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": 1672,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": 235,
+      "seed": 52410039,
+      "severe": 0
+    },
+    {
+      "case": "8-32",
+      "changed_records": [],
+      "duration": 13,
+      "first_action": null,
+      "first_mask": null,
+      "follow": {},
+      "loss": 0,
+      "seed": 52410039,
+      "severe": 0
+    },
+    {
+      "case": "32-8",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 8,
+          "truth": 4
+        }
+      ],
+      "duration": 17,
+      "first_action": null,
+      "first_mask": 1031,
+      "follow": {
+        "12": 0,
+        "192": 0,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410039,
+      "severe": 0
+    },
+    {
+      "case": "32-32",
+      "changed_records": [
+        {
+          "delta": -53,
+          "hold_a": 1,
+          "hold_b": 0,
+          "previous": 0,
+          "site": 8,
+          "truth": 4
+        }
+      ],
+      "duration": 17,
+      "first_action": 1119,
+      "first_mask": 1031,
+      "follow": {
+        "12": 0,
+        "192": -2,
+        "48": 0
+      },
+      "loss": -53,
+      "seed": 52410039,
+      "severe": 22
+    }
+  ],
+  "script": "3fde4e262cb42858dc594604eb322ddcec4d1b7c4415a3c3badd26483b5463ab"
+}

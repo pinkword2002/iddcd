@@ -1,0 +1,16 @@
+{
+  "files": {
+    "birth224.py": "b91b9dec4558c9a76eba6b8ffe2ebdfd25c52aaeb5c1a7bfe3d882e1e0818f9e",
+    "birth224_plan.md": "245083391b22c6e3945010d80b95fde47b10acc151569293e33c367193d2b63b",
+    "calibrate221.py": "da72a8ff6d004d96ae3e1c54d1a82a8af0c6d6ace1eb4f0950029718a1813909",
+    "check218.py": "0311c6ecb271e5b1ba0e6e65f2121fa621f34082eaadf06f98c67e42fa6808bf",
+    "check224.py": "9c6c84c439e6d783b3b0ac41d38795bdca15e25828ca8dc91050e9635ef1d56d",
+    "horizon224_check.py": "94c37c9e6219b59c61f1db4934fa10933c050215a3fd2be24ef86f8d3395f830",
+    "stats220.py": "4c5c0477c200dca8f167cd868227d5dcec341d225777c62b055114a03357a59d"
+  },
+  "first": 32470000,
+  "horizon": "4363e125ff98e84e53efba2b607677e385af79a4895c072aab9373d3884bdbbb",
+  "reps": 50000,
+  "seed": 32470993,
+  "size": 64
+}

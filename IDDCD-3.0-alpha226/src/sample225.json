@@ -1,0 +1,38 @@
+{
+  "archive": "a9e973e3a5ddfc509ad33ee8c2f6a0b4cf00170f2570761ebef76036f263db20",
+  "lock": "7591223e8576e3fe78e7543bb9674dc1f373850f1d5cbee8d4ccca40c6850487",
+  "unshared": {
+    "guard.single12": [
+      32521000,
+      4
+    ],
+    "guard.stable": [
+      32521000,
+      4
+    ],
+    "guard.wide48": [
+      32521000,
+      4
+    ],
+    "long.pair": [
+      32522000,
+      6
+    ],
+    "main.cycle": [
+      32520000,
+      13
+    ],
+    "main.pair": [
+      32520000,
+      13
+    ],
+    "main.relay": [
+      32520000,
+      13
+    ],
+    "main.split": [
+      32520000,
+      13
+    ]
+  }
+}

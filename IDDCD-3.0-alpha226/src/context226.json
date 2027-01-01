@@ -1,0 +1,376 @@
+{
+  "archive": "a15ea1f53937c71a2e1eb484b54b14ded85660eaef4de20ce32562088b6fbcfd",
+  "comparisons": {
+    "pooled.continuous": {
+      "best_seed": 32650050,
+      "equal": 0,
+      "family": 9,
+      "higher": 36,
+      "improved": false,
+      "interval": [
+        0.0001453218005952381,
+        0.006133242006655093
+      ],
+      "lower": 28,
+      "margin": 0.0,
+      "max": 0.030877976190476192,
+      "mean": 0.003040132068452381,
+      "min": -0.012648809523809524,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": true,
+      "worst_seed": 32650055
+    },
+    "pooled.fixed": {
+      "best_seed": 32650008,
+      "equal": 61,
+      "family": 9,
+      "higher": 1,
+      "improved": false,
+      "interval": [
+        -0.0001220703125,
+        0.0004069010416666667
+      ],
+      "lower": 2,
+      "margin": 0.0,
+      "max": 0.005952380952380952,
+      "mean": 5.8128720238095235e-05,
+      "min": -0.0018601190476190475,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650009
+    },
+    "pooled.reset": {
+      "best_seed": 32650035,
+      "equal": 4,
+      "family": 9,
+      "higher": 21,
+      "improved": false,
+      "interval": [
+        -0.004382905505952381,
+        0.00012788318452380953
+      ],
+      "lower": 39,
+      "margin": 0.0,
+      "max": 0.011532738095238096,
+      "mean": -0.0021042596726190475,
+      "min": -0.015625,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650016
+    },
+    "rotate.continuous": {
+      "best_seed": 32650045,
+      "equal": 5,
+      "family": 9,
+      "higher": 34,
+      "improved": false,
+      "interval": [
+        -0.0006859188988095238,
+        0.007372045769262566
+      ],
+      "lower": 25,
+      "margin": 0.0,
+      "max": 0.036458333333333336,
+      "mean": 0.003220331101190476,
+      "min": -0.021577380952380952,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650005
+    },
+    "rotate.fixed": {
+      "best_seed": 32650049,
+      "equal": 61,
+      "family": 9,
+      "higher": 0,
+      "improved": false,
+      "interval": [
+        -0.0008835565476190476,
+        0.0
+      ],
+      "lower": 3,
+      "margin": 0.0,
+      "max": 0.0,
+      "mean": -0.000244140625,
+      "min": -0.011160714285714286,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650000
+    },
+    "rotate.reset": {
+      "best_seed": 32650032,
+      "equal": 12,
+      "family": 9,
+      "higher": 23,
+      "improved": false,
+      "interval": [
+        -0.0037551153273809525,
+        0.0016741071428571428
+      ],
+      "lower": 29,
+      "margin": 0.0,
+      "max": 0.023065476190476192,
+      "mean": -0.0010463169642857143,
+      "min": -0.024553571428571428,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650003
+    },
+    "same.continuous": {
+      "best_seed": 32650007,
+      "equal": 0,
+      "family": 9,
+      "higher": 37,
+      "improved": false,
+      "interval": [
+        -0.0013137090773809525,
+        0.007220911096643519
+      ],
+      "lower": 27,
+      "margin": 0.0,
+      "max": 0.04017857142857143,
+      "mean": 0.0028599330357142855,
+      "min": -0.023809523809523808,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650024
+    },
+    "same.fixed": {
+      "best_seed": 32650000,
+      "equal": 62,
+      "family": 9,
+      "higher": 2,
+      "improved": false,
+      "interval": [
+        0.0,
+        0.001243954613095238
+      ],
+      "lower": 0,
+      "margin": 0.0,
+      "max": 0.012648809523809524,
+      "mean": 0.0003603980654761905,
+      "min": 0.0,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650009
+    },
+    "same.reset": {
+      "best_seed": 32650010,
+      "equal": 3,
+      "family": 9,
+      "higher": 21,
+      "improved": false,
+      "interval": [
+        -0.007021949404761905,
+        0.0006045386904761905
+      ],
+      "lower": 40,
+      "margin": 0.0,
+      "max": 0.01636904761904762,
+      "mean": -0.003162202380952381,
+      "min": -0.031994047619047616,
+      "n": 64,
+      "passed": false,
+      "strict": true,
+      "worse": false,
+      "worst_seed": 32650000
+    }
+  },
+  "lock": "90fc4b3e25dcc6cfea94806300b84c9a216e11044711668b8ae6b600c241a72d",
+  "logical": 1515520,
+  "panels": {
+    "pooled": {
+      "carry": {
+        "S": 0.018467494419642856,
+        "adverse": 1,
+        "authority": 128,
+        "better": 10,
+        "contexts": 128,
+        "granted": 128,
+        "median_first": 192.5,
+        "recovered": 64,
+        "withdrawn": 79
+      },
+      "continuous": {
+        "S": 0.015427362351190476,
+        "adverse": 1,
+        "authority": 128,
+        "better": 20,
+        "contexts": 128,
+        "granted": 128,
+        "median_first": 1.0,
+        "recovered": 61,
+        "withdrawn": 84
+      },
+      "fixed": {
+        "S": 0.01840936569940476,
+        "adverse": 1,
+        "authority": 128,
+        "better": 10,
+        "contexts": 128,
+        "granted": 128,
+        "median_first": 192.5,
+        "recovered": 65,
+        "withdrawn": 81
+      },
+      "mute": {
+        "S": 0.020571754092261904,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 128,
+        "granted": 128,
+        "median_first": null,
+        "recovered": 63,
+        "withdrawn": 86
+      },
+      "reset": {
+        "S": 0.020571754092261904,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 128,
+        "granted": 0,
+        "median_first": null,
+        "recovered": 0,
+        "withdrawn": 0
+      }
+    },
+    "rotate": {
+      "carry": {
+        "S": 0.01319521949404762,
+        "adverse": 4,
+        "authority": 64,
+        "better": 6,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 191.5,
+        "recovered": 32,
+        "withdrawn": 40
+      },
+      "continuous": {
+        "S": 0.009974888392857142,
+        "adverse": 3,
+        "authority": 64,
+        "better": 14,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 1.0,
+        "recovered": 31,
+        "withdrawn": 42
+      },
+      "fixed": {
+        "S": 0.01343936011904762,
+        "adverse": 4,
+        "authority": 64,
+        "better": 6,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 191.5,
+        "recovered": 32,
+        "withdrawn": 40
+      },
+      "mute": {
+        "S": 0.014241536458333334,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": null,
+        "recovered": 32,
+        "withdrawn": 45
+      },
+      "reset": {
+        "S": 0.014241536458333334,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 64,
+        "granted": 0,
+        "median_first": null,
+        "recovered": 0,
+        "withdrawn": 0
+      }
+    },
+    "same": {
+      "carry": {
+        "S": 0.023739769345238096,
+        "adverse": 9,
+        "authority": 64,
+        "better": 17,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 193.0,
+        "recovered": 32,
+        "withdrawn": 39
+      },
+      "continuous": {
+        "S": 0.020879836309523808,
+        "adverse": 7,
+        "authority": 64,
+        "better": 23,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 1.0,
+        "recovered": 30,
+        "withdrawn": 42
+      },
+      "fixed": {
+        "S": 0.023379371279761904,
+        "adverse": 7,
+        "authority": 64,
+        "better": 17,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": 193.0,
+        "recovered": 33,
+        "withdrawn": 41
+      },
+      "mute": {
+        "S": 0.026901971726190476,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 64,
+        "granted": 64,
+        "median_first": null,
+        "recovered": 31,
+        "withdrawn": 41
+      },
+      "reset": {
+        "S": 0.026901971726190476,
+        "adverse": 0,
+        "authority": 0,
+        "better": 0,
+        "contexts": 64,
+        "granted": 0,
+        "median_first": null,
+        "recovered": 0,
+        "withdrawn": 0
+      }
+    }
+  },
+  "physical": 925696,
+  "source": {
+    "different_rule": 3,
+    "eligible": 64,
+    "same_rule": 61
+  },
+  "worlds": 64
+}

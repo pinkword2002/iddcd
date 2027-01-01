@@ -1,0 +1,431 @@
+{
+  "archive": "bce9894f73cb36f3dfaace694b9616a689fccb4a425265bcb861134c9199e2b0",
+  "fixtures": {
+    "duplicate": {
+      "current": {
+        "R": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "eligible": [
+        1
+      ],
+      "margin": [
+        0.2870697292381707,
+        0.2870697292381707
+      ],
+      "next": {
+        "R": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "T": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "offered": [
+        1
+      ]
+    },
+    "veto": {
+      "current": {
+        "R": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "eligible": [
+        1
+      ],
+      "margin": [
+        0.2870697292381707,
+        0.31479508915295445
+      ],
+      "offered": [
+        1
+      ]
+    }
+  },
+  "rechecked": 55296,
+  "rows": [
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 1,
+            "duplicate_admitted": 1,
+            "duplicate_candidate": 1,
+            "later_distinct": 1,
+            "one": 1,
+            "open": 1,
+            "still_eligible": 1
+          },
+          "earliest": {
+            "duplicate_admitted": {
+              "backup": 2,
+              "primary": 31,
+              "start": 1337,
+              "step": 1337
+            },
+            "duplicate_candidate": {
+              "backup": 2,
+              "primary": 31,
+              "start": 1337,
+              "step": 1337
+            },
+            "later_distinct": {
+              "backup": 2,
+              "primary": 31,
+              "sites": 2,
+              "start": 1337,
+              "step": 1340
+            },
+            "still_eligible": {
+              "backup": 2,
+              "primary": 31,
+              "start": 1337,
+              "step": 1338
+            }
+          }
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390000
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390001
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390002
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 0,
+            "duplicate_candidate": 1,
+            "one": 0,
+            "open": 1
+          },
+          "earliest": {
+            "duplicate_candidate": {
+              "backup": 22,
+              "primary": 6,
+              "start": 1974,
+              "step": 1974
+            }
+          }
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390003
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390004
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390005
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390006
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390007
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 2,
+            "duplicate_admitted": 1,
+            "duplicate_candidate": 3,
+            "later_distinct": 1,
+            "one": 1,
+            "open": 4,
+            "still_eligible": 1
+          },
+          "earliest": {
+            "duplicate_admitted": {
+              "backup": 8,
+              "primary": 15,
+              "start": 1593,
+              "step": 1593
+            },
+            "duplicate_candidate": {
+              "backup": 4,
+              "primary": 2,
+              "start": 1569,
+              "step": 1569
+            },
+            "later_distinct": {
+              "backup": 42,
+              "primary": 15,
+              "sites": 3,
+              "start": 1593,
+              "step": 1594
+            },
+            "still_eligible": {
+              "backup": 8,
+              "primary": 15,
+              "start": 1593,
+              "step": 1594
+            }
+          }
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390008
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390009
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 8,
+            "duplicate_admitted": 8,
+            "duplicate_candidate": 14,
+            "later_distinct": 6,
+            "one": 7,
+            "open": 15,
+            "still_eligible": 8
+          },
+          "earliest": {
+            "duplicate_admitted": {
+              "backup": 2,
+              "primary": 28,
+              "start": 1585,
+              "step": 1585
+            },
+            "duplicate_candidate": {
+              "backup": 2,
+              "primary": 28,
+              "start": 1585,
+              "step": 1585
+            },
+            "later_distinct": {
+              "backup": 2,
+              "primary": 28,
+              "sites": 3,
+              "start": 1585,
+              "step": 1593
+            },
+            "still_eligible": {
+              "backup": 2,
+              "primary": 28,
+              "start": 1585,
+              "step": 1586
+            }
+          }
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390010
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 0,
+            "one": 0,
+            "open": 1
+          },
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390011
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390012
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390013
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {},
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390014
+    },
+    {
+      "probes": {
+        "flip": {
+          "counts": {
+            "admitted": 0,
+            "one": 0,
+            "open": 1
+          },
+          "earliest": {}
+        },
+        "hold": {
+          "counts": {},
+          "earliest": {}
+        }
+      },
+      "seed": 32390015
+    }
+  ],
+  "source": "dbcf9abe2e6dfaff8c57ac70e9e8d47e8ec30c92c4cfbeee4e60413dc143f089",
+  "summary": {
+    "flip": {
+      "counts": {
+        "admitted": 11,
+        "duplicate_admitted": 10,
+        "duplicate_candidate": 19,
+        "later_distinct": 8,
+        "one": 9,
+        "open": 23,
+        "still_eligible": 10
+      },
+      "worlds": {
+        "admitted": 3,
+        "duplicate_admitted": 3,
+        "duplicate_candidate": 4,
+        "later_distinct": 3,
+        "one": 3,
+        "open": 6,
+        "still_eligible": 3
+      }
+    },
+    "hold": {
+      "counts": {},
+      "worlds": {}
+    }
+  }
+}

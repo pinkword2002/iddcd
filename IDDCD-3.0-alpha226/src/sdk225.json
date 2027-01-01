@@ -1,0 +1,215 @@
+{
+  "cases": [
+    {
+      "actions": "bb1bffda1ab6b72a58ca16de8f25abba700331eb13562324127dbde4b051bfc5",
+      "backend": "sdk",
+      "checkpoints": [
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 2,
+          "step": 512
+        },
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 13,
+          "step": 1024
+        },
+        {
+          "long": 0,
+          "open": true,
+          "pending": 1,
+          "queries": 13,
+          "step": 1063
+        },
+        {
+          "long": 4,
+          "open": true,
+          "pending": 9,
+          "queries": 13,
+          "step": 1303
+        }
+      ],
+      "contexts": 41,
+      "copied": 0,
+      "entries_checked": 539,
+      "progress": {
+        "added_hold": 784,
+        "adjusted": 5,
+        "canceled192": 0,
+        "cells192": 4,
+        "changed_pair": 0,
+        "coincide": 261,
+        "errors192": [
+          0.7672538536537264,
+          0.7672538536537264,
+          0.7672538536537264
+        ],
+        "expiry": {
+          "added": 505,
+          "confirmed": 97,
+          "conflicts": 207,
+          "extended": 637,
+          "replaced": 156,
+          "shorten": 93,
+          "timeout": 239
+        },
+        "exposure": 161,
+        "grade_bad": 535,
+        "graded_risk": 1477,
+        "guarded": 265,
+        "held": 2735,
+        "high_opportunities": 39,
+        "high_pass": 17,
+        "high_stops": 22,
+        "high_votes": 0,
+        "imported_pairs": 0,
+        "joined": 0,
+        "links": 0,
+        "peak192": 9,
+        "pending192": 9,
+        "planned": 279,
+        "projected": 4,
+        "reduced192": 0,
+        "risk": {
+          "coverage": 20,
+          "exposed": 10,
+          "flag": true,
+          "risk": 0.5567209513750286
+        },
+        "risk_cells": 20,
+        "risk_stops": 0,
+        "tested_pairs": 0,
+        "urgent_held": 58,
+        "watch": 13,
+        "windows192": 4
+      },
+      "replayed": 23,
+      "restored": 1280,
+      "rotations": 0,
+      "searches": 13,
+      "state": "f4552449cd977655589b31331331e1da1136f5963e834ab67976d73bfc30f5c6",
+      "steps": 1303,
+      "visits": 3909
+    },
+    {
+      "actions": "bb1bffda1ab6b72a58ca16de8f25abba700331eb13562324127dbde4b051bfc5",
+      "backend": "rolling",
+      "checkpoints": [
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 2,
+          "step": 512
+        },
+        {
+          "long": 0,
+          "open": false,
+          "pending": 0,
+          "queries": 13,
+          "step": 1024
+        },
+        {
+          "long": 0,
+          "open": true,
+          "pending": 1,
+          "queries": 13,
+          "step": 1063
+        },
+        {
+          "long": 4,
+          "open": true,
+          "pending": 9,
+          "queries": 13,
+          "step": 1303
+        }
+      ],
+      "contexts": 41,
+      "copied": 74,
+      "entries_checked": 613,
+      "progress": {
+        "added_hold": 784,
+        "adjusted": 5,
+        "canceled192": 0,
+        "cells192": 4,
+        "changed_pair": 0,
+        "coincide": 261,
+        "errors192": [
+          0.7672538536537264,
+          0.7672538536537264,
+          0.7672538536537264
+        ],
+        "expiry": {
+          "added": 505,
+          "confirmed": 97,
+          "conflicts": 207,
+          "extended": 637,
+          "replaced": 156,
+          "shorten": 93,
+          "timeout": 239
+        },
+        "exposure": 161,
+        "grade_bad": 535,
+        "graded_risk": 1477,
+        "guarded": 265,
+        "held": 2735,
+        "high_opportunities": 39,
+        "high_pass": 17,
+        "high_stops": 22,
+        "high_votes": 0,
+        "imported_pairs": 0,
+        "joined": 0,
+        "links": 0,
+        "peak192": 9,
+        "pending192": 9,
+        "planned": 279,
+        "projected": 4,
+        "reduced192": 0,
+        "risk": {
+          "coverage": 20,
+          "exposed": 10,
+          "flag": true,
+          "risk": 0.5567209513750286
+        },
+        "risk_cells": 20,
+        "risk_stops": 0,
+        "tested_pairs": 0,
+        "urgent_held": 58,
+        "watch": 13,
+        "windows192": 4
+      },
+      "replayed": 23,
+      "restored": 1280,
+      "rotations": 2,
+      "searches": 13,
+      "state": "f4552449cd977655589b31331331e1da1136f5963e834ab67976d73bfc30f5c6",
+      "steps": 1303,
+      "visits": 3909
+    }
+  ],
+  "inputs": {
+    "external215.py": "cf00df0f5b990b645c9cede84146ef84169397c485a55f0261a733268640eba6",
+    "graph215.py": "25123437c4e98492bd8e595c6c1b1e2cf4c6055cb0bfdfe44fd67611e9f99192",
+    "letta215.py": "2a30e024cfbf61b3ea3f1b07f264867925355ffb694824bc9b0cc97ed8470173",
+    "letta_check215.mjs": "33df57de3db93e2a0354a578bafcf7f7203e447e11a9fc51b3fb3f68d1c7a778",
+    "memory215.py": "ca272c202db21f6c4b8ec6f0558725bf8f5445371efb2c7cec4ac59486e4a3a0",
+    "plugins215.py": "f532de111c123c913904ef500f016d0db85983c704566ad0a3afd77faa7e4d65",
+    "recovery225.json": "cc624a7dd9c6993f741b245097d94b766478c2661f88f429145bbaf4c5622ace",
+    "sdk/lock-py312.txt": "52d0ac68f8f2831e551a2dfc213cdc4c88918339d016cdaa29202608d6a8da51",
+    "sdk/package-lock.json": "911800f78fe769af649577591a5d553e337c47186b156ca7346ce8cfe61a973e",
+    "sdk225.py": "64c7542b7e060a4fbeda0ca1bf9a50ac87f42b7b336516ba0b25a317174f8f83"
+  },
+  "study": "debb7826d13ff0aac3afefe03e7515d8a5ecb99beacd6880bd1c025e12fd4365",
+  "versions": {
+    "langgraph": "1.3.6",
+    "langgraph-checkpoint-sqlite": "3.2.0",
+    "letta-code": "0.34.128",
+    "mem0ai": "2.2.1",
+    "node": "v24.22.3",
+    "qdrant-client": "1.21.0"
+  }
+}

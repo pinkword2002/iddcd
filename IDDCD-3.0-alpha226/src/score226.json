@@ -1,0 +1,373 @@
+{
+  "archive": "6ba8112a791a7a67397104e73c79d350872811615582cc82d82b51bf1e28e498",
+  "authority": "4973b3ff30c828f28208c5f90d67709bce32a7aa42cccc51d658347a0fffcf35",
+  "breakdown": {
+    "guard": {
+      "all": {
+        "eligible": 9556,
+        "eligible_wrong": 1356,
+        "four": 8978,
+        "four_unsafe": 1881,
+        "lifted": 9016,
+        "lifted_wrong": 1297,
+        "opportunities": 117245,
+        "score_sum": 7750.086262488247,
+        "shown": 8978,
+        "shown_wrong": 1277,
+        "two": 8978,
+        "two_wrong": 1489,
+        "wrong_before": 37393
+      },
+      "counter": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 4872,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 3365
+      },
+      "disputed": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 21933,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 14369
+      },
+      "duration": {
+        "eligible": 440,
+        "eligible_wrong": 53,
+        "four": 432,
+        "four_unsafe": 60,
+        "lifted": 432,
+        "lifted_wrong": 53,
+        "opportunities": 50751,
+        "score_sum": 391.44655594491684,
+        "shown": 432,
+        "shown_wrong": 53,
+        "two": 432,
+        "two_wrong": 55,
+        "wrong_before": 15844
+      },
+      "no_recent_episode": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 1447,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 60
+      },
+      "other": {
+        "eligible": 1794,
+        "eligible_wrong": 141,
+        "four": 1784,
+        "four_unsafe": 141,
+        "lifted": 1784,
+        "lifted_wrong": 141,
+        "opportunities": 1827,
+        "score_sum": 1431.3268123695045,
+        "shown": 1784,
+        "shown_wrong": 141,
+        "two": 1784,
+        "two_wrong": 141,
+        "wrong_before": 143
+      },
+      "related": {
+        "eligible": 7322,
+        "eligible_wrong": 1162,
+        "four": 6762,
+        "four_unsafe": 1680,
+        "lifted": 6800,
+        "lifted_wrong": 1103,
+        "opportunities": 7324,
+        "score_sum": 5927.312894173822,
+        "shown": 6762,
+        "shown_wrong": 1083,
+        "two": 6762,
+        "two_wrong": 1293,
+        "wrong_before": 1162
+      },
+      "stagger": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 5543,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 653
+      },
+      "unknown": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 23548,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 1797
+      }
+    },
+    "long": {
+      "all": {
+        "eligible": 99470,
+        "eligible_wrong": 16179,
+        "four": 94311,
+        "four_unsafe": 15317,
+        "lifted": 94311,
+        "lifted_wrong": 14872,
+        "opportunities": 2913277,
+        "score_sum": 82861.45501603214,
+        "shown": 94311,
+        "shown_wrong": 14872,
+        "two": 94311,
+        "two_wrong": 14998,
+        "wrong_before": 1954255
+      },
+      "counter": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 55972,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 12765
+      },
+      "disputed": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 1044771,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 936004
+      },
+      "duration": {
+        "eligible": 13268,
+        "eligible_wrong": 3753,
+        "four": 9651,
+        "four_unsafe": 3126,
+        "lifted": 9651,
+        "lifted_wrong": 2681,
+        "opportunities": 1173333,
+        "score_sum": 8700.601746818007,
+        "shown": 9651,
+        "shown_wrong": 2681,
+        "two": 9651,
+        "two_wrong": 2807,
+        "wrong_before": 897131
+      },
+      "no_recent_episode": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 1750,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 526
+      },
+      "other": {
+        "eligible": 161,
+        "eligible_wrong": 60,
+        "four": 161,
+        "four_unsafe": 60,
+        "lifted": 161,
+        "lifted_wrong": 60,
+        "opportunities": 173,
+        "score_sum": 130.34145230799373,
+        "shown": 161,
+        "shown_wrong": 60,
+        "two": 161,
+        "two_wrong": 60,
+        "wrong_before": 72
+      },
+      "related": {
+        "eligible": 86041,
+        "eligible_wrong": 12366,
+        "four": 84499,
+        "four_unsafe": 12131,
+        "lifted": 84499,
+        "lifted_wrong": 12131,
+        "opportunities": 86067,
+        "score_sum": 74030.51181690619,
+        "shown": 84499,
+        "shown_wrong": 12131,
+        "two": 84499,
+        "two_wrong": 12131,
+        "wrong_before": 12367
+      },
+      "stagger": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 226882,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 37752
+      },
+      "unknown": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 324329,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 57638
+      }
+    },
+    "main": {
+      "all": {
+        "eligible": 130862,
+        "eligible_wrong": 21704,
+        "four": 125083,
+        "four_unsafe": 21099,
+        "lifted": 125091,
+        "lifted_wrong": 20774,
+        "opportunities": 4400601,
+        "score_sum": 107202.46306941682,
+        "shown": 125083,
+        "shown_wrong": 20766,
+        "two": 125083,
+        "two_wrong": 20860,
+        "wrong_before": 2916756
+      },
+      "counter": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 106433,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 25226
+      },
+      "disputed": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 1639158,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 1442288
+      },
+      "duration": {
+        "eligible": 8699,
+        "eligible_wrong": 2439,
+        "four": 8443,
+        "four_unsafe": 2692,
+        "lifted": 8447,
+        "lifted_wrong": 2372,
+        "opportunities": 1702497,
+        "score_sum": 7562.784130105699,
+        "shown": 8443,
+        "shown_wrong": 2368,
+        "two": 8443,
+        "two_wrong": 2459,
+        "wrong_before": 1275313
+      },
+      "no_recent_episode": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 1686,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 580
+      },
+      "other": {
+        "eligible": 283,
+        "eligible_wrong": 173,
+        "four": 283,
+        "four_unsafe": 173,
+        "lifted": 283,
+        "lifted_wrong": 173,
+        "opportunities": 317,
+        "score_sum": 215.59443072448173,
+        "shown": 283,
+        "shown_wrong": 173,
+        "two": 283,
+        "two_wrong": 173,
+        "wrong_before": 195
+      },
+      "related": {
+        "eligible": 121880,
+        "eligible_wrong": 19092,
+        "four": 116357,
+        "four_unsafe": 18234,
+        "lifted": 116361,
+        "lifted_wrong": 18229,
+        "opportunities": 121966,
+        "score_sum": 99424.08450858662,
+        "shown": 116357,
+        "shown_wrong": 18225,
+        "two": 116357,
+        "two_wrong": 18228,
+        "wrong_before": 19100
+      },
+      "stagger": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 339372,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 60753
+      },
+      "unknown": {
+        "eligible": 0,
+        "eligible_wrong": 0,
+        "lifted": 0,
+        "lifted_wrong": 0,
+        "opportunities": 489172,
+        "shown": 0,
+        "shown_wrong": 0,
+        "wrong_before": 93301
+      }
+    }
+  },
+  "checked": {
+    "guard": {
+      "examined": 117245,
+      "lifted": 9016,
+      "shown": 8978,
+      "ticks": 494592,
+      "urgent": 77,
+      "vetoed": 540,
+      "wrong": 1277
+    },
+    "long": {
+      "examined": 2913277,
+      "lifted": 94311,
+      "shown": 94311,
+      "ticks": 651264,
+      "urgent": 1435,
+      "vetoed": 5159,
+      "wrong": 14872
+    },
+    "main": {
+      "examined": 4400601,
+      "lifted": 125091,
+      "shown": 125083,
+      "ticks": 933888,
+      "urgent": 1375,
+      "vetoed": 5771,
+      "wrong": 20766
+    }
+  },
+  "lock": "8a30909bcb422a939f6b8864aebb81609c2f96fbf129a18c492263d4aecdf61d",
+  "source": "7762511f657d12ec837bf77b27c736b1c00fbfae5b95b028a74847bbff7fa2af"
+}

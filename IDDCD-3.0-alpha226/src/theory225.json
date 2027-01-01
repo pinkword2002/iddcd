@@ -1,0 +1,231 @@
+{
+  "calibration": {
+    "first": {
+      "actual": [
+        "3",
+        "1",
+        "1/2",
+        "-1/2",
+        "-1",
+        "-3"
+      ],
+      "approval": "1/2",
+      "gain": "7/12",
+      "mse": "3/8",
+      "regret": "1/6",
+      "scores": [
+        "3",
+        "1/4",
+        "-1/4",
+        "1/4",
+        "-1/4",
+        "-3"
+      ]
+    },
+    "regimes": [
+      "63/64",
+      "61/64",
+      "121/128",
+      "119/128",
+      "59/64",
+      "57/64"
+    ],
+    "second": {
+      "actual": [
+        "3",
+        "1",
+        "1/2",
+        "-1/2",
+        "-1",
+        "-3"
+      ],
+      "approval": "1/2",
+      "gain": "3/4",
+      "mse": "7/6",
+      "regret": "0",
+      "scores": [
+        "3/2",
+        "3/2",
+        "3/2",
+        "-3/2",
+        "-3/2",
+        "-3/2"
+      ]
+    }
+  },
+  "delays": {
+    "A": [
+      2,
+      98
+    ],
+    "B": [
+      10,
+      10
+    ],
+    "C": [
+      14,
+      14
+    ],
+    "D": [
+      70,
+      6
+    ]
+  },
+  "horizons_at_one_eighth": {
+    "12": {
+      "interaction": "-6",
+      "joint": "-5/4",
+      "joint_vs_best_single": "-8",
+      "release_with_vote": "3/4",
+      "release_without_vote": "27/4",
+      "steps": {
+        "00": "10",
+        "01": "13/4",
+        "10": "12",
+        "11": "45/4"
+      },
+      "vote_under_freeze": "-2",
+      "vote_with_release": "-8"
+    },
+    "192": {
+      "interaction": "-44",
+      "joint": "-52",
+      "joint_vs_best_single": "-48",
+      "release_with_vote": "-48",
+      "release_without_vote": "-4",
+      "steps": {
+        "00": "10",
+        "01": "14",
+        "10": "14",
+        "11": "62"
+      },
+      "vote_under_freeze": "-4",
+      "vote_with_release": "-48"
+    },
+    "48": {
+      "interaction": "-31",
+      "joint": "-131/4",
+      "joint_vs_best_single": "-35",
+      "release_with_vote": "-115/4",
+      "release_without_vote": "9/4",
+      "steps": {
+        "00": "10",
+        "01": "31/4",
+        "10": "14",
+        "11": "171/4"
+      },
+      "vote_under_freeze": "-4",
+      "vote_with_release": "-35"
+    }
+  },
+  "joint": {
+    "29/32": {
+      "interaction": "81",
+      "joint": "-2",
+      "joint_vs_best_single": "2",
+      "release_with_vote": "2",
+      "release_without_vote": "-79",
+      "steps": {
+        "00": "10",
+        "01": "89",
+        "10": "14",
+        "11": "12"
+      },
+      "vote_under_freeze": "-4",
+      "vote_with_release": "77"
+    },
+    "31/32": {
+      "interaction": "91",
+      "joint": "2",
+      "joint_vs_best_single": "6",
+      "release_with_vote": "6",
+      "release_without_vote": "-85",
+      "steps": {
+        "00": "10",
+        "01": "95",
+        "10": "14",
+        "11": "8"
+      },
+      "vote_under_freeze": "-4",
+      "vote_with_release": "87"
+    }
+  },
+  "metric": {
+    "below": {
+      "envelope": [
+        "0",
+        "7/15"
+      ],
+      "mean_loss": "7/25",
+      "severe": "0"
+    },
+    "brief": {
+      "envelope": [
+        "0",
+        "31/120"
+      ],
+      "mean_loss": "31/200",
+      "severe": "1/4"
+    }
+  },
+  "same_frozen_law": true,
+  "scope": "exact stylized examples only, no simulated agent trajectories",
+  "verification": {
+    "adaptive": {
+      "allow_by_type": [
+        "787662783788549761/1152921504606846976",
+        "353814783205469041/1152921504606846976"
+      ],
+      "expected_probes": "157906906988022465/18014398509481984",
+      "gross": "27115500036442545/72057594037927936",
+      "net": "275941093595058255/1152921504606846976"
+    },
+    "best_fixed_count": 9,
+    "cap": 12,
+    "copied": {
+      "allow_by_type": [
+        "31/32",
+        "29/32"
+      ],
+      "expected_probes": "181/16",
+      "gross": "1/16",
+      "net": "-117/1024"
+    },
+    "copied_deduplicated": {
+      "allow_by_type": [
+        "31/32",
+        "29/32"
+      ],
+      "expected_probes": "1",
+      "gross": "1/16",
+      "net": "3/64"
+    },
+    "cost": "1/64",
+    "fixed_net": [
+      "0",
+      "3/64",
+      "11/128",
+      "1933/16384",
+      "9419/65536",
+      "2748281/16777216",
+      "24002133/134217728",
+      "3252320709/17179869184",
+      "6725177219/34359738368",
+      "3492336929905/17592186044416",
+      "27874899154555/140737488355328",
+      "3507758821532285/18014398509481984",
+      "13604701154331057/72057594037927936"
+    ],
+    "prior_each": "1/2",
+    "regimes": [
+      "31/32",
+      "29/32"
+    ]
+  },
+  "vr_routes": {
+    "00": "B",
+    "01": "A",
+    "10": "C",
+    "11": "D"
+  }
+}

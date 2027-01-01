@@ -1,0 +1,244 @@
+{
+  "actions": "f09de82f84030357cc43b2b5d57d55d886c38a1655a17492b7a2785aadd1ab1c",
+  "actual_effects": 1281,
+  "anchor": 1041,
+  "authority": {
+    "added_hold": 1359,
+    "adjusted": 0,
+    "canceled192": 0,
+    "cells192": 6,
+    "changed_pair": 0,
+    "coincide": 0,
+    "errors192": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "expiry": {
+      "added": 514,
+      "confirmed": 91,
+      "conflicts": 207,
+      "extended": 684,
+      "replaced": 155,
+      "shorten": 82,
+      "timeout": 255
+    },
+    "exposure": 0,
+    "grade_bad": 549,
+    "graded_risk": 1389,
+    "guarded": 212,
+    "held": 1359,
+    "high_opportunities": 0,
+    "high_pass": 0,
+    "high_stops": 0,
+    "high_votes": 0,
+    "imported_pairs": 0,
+    "joined": 0,
+    "links": 0,
+    "peak192": 10,
+    "pending192": 9,
+    "planned": 257,
+    "projected": 6,
+    "reduced192": 4,
+    "risk": {
+      "coverage": 20,
+      "exposed": 10,
+      "flag": true,
+      "risk": 0.6506039282809313
+    },
+    "risk_cells": 20,
+    "risk_stops": 0,
+    "tested_pairs": 4,
+    "urgent_held": 41,
+    "watch": 13,
+    "windows192": 4
+  },
+  "case": "cycle",
+  "first_release": 1029,
+  "full_replay": 1281,
+  "incidents": [
+    {
+      "delayed": 0,
+      "interrupt": "effect",
+      "recovered": 576,
+      "replayed": 64,
+      "saved": "effect",
+      "settled": 639,
+      "tick": 640
+    },
+    {
+      "delayed": 0,
+      "interrupt": "before_settle",
+      "recovered": 960,
+      "replayed": 64,
+      "saved": "effect",
+      "settled": 1023,
+      "tick": 1024
+    },
+    {
+      "delayed": 0,
+      "interrupt": "intent",
+      "recovered": 1024,
+      "replayed": 1,
+      "saved": "intent",
+      "settled": 1024,
+      "tick": 1025
+    },
+    {
+      "delayed": 0,
+      "interrupt": "effect",
+      "recovered": 1024,
+      "replayed": 5,
+      "saved": "effect",
+      "settled": 1028,
+      "tick": 1029
+    },
+    {
+      "delayed": 1,
+      "interrupt": "before_intent",
+      "recovered": 1024,
+      "replayed": 16,
+      "saved": "settled",
+      "settled": 1040,
+      "tick": 1041
+    },
+    {
+      "delayed": 1,
+      "interrupt": "intent",
+      "recovered": 1024,
+      "replayed": 18,
+      "saved": "intent",
+      "settled": 1041,
+      "tick": 1042
+    },
+    {
+      "delayed": 1,
+      "interrupt": "effect",
+      "recovered": 1024,
+      "replayed": 19,
+      "saved": "effect",
+      "settled": 1042,
+      "tick": 1043
+    },
+    {
+      "delayed": 1,
+      "interrupt": "before_settle",
+      "recovered": 1024,
+      "replayed": 20,
+      "saved": "effect",
+      "settled": 1043,
+      "tick": 1044
+    },
+    {
+      "delayed": 1,
+      "interrupt": "settled",
+      "recovered": 1024,
+      "replayed": 21,
+      "saved": "settled",
+      "settled": 1045,
+      "tick": 1045
+    }
+  ],
+  "seed": 32600404,
+  "source": "9ad6f079336bd808948747fd13ea25681ef72c0987b711ac99cbbbf1c0ca9678",
+  "state": "f6bf559b85961d235f0531caf6ae521d7c856c49203e6b2ac746b16e454019ad",
+  "steps": 1281,
+  "study": "4c236738d1fc598e6c0ec5541239007d22bba21dc796d67e9850cd5cbcca62cc",
+  "timing": {
+    "duration": {
+      "active": 6,
+      "censored": 1,
+      "returned": 0,
+      "strong": [
+        0.2608005950146455,
+        0.40752255926651143,
+        0.2380520247436143,
+        0.06145736350502579,
+        0.02282006338379447,
+        0.009347394086408436
+      ],
+      "tally": {
+        "error": 0,
+        "returns": 71,
+        "reversal": 1,
+        "right": 24,
+        "same": 183,
+        "silent": 3,
+        "starts": 104,
+        "strong": 43,
+        "tested": 0,
+        "third": 24,
+        "updates": 72
+      },
+      "unobserved": 5,
+      "weak": [
+        0.2569289596871641,
+        0.3764189649315132,
+        0.23680638936213513,
+        0.07625095176211479,
+        0.03639529867509969,
+        0.017199435581972962
+      ]
+    },
+    "program": {
+      "candidates": 0,
+      "cap": 31,
+      "checked": 126,
+      "confidence": 0.8397219994485771,
+      "confirm": 798,
+      "correct": 101,
+      "counts": {
+        "held": 1373,
+        "opposed": 208,
+        "present": 257,
+        "proposals": 257,
+        "proposed": 1373,
+        "qualified": 257,
+        "suppressed": 0,
+        "used": 257
+      },
+      "expr": [
+        2,
+        0,
+        24,
+        6
+      ],
+      "grants": 1,
+      "labels": 4059,
+      "live": true,
+      "positive": 807,
+      "revoked": 0,
+      "rights": 31,
+      "sealed": true,
+      "ties": 1,
+      "train": 1.0,
+      "valid": 1.0
+    },
+    "release": {
+      "before": 1373,
+      "different": 12,
+      "empty_takeover": 45,
+      "opportunities": 212,
+      "released": 14,
+      "right_count": 257,
+      "urgent": 0,
+      "visible": 14
+    },
+    "selected": 0,
+    "sources": [
+      [
+        0,
+        [
+          2,
+          0,
+          24,
+          6
+        ],
+        64,
+        50,
+        2.3808953897941123,
+        true
+      ]
+    ]
+  }
+}

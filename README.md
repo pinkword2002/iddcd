@@ -4,6 +4,24 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 226 · 旧经验何时可以重新参与决策？
+
+**[研究入口与核心复核](IDDCD-3.0-alpha226/README.md)** · [简短记录](IDDCD-3.0-alpha226/src/Alpha-226-notes.md) · [模型结构](IDDCD-3.0-alpha226/src/model226.md) · [核心源码](IDDCD-3.0-alpha226/src/mind226.py) · [对照表](IDDCD-3.0-alpha226/src/comparison226.md) · [下一阶段交接](IDDCD-3.0-alpha226/src/handoff227.md)
+
+[模型源码 ZIP](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha226/downloads/IDDCD-3.0-Alpha-226-model.zip?download=1) · [单文件程序](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha226/downloads/IDDCD-3.0-Alpha-226.pyz?download=1) · [离线交互回放](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha226/downloads/IDDCD-3.0-Alpha-226-replay.html?download=1) · [Alpha 227 交接包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha226/downloads/IDDCD-3.0-Alpha-227-handoff.zip?download=1)
+
+[Alpha 225](IDDCD-3.0-alpha226/src/Alpha-225-notes.md) 研究规则的长期价值与过期经验隔离。226 用个体亲自获得的反馈预测变化还会持续多久，检验恢复证据，并从限时示范中学习竞争规则。沿用[六项核心设计](IDDCD-3.0-alpha226/src/definitions/IDDCD-core-designs.md)与[六元交互理论](IDDCD-3.0-alpha226/src/definitions/IDDCD-six-way-interaction.md)。
+
+在复杂情境和长程模拟中，相比 225，226 的严重需要缺口时间占比分别下降 0.905 和 0.773 个百分点，仍高于惯常用途规则。在[独立竞争](IDDCD-3.0-alpha226/src/rival226.md)中，226 相比 225 增加 0.734 个百分点。保留研究候选，日常入口继续使用 `shadow`。
+
+使用 CPython 3.12，在仓库根目录运行。第一条可直接演示。第二条从随附交接包校验并补齐三个示例和回放文件。第三条核对精简版本的源码、预案与核心证据。大型逐步轨迹保留在独立研究包，未纳入此分支。
+
+~~~sh
+python3 -BES IDDCD-3.0-alpha226/src/iddcd226.py example --compare
+python3 -BES IDDCD-3.0-alpha226/prepare226.py
+python3 -BES IDDCD-3.0-alpha226/src/verify226.py --core
+~~~
+
 ## IDDCD 3.0 Alpha 224 · 更准确地估计贡献，能否改善行动？
 
 **[新窗口交接包](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha224/downloads/IDDCD-3.0-Alpha-225-handoff.zip?download=1)** · [启动词](IDDCD-3.0-alpha224/handoff/START-HERE.md) · [交接书与 Alpha 225 建议](IDDCD-3.0-alpha224/handoff/IDDCD-3.0-Handoff-Alpha-225.md) · [研究目录与数据还原](IDDCD-3.0-alpha224/README.md)

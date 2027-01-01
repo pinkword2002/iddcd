@@ -1,0 +1,2988 @@
+{
+  "archive": "eaa90b5b228b9de72a96ab4a313a0dd5d4bd1a50497b912137c727e4ad25d71a",
+  "cases": [
+    "cycle",
+    "relay"
+  ],
+  "comparisons": {
+    "legacy": {
+      "above_one_pp": {
+        "introduced": 7,
+        "neither": 23,
+        "persisted": 5,
+        "reduced_but_persisted": 1,
+        "removed": 5
+      },
+      "any_harm": {
+        "introduced": 6,
+        "neither": 16,
+        "persisted": 15,
+        "reduced_but_persisted": 5,
+        "removed": 3
+      },
+      "filtered_minus_blank": {
+        "average_pp": 0.14174107142857142,
+        "better": 19,
+        "loss_steps": 1347,
+        "net_steps": 254,
+        "saved_steps": 1093,
+        "tied": 0,
+        "worse": 21
+      },
+      "filtered_minus_reference": {
+        "average_pp": 0.22600446428571427,
+        "better": 16,
+        "loss_steps": 1331,
+        "net_steps": 405,
+        "saved_steps": 926,
+        "tied": 5,
+        "worse": 19
+      },
+      "identical_action_pairs": 5,
+      "identical_input": 4,
+      "opposite_by_case": 14,
+      "reference_minus_blank": {
+        "average_pp": -0.08426339285714286,
+        "better": 22,
+        "loss_steps": 1009,
+        "net_steps": -151,
+        "saved_steps": 1160,
+        "tied": 0,
+        "worse": 18
+      }
+    },
+    "sample": {
+      "above_one_pp": {
+        "introduced": 5,
+        "neither": 23,
+        "persisted": 7,
+        "reduced_but_persisted": 3,
+        "removed": 5
+      },
+      "any_harm": {
+        "introduced": 6,
+        "neither": 12,
+        "persisted": 15,
+        "reduced_but_persisted": 6,
+        "removed": 7
+      },
+      "filtered_minus_blank": {
+        "average_pp": 0.14174107142857142,
+        "better": 19,
+        "loss_steps": 1347,
+        "net_steps": 254,
+        "saved_steps": 1093,
+        "tied": 0,
+        "worse": 21
+      },
+      "filtered_minus_reference": {
+        "average_pp": -0.04631696428571429,
+        "better": 16,
+        "loss_steps": 981,
+        "net_steps": -83,
+        "saved_steps": 1064,
+        "tied": 10,
+        "worse": 14
+      },
+      "identical_action_pairs": 9,
+      "identical_input": 7,
+      "opposite_by_case": 18,
+      "reference_minus_blank": {
+        "average_pp": 0.18805803571428573,
+        "better": 18,
+        "loss_steps": 1401,
+        "net_steps": 337,
+        "saved_steps": 1064,
+        "tied": 0,
+        "worse": 22
+      }
+    }
+  },
+  "pairs": 40,
+  "plan": "d9daaa85e98a4a7fb89fec47735ec896e1943c84957126995aacd659d3a88ded",
+  "rows": [
+    {
+      "donor": 32310000,
+      "recipient": 32330000,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 5,
+        "placebo": 3,
+        "sample": 3,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          495,
+          463
+        ],
+        "filtered": [
+          483,
+          489
+        ],
+        "legacy": [
+          403,
+          464
+        ],
+        "placebo": [
+          464,
+          584
+        ],
+        "sample": [
+          451,
+          497
+        ],
+        "tight": [
+          483,
+          489
+        ]
+      }
+    },
+    {
+      "donor": 32310001,
+      "recipient": 32330001,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 5,
+        "placebo": 3,
+        "sample": 3,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          388,
+          468
+        ],
+        "filtered": [
+          411,
+          460
+        ],
+        "legacy": [
+          569,
+          385
+        ],
+        "placebo": [
+          380,
+          452
+        ],
+        "sample": [
+          525,
+          449
+        ],
+        "tight": [
+          411,
+          460
+        ]
+      }
+    },
+    {
+      "donor": 32310002,
+      "recipient": 32330002,
+      "rules": {
+        "blank": 0,
+        "filtered": 5,
+        "legacy": 7,
+        "placebo": 5,
+        "sample": 5,
+        "tight": 5
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          345,
+          334
+        ],
+        "filtered": [
+          335,
+          414
+        ],
+        "legacy": [
+          402,
+          331
+        ],
+        "placebo": [
+          401,
+          289
+        ],
+        "sample": [
+          419,
+          397
+        ],
+        "tight": [
+          335,
+          414
+        ]
+      }
+    },
+    {
+      "donor": 32310003,
+      "recipient": 32330003,
+      "rules": {
+        "blank": 0,
+        "filtered": 5,
+        "legacy": 5,
+        "placebo": 4,
+        "sample": 5,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": true,
+        "placebo": false,
+        "sample": true,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          549,
+          459
+        ],
+        "filtered": [
+          463,
+          451
+        ],
+        "legacy": [
+          463,
+          451
+        ],
+        "placebo": [
+          535,
+          407
+        ],
+        "sample": [
+          463,
+          451
+        ],
+        "tight": [
+          522,
+          478
+        ]
+      }
+    },
+    {
+      "donor": 32310004,
+      "recipient": 32330004,
+      "rules": {
+        "blank": 0,
+        "filtered": 5,
+        "legacy": 9,
+        "placebo": 3,
+        "sample": 5,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          406,
+          481
+        ],
+        "filtered": [
+          386,
+          559
+        ],
+        "legacy": [
+          386,
+          451
+        ],
+        "placebo": [
+          419,
+          494
+        ],
+        "sample": [
+          418,
+          454
+        ],
+        "tight": [
+          418,
+          519
+        ]
+      }
+    },
+    {
+      "donor": 32310005,
+      "recipient": 32330005,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 6,
+        "placebo": 2,
+        "sample": 4,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          494,
+          472
+        ],
+        "filtered": [
+          481,
+          467
+        ],
+        "legacy": [
+          511,
+          453
+        ],
+        "placebo": [
+          472,
+          505
+        ],
+        "sample": [
+          434,
+          375
+        ],
+        "tight": [
+          468,
+          453
+        ]
+      }
+    },
+    {
+      "donor": 32310006,
+      "recipient": 32330006,
+      "rules": {
+        "blank": 0,
+        "filtered": 6,
+        "legacy": 9,
+        "placebo": 6,
+        "sample": 6,
+        "tight": 6
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          458,
+          452
+        ],
+        "filtered": [
+          434,
+          402
+        ],
+        "legacy": [
+          450,
+          437
+        ],
+        "placebo": [
+          542,
+          479
+        ],
+        "sample": [
+          473,
+          462
+        ],
+        "tight": [
+          434,
+          402
+        ]
+      }
+    },
+    {
+      "donor": 32310007,
+      "recipient": 32330007,
+      "rules": {
+        "blank": 0,
+        "filtered": 9,
+        "legacy": 10,
+        "placebo": 7,
+        "sample": 9,
+        "tight": 7
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          345,
+          420
+        ],
+        "filtered": [
+          404,
+          426
+        ],
+        "legacy": [
+          373,
+          506
+        ],
+        "placebo": [
+          442,
+          437
+        ],
+        "sample": [
+          373,
+          471
+        ],
+        "tight": [
+          390,
+          431
+        ]
+      }
+    },
+    {
+      "donor": 32310008,
+      "recipient": 32330008,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 5,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": true,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          473,
+          340
+        ],
+        "filtered": [
+          428,
+          472
+        ],
+        "legacy": [
+          422,
+          426
+        ],
+        "placebo": [
+          400,
+          345
+        ],
+        "sample": [
+          428,
+          472
+        ],
+        "tight": [
+          428,
+          472
+        ]
+      }
+    },
+    {
+      "donor": 32310009,
+      "recipient": 32330009,
+      "rules": {
+        "blank": 0,
+        "filtered": 7,
+        "legacy": 9,
+        "placebo": 2,
+        "sample": 7,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          437,
+          499
+        ],
+        "filtered": [
+          433,
+          448
+        ],
+        "legacy": [
+          468,
+          454
+        ],
+        "placebo": [
+          435,
+          640
+        ],
+        "sample": [
+          475,
+          447
+        ],
+        "tight": [
+          480,
+          483
+        ]
+      }
+    },
+    {
+      "donor": 32310010,
+      "recipient": 32330010,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 3,
+        "placebo": 1,
+        "sample": 3,
+        "tight": 1
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          true
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          true
+        ],
+        "placebo": [
+          false,
+          true
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          false,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": true,
+        "placebo": false,
+        "sample": true,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          431,
+          432
+        ],
+        "filtered": [
+          375,
+          432
+        ],
+        "legacy": [
+          375,
+          432
+        ],
+        "placebo": [
+          431,
+          432
+        ],
+        "sample": [
+          375,
+          432
+        ],
+        "tight": [
+          431,
+          432
+        ]
+      }
+    },
+    {
+      "donor": 32310011,
+      "recipient": 32330011,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 7,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          442,
+          410
+        ],
+        "filtered": [
+          498,
+          435
+        ],
+        "legacy": [
+          439,
+          444
+        ],
+        "placebo": [
+          467,
+          418
+        ],
+        "sample": [
+          406,
+          351
+        ],
+        "tight": [
+          498,
+          435
+        ]
+      }
+    },
+    {
+      "donor": 32310012,
+      "recipient": 32330012,
+      "rules": {
+        "blank": 0,
+        "filtered": 6,
+        "legacy": 10,
+        "placebo": 1,
+        "sample": 6,
+        "tight": 1
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          407,
+          392
+        ],
+        "filtered": [
+          415,
+          379
+        ],
+        "legacy": [
+          354,
+          376
+        ],
+        "placebo": [
+          500,
+          330
+        ],
+        "sample": [
+          433,
+          376
+        ],
+        "tight": [
+          423,
+          395
+        ]
+      }
+    },
+    {
+      "donor": 32310013,
+      "recipient": 32330013,
+      "rules": {
+        "blank": 0,
+        "filtered": 2,
+        "legacy": 6,
+        "placebo": 2,
+        "sample": 2,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          true,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          548,
+          423
+        ],
+        "filtered": [
+          548,
+          459
+        ],
+        "legacy": [
+          548,
+          474
+        ],
+        "placebo": [
+          471,
+          465
+        ],
+        "sample": [
+          548,
+          498
+        ],
+        "tight": [
+          548,
+          459
+        ]
+      }
+    },
+    {
+      "donor": 32310014,
+      "recipient": 32330014,
+      "rules": {
+        "blank": 0,
+        "filtered": 8,
+        "legacy": 9,
+        "placebo": 8,
+        "sample": 8,
+        "tight": 8
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": true,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          384,
+          406
+        ],
+        "filtered": [
+          370,
+          385
+        ],
+        "legacy": [
+          381,
+          434
+        ],
+        "placebo": [
+          349,
+          400
+        ],
+        "sample": [
+          370,
+          385
+        ],
+        "tight": [
+          370,
+          385
+        ]
+      }
+    },
+    {
+      "donor": 32310015,
+      "recipient": 32330015,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 5,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          424,
+          451
+        ],
+        "filtered": [
+          447,
+          523
+        ],
+        "legacy": [
+          383,
+          401
+        ],
+        "placebo": [
+          390,
+          488
+        ],
+        "sample": [
+          354,
+          437
+        ],
+        "tight": [
+          447,
+          523
+        ]
+      }
+    },
+    {
+      "donor": 32310016,
+      "recipient": 32330016,
+      "rules": {
+        "blank": 0,
+        "filtered": 2,
+        "legacy": 5,
+        "placebo": 2,
+        "sample": 2,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          545,
+          514
+        ],
+        "filtered": [
+          532,
+          583
+        ],
+        "legacy": [
+          430,
+          582
+        ],
+        "placebo": [
+          533,
+          527
+        ],
+        "sample": [
+          553,
+          544
+        ],
+        "tight": [
+          532,
+          583
+        ]
+      }
+    },
+    {
+      "donor": 32310017,
+      "recipient": 32330017,
+      "rules": {
+        "blank": 0,
+        "filtered": 2,
+        "legacy": 9,
+        "placebo": 2,
+        "sample": 2,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          301,
+          352
+        ],
+        "filtered": [
+          338,
+          302
+        ],
+        "legacy": [
+          306,
+          297
+        ],
+        "placebo": [
+          310,
+          323
+        ],
+        "sample": [
+          321,
+          359
+        ],
+        "tight": [
+          338,
+          302
+        ]
+      }
+    },
+    {
+      "donor": 32310018,
+      "recipient": 32330018,
+      "rules": {
+        "blank": 0,
+        "filtered": 5,
+        "legacy": 7,
+        "placebo": 5,
+        "sample": 5,
+        "tight": 5
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          498,
+          421
+        ],
+        "filtered": [
+          371,
+          502
+        ],
+        "legacy": [
+          385,
+          426
+        ],
+        "placebo": [
+          409,
+          475
+        ],
+        "sample": [
+          396,
+          485
+        ],
+        "tight": [
+          371,
+          502
+        ]
+      }
+    },
+    {
+      "donor": 32310019,
+      "recipient": 32330019,
+      "rules": {
+        "blank": 0,
+        "filtered": 1,
+        "legacy": 2,
+        "placebo": 1,
+        "sample": 1,
+        "tight": 1
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": true,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          381,
+          465
+        ],
+        "filtered": [
+          381,
+          524
+        ],
+        "legacy": [
+          363,
+          453
+        ],
+        "placebo": [
+          381,
+          436
+        ],
+        "sample": [
+          381,
+          524
+        ],
+        "tight": [
+          381,
+          524
+        ]
+      }
+    },
+    {
+      "donor": 32310020,
+      "recipient": 32330020,
+      "rules": {
+        "blank": 0,
+        "filtered": 7,
+        "legacy": 9,
+        "placebo": 3,
+        "sample": 7,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          430,
+          404
+        ],
+        "filtered": [
+          476,
+          388
+        ],
+        "legacy": [
+          475,
+          374
+        ],
+        "placebo": [
+          455,
+          402
+        ],
+        "sample": [
+          388,
+          406
+        ],
+        "tight": [
+          428,
+          349
+        ]
+      }
+    },
+    {
+      "donor": 32310021,
+      "recipient": 32330021,
+      "rules": {
+        "blank": 0,
+        "filtered": 2,
+        "legacy": 6,
+        "placebo": 2,
+        "sample": 2,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          316,
+          425
+        ],
+        "filtered": [
+          436,
+          357
+        ],
+        "legacy": [
+          310,
+          366
+        ],
+        "placebo": [
+          407,
+          371
+        ],
+        "sample": [
+          372,
+          347
+        ],
+        "tight": [
+          436,
+          357
+        ]
+      }
+    },
+    {
+      "donor": 32310022,
+      "recipient": 32330022,
+      "rules": {
+        "blank": 0,
+        "filtered": 7,
+        "legacy": 7,
+        "placebo": 1,
+        "sample": 7,
+        "tight": 1
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": true,
+        "placebo": false,
+        "sample": true,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          431,
+          391
+        ],
+        "filtered": [
+          477,
+          388
+        ],
+        "legacy": [
+          477,
+          388
+        ],
+        "placebo": [
+          431,
+          391
+        ],
+        "sample": [
+          477,
+          388
+        ],
+        "tight": [
+          459,
+          484
+        ]
+      }
+    },
+    {
+      "donor": 32310023,
+      "recipient": 32330023,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 9,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          392,
+          420
+        ],
+        "filtered": [
+          388,
+          419
+        ],
+        "legacy": [
+          431,
+          452
+        ],
+        "placebo": [
+          442,
+          563
+        ],
+        "sample": [
+          399,
+          403
+        ],
+        "tight": [
+          388,
+          419
+        ]
+      }
+    },
+    {
+      "donor": 32310024,
+      "recipient": 32330024,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 6,
+        "placebo": 3,
+        "sample": 3,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          369,
+          437
+        ],
+        "filtered": [
+          351,
+          458
+        ],
+        "legacy": [
+          367,
+          488
+        ],
+        "placebo": [
+          348,
+          403
+        ],
+        "sample": [
+          365,
+          455
+        ],
+        "tight": [
+          351,
+          458
+        ]
+      }
+    },
+    {
+      "donor": 32310025,
+      "recipient": 32330025,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 7,
+        "placebo": 3,
+        "sample": 3,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          442,
+          248
+        ],
+        "filtered": [
+          382,
+          434
+        ],
+        "legacy": [
+          432,
+          370
+        ],
+        "placebo": [
+          407,
+          334
+        ],
+        "sample": [
+          410,
+          412
+        ],
+        "tight": [
+          382,
+          434
+        ]
+      }
+    },
+    {
+      "donor": 32310026,
+      "recipient": 32330026,
+      "rules": {
+        "blank": 0,
+        "filtered": 7,
+        "legacy": 8,
+        "placebo": 2,
+        "sample": 7,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          296,
+          332
+        ],
+        "filtered": [
+          430,
+          365
+        ],
+        "legacy": [
+          345,
+          422
+        ],
+        "placebo": [
+          318,
+          354
+        ],
+        "sample": [
+          343,
+          409
+        ],
+        "tight": [
+          305,
+          393
+        ]
+      }
+    },
+    {
+      "donor": 32310027,
+      "recipient": 32330027,
+      "rules": {
+        "blank": 0,
+        "filtered": 6,
+        "legacy": 10,
+        "placebo": 3,
+        "sample": 6,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          502,
+          499
+        ],
+        "filtered": [
+          556,
+          423
+        ],
+        "legacy": [
+          469,
+          506
+        ],
+        "placebo": [
+          502,
+          444
+        ],
+        "sample": [
+          526,
+          429
+        ],
+        "tight": [
+          556,
+          484
+        ]
+      }
+    },
+    {
+      "donor": 32310028,
+      "recipient": 32330028,
+      "rules": {
+        "blank": 0,
+        "filtered": 7,
+        "legacy": 9,
+        "placebo": 2,
+        "sample": 7,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          520,
+          401
+        ],
+        "filtered": [
+          479,
+          389
+        ],
+        "legacy": [
+          479,
+          440
+        ],
+        "placebo": [
+          566,
+          389
+        ],
+        "sample": [
+          479,
+          389
+        ],
+        "tight": [
+          634,
+          451
+        ]
+      }
+    },
+    {
+      "donor": 32310029,
+      "recipient": 32330029,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 7,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          432,
+          435
+        ],
+        "filtered": [
+          412,
+          372
+        ],
+        "legacy": [
+          395,
+          534
+        ],
+        "placebo": [
+          427,
+          440
+        ],
+        "sample": [
+          460,
+          519
+        ],
+        "tight": [
+          412,
+          372
+        ]
+      }
+    },
+    {
+      "donor": 32310030,
+      "recipient": 32330030,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 4,
+        "placebo": 3,
+        "sample": 3,
+        "tight": 3
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          563,
+          422
+        ],
+        "filtered": [
+          393,
+          415
+        ],
+        "legacy": [
+          498,
+          415
+        ],
+        "placebo": [
+          481,
+          553
+        ],
+        "sample": [
+          434,
+          429
+        ],
+        "tight": [
+          393,
+          415
+        ]
+      }
+    },
+    {
+      "donor": 32310031,
+      "recipient": 32330031,
+      "rules": {
+        "blank": 0,
+        "filtered": 9,
+        "legacy": 10,
+        "placebo": 9,
+        "sample": 9,
+        "tight": 9
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          450,
+          414
+        ],
+        "filtered": [
+          371,
+          500
+        ],
+        "legacy": [
+          371,
+          500
+        ],
+        "placebo": [
+          425,
+          389
+        ],
+        "sample": [
+          371,
+          500
+        ],
+        "tight": [
+          371,
+          500
+        ]
+      }
+    },
+    {
+      "donor": 32310032,
+      "recipient": 32330032,
+      "rules": {
+        "blank": 0,
+        "filtered": 5,
+        "legacy": 8,
+        "placebo": 5,
+        "sample": 5,
+        "tight": 5
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          470,
+          317
+        ],
+        "filtered": [
+          491,
+          544
+        ],
+        "legacy": [
+          437,
+          409
+        ],
+        "placebo": [
+          330,
+          419
+        ],
+        "sample": [
+          484,
+          426
+        ],
+        "tight": [
+          491,
+          544
+        ]
+      }
+    },
+    {
+      "donor": 32310033,
+      "recipient": 32330033,
+      "rules": {
+        "blank": 0,
+        "filtered": 9,
+        "legacy": 10,
+        "placebo": 5,
+        "sample": 9,
+        "tight": 5
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          true
+        ],
+        "tight": [
+          false,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          401,
+          519
+        ],
+        "filtered": [
+          453,
+          472
+        ],
+        "legacy": [
+          462,
+          472
+        ],
+        "placebo": [
+          482,
+          516
+        ],
+        "sample": [
+          453,
+          472
+        ],
+        "tight": [
+          496,
+          472
+        ]
+      }
+    },
+    {
+      "donor": 32310034,
+      "recipient": 32330034,
+      "rules": {
+        "blank": 0,
+        "filtered": 8,
+        "legacy": 10,
+        "placebo": 2,
+        "sample": 8,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          413,
+          420
+        ],
+        "filtered": [
+          387,
+          342
+        ],
+        "legacy": [
+          373,
+          329
+        ],
+        "placebo": [
+          394,
+          387
+        ],
+        "sample": [
+          398,
+          329
+        ],
+        "tight": [
+          460,
+          364
+        ]
+      }
+    },
+    {
+      "donor": 32310035,
+      "recipient": 32330035,
+      "rules": {
+        "blank": 0,
+        "filtered": 4,
+        "legacy": 6,
+        "placebo": 4,
+        "sample": 4,
+        "tight": 4
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          416,
+          429
+        ],
+        "filtered": [
+          385,
+          456
+        ],
+        "legacy": [
+          419,
+          357
+        ],
+        "placebo": [
+          541,
+          442
+        ],
+        "sample": [
+          450,
+          479
+        ],
+        "tight": [
+          385,
+          456
+        ]
+      }
+    },
+    {
+      "donor": 32310036,
+      "recipient": 32330036,
+      "rules": {
+        "blank": 0,
+        "filtered": 8,
+        "legacy": 10,
+        "placebo": 2,
+        "sample": 8,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          false
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          358,
+          426
+        ],
+        "filtered": [
+          326,
+          407
+        ],
+        "legacy": [
+          338,
+          417
+        ],
+        "placebo": [
+          417,
+          438
+        ],
+        "sample": [
+          431,
+          413
+        ],
+        "tight": [
+          363,
+          451
+        ]
+      }
+    },
+    {
+      "donor": 32310037,
+      "recipient": 32330037,
+      "rules": {
+        "blank": 0,
+        "filtered": 3,
+        "legacy": 5,
+        "placebo": 2,
+        "sample": 3,
+        "tight": 2
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          false,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": false
+      },
+      "severe": {
+        "blank": [
+          378,
+          384
+        ],
+        "filtered": [
+          309,
+          415
+        ],
+        "legacy": [
+          434,
+          293
+        ],
+        "placebo": [
+          378,
+          373
+        ],
+        "sample": [
+          334,
+          361
+        ],
+        "tight": [
+          347,
+          415
+        ]
+      }
+    },
+    {
+      "donor": 32310038,
+      "recipient": 32330038,
+      "rules": {
+        "blank": 0,
+        "filtered": 6,
+        "legacy": 9,
+        "placebo": 6,
+        "sample": 6,
+        "tight": 6
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          false
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          false,
+          false
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          false,
+          false
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": false,
+        "placebo": false,
+        "sample": false,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          448,
+          509
+        ],
+        "filtered": [
+          423,
+          374
+        ],
+        "legacy": [
+          410,
+          541
+        ],
+        "placebo": [
+          505,
+          437
+        ],
+        "sample": [
+          429,
+          540
+        ],
+        "tight": [
+          423,
+          374
+        ]
+      }
+    },
+    {
+      "donor": 32310039,
+      "recipient": 32330039,
+      "rules": {
+        "blank": 0,
+        "filtered": 1,
+        "legacy": 1,
+        "placebo": 1,
+        "sample": 1,
+        "tight": 1
+      },
+      "same_commands": {
+        "blank": [
+          false,
+          true
+        ],
+        "filtered": [
+          true,
+          true
+        ],
+        "legacy": [
+          true,
+          true
+        ],
+        "placebo": [
+          false,
+          false
+        ],
+        "sample": [
+          true,
+          true
+        ],
+        "tight": [
+          true,
+          true
+        ]
+      },
+      "same_packet": {
+        "blank": false,
+        "filtered": true,
+        "legacy": true,
+        "placebo": false,
+        "sample": true,
+        "tight": true
+      },
+      "severe": {
+        "blank": [
+          360,
+          333
+        ],
+        "filtered": [
+          390,
+          333
+        ],
+        "legacy": [
+          390,
+          333
+        ],
+        "placebo": [
+          360,
+          397
+        ],
+        "sample": [
+          390,
+          333
+        ],
+        "tight": [
+          390,
+          333
+        ]
+      }
+    }
+  ],
+  "script": "ca92c3847c3dc0be9d30c165b9ff6c821a171219b672c6ce907bc4a42ae033ff",
+  "stats": "1705d78bb5b4fd1775a0b15085b127efa9712c958e0a93d17ffca0e531e17a23",
+  "steps_per_pair": 4480
+}

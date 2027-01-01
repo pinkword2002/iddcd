@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "forecast223",
+    "adaptive223",
+    "noeffect223",
+    "native223"
+  ],
+  "files": {
+    "check223.py": "ef83002c43f54eca7ac900098da041a402ccb48ccdc9dc570cadc9a248d594aa",
+    "forecast223.py": "eb5a11ac0433a1bf836c47b968e0e78159b5800946e13c511310fa539b2f0331",
+    "forecast_plan223.md": "b22f3ee81ee81ad79feb7b299b3519bc2e2f115cf8fd807e85b5536ada324851",
+    "forecast_study223.py": "a211e1622b3f25d774f7e4bbe0b11ee9993d7cf6115bafaba93e74e1e6e85333",
+    "fork_check223.py": "41e545fa58ecf025fb5a7367dc0c91b85514375317873cc8fcfb27c60e27821c",
+    "fork_lock223.json": "0f5aef563a46c3ac533ace1dffdcadd88c2c8c755645512c3ad88e4cc39392f6",
+    "stats223.py": "53d89247c1475640b3b9eaf365b286eff4be8a8c8c6bc15d6343209c348169b6"
+  },
+  "first": 32350000,
+  "lock": "6ada6d38897fba62904cc0e68bc26d908acb80c3b28432c08830dcb46fba63df",
+  "scenes": [
+    "pair",
+    "relay"
+  ],
+  "steps": 2240,
+  "worlds": 32
+}

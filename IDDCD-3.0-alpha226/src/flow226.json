@@ -1,0 +1,352 @@
+{
+  "action_digest": "1991c265005097883b6b89fe993cdae011031267ec02acdc2f7ff18dccd60a58",
+  "counts": {
+    "teach": {
+      "attributed": 21,
+      "direct": 4,
+      "disagreement": 1,
+      "external": 292,
+      "external>present": 146,
+      "external>residual": 10,
+      "familiar": 862,
+      "normal": 158,
+      "present": 531,
+      "present>external": 92,
+      "present>residual": 148,
+      "residual": 201,
+      "residual>external": 63,
+      "residual>present": 95
+    },
+    "withdrawn": {
+      "attributed": 34,
+      "direct": 7,
+      "disagreement": 6,
+      "external": 958,
+      "external>present": 490,
+      "external>residual": 13,
+      "familiar": 2680,
+      "normal": 193,
+      "present": 1480,
+      "present>external": 351,
+      "present>residual": 381,
+      "residual": 442,
+      "residual>external": 153,
+      "residual>present": 241
+    }
+  },
+  "cut": 1024,
+  "first_after": {
+    "attributed": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        false,
+        0,
+        2
+      ],
+      "slots": [
+        0.22689718952614774,
+        null,
+        true,
+        false,
+        0.25,
+        null
+      ],
+      "step": 1034
+    },
+    "direct": {
+      "command": 4,
+      "route": "direct",
+      "site": [
+        true,
+        1,
+        1
+      ],
+      "slots": [
+        0.19638860380161888,
+        null,
+        false,
+        true,
+        null,
+        null
+      ],
+      "step": 1272
+    },
+    "disagreement": {
+      "command": 5,
+      "route": "normal",
+      "site": [
+        true,
+        1,
+        2
+      ],
+      "slots": [
+        0.6626643150965924,
+        null,
+        true,
+        false,
+        0.25,
+        null
+      ],
+      "step": 2152
+    },
+    "external": {
+      "command": 4,
+      "route": "familiar",
+      "site": [
+        false,
+        1,
+        1
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        true,
+        null,
+        null
+      ],
+      "step": 1026
+    },
+    "external>present": {
+      "command": 5,
+      "route": "familiar",
+      "site": [
+        true,
+        1,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        true,
+        false,
+        null,
+        null
+      ],
+      "step": 1031
+    },
+    "external>residual": {
+      "command": 4,
+      "route": "familiar",
+      "site": [
+        false,
+        1,
+        5
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        false,
+        null,
+        null
+      ],
+      "step": 1154
+    },
+    "familiar": {
+      "command": 2,
+      "route": "familiar",
+      "site": [
+        false,
+        0,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        true,
+        false,
+        null,
+        null
+      ],
+      "step": 1025
+    },
+    "normal": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        true,
+        1,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        false,
+        null,
+        null
+      ],
+      "step": 1032
+    },
+    "present": {
+      "command": 2,
+      "route": "familiar",
+      "site": [
+        false,
+        0,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        true,
+        false,
+        null,
+        null
+      ],
+      "step": 1025
+    },
+    "present>external": {
+      "command": 4,
+      "route": "familiar",
+      "site": [
+        false,
+        1,
+        1
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        true,
+        null,
+        null
+      ],
+      "step": 1026
+    },
+    "present>residual": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        true,
+        1,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        false,
+        null,
+        null
+      ],
+      "step": 1032
+    },
+    "residual": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        true,
+        1,
+        4
+      ],
+      "slots": [
+        null,
+        null,
+        false,
+        false,
+        null,
+        null
+      ],
+      "step": 1032
+    },
+    "residual>external": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        false,
+        0,
+        3
+      ],
+      "slots": [
+        0.06553411941060733,
+        null,
+        false,
+        true,
+        null,
+        null
+      ],
+      "step": 1040
+    },
+    "residual>present": {
+      "command": 4,
+      "route": "normal",
+      "site": [
+        false,
+        0,
+        2
+      ],
+      "slots": [
+        0.22689718952614774,
+        null,
+        true,
+        false,
+        0.25,
+        null
+      ],
+      "step": 1034
+    }
+  },
+  "routes": {
+    "direct": [
+      [
+        "IN",
+        "C",
+        "U"
+      ],
+      [
+        "U",
+        "C",
+        "ACT"
+      ]
+    ],
+    "familiar": [
+      [
+        "IN",
+        "P",
+        "U"
+      ],
+      [
+        "U",
+        "P",
+        "ACT"
+      ]
+    ],
+    "normal": [
+      [
+        "IN",
+        "C",
+        "P",
+        "U"
+      ],
+      [
+        "U",
+        "P",
+        "C",
+        "ACT"
+      ]
+    ]
+  },
+  "seed": 32600201,
+  "source": "adf8a8dc3aa58f07b2ade66fc1f5b73af18db162e827f191bc40620ff6c1c54c",
+  "steps": 3904,
+  "study": "4c236738d1fc598e6c0ec5541239007d22bba21dc796d67e9850cd5cbcca62cc",
+  "total": {
+    "attributed": 55,
+    "direct": 11,
+    "disagreement": 7,
+    "external": 1250,
+    "external>present": 636,
+    "external>residual": 23,
+    "familiar": 3542,
+    "normal": 351,
+    "present": 2011,
+    "present>external": 443,
+    "present>residual": 529,
+    "residual": 643,
+    "residual>external": 216,
+    "residual>present": 336
+  }
+}

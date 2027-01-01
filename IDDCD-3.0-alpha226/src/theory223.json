@@ -1,0 +1,330 @@
+{
+  "credit_A": {
+    "1": {
+      "group_last": "-1/16",
+      "owen": {
+        "decision_sum": "1/32",
+        "development": "7/32",
+        "per_copy": [
+          "1/32"
+        ]
+      },
+      "shapley": {
+        "decision_sum": "1/32",
+        "development": "7/32",
+        "per_copy": [
+          "1/32"
+        ]
+      },
+      "single_last": "-1/16"
+    },
+    "2": {
+      "group_last": "-1/16",
+      "owen": {
+        "decision_sum": "1/32",
+        "development": "7/32",
+        "per_copy": [
+          "1/64",
+          "1/64"
+        ]
+      },
+      "shapley": {
+        "decision_sum": "1/16",
+        "development": "3/16",
+        "per_copy": [
+          "1/32",
+          "1/32"
+        ]
+      },
+      "single_last": "0"
+    },
+    "4": {
+      "group_last": "-1/16",
+      "owen": {
+        "decision_sum": "1/32",
+        "development": "7/32",
+        "per_copy": [
+          "1/128",
+          "1/128",
+          "1/128",
+          "1/128"
+        ]
+      },
+      "shapley": {
+        "decision_sum": "7/80",
+        "development": "13/80",
+        "per_copy": [
+          "7/320",
+          "7/320",
+          "7/320",
+          "7/320"
+        ]
+      },
+      "single_last": "0"
+    }
+  },
+  "family_gate_A": {
+    "00": "0",
+    "01": "-1/16",
+    "10": "1/8",
+    "11": "1/4"
+  },
+  "identification": {
+    "dependent_grants": {
+      "decision_given_growth": {
+        "ipw": "-1/16",
+        "product_ipw": "25/32",
+        "raw": "23/240"
+      },
+      "interaction": {
+        "ipw": "-3/16",
+        "product_ipw": "133/96",
+        "raw": "-19/240"
+      },
+      "marginal_assuming_independence": {
+        "D": "17/192",
+        "G": "35/128"
+      },
+      "means": {
+        "ipw": {
+          "00": "1",
+          "01": "21/16",
+          "10": "9/8",
+          "11": "5/4"
+        },
+        "product_ipw": {
+          "00": "65/48",
+          "01": "41/48",
+          "10": "3/4",
+          "11": "157/96"
+        },
+        "raw": {
+          "00": "19/20",
+          "01": "59/48",
+          "10": "9/8",
+          "11": "53/40"
+        }
+      },
+      "score": {
+        "0": {
+          "mean": "-1/16",
+          "variance": "783287/26880"
+        },
+        "1": {
+          "mean": "-1/16",
+          "variance": "182711/26880"
+        }
+      }
+    },
+    "effect_bounds": [
+      "-1/16",
+      "1/8"
+    ],
+    "equal_factual_logs": true,
+    "independent_grants": {
+      "decision_given_growth": {
+        "ipw": "-1/16",
+        "product_ipw": "-1/16",
+        "raw": "3/32"
+      },
+      "interaction": {
+        "ipw": "-3/16",
+        "product_ipw": "-3/16",
+        "raw": "-3/32"
+      },
+      "marginal_assuming_independence": {
+        "D": "1/32",
+        "G": "17/64"
+      },
+      "means": {
+        "ipw": {
+          "00": "1",
+          "01": "21/16",
+          "10": "9/8",
+          "11": "5/4"
+        },
+        "product_ipw": {
+          "00": "1",
+          "01": "21/16",
+          "10": "9/8",
+          "11": "5/4"
+        },
+        "raw": {
+          "00": "15/16",
+          "01": "5/4",
+          "10": "9/8",
+          "11": "43/32"
+        }
+      },
+      "score": {
+        "0": {
+          "mean": "-1/16",
+          "variance": "16621/768"
+        },
+        "1": {
+          "mean": "-1/16",
+          "variance": "1359/256"
+        }
+      }
+    },
+    "log_support": 16,
+    "reused_effect_A": "1/8"
+  },
+  "permissions_EAPDG": [
+    "00000",
+    "10000",
+    "10001",
+    "11000",
+    "11001",
+    "11100",
+    "11101",
+    "11110",
+    "11111"
+  ],
+  "scope": "Constructed exact example only. Not agent performance or human observations.",
+  "station_masks": {
+    "K": "00",
+    "S": "11",
+    "SK": "10",
+    "W": "11",
+    "WK": "00",
+    "WS": "11",
+    "WSK": "10",
+    "none": "01"
+  },
+  "worlds": {
+    "A": {
+      "best": [
+        "01"
+      ],
+      "decision_with_development": "-1/16",
+      "development_with_decision": "1/8",
+      "gain": {
+        "00": "0",
+        "01": "5/16",
+        "10": "1/8",
+        "11": "1/4"
+      },
+      "interaction": "-3/16",
+      "parameters": {
+        "cost": "1/16",
+        "discount": "1",
+        "p": "5/8",
+        "r": "7/8",
+        "u": "1",
+        "v": "0"
+      }
+    },
+    "B": {
+      "best": [
+        "11"
+      ],
+      "decision_with_development": "1/8",
+      "development_with_decision": "1/8",
+      "gain": {
+        "00": "0",
+        "01": "1/8",
+        "10": "1/8",
+        "11": "1/4"
+      },
+      "interaction": "0",
+      "parameters": {
+        "cost": "1/16",
+        "discount": "1",
+        "p": "5/8",
+        "r": "7/8",
+        "u": 0,
+        "v": "0"
+      }
+    },
+    "break_even": {
+      "best": [
+        "01",
+        "11"
+      ],
+      "decision_with_development": "0",
+      "development_with_decision": "1/8",
+      "gain": {
+        "00": "0",
+        "01": "1/4",
+        "10": "1/8",
+        "11": "1/4"
+      },
+      "interaction": "-1/8",
+      "parameters": {
+        "cost": "1/16",
+        "discount": "1",
+        "p": "5/8",
+        "r": "7/8",
+        "u": "2/3",
+        "v": "0"
+      }
+    },
+    "complement": {
+      "best": [
+        "11"
+      ],
+      "decision_with_development": "1/16",
+      "development_with_decision": "5/32",
+      "gain": {
+        "00": "0",
+        "01": "-1/32",
+        "10": "-1/8",
+        "11": "1/32"
+      },
+      "interaction": "3/16",
+      "parameters": {
+        "cost": "7/32",
+        "discount": "1",
+        "p": "3/8",
+        "r": "7/8",
+        "u": 0,
+        "v": 1
+      }
+    },
+    "reversal": {
+      "best": [
+        "10"
+      ],
+      "decision_with_development": "5/16",
+      "development_with_decision": "-1/4",
+      "gain": {
+        "00": "0",
+        "01": "-7/16",
+        "10": "1/8",
+        "11": "-1/8"
+      },
+      "interaction": "3/16",
+      "parameters": {
+        "cost": "1/16",
+        "discount": "1",
+        "p": "5/8",
+        "r": "1/8",
+        "u": "1",
+        "v": "0"
+      }
+    },
+    "short_horizon": {
+      "best": [
+        "10"
+      ],
+      "decision_with_development": "5/64",
+      "development_with_decision": "-1/64",
+      "gain": {
+        "00": "0",
+        "01": "1/32",
+        "10": "1/8",
+        "11": "7/64"
+      },
+      "interaction": "-3/64",
+      "parameters": {
+        "cost": "1/16",
+        "discount": "1/4",
+        "p": "5/8",
+        "r": "7/8",
+        "u": "1",
+        "v": "0"
+      }
+    }
+  }
+}

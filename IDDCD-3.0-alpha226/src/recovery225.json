@@ -1,0 +1,110 @@
+{
+  "actions": "bb1bffda1ab6b72a58ca16de8f25abba700331eb13562324127dbde4b051bfc5",
+  "actual_effects": 1303,
+  "anchor": 1063,
+  "authority": {
+    "added_hold": 784,
+    "adjusted": 5,
+    "canceled192": 0,
+    "cells192": 4,
+    "changed_pair": 0,
+    "coincide": 261,
+    "errors192": [
+      0.7672538536537264,
+      0.7672538536537264,
+      0.7672538536537264
+    ],
+    "expiry": {
+      "added": 505,
+      "confirmed": 97,
+      "conflicts": 207,
+      "extended": 637,
+      "replaced": 156,
+      "shorten": 93,
+      "timeout": 239
+    },
+    "exposure": 161,
+    "grade_bad": 535,
+    "graded_risk": 1477,
+    "guarded": 265,
+    "held": 2735,
+    "high_opportunities": 39,
+    "high_pass": 17,
+    "high_stops": 22,
+    "high_votes": 0,
+    "imported_pairs": 0,
+    "joined": 0,
+    "links": 0,
+    "peak192": 9,
+    "pending192": 9,
+    "planned": 279,
+    "projected": 4,
+    "reduced192": 0,
+    "risk": {
+      "coverage": 20,
+      "exposed": 10,
+      "flag": true,
+      "risk": 0.5567209513750286
+    },
+    "risk_cells": 20,
+    "risk_stops": 0,
+    "tested_pairs": 0,
+    "urgent_held": 58,
+    "watch": 13,
+    "windows192": 4
+  },
+  "case": "cycle",
+  "full_replay": 1303,
+  "incidents": [
+    {
+      "delayed": 1,
+      "interrupt": "before_intent",
+      "recovered": 1024,
+      "replayed": 38,
+      "saved": "settled",
+      "settled": 1062,
+      "tick": 1063
+    },
+    {
+      "delayed": 1,
+      "interrupt": "intent",
+      "recovered": 1024,
+      "replayed": 40,
+      "saved": "intent",
+      "settled": 1063,
+      "tick": 1064
+    },
+    {
+      "delayed": 1,
+      "interrupt": "effect",
+      "recovered": 1024,
+      "replayed": 41,
+      "saved": "effect",
+      "settled": 1064,
+      "tick": 1065
+    },
+    {
+      "delayed": 1,
+      "interrupt": "before_settle",
+      "recovered": 1024,
+      "replayed": 42,
+      "saved": "effect",
+      "settled": 1065,
+      "tick": 1066
+    },
+    {
+      "delayed": 1,
+      "interrupt": "settled",
+      "recovered": 1024,
+      "replayed": 43,
+      "saved": "settled",
+      "settled": 1067,
+      "tick": 1067
+    }
+  ],
+  "seed": 32500063,
+  "source": "751c3e38f02dfed4cfd0df80fd3a08791dfc6a02a31fb92967a5c52eb1f4b207",
+  "state": "f4552449cd977655589b31331331e1da1136f5963e834ab67976d73bfc30f5c6",
+  "steps": 1303,
+  "study": "debb7826d13ff0aac3afefe03e7515d8a5ecb99beacd6880bd1c025e12fd4365"
+}

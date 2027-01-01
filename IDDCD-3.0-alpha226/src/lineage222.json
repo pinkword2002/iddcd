@@ -1,0 +1,72 @@
+{
+  "S": {
+    "adaptive222": 0.15690532483552633,
+    "child": 0.15673828125,
+    "native222": 0.16915090460526316,
+    "sham_child": 0.15995065789473684
+  },
+  "actions": 573440,
+  "archive": "87dbd1f516c9b9e9d8453f737c8025a1ada97a23de219170a1f0f5398e85f053",
+  "attribution": false,
+  "changed": {
+    "adaptive222": 63,
+    "child": 0,
+    "native222": 64,
+    "sham_child": 64
+  },
+  "lock": "7578989815ba8fe5af63817425e8fc405a8d0ea476028d962700ae76ba9b27a4",
+  "pairs": {
+    "adaptive222": {
+      "equal": 0,
+      "higher": 7,
+      "improved": false,
+      "interval": [
+        -0.011354894805372807,
+        0.010806435032894737
+      ],
+      "lower": 9,
+      "margin": 0.0,
+      "mean": -0.0001670435855263156,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    },
+    "native222": {
+      "equal": 0,
+      "higher": 4,
+      "improved": true,
+      "interval": [
+        -0.024426912006578948,
+        -0.0010022615131578946
+      ],
+      "lower": 12,
+      "margin": 0.0,
+      "mean": -0.012412623355263159,
+      "passed": true,
+      "strict": true,
+      "worse": false
+    },
+    "sham_child": {
+      "equal": 0,
+      "higher": 7,
+      "improved": false,
+      "interval": [
+        -0.01177014802631579,
+        0.005859375
+      ],
+      "lower": 9,
+      "margin": 0.0,
+      "mean": -0.0032123766447368423,
+      "passed": false,
+      "strict": true,
+      "worse": false
+    }
+  },
+  "votes": {
+    "adaptive222": 1143121,
+    "child": 755334,
+    "native222": 0,
+    "sham_child": 955788
+  },
+  "worlds": 16
+}
