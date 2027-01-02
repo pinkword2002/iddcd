@@ -1,0 +1,25 @@
+{
+  "design": {
+    "test": [
+      33102000,
+      40
+    ],
+    "train": [
+      33100000,
+      40
+    ],
+    "valid": [
+      33101000,
+      20
+    ]
+  },
+  "files": {
+    "design231.md": "bbf957db07d9bfe549b3cc108fded5af0d034e06197e16d24c4cd74558f55370",
+    "inherit231.py": "ba964a97a79aace699ff722bb36183ac55f1103d3b788ea0c0cf8365c842a2f7",
+    "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e",
+    "rival226.py": "0921e400d35fee9119b0aa491a765e56c89f3e777809f65081b43099b64f1b0a",
+    "rival227.py": "a2662c8547410bbf1d10d9a5d971f2db66f3361d0ab8cdfb9367fe7933d320fc",
+    "teach231.py": "3c6c73574f4e03c63da8da322e914b4b7a59e044886cb8505877c445e00ab260"
+  },
+  "steps": 640
+}

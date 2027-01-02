@@ -1,0 +1,11 @@
+/src/.runtime/
+__pycache__/
+*.pyc
+*.sqlite*
+*.db*
+/src/audit239/panel.jsonl.gz
+/src/dialogue236.jsonl.gz
+/src/external237/actions.gz
+/src/forks239.jsonl.gz
+/src/transport239.jsonl.gz
+/src/trials239.jsonl.gz

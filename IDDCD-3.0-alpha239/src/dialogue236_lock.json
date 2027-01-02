@@ -1,0 +1,51 @@
+{
+  "arms": [
+    "guided",
+    "typed",
+    "lexical",
+    "rotated",
+    "fixed",
+    "small",
+    "large",
+    "receipt"
+  ],
+  "cut": 1024,
+  "families": {
+    "contact": 28,
+    "models": 14
+  },
+  "first": 33960000,
+  "n": 128,
+  "panels": [
+    "patrol.normal",
+    "patrol.flip",
+    "desk.normal",
+    "desk.flip"
+  ],
+  "parent": "c6549805f9322bacd2816f48f682d7e7a54380ea3cd803816c44feb9d05c4337",
+  "size": 2240,
+  "sources": {
+    "dialogue236.py": "05e691bcadc9de352304502041b06adf0a0e915579a5fba064dab1739c17fc52",
+    "language234/PLAN.md": "75a60fd913e2f117bfa2af5924dbd6ad114c60fadbc9ea96b486173874857064",
+    "language234/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "language234/blind.json": "aeeef33ff8e3402d1e2f9d041a75f6bbcbac0ada6c406a246644b3a304ce1995",
+    "language234/grade.py": "83e6eff70beaf36801d9ed3dbf2de7532927b7598a56956bc76d8f9c9df83e2f",
+    "language234/grades.json": "6f2de10d1e285c9a3ce88af21a9e99573661e9067cd6c33db87b77c4b80aefb6",
+    "language234/guide.txt": "8e571b1ff9f1092941cd1a4e865687f1aabb184120c9da64c36daa0d8285f1b8",
+    "language234/guided.txt": "6e5c5763bdd146cac363cb771638a604d4ef01dcf228487dded988e7494ba0a4",
+    "language234/history.py": "aa9f8e4e078c07f2d8918f425572b7c222b8aae0a5ab36ae34e6b124aa87fbf8",
+    "language234/history/SOURCE.md": "f5c846db0e09f87276177af9952876ee1aa8e4f3ba06c09e48a1606d2a77d80f",
+    "language234/history/counts.json": "44ceea44b28d0f6a014a5bee23d4773150680373994020941e6894e0e0c99af1",
+    "language234/history/new-0.5b.jsonl": "40e39764dea0d7869065668ec6297727570df8613dd0846efcee3be5928b8c6c",
+    "language234/history/new-1.5b.jsonl": "6526dd02a7b15265d6e180409f84d32be3b542c50e4710f4cefcecc31501417a",
+    "language234/history/questions.json": "3c8573fcfc840beb852dbda9601c8c5e55f600d51d8e7694044335a7fc7a044a",
+    "language234/notes.md": "0bc469312829146e014342337f4ab03940722bd7e52e55e04d376e0f5175647c",
+    "language234/outputs.sha256": "0543f09cd9b399cfc02f37323428b8f75edc2c760484e4fa18202ac39cd49a1c",
+    "language234/pilot.json": "ba013104c257dae3be42de08bf6caa6f21640ecc371a87ef56ea52b956775f7b",
+    "language234/plain.txt": "6e5c5763bdd146cac363cb771638a604d4ef01dcf228487dded988e7494ba0a4",
+    "language234/prompt.txt": "ae586ba1d999a537c3c7aaeb02913420588c8d8f054edb7fbfb09f48f4b17c3e",
+    "language234/seal.sha256": "d496808212d812aee18993eb317478dc3681f649c9fac82f54da0da4f771bc6f",
+    "language234/source.json": "039ee350773250cfa59e9e9eb515ce814ef0c826e3ffdd410cb37e31bc21163d",
+    "social236_plan.md": "a9a3396345af594443785e70164e7059771dfbb3bae7fdc18db6b6ce3f35a58a"
+  }
+}

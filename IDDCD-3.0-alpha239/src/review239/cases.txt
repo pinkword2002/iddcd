@@ -1,0 +1,4 @@
+study e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d
+corrected projection (5, 0.08333333333333333)
+step 1604 local rule ((False, 0, 5), (False, 0, 2), (True, 1, 3), (False, 1, 4)) actual ((False, 0, 5), (True, 0, 5), (True, 0, 1), (False, 0, 2), (False, 1, 5), (True, 1, 3), (False, 1, 4), (False, 1, 1), (True, 1, 5))
+verified: batch of local restrictions 5

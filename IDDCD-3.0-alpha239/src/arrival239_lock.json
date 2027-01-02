@@ -1,0 +1,41 @@
+{
+  "deck": "d21573076e749c61d33dbb6917ea8a3012031fe25663e318213a7967782855ac",
+  "event": [
+    "step",
+    "eta",
+    "site",
+    "role",
+    "current",
+    "supply",
+    "physical_flags",
+    "at_site",
+    "got_role",
+    "different_destination",
+    "no_destination"
+  ],
+  "fields": [
+    "step",
+    "choice",
+    "key",
+    "forecasts",
+    "site",
+    "role",
+    "current",
+    "supply",
+    "eta",
+    "cmd",
+    "lo",
+    "hi"
+  ],
+  "files": {
+    "arrival239.py": "62358c713b31c934200df5181cd8a8597cb7a51ea2b5ece214165599d2ad7af5",
+    "arrival239_plan.md": "4dd8ffa32210f24f5b55395d4a83aaee442cc728de66cd91d8509c43ad055711"
+  },
+  "fork": "cb8f061b17d8a42a9e491c36ff162c83d9f56798dd84e408a2544fc468abb5da",
+  "groups": [
+    "main",
+    "long"
+  ],
+  "horizon": 12,
+  "paired": "c6549805f9322bacd2816f48f682d7e7a54380ea3cd803816c44feb9d05c4337"
+}

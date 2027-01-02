@@ -1,0 +1,65 @@
+{
+  "archive": "773cf0f4c5683ab02baeff2dcdc33ca88ec2d53be17f55b1b241ce96d3d30ed4",
+  "checks": {
+    "contact": {
+      "unresolved": 28
+    },
+    "models": {
+      "unresolved": 14
+    }
+  },
+  "guided": {
+    "desk.flip": {
+      "after": {
+        "agrees": 2695,
+        "asked": 8257,
+        "definite": 6824
+      },
+      "before": {
+        "agrees": 4869,
+        "asked": 9624,
+        "definite": 7931
+      }
+    },
+    "desk.normal": {
+      "after": {
+        "agrees": 4189,
+        "asked": 8251,
+        "definite": 6830
+      },
+      "before": {
+        "agrees": 4869,
+        "asked": 9624,
+        "definite": 7931
+      }
+    },
+    "patrol.flip": {
+      "after": {
+        "agrees": 639,
+        "asked": 8286,
+        "definite": 1611
+      },
+      "before": {
+        "agrees": 1151,
+        "asked": 9625,
+        "definite": 1873
+      }
+    },
+    "patrol.normal": {
+      "after": {
+        "agrees": 996,
+        "asked": 8282,
+        "definite": 1606
+      },
+      "before": {
+        "agrees": 1151,
+        "asked": 9625,
+        "definite": 1873
+      }
+    }
+  },
+  "matched_prefix_pairs": 2048,
+  "rows": "89497bd039254027bd758a8ecd301d298214b0f23a1c0219b5c02911857309a2",
+  "study": "6faabcfd67c6f07c94c7779641ab0c24c1e3f5ff992c39f66f7ab62aa1079b36",
+  "summary": "f5dd238ea583b5df517ae2272dbed6145ff935fb1bebe69d23d64d1db60d03ba"
+}

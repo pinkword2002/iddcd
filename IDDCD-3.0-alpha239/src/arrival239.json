@@ -1,0 +1,187 @@
+{
+  "groups": {
+    "long": {
+      "acquisition_delay": {
+        "1": 509,
+        "10": 4,
+        "11": 1,
+        "2": 28,
+        "3": 37,
+        "4": 10,
+        "5": 10,
+        "6": 3,
+        "7": 10,
+        "8": 6,
+        "9": 10
+      },
+      "arrival_delay": {
+        "1": 676,
+        "2": 130,
+        "3": 14,
+        "4": 16,
+        "5": 14,
+        "6": 7,
+        "7": 12,
+        "8": 15,
+        "9": 9
+      },
+      "arrivals": {
+        "acquired": 13103,
+        "arrived": 25016,
+        "delivery_error": 6289.967886198051,
+        "delivery_score": 13463.050644969351,
+        "eligible": 26192,
+        "feasible": 14623,
+        "feasible_unobtained": 1520,
+        "hit_surprise": 35,
+        "match_no_access": 5228,
+        "matched": 19811,
+        "role_error": 4446.846782772106,
+        "role_score": 18337.877963834602,
+        "still": 19223,
+        "unspecified": 24405
+      },
+      "brier": {
+        "delivery": 0.24014843792753707,
+        "role": 0.16977881730192831
+      },
+      "coverage": {
+        "censored12": 3,
+        "censored_after_eta": 3,
+        "censored_before_eta": 0,
+        "observed12": 26189,
+        "observed_eta": 26192,
+        "registered": 50597,
+        "specified": 26192,
+        "unspecified": 24405
+      },
+      "full12": {
+        "acquired_at_eta": 13101,
+        "acquisition_early": 0,
+        "acquisition_late": 628,
+        "acquisition_never": 12460,
+        "acquisition_on_time": 13101,
+        "arrival_early": 0,
+        "arrival_late": 893,
+        "arrival_never": 283,
+        "arrival_on_time": 25013,
+        "arrived_at_eta": 25013,
+        "arrived_without_acquisition": 12177,
+        "missed_eta_and_changed": 2582,
+        "never_arrived_and_changed": 283
+      },
+      "paths": 112,
+      "replan": {
+        "changed": 2603,
+        "initial_other": 0,
+        "initial_unknown": 0,
+        "no_followup": 184,
+        "same": 23405,
+        "unknown": 0
+      },
+      "replan12": {
+        "changed": 2603,
+        "initial_other": 0,
+        "initial_unknown": 0,
+        "no_followup": 184,
+        "same": 23402,
+        "unknown": 0
+      },
+      "steps": 1254400,
+      "worlds": 112
+    },
+    "main": {
+      "acquisition_delay": {
+        "1": 639,
+        "10": 13,
+        "2": 34,
+        "3": 35,
+        "4": 26,
+        "5": 10,
+        "6": 7,
+        "7": 11,
+        "8": 9,
+        "9": 14
+      },
+      "arrival_delay": {
+        "1": 866,
+        "2": 168,
+        "3": 12,
+        "4": 37,
+        "5": 22,
+        "6": 13,
+        "7": 13,
+        "8": 10,
+        "9": 17
+      },
+      "arrivals": {
+        "acquired": 15793,
+        "arrived": 30825,
+        "delivery_error": 7833.011107934276,
+        "delivery_score": 15430.188527005856,
+        "eligible": 32301,
+        "feasible": 17593,
+        "feasible_unobtained": 1800,
+        "hit_surprise": 40,
+        "match_no_access": 6260,
+        "matched": 23810,
+        "role_error": 6463.0406612142715,
+        "role_score": 21039.229399658096,
+        "still": 23021,
+        "unspecified": 27081
+      },
+      "brier": {
+        "delivery": 0.24250057607920114,
+        "role": 0.20008794344491723
+      },
+      "coverage": {
+        "censored12": 8,
+        "censored_after_eta": 8,
+        "censored_before_eta": 0,
+        "observed12": 32293,
+        "observed_eta": 32301,
+        "registered": 59382,
+        "specified": 32301,
+        "unspecified": 27081
+      },
+      "full12": {
+        "acquired_at_eta": 15785,
+        "acquisition_early": 0,
+        "acquisition_late": 798,
+        "acquisition_never": 15710,
+        "acquisition_on_time": 15785,
+        "arrival_early": 0,
+        "arrival_late": 1158,
+        "arrival_never": 318,
+        "arrival_on_time": 30817,
+        "arrived_at_eta": 30817,
+        "arrived_without_acquisition": 15392,
+        "missed_eta_and_changed": 3125,
+        "never_arrived_and_changed": 318
+      },
+      "paths": 896,
+      "replan": {
+        "changed": 3155,
+        "initial_other": 0,
+        "initial_unknown": 0,
+        "no_followup": 246,
+        "same": 28900,
+        "unknown": 0
+      },
+      "replan12": {
+        "changed": 3155,
+        "initial_other": 0,
+        "initial_unknown": 0,
+        "no_followup": 245,
+        "same": 28893,
+        "unknown": 0
+      },
+      "steps": 2007040,
+      "worlds": 224
+    }
+  },
+  "horizon": 12,
+  "natural": "f5da14b6b17256e1e270ab5bb2d9218e6df86cd7bc613992a030956ff1b6995e",
+  "seal": "49450ad096d3641fc32d803c4f0a49c687310e8674a9fa710448649f5553ca65",
+  "worlds": "c4eeda6eb6e5ff9e9a6a67a4416b6ef4caa113ad9efede8ecfa858746d1b1aed"
+}

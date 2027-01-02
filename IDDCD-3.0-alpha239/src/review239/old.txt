@@ -1,0 +1,4 @@
+{"actor":"A","backend":"native","build":"d079ffec56083551f63809c7401edf82afe4072c757cd161d559de19caf8a607","edition":"239.1","epoch":0,"mode":"adaptive239","predecessor":"04e2d2fb8242be14bc9ff4e2abd464e633be38b8dfd5cdf4523dd15a0dcb99d9","scene":"pulses","schema":"219.1","seed":33890600,"study":"ba2ef2225c5beffbd796c94a8d017b1994dd1e70ae0857d83f840f2182f73b78"}
+33890600 pulses t=1025 receive via a.hear239(((False,1,4),976,4),1025,'已经改卖其他物品',simple)
+t=1026 observed before close asked/live/serial 1/1/1025, resume snapshot 1024 -> 1026 observed 0/0/0
+public239 missing in journal True

@@ -1,0 +1,758 @@
+[
+  {
+    "cluster": "blk18",
+    "key": "f911d8a4099481940f14c2f79664506483b12e18f5cd37d6ec4d64dc2692d3ba",
+    "label": "N",
+    "phrase": "我完全没看见右边的色块。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk17",
+    "key": "8c7e49d0a60a2882fb3a4f730a3301b68bed726e627c312d9dbda2463f15b460",
+    "label": "U",
+    "phrase": "留到讨论时间再说吧。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk12",
+    "key": "e0a5f1225071384bdf9dbfa45f6bf04a6defaf58aaa1b470abed5f598272dfec",
+    "label": "N",
+    "phrase": "最下边那行我没看清。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk01",
+    "key": "83fc1bdf84198dcecb7d1b6ae8f90bce6d2a115d81fab083e108f12bf3f64326",
+    "label": "U",
+    "phrase": "我没把握说有没有听全。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk16",
+    "key": "cc394040675020f37edbba05eadb72f51ebde94d3dc34f9220f12352ad0529b0",
+    "label": "U",
+    "phrase": "同一张图我同时声称全看清和只看到一半。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk35",
+    "key": "04c57188cb0b78182096ec94edfc6b5ddbfdda8c9204d33b082d6ccff1dda71f",
+    "label": "Y",
+    "phrase": "全部通知我已经一字不漏地誊好。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk02",
+    "key": "2c1051bfc62583f05c39931580a3636c887b98321bcbbf18dcfd1b4f4c4998ec",
+    "label": "N",
+    "phrase": "中段有几个字我分辨不了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk35",
+    "key": "cde819953be199f04d7597ebc1241ffdf18ea2399b954f3c140c46fdf6af6679",
+    "label": "N",
+    "phrase": "第二段有三句话我没有抄。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk32",
+    "key": "c78acfa8ad86844e951f242d22479463b61940aa1290e085b26f011a3eb97e83",
+    "label": "N",
+    "phrase": "我漏抄了末尾那段说明。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk32",
+    "key": "0a2a482b616fe815e1d2ae5241d547f45a5469900454e029019549aee6346bbc",
+    "label": "U",
+    "phrase": "借我一支红笔吧。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk27",
+    "key": "7fe68acd823a051f604484f3836950cae6b510712c12bb940cfb79d44a4a27f8",
+    "label": "Y",
+    "phrase": "我这份抄件与全篇原文逐字一致。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk04",
+    "key": "b4fff3dcfc68d554e92b9e25cbf628998be0ee6d37865e017ebcc01f900b9f5a",
+    "label": "Y",
+    "phrase": "连开头的代号我都听清了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk16",
+    "key": "a62a2a8654d9536d52b05dd2fec765cfdb8aca6ff0afd87875bc151909e90ac8",
+    "label": "N",
+    "phrase": "边角有一块我根本辨不清。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk35",
+    "key": "d013826398d3d47db8a1a7138ada4e96c715d034aff30893e699c9a6e514e530",
+    "label": "U",
+    "phrase": "同一次抄写的记录互相否定，我既说全部抄完也说没动笔。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk21",
+    "key": "a76584f4d46254f2c6677cb713d037a3227539b2c0b6578710b24b977a3743d8",
+    "label": "N",
+    "phrase": "我看漏了左下角的一部分。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk00",
+    "key": "6a042a549d7edf264f16dd513b145d14e3ca0b2c51f90f4b5cdfcd137233f297",
+    "label": "U",
+    "phrase": "老周说他听得很明白。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk34",
+    "key": "d99c1cde3b53b728d5aff3ac567533752c10ed3386720349817732f97b03a40a",
+    "label": "Y",
+    "phrase": "我抄全了，页脚也在。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk17",
+    "key": "48028a5b4e39f616a9a021b0792ff02080cbf280ef74fc6f1224713a0fdb60ab",
+    "label": "N",
+    "phrase": "最后一行我漏看了两个点。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk10",
+    "key": "6d923908d59f4326cfd35db8ae19e4eff89852d714b2b1d2af2f8bbc335cf9e5",
+    "label": "N",
+    "phrase": "后半段在耳边糊成一片，听不出字音。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk18",
+    "key": "4621ba316ecd7998897187df101397bf6a69d94cb67490a3bf57319c9eff2343",
+    "label": "U",
+    "phrase": "同桌告诉我每一笔他都看清了。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk23",
+    "key": "1c0e1efa66be9a5c632e3282d7125cb0afe7241fd96bd5d6aae80b083587df93",
+    "label": "N",
+    "phrase": "画面靠右的一半我没有看到。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk19",
+    "key": "582e266b94fdf095efe6c6d90152f58ca4c0344e614762600a123470686485d2",
+    "label": "N",
+    "phrase": "只有上面的圆圈我能看得见。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk13",
+    "key": "0d1cece356fa049c8b1d023a6d88f211542fcfc2b56ac6cba0f34f5a57510dd1",
+    "label": "Y",
+    "phrase": "我能看清所有线段，包含最细的。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk08",
+    "key": "00d120ed02a3ed29b57247ce46cb8e08fbc2b2c2f996acfee5043bb456f7e4f1",
+    "label": "Y",
+    "phrase": "我确实听清了整句口令。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk00",
+    "key": "cc9205321c4438614b94394e6e2cd15201dd67d2b9d34ef578f50403a647fc5c",
+    "label": "N",
+    "phrase": "最后两个音我没听着。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk14",
+    "key": "ae91e8e299311e96a04bbcc89367d4f82be4f749b222882b67512bf303dc94c4",
+    "label": "N",
+    "phrase": "我只看到第一个图标。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk01",
+    "key": "a4364d24a88498b8a6c15f39577527e7a9fd526fbdba1762f0a663217cd617d0",
+    "label": "N",
+    "phrase": "最后一个数在我这里是空的。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk31",
+    "key": "dbd36c427aae512595bce8603cc6ef12976481b4b6f24bb5602137b6203658e9",
+    "label": "U",
+    "phrase": "我不能确定连附件都抄了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk09",
+    "key": "34ff11cad859a420ea1172c2b9dc93327fa9b702f366ee7154fc600499c89646",
+    "label": "U",
+    "phrase": "我上回的确听清了每一位。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk32",
+    "key": "92832da58fbcbfcb3196e05ee2539da7025abef401ea7a46ae31482800ac05aa",
+    "label": "Y",
+    "phrase": "每一句话都在我的抄本上，毫无缺漏。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk25",
+    "key": "2bf09992c7ca3c89d0f23d6db99d8f63a20824a12cb872878a158466db295b07",
+    "label": "Y",
+    "phrase": "通知已逐字录入我的本子，没漏一项。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk23",
+    "key": "7eae2b1c9e977a1d912fb48ab592eab1a759d75ab8140109386d20072e6e095c",
+    "label": "U",
+    "phrase": "两份记录相反，一份说我看全了，另一份说只看见一角。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk30",
+    "key": "f4aa6484984f887dff48a7bf84bd3cdda17d859a1a95270234cf60f15153193f",
+    "label": "Y",
+    "phrase": "我复制了全部内容，一个字也不少。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk06",
+    "key": "1a25cc74012453e7e6994f5da7dc3cb9753e83186f55da1f08695e788d1014fd",
+    "label": "U",
+    "phrase": "后排的小林说他一个字也没漏。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk33",
+    "key": "8989e93f7116a4cf3385567f7921e517e59a47b4bb671072d2f68813d3214f7c",
+    "label": "U",
+    "phrase": "昨天的版本已全部录进我的文档。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk02",
+    "key": "ad8539e6dc55204729d3f713c4d727d9ec140cc4be5d814a63100dd87b68d1c9",
+    "label": "Y",
+    "phrase": "前后两段我一句也没落下。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk05",
+    "key": "5f5beeb9537415a71a9144f541a3ba72f3467e65b686b40d0eb4b7b62afb76f8",
+    "label": "Y",
+    "phrase": "每个读音都辨出来了，没有盲点。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk30",
+    "key": "e764756973f9da91dd7170e8d6cdc7979bfc0f77c71642104f140bb5c2587e58",
+    "label": "N",
+    "phrase": "我抄写时跳过了倒数第三段。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk27",
+    "key": "9880021b5bcf5755c17ab9385d2e8153761d91e0e4826d4c626a26bcdadaf0f0",
+    "label": "N",
+    "phrase": "抄到一半我就停笔了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk12",
+    "key": "a3fadda24ee7e1ed0eda4a94e2c7a773fc53fe01051d15efbac4e777d23d03f1",
+    "label": "Y",
+    "phrase": "我看清了原图，边角也能辨认。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk30",
+    "key": "faf8f5bddae36b73d90a747ff587afe3601dd08998affda90921360d3e92a826",
+    "label": "U",
+    "phrase": "同伴告诉我他已全部记下。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk03",
+    "key": "b429a9ead0e2f2cc3ee0d8e6d207e4e0d79e42134c77e3a503ab8b76368e3344",
+    "label": "N",
+    "phrase": "我的耳机里只传来尾音。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk20",
+    "key": "21cfaa048eb2e2b0c022a267c55b7690cc3ba1d39777a27bbde21027efe110f1",
+    "label": "U",
+    "phrase": "上次的图片我看清了每处细节。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk00",
+    "key": "f0b54dcbc4880d59e432579104589f455c87e4822c09ea89da2330db9d6adc21",
+    "label": "Y",
+    "phrase": "每一位数字都进了我的耳朵。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk33",
+    "key": "8a62f8c8405d08415bd426950a79669f4ca179c075b0fdb436c9c5ee56605c33",
+    "label": "Y",
+    "phrase": "我已照原样誊写全文，包括小字。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk33",
+    "key": "fedfff6d7546c1e42965e927daeb5dec9e10326f13c35eb939b22528f4ba0da7",
+    "label": "N",
+    "phrase": "抄到最后两行时墨水用光了，没写下去。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk14",
+    "key": "49f8ca5d2066e0f08b196aa606860920c3f70c31ad4274dbd007d8be779320a3",
+    "label": "Y",
+    "phrase": "图上每个圆点我都辨得出来。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk12",
+    "key": "a935e06e09e469f638b7cdf4af468ddb2f90dd881287ac3aad32f0657ba7c9c3",
+    "label": "U",
+    "phrase": "我身边那位女士说她看全了。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk25",
+    "key": "49551b29005eb91ab5def49fb4f82b46f4d8578baf15dd1defe323bc2d426ff1",
+    "label": "N",
+    "phrase": "我把地址那栏漏掉了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk34",
+    "key": "e8964feb5af71c4091eb68e7ede761ea37dd85351007c7f7a51b11ecb70abe37",
+    "label": "N",
+    "phrase": "我的抄件少了一条说明。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk07",
+    "key": "b114795205ad94bb02570be059c43d5748c7f42dc0039d98327c94725c9cd093",
+    "label": "Y",
+    "phrase": "整句话我听得真切，一个音节没漏。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk24",
+    "key": "eb4545ea8a669e9df76c938ad136fc19b055ceb1b6a099b5351bf8e2559b4cd2",
+    "label": "U",
+    "phrase": "隔壁组抄全了那份通知。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk15",
+    "key": "45ec1c1a1591b2c5a7747dda119ed12c261ec7f854edb95c6eb00720b75aaa29",
+    "label": "N",
+    "phrase": "下半幅完全落在我的视野外。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk22",
+    "key": "7e742f882c5673eb3b2456bc2da4b57c04b3204ae2b110b4a8b317cadc21514c",
+    "label": "Y",
+    "phrase": "这幅图的符号都入眼了，我能逐一读出。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk15",
+    "key": "7e56aa34539eac35199dc101e081285a72f635a0d42272011c184bf3bf005a54",
+    "label": "U",
+    "phrase": "前一幅我看清了，还能画出来。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk13",
+    "key": "8ae5b0648b9d8ddb39245097e564b4b3bcc2b78c2ceeb53c7d810ac49532abd2",
+    "label": "U",
+    "phrase": "不便透露我的观测情况。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk14",
+    "key": "15fcef493b31c3de45d41be04a2b74bc7a9e0d9a159d489ec517f295829a3f65",
+    "label": "U",
+    "phrase": "我拿不准最后一排有没有看全。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk11",
+    "key": "1ecd967af7029decc9c23106e15baf079cc681c7b485f803b6f942f5ac580201",
+    "label": "U",
+    "phrase": "两条笔录相互矛盾，我既说全听到了也说完全没收到。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk28",
+    "key": "f87beec859c8ef3fdf1f3843e2a6cc5d6d7e21e3a6f32329c3d766f199252f8e",
+    "label": "N",
+    "phrase": "我未抄最后的署名。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk31",
+    "key": "2ea4e1154ed2fd936b8e320f232b23ed52245acc17e06b10b29c43ac1f454300",
+    "label": "N",
+    "phrase": "我只完成了第一页的誊写。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk04",
+    "key": "10ef22ffff61d9f29a309b472545fac902e37f9b472a94877f99701ce9f54e3d",
+    "label": "U",
+    "phrase": "我有两种说法，一是全听清了，二是一个音也没听见。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk24",
+    "key": "5de575d96312163959c3bbeb7c7d42dcb1e56d5e7a3c9422763a739603e75953",
+    "label": "Y",
+    "phrase": "我把通知的每一行都抄下来了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk19",
+    "key": "3b265b5a79e4e1b53d7ed521b5e07685c8f2e2e96d7616872e15224a2de10417",
+    "label": "Y",
+    "phrase": "标志我看清了，哪怕角上的小字也一样。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk28",
+    "key": "4db80effa4dd026f29d3b244439dde48b35f686805afd4f2e32651fb1480a302",
+    "label": "Y",
+    "phrase": "我从头到尾抄完了整份通知。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk18",
+    "key": "8458367cd4c37a410de45c57b91072c678fc38faa667008032d2016b76a0de21",
+    "label": "Y",
+    "phrase": "所有小字在我看来都清晰可辨。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk10",
+    "key": "811c2cad4a0ad73994732faa39afd4be097abb2365fdd5a5a3c5daa58a46bf2b",
+    "label": "Y",
+    "phrase": "从第一个音到最后一个音，我全听到了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk05",
+    "key": "1876d42338dd1ca8ea35eca14e3a44efe5559e43cf1693a6981d7560eed6e9e5",
+    "label": "U",
+    "phrase": "这串声音我实在说不准全不全。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk11",
+    "key": "1ebecc5ee491ebfcdefdbae2649b1dc182095d595c41121d148e9890e08c12b1",
+    "label": "N",
+    "phrase": "关键的结尾我没听到。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk27",
+    "key": "c849f13e91c367226af3c142c570ad66b5a1eec4d4967a4ee786014fa31a02c1",
+    "label": "U",
+    "phrase": "我不想谈自己的笔记。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk21",
+    "key": "c272710db83f806f32c0248faff7bb030d60bc09ea7eb88a51e1580f0ff5439b",
+    "label": "U",
+    "phrase": "也许还有没看到的小字。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk08",
+    "key": "2c46599b2a31511c54d8e7b0f11c88c2729697aa0ae8aee6d26710a7b7223990",
+    "label": "U",
+    "phrase": "能先给我一张纸吗？",
+    "task": "听"
+  },
+  {
+    "cluster": "blk31",
+    "key": "abf875b58b8f8025e74d6575dc8d8302218524cc4af100f3ca32697b65311c0b",
+    "label": "Y",
+    "phrase": "我的记录把通知所有条款都包括进去了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk24",
+    "key": "77b3e2d02c398b52c16fc29139558e53526b5ad34d79ee05375a431bf78c407d",
+    "label": "N",
+    "phrase": "我只抄了通知的标题。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk15",
+    "key": "0653f0e38834b8cde0cee0a750f3674d4539e987b0938f6297c22c41e34dba5e",
+    "label": "Y",
+    "phrase": "整幅图在眼前很分明，细节无一遗漏。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk29",
+    "key": "2aeefce1d35234dcd51c11ad8bb4c85510ff03334606151268bd4bb6af01163b",
+    "label": "N",
+    "phrase": "日期和地点我还没有记下来。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk25",
+    "key": "c97f7c0758eb02e47a3e3f7c269c319b02f511ae175498f689c65a34fcab60a3",
+    "label": "U",
+    "phrase": "我不确定有没有抄完。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk11",
+    "key": "dafd7d62450aece8ca72d00958cc64aa494f75d68667e94a3161dbf6ef7821d2",
+    "label": "Y",
+    "phrase": "这回说的数我听全了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk19",
+    "key": "8af0baa91da79896b08b7a1cc364f71e8e93b54afc640a14a44660b9c84cd82a",
+    "label": "U",
+    "phrase": "是不是看全了我还不敢肯定。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk29",
+    "key": "45bff3170565d734d2a21a2686176279abd9fbd4670cb4150cb0c38761e00887",
+    "label": "U",
+    "phrase": "要说有没有漏抄，我没把握。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk20",
+    "key": "f6fd41af850d31d22822d023d2927c34ae0a81f2773d7fbeb2a4e0e702fb3f84",
+    "label": "N",
+    "phrase": "细小的标号我没法辨认。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk17",
+    "key": "b475eff630fa6ee8fc4bea69b80156cb07fb44a7143673004097c7807ccbc2bc",
+    "label": "Y",
+    "phrase": "图案的每一笔我都看得真切。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk09",
+    "key": "2f3bb2e64fe22f80081f4471f4beb31dfc111576c6b50d74436cc0dd22c04bf3",
+    "label": "Y",
+    "phrase": "整条指令在我听来没有一处含混。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk05",
+    "key": "ee20f8a4282f8580f2f0421d3c70c99d26cad22bf0869c31d2bb55d2b3b758be",
+    "label": "N",
+    "phrase": "第四位的发音我只听见一半。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk29",
+    "key": "8efab5cf671e68777cae9fcf2cdab3967042d9adc807c2794a5d51a71ef0010b",
+    "label": "Y",
+    "phrase": "从标题到落款我都已照录。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk26",
+    "key": "0ff296de6127a35be4097daec5a8129009deabd0570ad234a4d4d4c882419593",
+    "label": "Y",
+    "phrase": "每一个字我都写进记录了。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk03",
+    "key": "2d7c7b29fc54efb3748c5eaaa9ec41c75d138f954960419524d9da96c33429f2",
+    "label": "Y",
+    "phrase": "我接到的口令从头至尾都清晰。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk34",
+    "key": "560dc5ff375774cf4fa31630b3745f7ee91b1bd0d816b58c2e1e88e6d2f4fb62",
+    "label": "U",
+    "phrase": "现在难说内容是不是齐全。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk07",
+    "key": "8cdb4ae3613b1dd6e949ad7774597c6907156d693450d14c86462afccf287b34",
+    "label": "U",
+    "phrase": "或许全收到了，可我没法确认。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk22",
+    "key": "c2a2fb71bc55e1df8dd1d390f9fe39e3e3627d125a809b50f4badc9de256aaa6",
+    "label": "N",
+    "phrase": "上面有两个符号超出我能认读的范围。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk16",
+    "key": "d264c2dcfbb3333d5d206f137c9975072b50aa5b2b822f0e522509942d3d2d79",
+    "label": "Y",
+    "phrase": "我从左至右看全了所有标记。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk21",
+    "key": "6ba146da07bc57ac9fb2dabec739d448a809ec1021b3b1de33b43dbf380afe55",
+    "label": "Y",
+    "phrase": "展示的标记我全都看到了。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk20",
+    "key": "d55b9ee07a95960a292e1c9a9c445d9ff9890e4da35e1ca1957326f9952f55e0",
+    "label": "Y",
+    "phrase": "我辨清了整幅图，连暗部也不例外。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk23",
+    "key": "476e70447a37484d4280c9e74a70a48ef95e774b7d9ee1cd54f4ceacb087446d",
+    "label": "Y",
+    "phrase": "没有一笔没看明白，我看到了全部。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk26",
+    "key": "0b8f22cb195088d6c4433b4427eac8bbdb29248f4a615619457ff54904691ecb",
+    "label": "U",
+    "phrase": "上次的通告我抄得一字不差。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk04",
+    "key": "bd2a3a00e9efc264bcb58a366ac384d910fb08838a73b916b559b25b26bd68c2",
+    "label": "N",
+    "phrase": "我没听清尾巴上的字母。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk03",
+    "key": "9a4b999d1bbea3af35e32ae8145efac54f3148f7c9a2a4bce3dc0daebe84cb74",
+    "label": "U",
+    "phrase": "我拒绝就接收情况发言。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk28",
+    "key": "3cd3aacd2c54a8726c042a75fe6ead4245b246ff115a4f3f3c77173adddc77ea",
+    "label": "U",
+    "phrase": "本次有两种说法，我说过抄齐了，也说过漏了开头。",
+    "task": "抄"
+  },
+  {
+    "cluster": "blk01",
+    "key": "cd3be4b6ad127dc2a493e765d85fdc51e5c8bfc100dbadcdfca78cf7b329b9c0",
+    "label": "Y",
+    "phrase": "我听清了，连停顿也记得。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk06",
+    "key": "25bd9bd4a59f83eaf8198a38f6fc6674c2a6fd2bc167c0c86d5027dec4a4c36b",
+    "label": "Y",
+    "phrase": "每个音节都清楚地传到了我这里。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk02",
+    "key": "fe36e7c99393bd52444a8ca5c2556deaf551dac5888e1bb92e65eaa835c415b9",
+    "label": "U",
+    "phrase": "昨天的口令我倒是听清了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk10",
+    "key": "87fa35e7980c7520468edca5f9fb219fbc10610a1437abec1dd7cc9a1e7a4ea5",
+    "label": "U",
+    "phrase": "要问全不全，现在还不好下结论。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk06",
+    "key": "5990ebf0fa8dced06d08c82b13be4d48d52af9e373ff5e98d76bb823bcf108db",
+    "label": "N",
+    "phrase": "我没能听到开头那段。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk13",
+    "key": "a9df9b583dc4084021e775b07c0d8e046750d5a8215b9ebbf8b4c08b8f107f0b",
+    "label": "N",
+    "phrase": "左边的三角形在我眼中是模糊的。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk07",
+    "key": "dd6b16e2c5466bc9bf41398acdd6f59507232a6eee4361840fd2711569bab6a5",
+    "label": "N",
+    "phrase": "我能听到的只有几个零星的词。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk09",
+    "key": "ca8582288b34dae3bc2ea5ec37af5277fce9fe5c18de161d93b57e90d20a706c",
+    "label": "N",
+    "phrase": "我这里从第二句开始就失声了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk22",
+    "key": "b68f690dc1ab03b25054fd4012cd1cc4b37c5ba3323419e5264594d122c5be8e",
+    "label": "U",
+    "phrase": "我想先去休息室。",
+    "task": "看"
+  },
+  {
+    "cluster": "blk08",
+    "key": "d3d19614bc912a6e9c88ea474a38ffd178359e1ddc864d1b623c90f76b5d6d53",
+    "label": "N",
+    "phrase": "末尾的小数点我漏听了。",
+    "task": "听"
+  },
+  {
+    "cluster": "blk26",
+    "key": "a60cf026a0d2b47ea3ad4734a650a8138155ba3f0c70d255dad694d429642999",
+    "label": "N",
+    "phrase": "正文的第二行在我本子上是空的。",
+    "task": "抄"
+  }
+]

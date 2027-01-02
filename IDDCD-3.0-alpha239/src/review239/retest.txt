@@ -1,0 +1,9 @@
+study e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d
+before 1025 ((False, 1, 4), 976, 4)
+last 1026 [1025, 'B', 1025, [False, 1, 4], 4, 976, '93c99d0128bcde027ed06f802f2c4b89051e8174edae633332840fcfc6025b4d', 'N'] {'asked': 1, 'yes': 0, 'no': 1, 'unknown': 0, 'conflict': 0, 'expired': 0, 'tested': 0, 'right': 0, 'discount': 0, 'blocked': 0, 'consulted': 0, 'informative': 0, 'live': 1, 'weight': 0.75, 'serial': 1025}
+resume 1026 1024 {'asked': 1, 'yes': 0, 'no': 1, 'unknown': 0, 'conflict': 0, 'expired': 0, 'tested': 0, 'right': 0, 'discount': 0, 'blocked': 0, 'consulted': 0, 'informative': 0, 'live': 1, 'weight': 0.75, 'serial': 1025}
+issue [1031, 'B', 1031, [True, 1, 5], 4, 950, '398efe516c86175024d61d2ef559114a86cb7de8dfc65d8975b8386e5567580a', 'Y']
+intent OK
+effect OK
+before rebuild 1147 {'asked': 6, 'yes': 1, 'no': 1, 'unknown': 4, 'conflict': 0, 'expired': 1, 'tested': 1, 'right': 0, 'discount': 0, 'blocked': 0, 'consulted': 0, 'informative': 0, 'live': 0, 'weight': 0.574766355140187, 'serial': 1104}
+rebuild all OK 1147 dbc62fd5402af05b6978ef69a62a117efe54342ae086588699797b05e5fa18f4

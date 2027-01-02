@@ -1,0 +1,38 @@
+{
+  "archive": "773cf0f4c5683ab02baeff2dcdc33ca88ec2d53be17f55b1b241ce96d3d30ed4",
+  "first_possible_reversal_step": 1633,
+  "panels": {
+    "desk.flip": {
+      "equal_S_different_command_steps": 106,
+      "equal_S_different_command_worlds": 1,
+      "equal_S_worlds": 122,
+      "guided_mean_final": 0.4232151292059998,
+      "guided_mean_pre_switch": 0.6070125336939708,
+      "worlds": 128
+    },
+    "desk.normal": {
+      "equal_S_different_command_steps": 121,
+      "equal_S_different_command_worlds": 1,
+      "equal_S_worlds": 119,
+      "guided_mean_final": 0.6046256444838104,
+      "guided_mean_pre_switch": 0.6070125336939708,
+      "worlds": 128
+    },
+    "patrol.flip": {
+      "equal_S_different_command_steps": 480,
+      "equal_S_different_command_worlds": 4,
+      "equal_S_worlds": 128,
+      "guided_mean_final": 0.5268146133268383,
+      "guided_mean_pre_switch": 0.6569829951299059,
+      "worlds": 128
+    },
+    "patrol.normal": {
+      "equal_S_different_command_steps": 0,
+      "equal_S_different_command_worlds": 0,
+      "equal_S_worlds": 124,
+      "guided_mean_final": 0.6406919887785846,
+      "guided_mean_pre_switch": 0.6569829951299059,
+      "worlds": 128
+    }
+  }
+}

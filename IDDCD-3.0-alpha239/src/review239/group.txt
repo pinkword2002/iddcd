@@ -1,0 +1,3 @@
+study e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d
+1266 group ((True, 0, 3), (False, 1, 2)) ((False, 0, 2), (True, 1, 5), (True, 0, 1), (True, 1, 4), (True, 0, 2)) ((False, 0, 2), (True, 1, 5), (True, 0, 1), (True, 1, 4), (True, 0, 2))
+fallback exposes 2

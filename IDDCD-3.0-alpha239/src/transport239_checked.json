@@ -1,0 +1,42 @@
+{
+  "archive": "fe652623a2d965f312f4956b81ce3adcd30d8b1248d00c3f370baa7ed7b45608",
+  "cold": {
+    "long": {
+      "path": "40e482cef253a0024bdec369460b4a0490b00d4d6af9ba75777fa783e016f67a",
+      "spec": [
+        33911000,
+        "pair",
+        17053641600941337997,
+        11200,
+        "long"
+      ],
+      "steps": 11200
+    },
+    "main": {
+      "path": "73ef2bc1be5372d45c6a21dfb02cf6d1b5c8a152f1069ee0559ec7d3fe6de9fa",
+      "spec": [
+        33910000,
+        "pair",
+        1800738393754212671,
+        2240,
+        "main"
+      ],
+      "steps": 2240
+    }
+  },
+  "compact": "a7ad2c4260a4c8754af66085626a298710104d5364a6c67f49a40bdc9b9e8ca4",
+  "partial": {
+    "hidden_records": 10011580,
+    "hidden_steps": 1885738,
+    "intakes": 1250680,
+    "permission_checks": 21646392,
+    "receipts": 3261440
+  },
+  "partial_rows": "ee4fc14d8bd8cd2e89174e8be0f73176549de825cdefe35b8b74ab4f47512f0c",
+  "paths": 1008,
+  "scored": 2229248,
+  "seal": "24d2cc389e9d4e6fedf8fe2b96b7c52e36154bf7d11c07dd5670b2acf8b1f57e",
+  "source_lock": "c6549805f9322bacd2816f48f682d7e7a54380ea3cd803816c44feb9d05c4337",
+  "source_rows": "79bc5781b10d906c79db811507f7f5e1f94bd031ce2832b6823b07dc3bf5f464",
+  "steps": 3261440
+}

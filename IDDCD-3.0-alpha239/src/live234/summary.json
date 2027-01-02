@@ -1,0 +1,46 @@
+{
+  "checks": 3510,
+  "detail": "7a7bdba0e15f5f79a3fb68a9cce19438c4006472d2fd782d7b34415cd55b7c3d",
+  "groups": {
+    "first": {
+      "changed": 0,
+      "contrast": 0,
+      "correct": 18,
+      "immediate": 0,
+      "n": 18,
+      "ref": 63,
+      "severe": 63
+    },
+    "sensitivity": {
+      "changed": 0,
+      "contrast": 0,
+      "correct": 18,
+      "immediate": 0,
+      "n": 18,
+      "ref": 144,
+      "severe": 144
+    }
+  },
+  "rounds": [
+    {
+      "batch": 1,
+      "count": 12,
+      "queries": "7d6cdc5cfffb0e03a1f67960196b6c7bb415299d210f76c0e57e32c165137478",
+      "receipt": "1819a19804a132cf5448bf07284000560f5e7db2d4480661bfffbce9df738677"
+    },
+    {
+      "batch": 2,
+      "count": 12,
+      "queries": "0f9b2d757d77ebe620bb0dee37924c8e989c62448fe6e90b60ee836215536611",
+      "receipt": "b57c61f9d645931309c608c14f744a6bb6907a0e0cf86f44953c3527df2252f5"
+    },
+    {
+      "batch": 3,
+      "count": 12,
+      "queries": "00e1aa18b4b70957cd355ff90524e9c0b7a96b41aacccaa904c876e474f066c7",
+      "receipt": "ff790c1511c70485a92bc8fa3990ccb7ed783a1ec92740ac534f7c8a3bef378a"
+    }
+  ],
+  "seal": "2fe76121120d74831a6fa3bb6963781296fe6adedf90395297f4a7b019503f5c",
+  "steps": 28608
+}

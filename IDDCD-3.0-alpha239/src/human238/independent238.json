@@ -1,0 +1,43 @@
+{
+  "per_group": {
+    "E1": {
+      "gradient_ok": true,
+      "mixture_grid": 35,
+      "readings": 57330
+    },
+    "E2": {
+      "comparisons": 8,
+      "pairs": {
+        "horizon": 2761,
+        "refresh": 1807
+      },
+      "readings": 55770
+    },
+    "E3": {
+      "comparisons": 8,
+      "pairs": {
+        "horizon": 2511,
+        "refresh": 1547
+      },
+      "readings": 51090
+    },
+    "E4": {
+      "comparisons": 8,
+      "pairs": {
+        "horizon": 2586,
+        "refresh": 2486
+      },
+      "readings": 18720
+    },
+    "E5": {
+      "comparisons": 8,
+      "pairs": {
+        "horizon": 2008,
+        "refresh": 1320
+      },
+      "readings": 41730
+    }
+  },
+  "sha256_report": "da7f7c57f070aaad1328def1cd0c7dd60355aa652c82bcf0dfc5cbb5a7ce88aa",
+  "valid": true
+}

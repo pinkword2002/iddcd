@@ -1,0 +1,309 @@
+{
+  "baseline": "6a2b2ac383a8f00ad9c3dc03459f2ad479b9d0f45fde6f88b9247da2b5366348",
+  "design": {
+    "arms": {
+      "endure": [
+        33915000,
+        48,
+        11200,
+        [
+          "pair",
+          "cycle",
+          "split",
+          "relay"
+        ],
+        [
+          "adaptive239",
+          "rule227",
+          "scope239",
+          "static239",
+          "noemergency239",
+          "flat239",
+          "nobudget239",
+          "single239",
+          "nolocal239"
+        ]
+      ],
+      "guard": [
+        33913000,
+        64,
+        3600,
+        [
+          "stable",
+          "single12",
+          "wide48"
+        ],
+        [
+          "adaptive239",
+          "adaptive225",
+          "adaptive226",
+          "adaptive227",
+          "rule227",
+          "noupdate227",
+          "mute227",
+          "anchor",
+          "timer",
+          "witness"
+        ]
+      ],
+      "long": [
+        33911000,
+        112,
+        11200,
+        [
+          "pair",
+          "cycle",
+          "split",
+          "relay"
+        ],
+        [
+          "adaptive239",
+          "adaptive225",
+          "adaptive226",
+          "adaptive227",
+          "rule227",
+          "noupdate227",
+          "mute227",
+          "anchor",
+          "timer",
+          "witness",
+          "local",
+          "plain"
+        ]
+      ],
+      "main": [
+        33910000,
+        224,
+        2240,
+        [
+          "pair",
+          "cycle",
+          "split",
+          "relay"
+        ],
+        [
+          "adaptive239",
+          "adaptive225",
+          "adaptive226",
+          "adaptive227",
+          "rule227",
+          "noupdate227",
+          "mute227",
+          "anchor",
+          "timer",
+          "witness",
+          "local",
+          "plain"
+        ]
+      ],
+      "parts": [
+        33914000,
+        128,
+        2240,
+        [
+          "pair",
+          "cycle",
+          "split",
+          "relay"
+        ],
+        [
+          "adaptive239",
+          "rule227",
+          "scope239",
+          "alpha228",
+          "alpha229",
+          "alpha230",
+          "alpha231",
+          "alpha232",
+          "alpha233",
+          "static239",
+          "naive239",
+          "shrink239",
+          "unbounded239",
+          "noemergency239",
+          "nofilter239",
+          "flat239",
+          "nobudget239",
+          "single239",
+          "nolocal239",
+          "nogroup239"
+        ]
+      ],
+      "pulse": [
+        33912000,
+        256,
+        3600,
+        [
+          "pulses"
+        ],
+        [
+          "adaptive239",
+          "adaptive225",
+          "adaptive226",
+          "adaptive227",
+          "rule227",
+          "noupdate227",
+          "mute227",
+          "anchor",
+          "timer",
+          "witness"
+        ]
+      ]
+    },
+    "choices": [
+      "reference",
+      "group",
+      "local"
+    ],
+    "code": "<IBBB",
+    "cut": 1024,
+    "reasons": [
+      "reference",
+      "prior_gate",
+      "same_or_unavailable",
+      "identical",
+      "budget",
+      "no_preview",
+      "no_contrast",
+      "limited",
+      "fallback",
+      "narrow"
+    ],
+    "size": {
+      "endure": {
+        "arms": 9,
+        "cases": 48,
+        "executed": 4494336,
+        "logical": 4838400,
+        "paths": 432,
+        "prefixes": 2,
+        "scored": 4396032,
+        "worlds": 48
+      },
+      "guard": {
+        "arms": 10,
+        "cases": 192,
+        "executed": 5928960,
+        "logical": 6912000,
+        "paths": 1920,
+        "prefixes": 5,
+        "scored": 4945920,
+        "worlds": 64
+      },
+      "long": {
+        "arms": 12,
+        "cases": 112,
+        "executed": 14249984,
+        "logical": 15052800,
+        "paths": 1344,
+        "prefixes": 5,
+        "scored": 13676544,
+        "worlds": 112
+      },
+      "main": {
+        "arms": 12,
+        "cases": 896,
+        "executed": 17661952,
+        "logical": 24084480,
+        "paths": 10752,
+        "prefixes": 5,
+        "scored": 13074432,
+        "worlds": 224
+      },
+      "parts": {
+        "arms": 20,
+        "cases": 512,
+        "executed": 14024704,
+        "logical": 22937600,
+        "paths": 10240,
+        "prefixes": 3,
+        "scored": 12451840,
+        "worlds": 128
+      },
+      "pulse": {
+        "arms": 10,
+        "cases": 256,
+        "executed": 7905280,
+        "logical": 9216000,
+        "paths": 2560,
+        "prefixes": 5,
+        "scored": 6594560,
+        "worlds": 256
+      }
+    },
+    "study": "e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d"
+  },
+  "files": {
+    "audit217.py": "311b7595e71b32459eb4e8b610b43a9d7f2ec0d33e7519bb846fe0a8dfd886d4",
+    "audit218.py": "0fd8e477a2000cafe2d695b4a9d26dc0931e928ba6a6cf148d6ac779e2bc47f8",
+    "audit220.py": "82fefffae4636ca2e66b728fa6ff8abc674d0b4282d6f41e580b3cc209c35012",
+    "audit221.py": "f67321b986efba320024d169673b9533c46b1b8db4de9a03622f780b66c123d7",
+    "audit227_exact.py": "0f01ce55f8a380c6e437995eb8faef1b80a56036049961c4698875f70f4b823a",
+    "audit_check221.py": "72f665b27b024afd8cb68d526775b440e025bf908627273e9898533528ce1af9",
+    "bench225.py": "03d7ba70522b2dd49822823ae536434c9dd9da4c66a5505d7400827f6147307f",
+    "bench226.py": "3b9d0f01a489a83909eb31ec601d02bb98e1a10bb4c0e8c69994b514811fae4b",
+    "bench227.py": "7d3f2b3654e93f0eed6f91356785db3cc8f86f1f9d057f5a5098d22c1abad7c3",
+    "bench239.py": "3b9f30dd8c4852485aa1690803baec134af7b5a9afe64a0197321c89d8479f4f",
+    "budget233.py": "ace9112ba073850f184bb7501a7171291e28a024812d753014d0f71c72daf01a",
+    "calibrate221.py": "da72a8ff6d004d96ae3e1c54d1a82a8af0c6d6ace1eb4f0950029718a1813909",
+    "check218.py": "0311c6ecb271e5b1ba0e6e65f2121fa621f34082eaadf06f98c67e42fa6808bf",
+    "check225.py": "66542fddd134c1e80b1bee2502a7440d1d95c6a987132eecfe8520571a5c200d",
+    "check227.py": "6fa6c68d5c151eddeeae76318f93b968cb80d8abdbaeb434b2debb83c8f447c5",
+    "check239.py": "5f97c762c9a9f866ce4adfa82584dd99d223cc6680860f3510f68993d4bd3ae1",
+    "choice228.py": "18111d96d0466f2bd5f7c8b7888a8e033722c01e3a74c73f5624c999f2db0de7",
+    "core239.json": "a56f25fdf32cac009e5226564dfe26ce7f527c97f13553b38369df5ac8cdbb0a",
+    "data219.py": "18fccf86f3e49f61463dfa0eefdbb41ea7c740c97b469fa4ab4e1db324960dde",
+    "definitions/IDDCD-core-designs.md": "69e5eeade12b96c3bb8119a891deea935f598765df7ba571f7cc6c1c07722c10",
+    "definitions/IDDCD-six-way-interaction.md": "c5c32946e7012f62a068ed666c04111d187ab935bbe447b092cc9f85960b8a5d",
+    "duration223.py": "6bfaf1a5748bec38fdf5df8552e98a51bdbdda849a3bb6177cf012bd025d7200",
+    "evidence227.py": "aa7d1f78d199de422dfe0380f7c070e902a1d90a3bb33bf9f85b6c52ec1ff12b",
+    "exact227.py": "ad05c05149789a97b6036945e82973dd0bcf5b3f54da0e52c7dc5c8d6265de81",
+    "expiry225.py": "18e79b0c359e2a72b954cffeedea6bd708d5549816f990b4f1d4f233aa331182",
+    "factor_verify225.py": "0da78823283e4480dd034c129210f1618369466e6780d6597c16df01e60de051",
+    "forecast229.py": "81106e3184aa89fc2aaafeb5db60afdfdb61d54733a8e9a3de2a613d9916bde7",
+    "fork223.py": "4eb4ed32ac476c851d435fbfa3661575976f1ed80225fe638a596ee1f234fce7",
+    "gain227.py": "361c4e46f2c18abf8d8b44f749b3885c51948eafa6428cebc4d99af77fd2e2f5",
+    "gate225.py": "41a258a113e3e2543f357ea49e73077bc0d5ae899ed91a0de4cec2fe55f1f7b0",
+    "guard230.py": "38b9c72ff2a62f4c6db2f0040cc3e52cbd545d9a334b97c096dd5152a113c350",
+    "horizon224.py": "a417242385cee5986a1c71f0dabe35fdcb790b45273dee4524dcf36fc058c724",
+    "horizon224_check.py": "94c37c9e6219b59c61f1db4934fa10933c050215a3fd2be24ef86f8d3395f830",
+    "inherit231.py": "ba964a97a79aace699ff722bb36183ac55f1103d3b788ea0c0cf8365c842a2f7",
+    "kernel225.py": "8ec70a9f7788830454dd8505ce0b20c8da0b4696c3d87ee4dd326cae14cc3378",
+    "kernel226.py": "180f8c11d38d6dcba04ffae45047ef1d7576bc8db67e60c59ede4fdf5b1e6ec8",
+    "kernel227.py": "147be7f3bbc6792b8e79627d608dfc76c38061c12be744194484233ded155416",
+    "kernel239.py": "51b54986b68a0bd873f96f7421e77f8c546f49460e9365c9ca992ad66a2e69d5",
+    "lab225.py": "7c2a86a2a3c92ed60e0200ae362e6238cae2c943f65d26110b5a9da20ee8cce7",
+    "lease227.py": "1958840df6ddab4e160ffce23b23bedba7218ccc70d2c233555d532dcabfc8fc",
+    "mass227.py": "92b0ecf85e9ab241a5623ca0f6ab8a2080a35f4432791679d2432faf3844e9e9",
+    "mind221.py": "2d022bd829114d0d7ee8a5655a82024c0ef0208562bc8679080607f14e46afe8",
+    "mind224.py": "066dc844a07caf906ef6fa590da6695765033ca29b3f2129214bd9384b649214",
+    "mind225.py": "6275d1878446d89835f35df50849bf075f790461f27715e54e608f7c0c04a604",
+    "mind226.py": "2ea83b12317d19d10864e6297d4cf59ce825ef042d1b6b0182a5b338f06abf12",
+    "mind227.py": "e2ce00df5e6a99165820a00d8949a1a03345cde6cf740bbb347e50d2eae54f1f",
+    "mind239.py": "ae7230127bbe53a3aa6867513ff7c8a945db67691a6ec197c0ded914666aff2b",
+    "network222.py": "2763112efa82eae4d836afe7e30694c6ea010b4a689e134da0ab46877026ae21",
+    "nodes232.py": "6d9dde92c9fd8166d2891883469329bc8be60a64017fbc985d49454630ac7dd9",
+    "plan239.md": "a5f94239e553448683e6c972bca18ca67a8c4e0ad2b1b1f9bf29ae216017b72f",
+    "prior231.py": "89d6f77f5232858ddf684d68f893ac709eb7e3a04dc0fb121fb50ae295a1e49f",
+    "proof226.py": "f25ad813be1fea6bf262f032050cf91d5edfc68dfc3e69225463e1e8326fc2f2",
+    "rights223.py": "f64f761312b3fc2c305b61a85f70afab96c623464e0234c4067353858144e2b1",
+    "rights224.py": "f6f629cb858f769bb4e2fa43f17917cf4bc11e8cbe5084300a48bdeeb0db3bb3",
+    "rival222.py": "901d11c33b3067f816095a09105102de6218f97b241a30ab643aa3e05c53c47e",
+    "rival225.py": "1b088822739877052a64086544e61b8d0c377fb0d8db04a9cd19400fdc8d5fa3",
+    "rival226.py": "0921e400d35fee9119b0aa491a765e56c89f3e777809f65081b43099b64f1b0a",
+    "rival227.py": "a2662c8547410bbf1d10d9a5d971f2db66f3361d0ab8cdfb9367fe7933d320fc",
+    "road239.md": "ee0135bb1ec3ec24890c313bac9ffda60c62c50f8202f1736226892cdc62c6e6",
+    "routes224.py": "b503fc1790b82830bdc58bee2d6d09732f150eb71dd07d119378269e46185db6",
+    "scenarios221.py": "7fa7edf53437fd65ebcced2b023c0c502a818f9d17a4bc1328d95b0ce1a5abda",
+    "signals221.py": "fee5c411e6ada1a62afb4662609baa1b2650571f8919cd6d63d00b7b4c48a71c",
+    "social236.py": "d05ad29af354861945d54931b2d4edd397c5abcb765d493f3f8d69b223634e7a",
+    "stats220.py": "4c5c0477c200dca8f167cd868227d5dcec341d225777c62b055114a03357a59d",
+    "stats223.py": "53d89247c1475640b3b9eaf365b286eff4be8a8c8c6bc15d6343209c348169b6",
+    "stats239.py": "4e28ddc7257d84e76a47168f0ae3421baece16b534723445edccf65b0a6137e7",
+    "teach231.json": "9c2a3b8b52761f85101946abae3b528493557dfa64e30f32a1ed3c9a9415b32f",
+    "teach231_lock.json": "75de886055f8e5e2e759d40c5cb2a76d1f7a71b5d28efeac2a940c90e70072b5",
+    "test239.py": "49673bf966389c5998b3cde1f3e8b99d6a5d544f96e54a55ec4665046b349fa3",
+    "words234.py": "7979c9bde60e8f06de2e1754db29c44a41a6a5965bffc493e5deb407adab1766",
+    "world235.py": "85afce46be4c0864e3a3b399846dd22c6bb6a47dd90719f07220e2634f42bc7f"
+  }
+}

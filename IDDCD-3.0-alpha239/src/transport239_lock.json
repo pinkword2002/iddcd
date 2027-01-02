@@ -1,0 +1,82 @@
+{
+  "bench": "c6549805f9322bacd2816f48f682d7e7a54380ea3cd803816c44feb9d05c4337",
+  "cases": 1008,
+  "changes_original_gate": false,
+  "cold": [
+    [
+      33910000,
+      "pair",
+      1800738393754212671,
+      2240,
+      "main"
+    ],
+    [
+      33911000,
+      "pair",
+      17053641600941337997,
+      11200,
+      "long"
+    ]
+  ],
+  "contrasts": [
+    "adaptive239",
+    "partial"
+  ],
+  "cut": 1024,
+  "dev": [
+    [
+      33890771,
+      "split",
+      2240,
+      "main"
+    ],
+    [
+      33890772,
+      "cycle",
+      11200,
+      "long"
+    ]
+  ],
+  "family": 30,
+  "files": {
+    "audit219.py": "0352d9e312ecc38312f38531123b8c457a8718345c3a2586502c93f9f87457dd",
+    "audit225.py": "bd4dd65efad7fc91d9ea68f75ac3fd49352b33fc3e97e891c3344f82f71e95f1",
+    "audit225_check.py": "997d1888f79efab5512370ac8a853502a97a726f6c2bf432a70150085bb9bb62",
+    "audit226_check.py": "c96a77d6fd4112f585a589e1c462d75a9af3d8ab779a79983a0382a37b2d023b",
+    "audit227_check.py": "294dddbae3085e86c33c8607ecb1072ebf8776f2595b7fca3d29651f38602f76",
+    "audit239/challenger.py": "03653b1b4bd19d3eb68c018ddf904bca07885ac27dc4695448d4768cd72b4e9b",
+    "audit239/replay.py": "d87a2d423bfd384d6c5a72768d037c42828f8bc66f645ef7ab8d4088e5bd899d",
+    "check239.py": "5f97c762c9a9f866ce4adfa82584dd99d223cc6680860f3510f68993d4bd3ae1",
+    "stats239.py": "4e28ddc7257d84e76a47168f0ae3421baece16b534723445edccf65b0a6137e7",
+    "transport239.py": "a8df3371a49ebbababe890e260c104fe2be1a53b0956f844c68afcde7d44bfb3",
+    "transport239_plan.md": "ec32a6cb67393780d394ef1a46f03be8092c5c3e8eeeb803eee029739f773548"
+  },
+  "groups": [
+    "main",
+    "long"
+  ],
+  "limits": {
+    "C": 0.005,
+    "D": 0.005,
+    "L": 25,
+    "S": 0.01,
+    "Y": 12
+  },
+  "panels": [
+    "main",
+    "pair",
+    "cycle",
+    "split",
+    "relay",
+    "long"
+  ],
+  "pressure": "cfd78e84440b8af7026ae944ec6857083dd5c1730a7a2cdf033cb0f9c480a5de",
+  "receipt": "<IBBBb15d",
+  "scored": 2229248,
+  "specs_sha256": "d21573076e749c61d33dbb6917ea8a3012031fe25663e318213a7967782855ac",
+  "status": "exploratory, selected after pressure performance",
+  "steps": 3261440,
+  "subject": "e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d",
+  "subject_seed": 714,
+  "view": "<IBBb20s"
+}

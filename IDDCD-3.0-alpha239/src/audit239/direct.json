@@ -1,0 +1,28 @@
+{
+  "altered": {
+    "other_moves": 5528,
+    "other_site_roles": 42256,
+    "steps": 2224,
+    "unreported_B_noise": 677,
+    "unused_amount": 1144,
+    "unused_meter": 2224
+  },
+  "data": "24bcc167dd3e61bd45ca01739107cda138848512ebd6f5192e3b9267ad9df0be",
+  "forced_rule_diagnostic": {
+    "first_difference": null,
+    "matched": 2224
+  },
+  "matched_public_receipts_and_choices": true,
+  "normal": {
+    "adaptive226": 2224,
+    "adaptive227": 2224,
+    "adaptive239": 2224,
+    "anchor": 2224,
+    "mute227": 2224,
+    "noupdate227": 2224,
+    "partial": 2224,
+    "rule227": 2224,
+    "witness": 2224
+  },
+  "seed": 33950000
+}

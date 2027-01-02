@@ -1,0 +1,10 @@
+study e1b6ce9757f187c80bf288a1201b5235fc2e388139587eb41e60929dadd5b01d
+alias rejected
+pending before freeze 1368 {'pending': 1, 'started': 1, 'graded': 0, 'sse': (0.0, 0.0, 0.0, 0.0), 'applied': 0, 'cells': 0}
+pending after freeze 1368 {'pending': 0, 'started': 1, 'graded': 0, 'sse': (0.0, 0.0, 0.0, 0.0), 'applied': 0, 'cells': 0}
+adaptive239 False (0, 1)
+adaptive239 True ()
+noemergency239 False (0, 1)
+noemergency239 True ()
+alpha228 False (0, 1)
+alpha228 True ()

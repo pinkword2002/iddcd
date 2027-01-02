@@ -1,0 +1,26 @@
+{
+  "blob": "ab3d240d8bcab9c0816dac29340ef0526b19efa4",
+  "commit": "a44e0d6a32781ad4ca4589577ff74dc4d1c992a2",
+  "decisions": 19200,
+  "files": {
+    "echo238.py": "6d2d89aa159fede1d62ee22681697914d25f0b510b1b838394575afad8e311a7",
+    "echo_check238.py": "9258445864c0d9cbb7f42b5cc83da8361e13a4e14eb812ca971e319f646c0797",
+    "echo_plan238.md": "733dec012b9c61409f73db22eb8dffe22c76abfd822b7b21964d8a94ffa03c07",
+    "lock238.json": "6aed6e540495ed46434602ab9742e5c44decf5ffe0d22fc8c0b65d77c92c3cdb",
+    "test_echo238.py": "1beee4a1183e0f2db72a3701ae2e9eee6c437b2f54eb486e1e0da232c31afe14"
+  },
+  "n": 60,
+  "projected_sha256": "1d0158c216d46aa20dbffb472a2af6d5870aff92cd567dc281e252b51ad1f729",
+  "tests": [
+    "info_pilot",
+    "info_first",
+    "lower_pilot",
+    "lower_first",
+    "duration",
+    "fixed",
+    "fixed_neighbor",
+    "adjust",
+    "benefit",
+    "specific"
+  ]
+}

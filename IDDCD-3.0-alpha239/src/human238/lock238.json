@@ -1,0 +1,31 @@
+{
+  "files": {
+    "assay238.py": "ff3a63344e95677bc5d8104147939e9a7cafca342638f823d13355e5bc55793d",
+    "independent238.py": "c69a2d9113018c0d6fc108ddbc71b075ceb1f7ad36b05c204621af288b5c8241",
+    "model238.py": "0fd69738433c811852af4314141656cad39597ee906c4fffd7e1340c401ea34d",
+    "plan238.md": "e57288e17f8959b9ef503014f8c234db7a9648c0d4ba3a7f6e7b170af74c0315",
+    "source238.py": "edde387f9d09d12eb067622197d67c8207782b870ffa559a273350fdc56d87b4",
+    "sources238.json": "f7dd35fd88a81f493ba9235907d7d5a544b751c7ff7680118356fe70a9bffedd",
+    "test_people238.py": "1598647ff6cb1b7b13fd80b4d88f3e10b770aabbb3097aead678eddf1f301894"
+  },
+  "fit": "E1",
+  "multiplicity": 32,
+  "panels": {
+    "1": 49,
+    "2": 143,
+    "3": 131,
+    "4": 16,
+    "5": 107
+  },
+  "resolution": 1000000000,
+  "tests": [
+    "horizon",
+    "refresh",
+    "static",
+    "habit",
+    "no_bonus",
+    "no_record",
+    "weak",
+    "latent"
+  ]
+}

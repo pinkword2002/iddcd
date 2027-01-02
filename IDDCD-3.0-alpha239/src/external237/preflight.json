@@ -1,0 +1,61 @@
+{
+  "arms": [
+    "retain",
+    "reset",
+    "graph",
+    "clock",
+    "fixed",
+    "shift",
+    "adaptive227",
+    "rule227",
+    "witness",
+    "anchor",
+    "plain"
+  ],
+  "cut": 1024,
+  "dev": 33979000,
+  "files": {
+    "definitions/IDDCD-core-designs.md": "69e5eeade12b96c3bb8119a891deea935f598765df7ba571f7cc6c1c07722c10",
+    "definitions/IDDCD-six-way-interaction.md": "c5c32946e7012f62a068ed666c04111d187ab935bbe447b092cc9f85960b8a5d",
+    "external237/Bikeshare.csv": "ac6950ae6f11efcc69c29d6bb13e8881c001e27d36434660d59444a1414f712c",
+    "external237/PLAN.md": "f80a76fc582d23270f26cc50a4637378088e53881a900242c17c0e11f429da66",
+    "external237/SOURCE.md": "94f8664df22e4947013a72abab219b6d0f8c00fb11402e503afbf6147fc0ff27",
+    "external237/__init__.py": "79e0431862e0777d378d5a33b3cc37d091688b80a5d9581aac03b21eab86fe1a",
+    "external237/bridge.py": "6f48e9a286f8c7251fe639c407a735a9bcfc3a4a09b4376655ca69febdaadf58",
+    "external237/feed.py": "0bc591114f1bec6f3711af841553fd3a03d77c7b97452308af818d6eab6cf50f",
+    "external237/plan.py": "8a5d471a6ce5b323c7eeddac8d87fbce3a111a23e07802aded52551ead8b0cb1",
+    "external237/run.py": "7d9463159a93eb55db69d642960f12264a601204208d7eccb72e335caf8a20ea",
+    "external237/simulate.py": "a1d98bea8fb4f98723668d0f2054af27b61666587cb6cd08b5083dc2a30c9962",
+    "external237/smoke.py": "9fba59b38d578ee88e0bf66ef6f70e94062da4cc78ea45dd853d129ac2cd2d94",
+    "external237/stats.py": "52e0f615d77e9e69fd44627131f1e857bd051034371dd9758e7cefe5ced8fb48",
+    "external237/verify.py": "83e8c6421e04f4a110d537a14a72c1c6c8a03a57ebe9df051bc565439fe7a1be"
+  },
+  "first": 33970000,
+  "limits": {
+    "C": 0.005,
+    "D": 0.005,
+    "L": 25,
+    "S": 0.01,
+    "Y": 12,
+    "miss": 0.01
+  },
+  "n": 64,
+  "slices": {
+    "earlier": [
+      3384,
+      6072
+    ],
+    "later": [
+      6072,
+      8760
+    ],
+    "weather": [
+      1080,
+      3384
+    ]
+  },
+  "tasks": [
+    "pair",
+    "third"
+  ]
+}

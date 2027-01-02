@@ -1,0 +1,15 @@
+{
+  "count": 12,
+  "doors": [
+    1040,
+    1410,
+    1780
+  ],
+  "first": 33966000,
+  "inputs": {
+    "plan.md": "821ed724b03f4b179464ac22f969a5a690e15b713130794edbbf8f295c2219f9",
+    "prompt.txt": "48df78af8a0854d31083a50c0c8b54b026063c41bf8e9ded6a6f64351d364026",
+    "run.py": "8ea26c6bed63f28e43d85585c81e5f934ed3d53a192bf96aaf66aca8e4bf4568"
+  },
+  "parent": "6faabcfd67c6f07c94c7779641ab0c24c1e3f5ff992c39f66f7ab62aa1079b36"
+}

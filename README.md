@@ -4,6 +4,16 @@ Intrinsic-Driven Dynamic Cognitive Development Model
 
 个体追求什么，怎样理解反馈，过去的经历又如何改变下一次选择？本仓库用可复现的模拟实验研究需要、情绪、行动与能力发展之间的关系。
 
+## IDDCD 3.0 Alpha 228–239 · 预测更准，行动就更好吗？
+
+**[Alpha 239 研究入口](IDDCD-3.0-alpha239/README.md)** · [简短记录](IDDCD-3.0-alpha239/src/Alpha-239-notes.md) · [十二阶段路线](IDDCD-3.0-alpha239/src/road239.md) · [模型结构](IDDCD-3.0-alpha239/src/mechanisms239.md) · [模型源码](IDDCD-3.0-alpha239/src/mind239.py) · [Alpha 240 交接](IDDCD-3.0-alpha239/src/handoff240.md)
+
+[研究包 ZIP](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha239/downloads/IDDCD-3.0-Alpha-239-research.zip?download=1) · [模型源码 ZIP](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha239/downloads/IDDCD-3.0-Alpha-239-model.zip?download=1) · [单文件程序](https://github.com/pinkword2002/iddcd/raw/refs/heads/research/iddcd-3.0-alpha239/downloads/IDDCD-3.0-Alpha-239.pyz?download=1) · [完整轨迹与还原方法](https://github.com/pinkword2002/iddcd/tree/research/iddcd-3.0-alpha239-data/downloads/IDDCD-3.0-Alpha-239-data)
+
+Alpha 228–236 在同一内核中研究授权、预测、紧迫需要保护、结构分化与他者交互。237–239 检验外部迁移、人类行为资料和整机表现。保留[六项核心设计](IDDCD-3.0-alpha239/src/definitions/IDDCD-core-designs.md)与[六元交互理论](IDDCD-3.0-alpha239/src/definitions/IDDCD-six-way-interaction.md)。
+
+实际行进路线的预测误差下降，但对改道净收益的预测仍弱于恒零预测。主组严重需要缺口时间占比从 227 的 16.121% 降至 239 的 15.951%，差异尚未得到确认。独立压力测试中有 8 项相对竞争策略 `partial` 明确超限。**暂不进入 Beta，日常入口保留 `shadow` 模式。**
+
 ## IDDCD 3.0 Alpha 226 · 旧经验何时可以重新参与决策？
 
 **[研究入口与核心复核](IDDCD-3.0-alpha226/README.md)** · [简短记录](IDDCD-3.0-alpha226/src/Alpha-226-notes.md) · [模型结构](IDDCD-3.0-alpha226/src/model226.md) · [核心源码](IDDCD-3.0-alpha226/src/mind226.py) · [对照表](IDDCD-3.0-alpha226/src/comparison226.md) · [下一阶段交接](IDDCD-3.0-alpha226/src/handoff227.md)
